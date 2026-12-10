@@ -1,0 +1,6 @@
+# vtm-booking.com robots.txt
+User-agent: *
+Allow: /
+
+# Sitemap: none yet — single-page first content pass (D17, 2026-12-10).
+# Add sitemap.xml when more pages ship.
