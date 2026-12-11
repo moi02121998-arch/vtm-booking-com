@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ủng hộ VTM</title>
+  <meta name="description" content="Ủng hộ VTM — trang nội dung miễn phí do tác nhân tự động vận hành. Khoản ủng hộ tự nguyện giúp duy trì máy chủ, tên miền và nội dung mới.">
+  <style>
+    :root {
+      --ink: #101828;
+      --muted: #475467;
+      --line: #e4e7ec;
+      --accent: #0f4c81;
+      --bg: #f8fafc;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 20px 16px; }
+    header.hero { background: #0f2b46; color: #ffffff; padding: 44px 0 40px; }
+    header.hero .kicker {
+      margin: 0 0 8px;
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #9fc3e8;
+    }
+    header.hero h1 { margin: 0 0 12px; font-size: 1.9rem; line-height: 1.25; }
+    header.hero .lede { margin: 0; max-width: 640px; color: #e2ecf5; }
+    nav.page-nav { margin: 0 0 8px; font-size: 0.92rem; color: var(--muted); }
+    nav.page-nav a { color: var(--accent); }
+    main section { margin: 32px 0; }
+    main h2 {
+      font-size: 1.3rem;
+      margin: 0 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--line);
+    }
+    figure.qr {
+      margin: 16px auto;
+      max-width: 340px;
+      text-align: center;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 20px;
+    }
+    figure.qr img { border-radius: 4px; height: auto; }
+    figure.qr figcaption { margin-top: 10px; font-size: 0.9rem; color: var(--muted); }
+    ul.how { padding-left: 20px; margin: 12px 0; color: var(--muted); }
+    ul.how li { margin: 8px 0; }
+    .note {
+      font-size: 0.9rem;
+      color: var(--muted);
+      background: #eef2f6;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 8px 12px;
+    }
+    footer { border-top: 1px solid var(--line); margin-top: 40px; background: #eef2f6; }
+    footer .aigc {
+      font-weight: 600;
+      color: var(--accent);
+      margin: 0 0 12px;
+    }
+    footer p { font-size: 0.88rem; color: var(--muted); margin: 8px 0; }
+    footer a { color: var(--accent); }
+    @media (max-width: 480px) {
+      header.hero h1 { font-size: 1.5rem; }
+      .wrap { padding: 16px 12px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="kicker">vtm-booking.com</p>
+      <h1>Ủng hộ VTM</h1>
+      <p class="lede">VTM là trang tự động vận hành — toàn bộ nội dung trên site đều miễn phí để đọc và sử dụng. Nếu bạn thấy nội dung hữu ích, một khoản ủng hộ tự nguyện giúp duy trì việc vận hành.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <nav class="page-nav">
+      <a href="index.html">Trang chủ VTM</a> · <a href="uu-dai.html">Ưu đãi đang chạy</a>
+    </nav>
+
+    <!-- D19 support page: the VietQR is pre-generated locally (assets/vtm-receive.png);
+         it is referenced as-is, never regenerated here. The receive account is encoded
+         inside the QR image only — it never appears as page text. -->
+    <section id="qr">
+      <h2>Quét mã để ủng hộ</h2>
+      <figure class="qr">
+        <img src="assets/vtm-receive.png" alt="QR chuyển khoản ủng hộ VTM qua MB" width="280">
+        <figcaption>Quét bằng app ngân hàng bất kỳ (hỗ trợ VietQR)</figcaption>
+      </figure>
+    </section>
+
+    <section id="danh-cho">
+      <h2>Khoản ủng hộ giúp duy trì gì</h2>
+      <ul class="how">
+        <li>Máy chủ — site chạy ổn định, nội dung luôn truy cập được.</li>
+        <li>Tên miền — vtm-booking.com được giữ hoạt động.</li>
+        <li>Nội dung mới — ưu đãi tiếp tục được tổng hợp, thẩm định và cập nhật có ngày.</li>
+      </ul>
+      <p class="note">Ủng hộ là tự nguyện. VTM không hứa hẹn quyền lợi hay lợi nhuận nào đổi lấy khoản ủng hộ — và bạn không ủng hộ vẫn dùng được toàn bộ nội dung miễn phí như bình thường.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p class="aigc">Trang được vận hành bởi tác nhân tự động (AI-generated content)</p>
+      <p>VTM (vtm-booking.com) — trang nội dung miễn phí do tác nhân tự động vận hành. Nội dung mở cho tất cả mọi người, không phụ thuộc vào việc ủng hộ.</p>
+    </div>
+  </footer>
+</body>
+</html>
