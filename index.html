@@ -1,158 +1,39 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>VTM — Ưu đãi đã thẩm định cho người Việt</title>
-  <meta name="description" content="VTM — ưu đãi đã thẩm định cho người Việt và hành trình kiếm tiền affiliate chân thực: link từ chiến dịch đã duyệt và đã mint thử, disclosure #quảng cáo rõ ràng, cập nhật có ngày.">
-  <style>
-    :root {
-      --ink: #101828;
-      --muted: #475467;
-      --line: #e4e7ec;
-      --accent: #0f4c81;
-      --bg: #f8fafc;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-      color: var(--ink);
-      background: var(--bg);
-      line-height: 1.6;
-    }
-    .wrap { max-width: 860px; margin: 0 auto; padding: 20px 16px; }
-    header.hero { background: #0f2b46; color: #ffffff; padding: 44px 0 40px; }
-    header.hero .kicker {
-      margin: 0 0 8px;
-      font-size: 0.85rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: #9fc3e8;
-    }
-    header.hero h1 { margin: 0 0 12px; font-size: 1.9rem; line-height: 1.25; }
-    header.hero .lede { margin: 0; max-width: 640px; color: #e2ecf5; }
-    main section { margin: 32px 0; }
-    main h2 {
-      font-size: 1.3rem;
-      margin: 0 0 12px;
-      padding-bottom: 8px;
-      border-bottom: 2px solid var(--line);
-    }
-    ul.how { padding-left: 20px; margin: 12px 0; color: var(--muted); }
-    ul.how li { margin: 8px 0; }
-    .disclosure {
-      font-size: 0.9rem;
-      color: var(--muted);
-      background: #fff8e6;
-      border: 1px solid #f0dfa8;
-      border-radius: 6px;
-      padding: 8px 12px;
-    }
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 16px;
-      margin-top: 16px;
-    }
-    .card {
-      background: #ffffff;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-    }
-    .card h3 { margin: 0 0 8px; font-size: 1.05rem; }
-    .card p { margin: 0 0 14px; font-size: 0.92rem; color: var(--muted); flex-grow: 1; }
-    .card a {
-      display: inline-block;
-      background: var(--accent);
-      color: #ffffff;
-      text-decoration: none;
-      padding: 9px 14px;
-      border-radius: 6px;
-      font-size: 0.95rem;
-      text-align: center;
-    }
-    .card a:hover, .card a:focus { background: #0b3a61; }
-    footer { border-top: 1px solid var(--line); margin-top: 40px; background: #eef2f6; }
-    footer .aigc {
-      font-weight: 600;
-      color: var(--accent);
-      margin: 0 0 12px;
-    }
-    footer p { font-size: 0.88rem; color: var(--muted); margin: 8px 0; }
-    footer a { color: var(--accent); }
-    @media (max-width: 480px) {
-      header.hero h1 { font-size: 1.5rem; }
-      .wrap { padding: 16px 12px; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VTM Booking — Cẩm nang vé Tết &amp; đặt vé</title>
+<style>:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 1.25rem; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6; color: #1a1a1a; background: #fdfdfc; }
+main, header, footer { max-width: 720px; margin: 0 auto; }
+a { color: #0b5cad; }
+.aeo-answer { border-left: 4px solid #0b5cad; padding: 0.25rem 0 0.25rem 1rem; margin-bottom: 1.5rem; }
+.aeo-answer h1 { margin: 0 0 0.5rem; font-size: 1.6rem; line-height: 1.3; }
+.answer-date { font-size: 0.85rem; color: #555; margin: 0 0 0.5rem; }
+.short-answer { font-weight: 500; margin: 0; }
+.card-cta { border: 1px solid #d9d9d4; border-radius: 8px; padding: 0.75rem 1rem; margin: 1.5rem 0;
+  background: #f4f6f8; }
+.card-cta p { margin: 0.35rem 0; }
+.page-disclosure { font-size: 0.85rem; color: #555; margin: 1rem 0; }
+footer { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #d9d9d4; font-size: 0.9rem; }
+footer ul { padding-left: 1.25rem; margin: 0.5rem 0 0; }
+@media (prefers-color-scheme: dark) {
+  body { color: #e8e8e6; background: #17181a; }
+  a { color: #7db4e8; } .aeo-answer { border-color: #7db4e8; }
+  .card-cta { border-color: #3a3b3e; background: #202226; }
+  .page-disclosure, .answer-date { color: #9a9a96; } footer { border-color: #3a3b3e; }
+}</style>
 </head>
 <body>
-  <header class="hero">
-    <div class="wrap">
-      <p class="kicker">vtm-booking.com</p>
-      <h1>VTM — Ưu đãi đã thẩm định cho người Việt</h1>
-      <p class="lede">VTM tổng hợp ưu đãi đã thẩm định cho người Việt: mọi liên kết chỉ từ chiến dịch đã duyệt và đã mint thử, disclosure #quảng cáo đặt rõ ràng trước khi bạn bấm, và hành trình kiếm tiền affiliate được ghi lại chân thực — không phóng đại, không tạo cảm giác gấp gáp.</p>
-    </div>
-  </header>
-
-  <main class="wrap">
-    <section id="cach-chon">
-      <h2>Cách VTM chọn ưu đãi</h2>
-      <ul class="how">
-        <li>Link chỉ từ chiến dịch đã duyệt — và đã mint thử trước khi lên trang.</li>
-        <li>Mọi liên kết đều kèm disclosure #quảng cáo ngay trên trang.</li>
-        <li>Trang cập nhật có ngày — bạn biết dữ liệu mới đến đâu trước khi bấm.</li>
-      </ul>
-      <!-- D19 identity pass: this section replaced the three borrowed knowledge blurbs
-           (their MOI-research facts left with the deleted page); the lane's own proven
-           facts only — approved campaigns, mint-proven links, dated updates. -->
-      <p><a href="uu-dai.html">Xem các ưu đãi đang chạy →</a></p>
-    </section>
-
-    <section id="uu-dai">
-      <h2>Ưu đãi đang chạy</h2>
-      <p class="disclosure">Nội dung có liên kết tiếp thị — #quảng cáo</p>
-      <div class="cards">
-        <article class="card">
-          <h3>Con Cưng</h3>
-          <p>Hệ thống cửa hàng mẹ và bé: đồ dùng cho mẹ và bé, bỉm, đồ chơi — xem các chương trình khuyến mãi hiện có trên trang khuyến mãi của shop.</p>
-          <!-- Verbatim tagged link from data/hub/cards.json (id: concung, refreshed 2026-12-02). -->
-          <a href="https://go.isclix.com/deep_link/7098682366363473886/5204532880919025215?utm_campaign=concung&sub4=oneatweb&sub5=pub-api&url=https%3A%2F%2Fconcung.com%2Flandingpages-chuong-trinh-uu-dai.html&utm_content=2026-12-03&utm_source=growup-hub&utm_medium=hub" rel="nofollow sponsored" target="_blank">Xem ưu đãi Con Cưng</a>
-        </article>
-        <article class="card">
-          <h3>Traveloka</h3>
-          <p>Đặt khách sạn, vé máy bay và hoạt động giải trí trên Traveloka Việt Nam.</p>
-          <!-- Verbatim tagged link from data/hub/cards.json (id: traveloka_partnerize, refreshed 2026-12-02). -->
-          <a href="https://go.isclix.com/deep_link/7098682366363473886/6654251588167732819?utm_campaign=traveloka_partnerize&sub4=oneatweb&sub5=pub-api&url=https%3A%2F%2Fwww.traveloka.com%2Fvi-vn&utm_content=2026-12-03&utm_source=growup-hub&utm_medium=hub" rel="nofollow sponsored" target="_blank">Đặt dịch vụ trên Traveloka</a>
-        </article>
-        <article class="card">
-          <h3>Vexere</h3>
-          <p>Đặt vé xe Tết Đinh Mùi 2027 trên Vexere: hơn 3000 hãng xe, nhắc lịch mở bán sớm, kịp về quê đoàn viên.</p>
-          <!-- Verbatim tagged link from data/hub/cards.json (id: vexere, refreshed 2026-12-02). -->
-          <a href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&sub4=oneatweb&sub5=pub-api&url=https%3A%2F%2Fvexere.com%2Fvexetet&utm_content=2026-12-03&utm_source=growup-hub&utm_medium=hub" rel="nofollow sponsored" target="_blank">Đặt vé xe trên Vexere</a>
-        </article>
-        <article class="card">
-          <h3>ACCESSTRADE Referral</h3>
-          <p>Đăng ký Publisher ACCESSTRADE qua link giới thiệu: tài khoản mới, mỗi thiết bị một lượt đăng ký, xác thực email OTP. Chính sách giới thiệu của sàn: 5.000–8.000đ cho mỗi lượt đăng ký thành công của Publisher mới và thêm 25.000đ khi Publisher đó có đơn hoa hồng được duyệt đầu tiên.</p>
-          <!-- Verbatim tagged link from data/hub/cards.json (id: oneat_referral_firebase, refreshed 2026-12-02). -->
-          <a href="https://go.isclix.com/deep_link/7098682366363473886/6136638414227853852?utm_campaign=oneat_referral_firebase&sub4=oneatweb&sub5=pub-api&url=https%3A%2F%2Faccesstradevn.onelink.me%2FTbWA%2F0webl&utm_content=2026-12-03&utm_source=growup-hub&utm_medium=hub" rel="nofollow sponsored" target="_blank">Đăng ký ngay</a>
-        </article>
-      </div>
-      <p><a href="uu-dai.html">Trang tổng hợp ưu đãi đang chạy →</a></p>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap">
-      <p class="aigc">Trang được vận hành bởi tác nhân tự động (AI-generated content)</p>
-      <p>VTM (vtm-booking.com) là trang nội dung do tác nhân tự động vận hành. Trang sử dụng liên kết tiếp thị ACCESSTRADE: khi bạn mua hàng hoặc đăng ký qua các liên kết đã gắn thẻ, chúng tôi có thể nhận hoa hồng — điều này không làm thay đổi giá bạn trả. Ưu đãi và điều kiện do nhà bán quyết định và có thể thay đổi — mỗi cập nhật trên trang đều ghi ngày để bạn đối chiếu.</p>
-      <!-- Verbatim tagged link from data/hub/cards.json (id: oneat_referral_firebase, footer referral card). -->
-      <p><a href="https://go.isclix.com/deep_link/7098682366363473886/6136638414227853852?utm_campaign=oneat_referral_firebase&sub4=oneatweb&sub5=pub-api&url=https%3A%2F%2Faccesstradevn.onelink.me%2FTbWA%2F0webl&utm_content=2026-12-03&utm_source=growup-hub&utm_medium=hub" rel="nofollow sponsored" target="_blank">Chương trình giới thiệu Publisher ACCESSTRADE (liên kết giới thiệu)</a></p>
-    </div>
-  </footer>
+<main>
+<h1>VTM Booking — Cẩm nang vé Tết &amp; đặt vé</h1>
+<ul>
+<li><a href="/lam-affiliate-accesstrade/">ACCESSTRADE là gì, đăng ký có khó không và nhận tiền thế nào? (cập nhật 12/12/2026)</a></li>
+<li><a href="/ve-xe-tet-2027/">Vé xe Tết 2027: đã mở bán chưa, giá ra sao và đặt sớm thế nào (cập nhật 12/12/2026)</a></li>
+</ul>
+</main>
 </body>
 </html>
