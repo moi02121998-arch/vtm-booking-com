@@ -4,6 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0b5cad">
+<meta property="og:title" content="VTM Booking — Cẩm nang vé Tết &amp; đặt vé">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vtm-booking.com/">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary">
 <title>VTM Booking — Cẩm nang vé Tết &amp; đặt vé</title>
 <style>:root {
   color-scheme: light dark;
@@ -55,7 +60,7 @@ a:focus-visible, .skip:focus-visible { outline: 2px solid var(--accent); outline
 .skip:focus { top: 0.75rem; }
 
 /* Chrome: brand header + breadcrumb strip */
-.site-head { border-bottom: 1px solid var(--border); }
+.site-head { border-bottom: 1px solid var(--border); border-top: 4px solid var(--accent); }
 .head-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-top: 0.9rem; padding-bottom: 0.9rem; }
 .brand { display: inline-flex; align-items: center; gap: 0.6rem; color: var(--fg); text-decoration: none; }
 .brand .mark {
@@ -126,6 +131,42 @@ main h2 {
 }
 main h2:first-of-type { margin-top: 0; padding-top: 0; border-top: 0; }
 
+/* Vivid content blocks */
+.toc { border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); padding: 1rem 1.3rem 0.9rem; margin: 0 0 1.8rem; }
+.toc-label { margin: 0 0 0.45rem; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); }
+.toc ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.22rem; counter-reset: toc; }
+.toc li { counter-increment: toc; font-size: 0.95rem; }
+.toc li::before { content: counter(toc); color: var(--accent); font-weight: 600; font-size: 0.8rem; margin-right: 0.55rem; }
+.toc a { color: var(--fg); text-decoration: none; }
+.fact-cards { list-style: none; margin: 0.6rem 0 1.2rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.8rem; }
+.fact-cards li { border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); padding: 0.85rem 1rem 0.75rem; }
+.fact-value { display: block; font-family: var(--font-display); font-weight: 600; font-size: 1.65rem; line-height: 1.1; letter-spacing: -0.02em; color: var(--accent); margin-bottom: 0.3rem; }
+.fact-label { display: block; font-size: 0.84rem; color: var(--muted); line-height: 1.45; }
+.timeline { list-style: none; margin: 0.6rem 0 1.2rem; padding: 0; }
+.timeline li { position: relative; padding: 0 0 1.15rem 1.35rem; border-left: 2px solid var(--border); }
+.timeline li:last-child { padding-bottom: 0.2rem; }
+.timeline li::before { content: ''; position: absolute; left: -7px; top: 0.3em; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 3px var(--bg); }
+.tl-date { display: inline-block; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); background: var(--accent-soft); border-radius: 999px; padding: 0.12rem 0.6rem; margin-bottom: 0.3rem; }
+.tl-title { margin: 0; font-weight: 600; font-size: 1rem; }
+.tl-detail { margin: 0.15rem 0 0; font-size: 0.93rem; color: var(--muted); max-width: 62ch; }
+.table-scroll { overflow-x: auto; margin: 0.6rem 0 0.4rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+th { text-align: left; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); padding: 0.7rem 0.9rem; border-bottom: 2px solid var(--border); white-space: nowrap; }
+td { padding: 0.62rem 0.9rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+tbody tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: var(--accent-soft); }
+td:first-child { font-weight: 500; }
+.table-note { margin: 0.5rem 0 1.2rem; font-size: 0.84rem; color: var(--muted); }
+.callout { border: 1px solid var(--border); border-radius: var(--radius); background: var(--accent-soft); padding: 1.05rem 1.25rem 0.95rem; margin: 0.6rem 0 1.4rem; }
+.callout-title { margin: 0 0 0.3rem; font-family: var(--font-display); font-weight: 600; font-size: 1.18rem; letter-spacing: -0.01em; color: var(--accent); }
+.callout-text { margin: 0; max-width: 65ch; }
+details.faq-item { border: 1px solid var(--border); border-radius: 10px; background: var(--surface); margin: 0 0 0.6rem; }
+details.faq-item summary { cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 0.8rem; padding: 0.8rem 1rem; font-weight: 600; font-size: 1rem; }
+details.faq-item summary::-webkit-details-marker { display: none; }
+details.faq-item summary::after { content: ''; flex: none; width: 0.48em; height: 0.48em; margin-top: -0.2em; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(45deg); }
+details.faq-item[open] summary::after { transform: rotate(225deg); margin-top: 0.2em; }
+.faq-body { margin: 0; padding: 0 1rem 0.9rem; font-size: 0.97rem; max-width: 65ch; }
+
 /* Sources footer */
 footer { margin-top: 1rem; border-top: 1px solid var(--border); background: var(--surface); }
 footer .col { padding-top: 1.6rem; padding-bottom: 1.6rem; }
@@ -145,6 +186,7 @@ footer li a { color: var(--accent); }
   margin: 0 0 0.4rem; font-family: var(--font-display); font-weight: 600;
   font-size: clamp(2rem, 1.4rem + 2.2vw, 2.9rem); line-height: 1.08; letter-spacing: -0.02em;
 }
+.hero .rule { width: 3.4rem; height: 4px; border-radius: 2px; background: var(--accent); margin: 0.9rem 0 0.2rem; }
 .tagline { margin: 0 0 0.5rem; font-size: 1.15rem; color: var(--muted); }
 .hero-note { margin: 0 0 1.2rem; font-size: 0.92rem; color: var(--muted); }
 .grid-h {
@@ -160,11 +202,13 @@ footer li a { color: var(--accent); }
 .cards .card-desc { margin: 0 0 0.55rem; color: var(--muted); font-size: 0.95rem; }
 .card-chip {
   display: inline-block; font-size: 0.78rem; color: var(--accent);
-  border: 1px solid var(--border); border-radius: 999px; padding: 0.18rem 0.7rem;
+  background: var(--accent-soft); border-radius: 999px; padding: 0.2rem 0.7rem;
 }
 @media (min-width: 640px) { .cards { grid-template-columns: 1fr 1fr; } }
 @media (prefers-reduced-motion: no-preference) {
   a, .card-link, .head-home { transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease; }
+  .cards .card { transition: transform 0.15s ease, box-shadow 0.15s ease; }
+  .cards .card:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(15, 23, 32, 0.08); }
   .card-link:hover { background: var(--accent-strong); }
   .cards .card > a:hover { color: var(--accent); }
 }
