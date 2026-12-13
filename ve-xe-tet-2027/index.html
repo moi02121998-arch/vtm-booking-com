@@ -15,7 +15,7 @@
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://vtm-booking.com/ve-xe-tet-2027/">
-<meta name="generated-at" content="2026-12-13T12:29:59.085Z">
+<meta name="generated-at" content="2026-12-13T12:34:58.327Z">
 <title>Vé xe Tết 2027: đã mở bán chưa, giá ra sao và đặt sớm thế nào (cập nhật 12/12/2026)</title>
 <style>:root {
   color-scheme: light dark;
@@ -75,7 +75,7 @@ body::before {
   content: '';
   position: absolute;
   top: 0; left: 0; right: 0;
-  height: clamp(200px, 24vw, 280px);
+  height: clamp(190px, 26vw, 260px);
   background:
     radial-gradient(120% 90% at 88% -12%, rgba(255, 255, 255, 0.16), transparent 55%),
     linear-gradient(158deg, var(--band-top) 0%, var(--band-mid) 58%, var(--band-low) 100%);
@@ -89,8 +89,9 @@ a:focus-visible, .skip:focus-visible { outline: 2px solid var(--accent); outline
 }
 .skip:focus { top: 0.75rem; }
 
-/* Chrome rides the band: light-on-dark over the gradient */
-.site-head { position: relative; }
+/* Chrome rides the band: light-on-dark over the gradient (bare <header> is the
+   markup contract; positioned so it paints above the body::before band) */
+header { position: relative; }
 .head-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-top: 1rem; padding-bottom: 0.9rem; }
 .brand { display: inline-flex; align-items: center; gap: 0.6rem; color: #ffffff; text-decoration: none; }
 .brand .mark {
@@ -221,19 +222,21 @@ footer li a { color: #9cc6ef; }
 .src-date { color: rgba(255, 255, 255, 0.55); font-size: 0.85rem; }
 .credit { margin: 1.3rem 0 0; padding-top: 1rem; border-top: 1px solid rgba(255, 255, 255, 0.14); font-size: 0.85rem; color: rgba(255, 255, 255, 0.55); }
 
-/* Landing (home): hero rides the band, cards float below */
-.hero { padding: 1.3rem 0 0.3rem; }
+/* Landing (home): hero rides the band (white-on-gradient); the min-height is
+   derived from the SAME band expression so the section heading below always
+   lands on the paper background, never on the band edge. */
+.hero { padding: 1.3rem 0 0.3rem; min-height: calc(clamp(190px, 26vw, 260px) - 4rem); }
 .hero h1 {
   margin: 0 0 0.4rem; font-family: var(--font-display); font-weight: 700; color: #ffffff;
   font-size: clamp(2rem, 1.4rem + 2.2vw, 2.9rem); line-height: 1.08; letter-spacing: -0.02em;
 }
 .tagline { margin: 0 0 0.5rem; font-size: 1.15rem; color: rgba(255, 255, 255, 0.85); }
-.hero-note { margin: 0 0 1.2rem; font-size: 0.92rem; color: rgba(255, 255, 255, 0.68); }
 .hero .rule { width: 3.4rem; height: 4px; border-radius: 2px; background: #ffffff; margin: 0.9rem 0 0.2rem; }
 .grid-h {
   font-family: var(--font-display); font-weight: 700; font-size: 1.3rem; letter-spacing: -0.01em;
-  margin: 1.6rem 0 0.9rem; padding-top: 1.2rem; border-top: 1px solid var(--border);
+  margin: 1.6rem 0 0.4rem; padding-top: 1.2rem; border-top: 1px solid var(--border);
 }
+.grid-note { margin: 0 0 1rem; font-size: 0.9rem; color: var(--muted); }
 .cards { list-style: none; margin: 0 0 2rem; padding: 0; display: grid; gap: 0.9rem; }
 .cards .card {
   border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface);
