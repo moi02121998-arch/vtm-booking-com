@@ -15,7 +15,7 @@
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://vtm-booking.com/vietnam-tet-2027-bus-guide-en/">
-<meta name="generated-at" content="2026-12-16T11:31:44.980Z">
+<meta name="generated-at" content="2026-12-16T14:29:36.509Z">
 <title>Vietnam Tet 2027 (Feb 6) bus tickets: the foreigner&#39;s booking guide</title>
 <style>:root {
   color-scheme: light dark;
@@ -208,6 +208,18 @@ details.faq-item summary::-webkit-details-marker { display: none; }
 details.faq-item summary::after { content: ''; flex: none; width: 0.48em; height: 0.48em; margin-top: -0.2em; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(45deg); }
 details.faq-item[open] summary::after { transform: rotate(225deg); margin-top: 0.2em; }
 .faq-body { margin: 0; padding: 0 1rem 0.9rem; font-size: 0.97rem; max-width: 65ch; }
+
+/* Countdown widget (tet-campaign B1): dated milestone card with a live status
+   line. Static steps reuse the .timeline list styles; the inline script only
+   toggles cd-past/cd-next and writes the status TEXT — never markup. */
+.countdown { border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow-1); padding: 1.05rem 1.25rem 0.95rem; margin: 0 0 1.8rem; }
+.cd-label { margin: 0 0 0.6rem; font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; letter-spacing: -0.01em; }
+.countdown .timeline { margin: 0.2rem 0 0.6rem; }
+.cd-step.cd-past::before { background: var(--border); }
+.cd-step.cd-next::before { background: var(--accent-strong); box-shadow: 0 0 0 3px var(--accent-soft), 0 0 0 6px var(--bg); }
+.cd-step.cd-next .tl-title { color: var(--accent); }
+.cd-status { margin: 0.2rem 0 0; font-weight: 600; color: var(--accent); min-height: 1.3em; }
+.cd-note { margin: 0.55rem 0 0; font-size: 0.84rem; color: var(--muted); }
 
 /* Sources footer — the page closes with the same brand color it opened with */
 footer { margin-top: 1.5rem; background: linear-gradient(180deg, var(--band-top), var(--band-mid) 160%); color: #dbe7f3; }
