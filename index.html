@@ -30,6 +30,11 @@
   --shadow-near:0 4px 12px -4px rgba(4,14,32,.24);
   --font-body:"Be Vietnam Pro","SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
   --font-display:"Be Vietnam Pro","SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  /* Poster-art palette (home-two-layers, P-025 step 10): navy + gold + cream
+     scenes keyed to the production identity; used ONLY by the 8 scene builders. */
+  --sc-sky:#DEE9F6; --sc-peak:#7A93BB; --sc-peak-2:#33517E;
+  --sc-hill:#E3C878; --sc-hill-2:#C9A349;
+  --sc-water:#33517E; --sc-sun:#F2B84B; --sc-cloud:#FFFFFF; --sc-road:#132235;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -107,31 +112,32 @@ nav.main a[aria-current="page"]::after{content:"";position:absolute;left:.72rem;
 .chip-price{top:6%;right:0;transform:rotate(1.2deg)}
 .chip-tet{bottom:2.5%;left:-1.5%;transform:rotate(-1.6deg)}
 
-/* Tet panel floating over the hero bottom edge */
+/* Tet strip floating over the hero bottom edge (two-layer port: the dated
+   milestone rows moved to the data drawer; facts are compact text chips —
+   R6: a non-link fact must not look like a button or a card). */
 .tet-panel{position:relative;z-index:6;margin-top:-3.2rem}
 .tet-card{
-  background:linear-gradient(180deg,#0F2E57,var(--night-1) 70%);
-  border:1px solid rgba(242,184,75,.32);border-radius:22px;
-  box-shadow:var(--shadow-far),inset 0 1px 0 rgba(255,255,255,.08);
-  padding:clamp(1.3rem,3vw,2.1rem);color:#EAF1FA;
+  background:linear-gradient(180deg,var(--night-2),var(--night-1) 78%);
+  border:1px solid var(--line-night);border-radius:22px;
+  box-shadow:var(--shadow-far);
+  padding:clamp(1.3rem,3vw,2.1rem);color:var(--cream);
 }
 .tet-head{display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:baseline;justify-content:space-between}
 .tet-head .eyebrow{color:var(--gold)}
-.tet-head h2{color:#fff;margin-top:.35rem}
+.tet-head h2{color:var(--paper);margin-top:.35rem}
 .badge-open{
-  display:inline-flex;align-items:center;gap:.4rem;background:rgba(64,175,110,.16);color:#7BE3A6;
-  border:1px solid rgba(64,175,110,.4);border-radius:999px;padding:.28rem .75rem;font-size:.8rem;font-weight:800;
+  display:inline-flex;align-items:center;gap:.4rem;background:var(--night-0);color:var(--gold);
+  border:1px solid var(--line-night);border-radius:999px;padding:.28rem .75rem;font-size:.8rem;font-weight:800;
 }
-.badge-open .dot{width:8px;height:8px;border-radius:50%;background:#4CC77F;box-shadow:0 0 0 3px rgba(76,199,127,.22)}
-.fact-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem;margin:1.3rem 0}
-.fact{
-  background:rgba(255,255,255,.06);border:1px solid var(--line-night);border-radius:14px;
-  padding:.85rem .95rem;font-size:.88rem;color:rgba(234,241,250,.9);margin:0;
+.badge-open .dot{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px var(--line-night)}
+.tet-facts{display:flex;flex-wrap:wrap;gap:.45rem .55rem;margin:1.3rem 0}
+.tet-fact{
+  display:inline-flex;align-items:baseline;gap:.4rem;
+  background:var(--night-0);border:1px solid var(--line-night);border-radius:999px;
+  padding:.3rem .8rem;font-size:.84rem;color:var(--cream);
 }
-.fact b{display:block;color:#fff;font-size:.95rem;margin-bottom:.2rem;line-height:1.35}
-.cd-list{list-style:none;margin:1rem 0 1.2rem;padding:0;display:grid;gap:.45rem}
-.cd-list li{display:flex;align-items:baseline;gap:.7rem;font-size:.9rem;color:rgba(234,241,250,.85)}
-.cd-list .tl-date{flex:none;min-width:9.5rem;font-weight:700;color:var(--gold);font-variant-numeric:tabular-nums;font-size:.82rem}
+.tet-fact b{color:var(--paper);font-weight:800}
+.tet-facts + .btn{margin-top:.4rem}
 
 /* Paper content sections */
 section.paper{padding:clamp(2.6rem,5vw,4rem) 0}
@@ -140,28 +146,35 @@ section.paper.paper-alt{background:var(--cream-2)}
 .sec-head .eyebrow{color:var(--accent-ink)}
 .sec-head p{margin:.5rem 0 0;color:var(--ink-soft);font-size:.95rem}
 
-/* Route ticket cards */
-.ticket-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.1rem}
-.ticket{
-  position:relative;display:flex;background:var(--paper);
-  border-radius:16px;box-shadow:var(--shadow-mid);text-decoration:none;overflow:hidden;isolation:isolate;
+/* Route posters (two-layer port): media block with the route's SVG scene +
+   KS stamp on top, price stub + tags + survey date as today; the whole poster
+   is ONE anchor whose visible text is its accessible name (R6). */
+.poster-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.1rem}
+.poster{
+  display:flex;flex-direction:column;background:var(--paper);
+  border:1px solid var(--line);border-radius:16px;
+  box-shadow:var(--shadow-mid);text-decoration:none;overflow:hidden;isolation:isolate;
 }
-.ticket .notch{position:absolute;right:104px;width:18px;height:18px;border-radius:50%;background:var(--cream);z-index:2}
-.ticket .notch.top{top:-9px}
-.ticket .notch.bot{bottom:-9px}
-.t-main{padding:1.05rem 1.15rem .95rem;flex:1;min-width:0}
-.t-route{display:flex;align-items:center;gap:.45rem;font-family:var(--font-display);font-weight:800;font-size:1.12rem;letter-spacing:-.01em;flex-wrap:wrap}
-.t-route svg{color:var(--accent-ink);flex:none}
-.t-tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.7rem}
+.poster-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--sc-sky)}
+.poster-media svg{position:absolute;inset:0;width:100%;height:100%}
+.poster .kdate{
+  position:absolute;top:10px;right:10px;
+  background:var(--cream);border:1px solid var(--line);border-radius:999px;
+  padding:.18rem .6rem;font-size:.72rem;color:var(--ink);font-weight:600;
+}
+.poster-body{display:flex;flex-direction:column;gap:.55rem;padding:1.05rem 1.15rem .95rem;flex:1;min-width:0}
+.poster-route{display:flex;align-items:center;gap:.45rem;font-family:var(--font-display);font-weight:800;font-size:1.12rem;letter-spacing:-.01em;flex-wrap:wrap}
+.poster-route svg{color:var(--accent-ink);flex:none}
+.t-tags{display:flex;flex-wrap:wrap;gap:.35rem}
 .tag{font-size:.75rem;font-weight:700;color:var(--ink-soft);background:var(--cream-2);border:1px solid var(--line);border-radius:999px;padding:.16rem .6rem}
-.t-stub{
-  width:104px;flex:none;background:var(--cream-2);border-left:2px dashed #D9CFB6;
-  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.2rem;
-  padding:.9rem .6rem;text-align:center;
+.poster-stub{
+  margin-top:auto;display:flex;flex-direction:column;align-items:flex-start;gap:.15rem;
+  background:var(--cream-2);border:1px dashed var(--line);border-radius:12px;
+  padding:.6rem .75rem;
 }
-.t-stub .lab{font-size:.75rem;font-weight:800;letter-spacing:.12em;color:var(--ink-soft)}
-.t-stub .price{font-family:var(--font-display);font-weight:800;font-size:1.02rem;color:var(--do);letter-spacing:-.01em}
-.t-stub .ks{font-size:.75rem;color:var(--ink-soft);font-weight:600}
+.poster-stub .lab{font-size:.72rem;font-weight:800;letter-spacing:.12em;color:var(--ink-soft)}
+.poster-stub .price{font-family:var(--font-display);font-weight:800;font-size:1.02rem;color:var(--do);letter-spacing:-.01em}
+.poster-stub .ks{font-size:.75rem;color:var(--ink-soft);font-weight:600}
 
 /* Trust (compare) + guide duo */
 .duo{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(1.4rem,3vw,2.6rem)}
@@ -172,7 +185,7 @@ section.paper.paper-alt{background:var(--cream-2)}
 }
 .mini .ic{
   flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;
-  background:#EFE7D2;color:var(--accent-ink);
+  background:var(--cream-2);color:var(--accent-ink);
 }
 .mini h3{font-size:.96rem;line-height:1.35}
 .mini p{margin:.15rem 0 0;font-size:.8rem;color:var(--ink-soft)}
@@ -183,12 +196,42 @@ section.paper.paper-alt{background:var(--cream-2)}
 .guide-card .mini-list{margin-top:.8rem}
 .guide-card .mini{box-shadow:none;background:var(--cream-2);border:1px solid var(--line)}
 
-/* Compact dated updates */
+/* Compact dated updates (now a sub-block of the data drawer) */
 .updates{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:.4rem 2.4rem}
 .updates li{display:flex;align-items:baseline;gap:.75rem;padding:.42rem 0;border-bottom:1px solid var(--line)}
 .updates time{flex:none;font-size:.78rem;font-weight:700;color:var(--accent-ink);font-variant-numeric:tabular-nums;min-width:4.1rem}
 .updates a{display:inline-block;text-decoration:none;font-weight:600;font-size:.92rem;line-height:1.4;padding:.3rem 0}
 .updates a:hover{color:var(--accent-ink)}
+
+/* Data drawer (two-layer port): one collapsed, link-complete machine layer.
+   <details> is the only disclosure mechanism; route facts render as stacked
+   rows that wrap at phone width (R7 — no wide table). */
+.drawer{
+  background:var(--paper);border:1px dashed var(--ink-soft);border-radius:16px;
+}
+.drawer summary{
+  display:flex;align-items:center;gap:.8rem;cursor:pointer;list-style:none;
+  padding:1.1rem 1.4rem;font-family:var(--font-display);font-weight:700;font-size:1.02rem;color:var(--ink);
+}
+.drawer summary::-webkit-details-marker{display:none}
+.drawer summary .mark{flex:none;color:var(--accent-ink)}
+.drawer[open] summary .mark{transform:rotate(90deg)}
+.drawer-body{padding:0 1.4rem 1.3rem;display:grid;gap:1.3rem}
+.drawer-h{margin:0 0 .5rem;font-size:.8rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-ink)}
+.drawer-routes{display:grid;gap:.7rem}
+.drawer-route{
+  display:flex;flex-wrap:wrap;align-items:baseline;gap:.3rem 1.1rem;
+  border-bottom:1px solid var(--line);padding:.45rem 0;
+}
+.drawer-route-link{font-weight:700;font-size:.98rem;text-decoration:none;color:var(--ink)}
+.drawer-route-link:hover{color:var(--accent-ink)}
+.drawer-route-link svg{color:var(--accent-ink)}
+.drawer-price{font-weight:800;color:var(--do);font-size:.95rem}
+.drawer-tags{color:var(--ink-soft);font-size:.85rem}
+.drawer-ks{color:var(--ink-soft);font-size:.8rem;font-weight:600}
+.drawer-milestones{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.drawer-milestones li{display:flex;align-items:baseline;gap:.7rem;font-size:.9rem;color:var(--ink-soft)}
+.drawer-milestones .drawer-date{flex:none;min-width:9.5rem;font-weight:700;color:var(--accent-ink);font-variant-numeric:tabular-nums;font-size:.82rem}
 
 /* Footer */
 footer{margin-top:clamp(2.4rem,5vw,4rem);background:linear-gradient(180deg,var(--night-1),var(--night-0) 90%);color:rgba(234,241,250,.82)}
@@ -205,8 +248,8 @@ footer{margin-top:clamp(2.4rem,5vw,4rem);background:linear-gradient(180deg,var(-
 
 /* Motion: response-only, short, guarded for reduced motion */
 @media (hover:hover) and (prefers-reduced-motion:no-preference){
-  .ticket,.mini,.guide-card,.float-chip{transition:transform .18s ease,box-shadow .18s ease}
-  .ticket:hover{transform:perspective(900px) rotateX(1.6deg) translateY(-4px);box-shadow:var(--shadow-far)}
+  .poster,.mini,.guide-card,.float-chip{transition:transform .18s ease,box-shadow .18s ease}
+  .poster:hover{transform:translateY(-4px);box-shadow:var(--shadow-far)}
   .mini:hover,.guide-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-mid)}
   .btn{transition:transform .12s ease,box-shadow .12s ease}
   .btn-gold:hover{transform:translateY(-1px)}
@@ -216,27 +259,29 @@ footer{margin-top:clamp(2.4rem,5vw,4rem);background:linear-gradient(180deg,var(-
   html{scroll-behavior:auto}
 }
 
-/* Responsive */
+/* Responsive (R7): poster grid collapses to one column at phone width; the
+   drawer's stacked route rows wrap — no horizontal scroll at 390px. */
 @media (max-width:1023px){
   .hero-grid{grid-template-columns:1fr;gap:2rem}
   .hero{padding-bottom:4.6rem}
-  .fact-grid{grid-template-columns:1fr 1fr}
-  .ticket-grid{grid-template-columns:1fr 1fr}
+  .poster-grid{grid-template-columns:1fr 1fr}
   .duo{grid-template-columns:1fr}
   .updates{grid-template-columns:1fr}
   .foot-grid{grid-template-columns:1fr 1fr}
 }
 @media (max-width:639px){
-  .ticket-grid{grid-template-columns:1fr}
-  .ticket{flex-direction:column}
-  .ticket .notch{display:none}
-  .t-stub{width:auto;flex-direction:row;justify-content:space-between;border-left:0;border-top:2px dashed #D9CFB6;padding:.65rem 1.1rem}
-  .t-stub .price{font-size:1.08rem}
+  .poster-grid{grid-template-columns:1fr}
+  .tet-panel{margin-top:-2.4rem}
+  .updates{grid-template-columns:1fr}
+  .drawer summary{padding:1rem 1.1rem}
+  .drawer-body{padding:0 1.1rem 1.1rem}
+  .drawer-route{flex-direction:column;align-items:flex-start;gap:.2rem}
   .float-chip{position:static;transform:none;display:inline-block;margin:.5rem .4rem 0 0}
-  .fact-grid{grid-template-columns:1fr}
   .head-row{justify-content:center}
 }</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"VTM Booking","url":"https://vtm-booking.com/","inLanguage":"vi-VN"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"VTM Booking — các trang đã kiểm tra","numberOfItems":17,"itemListElement":[{"@type":"ListItem","position":1,"name":"Đà Lạt mùa Noel 2026 \u0026 nghỉ Tết Dương lịch 01/01/2027: đi đâu, lịch xe, giá khách sạn (quan sát 14/12/2026)","url":"https://vtm-booking.com/da-lat-noel/"},{"@type":"ListItem","position":2,"name":"FUTA mở giữ chỗ vé Tết 2027 từ 17/12: cách giữ chỗ, lưu ý và sự thật cần biết","url":"https://vtm-booking.com/futa-giu-cho-ve-tet-2027/"},{"@type":"ListItem","position":3,"name":"Giá vé cáp treo Núi Bà Đen 2026: 3 tuyến Vân Sơn – Chùa Hang – Tâm An, phân biệt với buffet Cửu Vân Long \u0026 Poseidon (cập nhật 13/12/2026)","url":"https://vtm-booking.com/gtm-p1-cap-treo-ba-den-so-sanh/"},{"@type":"ListItem","position":4,"name":"Ủng hộ VTM — nội dung miễn phí, mã QR VietQR (kiểm tra 15/12/2026)","url":"https://vtm-booking.com/ho-tro/"},{"@type":"ListItem","position":5,"name":"ACCESSTRADE là gì, đăng ký có khó không và nhận tiền thế nào? (cập nhật 12/12/2026)","url":"https://vtm-booking.com/lam-affiliate-accesstrade/"},{"@type":"ListItem","position":6,"name":"Vé xe Hà Nội đi Hà Giang: giá, giờ, giường nằm \u0026 limousine (quan sát 15/12/2026)","url":"https://vtm-booking.com/ve-xe-ha-noi-di-ha-giang/"},{"@type":"ListItem","position":7,"name":"Vé xe Hà Nội đi Huế: giá, giờ, nhà xe (quan sát 15/12/2026)","url":"https://vtm-booking.com/ve-xe-ha-noi-di-hue/"},{"@type":"ListItem","position":8,"name":"Vé xe Hà Nội đi Ninh Bình: giá, giờ, limousine, khứ hồi \u0026 Tết 2027 (quan sát 16/12/2026)","url":"https://vtm-booking.com/ve-xe-ha-noi-di-ninh-binh/"},{"@type":"ListItem","position":9,"name":"Vé xe Hà Nội đi Quảng Ninh (Hạ Long): giá, giờ chạy, limousine \u0026 giường nằm (quan sát 15/12/2026)","url":"https://vtm-booking.com/ve-xe-ha-noi-di-quang-ninh/"},{"@type":"ListItem","position":10,"name":"Vé xe Hà Nội đi Sapa: giá, giờ, giường nằm \u0026 cabin đôi (quan sát 14/12/2026)","url":"https://vtm-booking.com/ve-xe-ha-noi-di-sapa/"},{"@type":"ListItem","position":11,"name":"Vé xe đi Tà Xùa: giá, giờ, từ Hà Nội \u0026 đón sân bay (quan sát 16/12/2026)","url":"https://vtm-booking.com/ve-xe-ha-noi-di-ta-xua/"},{"@type":"ListItem","position":12,"name":"Vé xe Hà Nội đi Thái Bình: 4 nhà xe trên Vexere (Thanh Bình Hải Âu, Phiệt Học, X.E Việt Nam, Hồng Kông), giá \u0026 điểm đón (cập nhật 14/12/2026)","url":"https://vtm-booking.com/ve-xe-ha-noi-di-thai-binh/"},{"@type":"ListItem","position":13,"name":"Vé xe Phương Trang: tra giá, giờ chạy và đặt online như thế nào (cập nhật 13/12/2026)","url":"https://vtm-booking.com/ve-xe-phuong-trang-gia-gio-dat-online/"},{"@type":"ListItem","position":14,"name":"Vé xe rẻ: cách so sánh giá nhà xe đi Tết 2027 không mất thời gian (cập nhật 13/12/2026)","url":"https://vtm-booking.com/ve-xe-re-so-sanh-gia-nha-xe/"},{"@type":"ListItem","position":15,"name":"Vé xe Sài Gòn đi Đà Lạt giá bao nhiêu? Bảng giá 25 nhà xe \u0026 kinh nghiệm mua khứ hồi (cập nhật 14/12/2026)","url":"https://vtm-booking.com/ve-xe-sai-gon-da-lat-gia-nha-xe/"},{"@type":"ListItem","position":16,"name":"Vé xe Tết 2027: đã mở bán chưa, giá ra sao và đặt sớm thế nào (cập nhật 12/12/2026)","url":"https://vtm-booking.com/ve-xe-tet-2027/"},{"@type":"ListItem","position":17,"name":"Vietnam Tet 2027 (Feb 6) bus tickets: the foreigner's booking guide","url":"https://vtm-booking.com/vietnam-tet-2027-bus-guide-en/"}]}</script>
+<script type="application/json" id="vtm-data">{"generatedFrom":"data/site/pages","checked":"16/12/2026","routes":[{"slug":"ve-xe-ha-noi-di-sapa","from":"Hà Nội","to":"Sa Pa","priceLabel":"GIÁ TỪ","price":"212.500đ","tags":["19 hãng xe","~251 chuyến/ngày"],"checked":"14-12-2026"},{"slug":"ve-xe-ha-noi-di-ha-giang","from":"Hà Nội","to":"Hà Giang","priceLabel":"GIÁ","price":"200.000đ – 550.000đ","tags":["23 nhà xe","~147 chuyến/ngày","~262 km, ~6,2 giờ"],"checked":"15-12-2026"},{"slug":"ve-xe-ha-noi-di-ninh-binh","from":"Hà Nội","to":"Ninh Bình","priceLabel":"GIÁ","price":"90.000đ – 650.000đ","tags":["82 km · ~2 giờ","~717 chuyến/ngày","29 nhà xe"],"checked":"16-12-2026"},{"slug":"ve-xe-ha-noi-di-quang-ninh","from":"Hà Nội","to":"Quảng Ninh","priceLabel":"GIÁ","price":"190.000đ – 500.000đ","tags":["34 nhà xe","~526 chuyến/ngày","~149 km, ~3,1 giờ"],"checked":"15-12-2026"},{"slug":"ve-xe-ha-noi-di-hue","from":"Hà Nội","to":"Huế","priceLabel":"GIÁ","price":"429.000đ – 1.260.000đ","tags":["31 nhà xe","~114 chuyến/ngày","~766 km, ~18,7 giờ"],"checked":"15-12-2026"},{"slug":"ve-xe-ha-noi-di-thai-binh","from":"Hà Nội","to":"Thái Bình","priceLabel":"GIÁ TỪ","price":"150.000đ","tags":["4 hãng xe","207 chuyến","~119 km / ~2g"],"checked":"14-12-2026"},{"slug":"ve-xe-ha-noi-di-ta-xua","from":"Hà Nội","to":"Tà Xùa","priceLabel":"GIÁ","price":"320.000đ – 385.000đ","tags":["202 km · ~7 giờ","~5 chuyến/ngày","3–4 hãng xe"],"checked":"16-12-2026"},{"slug":"ve-xe-sai-gon-da-lat-gia-nha-xe","from":"Sài Gòn","to":"Đà Lạt","priceLabel":"GIÁ","price":"189K–700K","tags":["25 nhà xe","~694 chuyến","~7,2 giờ"],"checked":"14-12-2026"}],"pages":[{"slug":"da-lat-noel","title":"Đà Lạt mùa Noel 2026 \u0026 nghỉ Tết Dương lịch 01/01/2027: đi đâu, lịch xe, giá khách sạn (quan sát 14/12/2026)","answerDate":"2026-12-14"},{"slug":"futa-giu-cho-ve-tet-2027","title":"FUTA mở giữ chỗ vé Tết 2027 từ 17/12: cách giữ chỗ, lưu ý và sự thật cần biết","answerDate":"2026-12-16"},{"slug":"gtm-p1-cap-treo-ba-den-so-sanh","title":"Giá vé cáp treo Núi Bà Đen 2026: 3 tuyến Vân Sơn – Chùa Hang – Tâm An, phân biệt với buffet Cửu Vân Long \u0026 Poseidon (cập nhật 13/12/2026)","answerDate":"2026-12-13"},{"slug":"ho-tro","title":"Ủng hộ VTM — nội dung miễn phí, mã QR VietQR (kiểm tra 15/12/2026)","answerDate":"2026-12-15"},{"slug":"lam-affiliate-accesstrade","title":"ACCESSTRADE là gì, đăng ký có khó không và nhận tiền thế nào? (cập nhật 12/12/2026)","answerDate":"2026-12-12"},{"slug":"ve-xe-ha-noi-di-ha-giang","title":"Vé xe Hà Nội đi Hà Giang: giá, giờ, giường nằm \u0026 limousine (quan sát 15/12/2026)","answerDate":"2026-12-15"},{"slug":"ve-xe-ha-noi-di-hue","title":"Vé xe Hà Nội đi Huế: giá, giờ, nhà xe (quan sát 15/12/2026)","answerDate":"2026-12-15"},{"slug":"ve-xe-ha-noi-di-ninh-binh","title":"Vé xe Hà Nội đi Ninh Bình: giá, giờ, limousine, khứ hồi \u0026 Tết 2027 (quan sát 16/12/2026)","answerDate":"2026-12-16"},{"slug":"ve-xe-ha-noi-di-quang-ninh","title":"Vé xe Hà Nội đi Quảng Ninh (Hạ Long): giá, giờ chạy, limousine \u0026 giường nằm (quan sát 15/12/2026)","answerDate":"2026-12-15"},{"slug":"ve-xe-ha-noi-di-sapa","title":"Vé xe Hà Nội đi Sapa: giá, giờ, giường nằm \u0026 cabin đôi (quan sát 14/12/2026)","answerDate":"2026-12-14"},{"slug":"ve-xe-ha-noi-di-ta-xua","title":"Vé xe đi Tà Xùa: giá, giờ, từ Hà Nội \u0026 đón sân bay (quan sát 16/12/2026)","answerDate":"2026-12-16"},{"slug":"ve-xe-ha-noi-di-thai-binh","title":"Vé xe Hà Nội đi Thái Bình: 4 nhà xe trên Vexere (Thanh Bình Hải Âu, Phiệt Học, X.E Việt Nam, Hồng Kông), giá \u0026 điểm đón (cập nhật 14/12/2026)","answerDate":"2026-12-14"},{"slug":"ve-xe-phuong-trang-gia-gio-dat-online","title":"Vé xe Phương Trang: tra giá, giờ chạy và đặt online như thế nào (cập nhật 13/12/2026)","answerDate":"2026-12-13"},{"slug":"ve-xe-re-so-sanh-gia-nha-xe","title":"Vé xe rẻ: cách so sánh giá nhà xe đi Tết 2027 không mất thời gian (cập nhật 13/12/2026)","answerDate":"2026-12-13"},{"slug":"ve-xe-sai-gon-da-lat-gia-nha-xe","title":"Vé xe Sài Gòn đi Đà Lạt giá bao nhiêu? Bảng giá 25 nhà xe \u0026 kinh nghiệm mua khứ hồi (cập nhật 14/12/2026)","answerDate":"2026-12-14"},{"slug":"ve-xe-tet-2027","title":"Vé xe Tết 2027: đã mở bán chưa, giá ra sao và đặt sớm thế nào (cập nhật 12/12/2026)","answerDate":"2026-12-12"},{"slug":"vietnam-tet-2027-bus-guide-en","title":"Vietnam Tet 2027 (Feb 6) bus tickets: the foreigner's booking guide","answerDate":"2026-12-13"}]}</script>
 </head>
 <body>
 <a class="skip" href="#content">Tới nội dung chính</a>
@@ -407,19 +452,12 @@ footer{margin-top:clamp(2.4rem,5vw,4rem);background:linear-gradient(180deg,var(-
 </div>
 <span class="badge-open"><span class="dot" aria-hidden="true"></span>ĐANG MỞ BÁN</span>
 </div>
-<div class="fact-grid">
-<p class="fact"><b>06/02</b>Mùng 1 Tết Đinh Mùi 2027 — thứ Bảy</p>
-<p class="fact"><b>7 ngày</b>Nghỉ liên tục 04–10/02/2027</p>
-<p class="fact"><b>29 Chạp</b>Năm này không có 30 Tết — 05/02 là 29 Chạp</p>
-<p class="fact"><b>17/12</b>FUTA mở giữ chỗ vé Tết — đăng ký giữ chỗ online (KS 16-12-2026)</p>
+<div class="tet-facts">
+<span class="tet-fact num"><b>06/02</b>Mùng 1 Tết Đinh Mùi 2027 — thứ Bảy</span>
+<span class="tet-fact num"><b>7 ngày</b>Nghỉ liên tục 04–10/02/2027</span>
+<span class="tet-fact num"><b>29 Chạp</b>Năm này không có 30 Tết — 05/02 là 29 Chạp</span>
+<span class="tet-fact num"><b>17/12</b>FUTA mở giữ chỗ vé Tết — đăng ký giữ chỗ online (KS 16-12-2026)</span>
 </div>
-<ul class="cd-list">
-<li><span class="tl-date num">17/12/2026 09:00</span><span>Mở cổng giữ chỗ đợt 1 — tuyến Tây Nguyên, Đông Nam Bộ, Tây Nam Bộ</span></li>
-<li><span class="tl-date num">17/12/2026 14:00</span><span>Mở cổng giữ chỗ đợt 2 — tuyến Miền Trung + mở đăng ký vé khứ hồi toàn hệ thống</span></li>
-<li><span class="tl-date num">22/01/2027</span><span>Cao điểm di chuyển Tết bắt đầu (22/01 – 20/02/2027)</span></li>
-<li><span class="tl-date num">06/02/2027</span><span>Mùng 1 Tết Đinh Mùi (Thứ Bảy 06/02/2027)</span></li>
-<li><span class="tl-date num">10/02/2027</span><span>Kết thúc kỳ nghỉ Tết (04 – 10/02/2027)</span></li>
-</ul>
 <a class="btn btn-gold" href="/ve-xe-tet-2027/">Đọc phân tích đầy đủ <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 </div>
 </section>
@@ -430,102 +468,126 @@ footer{margin-top:clamp(2.4rem,5vw,4rem);background:linear-gradient(180deg,var(-
 <div class="sec-head"><div>
 <p class="eyebrow">Tuyến xe · có ngày kiểm tra</p>
 <h2 id="tuyen-h">8 tuyến hot, giá đã xác minh từng tuyến</h2>
-<p>Nhấn vào thẻ vé để đọc phân tích đầy đủ của tuyến — giá có thể đổi theo ngày đi, xác thực lại tại bước đặt.</p>
+<p>Nhấn vào pa-nô để đọc phân tích đầy đủ của tuyến — giá có thể đổi theo ngày đi, xác thực lại tại bước đặt.</p>
 </div></div>
-<div class="ticket-grid"><a class="ticket" href="/ve-xe-ha-noi-di-sapa/">
-<span class="notch top" aria-hidden="true"></span><span class="notch bot" aria-hidden="true"></span>
-<div class="t-main">
-<h3 class="t-route num">Hà Nội <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Sa Pa</h3>
-<div class="t-tags"><span class="tag">19 hãng xe</span><span class="tag">~251 chuyến/ngày</span></div>
+<div class="poster-grid"><a class="poster" href="/ve-xe-ha-noi-di-sapa/">
+<div class="poster-media">
+<svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false"><circle cx="58" cy="54" r="24" fill="var(--sc-sun)" opacity="0.85"/><path d="M10 196 Q120 108 230 196 Z" fill="var(--sc-peak-2)"/><path d="M210 196 Q310 124 410 196 Z" fill="var(--sc-peak)"/><path d="M0 196 Q100 128 200 168 Q300 150 400 176 L400 196 Z" fill="var(--sc-hill)"/><path d="M0 178 Q120 148 240 178 Q330 160 400 184 L400 196 L0 196 Z" fill="var(--sc-hill-2)"/><g opacity="0.8" transform="translate(210 96) scale(1)"><ellipse cx="0" cy="0" rx="34" ry="12" fill="var(--sc-cloud)"/><ellipse cx="-20" cy="6" rx="22" ry="9" fill="var(--sc-cloud)"/><ellipse cx="22" cy="7" rx="24" ry="9" fill="var(--sc-cloud)"/></g><rect y="194" width="400" height="28" fill="var(--sc-hill-2)"/><rect y="222" width="400" height="28" fill="var(--sc-road)"/><line x1="0" y1="237" x2="400" y2="237" stroke="var(--sc-cloud)" stroke-width="2.5" stroke-dasharray="14 16" opacity="0.55"/><g><rect x="288" y="190" width="88" height="36" rx="9" fill="var(--gold)"/><rect x="296" y="197" width="19" height="13" rx="2.5" fill="var(--sc-cloud)" opacity="0.9"/><rect x="319" y="197" width="19" height="13" rx="2.5" fill="var(--sc-cloud)" opacity="0.9"/><rect x="342" y="197" width="19" height="13" rx="2.5" fill="var(--sc-cloud)" opacity="0.9"/><circle cx="308" cy="227" r="6.5" fill="var(--sc-road)" stroke="var(--sc-cloud)" stroke-width="2"/><circle cx="358" cy="227" r="6.5" fill="var(--sc-road)" stroke="var(--sc-cloud)" stroke-width="2"/></g></svg>
+<span class="kdate num">KS 14/12/2026</span>
 </div>
-<div class="t-stub num">
+<div class="poster-body">
+<h3 class="poster-route num">Hà Nội <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Sa Pa</h3>
+<div class="t-tags"><span class="tag">19 hãng xe</span><span class="tag">~251 chuyến/ngày</span></div>
+<div class="poster-stub num">
 <span class="lab">GIÁ TỪ</span>
 <span class="price">212.500đ</span>
 <span class="ks">KS 14-12-2026</span>
 </div>
-</a>
-<a class="ticket" href="/ve-xe-ha-noi-di-ha-giang/">
-<span class="notch top" aria-hidden="true"></span><span class="notch bot" aria-hidden="true"></span>
-<div class="t-main">
-<h3 class="t-route num">Hà Nội <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Hà Giang</h3>
-<div class="t-tags"><span class="tag">23 nhà xe</span><span class="tag">~147 chuyến/ngày</span><span class="tag">~262 km, ~6,2 giờ</span></div>
 </div>
-<div class="t-stub num">
+</a>
+<a class="poster" href="/ve-xe-ha-noi-di-ha-giang/">
+<div class="poster-media">
+<svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false"><circle cx="338" cy="58" r="24" fill="var(--sc-sun)" opacity="0.85"/><path d="M-10 196 Q90 116 190 196 Z" fill="var(--sc-peak)"/><path d="M0 196 L400 84 L400 196 Z" fill="var(--sc-hill-2)"/><line x1="292" y1="92" x2="292" y2="48" stroke="var(--sc-road)" stroke-width="4"/><path d="M294 48 l30 8 -30 8 Z" fill="var(--gold)"/><g opacity="0.8" transform="translate(150 70) scale(0.9)"><ellipse cx="0" cy="0" rx="34" ry="12" fill="var(--sc-cloud)"/><ellipse cx="-20" cy="6" rx="22" ry="9" fill="var(--sc-cloud)"/><ellipse cx="22" cy="7" rx="24" ry="9" fill="var(--sc-cloud)"/></g><rect y="194" width="400" height="28" fill="var(--sc-hill-2)"/><rect y="222" width="400" height="28" fill="var(--sc-road)"/><line x1="0" y1="237" x2="400" y2="237" stroke="var(--sc-cloud)" stroke-width="2.5" stroke-dasharray="14 16" opacity="0.55"/><g><rect x="288" y="190" width="88" height="36" rx="9" fill="var(--gold)"/><rect x="296" y="197" width="19" height="13" rx="2.5" fill="var(--sc-cloud)" opacity="0.9"/><rect x="319" y="197" width="19" height="13" rx="2.5" fill="var(--sc-cloud)" opacity="0.9"/><rect x="342" y="197" width="19" height="13" rx="2.5" fill="var(--sc-cloud)" opacity="0.9"/><circle cx="308" cy="227" r="6.5" fill="var(--sc-road)" stroke="var(--sc-cloud)" stroke-width="2"/><circle cx="358" cy="227" r="6.5" fill="var(--sc-road)" stroke="var(--sc-cloud)" stroke-width="2"/></g></svg>
+<span class="kdate num">KS 15/12/2026</span>
+</div>
+<div class="poster-body">
+<h3 class="poster-route num">Hà Nội <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Hà Giang</h3>
+<div class="t-tags"><span class="tag">23 nhà xe</span><span class="tag">~147 chuyến/ngày</span><span class="tag">~262 km, ~6,2 giờ</span></div>
+<div class="poster-stub num">
 <span class="lab">GIÁ</span>
 <span class="price">200.000đ – 550.000đ</span>
 <span class="ks">KS 15-12-2026</span>
 </div>
-</a>
-<a class="ticket" href="/ve-xe-ha-noi-di-ninh-binh/">
-<span class="notch top" aria-hidden="true"></span><span class="notch bot" aria-hidden="true"></span>
-<div class="t-main">
-<h3 class="t-route num">Hà Nội <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Ninh Bình</h3>
-<div class="t-tags"><span class="tag">82 km · ~2 giờ</span><span class="tag">~717 chuyến/ngày</span><span class="tag">29 nhà xe</span></div>
 </div>
-<div class="t-stub num">
+</a>
+<a class="poster" href="/ve-xe-ha-noi-di-ninh-binh/">
+<div class="poster-media">
+<svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false"><circle cx="64" cy="56" r="24" fill="var(--sc-sun)" opacity="0.85"/><g opacity="0.8" transform="translate(300 52) scale(0.9)"><ellipse cx="0" cy="0" rx="34" ry="12" fill="var(--sc-cloud)"/><ellipse cx="-20" cy="6" rx="22" ry="9" fill="var(--sc-cloud)"/><ellipse cx="22" cy="7" rx="24" ry="9" fill="var(--sc-cloud)"/></g><path d="M15 196 Q110 72 205 196 Z" fill="var(--sc-peak)"/><path d="M175 196 Q280 96 385 196 Z" fill="var(--sc-peak-2)"/><path d="M151 196 Q196 136 241 196 Z" fill="var(--sc-peak)"/><rect y="168" width="400" height="26" fill="var(--sc-water)"/><path d="M150 184 q14 8 30 0 l6 4 -42 0 Z" fill="var(--sc-road)"/><rect y="194" width="400" height="28" fill="var(--sc-hill-2)"/><rect y="222" width="400" height="28" fill="var(--sc-road)"/><line x1="0" y1="237" x2="400" y2="237" stroke="var(--sc-cloud)" stroke-width="2.5" stroke-dasharray="14 16" opacity="0.55"/><g><rect x="288" y="190" width="88" height="36" rx="9" fill="var(--gold)"/><rect x="296" y="197" width="19" height="13" rx="2.5" fill="var(--sc-cloud)" opacity="0.9"/><rect x="319" y="197" width="19" height="13" rx="2.5" fill="var(--sc-cloud)" opacity="0.9"/><rect x="342" y="197" width="19" height="13" rx="2.5" fill="var(--sc-cloud)" opacity="0.9"/><circle cx="308" cy="227" r="6.5" fill="var(--sc-road)" stroke="var(--sc-cloud)" stroke-width="2"/><circle cx="358" cy="227" r="6.5" fill="var(--sc-road)" stroke="var(--sc-cloud)" stroke-width="2"/></g></svg>
+<span class="kdate num">KS 16/12/2026</span>
+</div>
+<div class="poster-body">
+<h3 class="poster-route num">Hà Nội <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Ninh Bình</h3>
+<div class="t-tags"><span class="tag">82 km · ~2 giờ</span><span class="tag">~717 chuyến/ngày</span><span class="tag">29 nhà xe</span></div>
+<div class="poster-stub num">
 <span class="lab">GIÁ</span>
 <span class="price">90.000đ – 650.000đ</span>
 <span class="ks">KS 16-12-2026</span>
 </div>
-</a>
-<a class="ticket" href="/ve-xe-ha-noi-di-quang-ninh/">
-<span class="notch top" aria-hidden="true"></span><span class="notch bot" aria-hidden="true"></span>
-<div class="t-main">
-<h3 class="t-route num">Hà Nội <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Quảng Ninh</h3>
-<div class="t-tags"><span class="tag">34 nhà xe</span><span class="tag">~526 chuyến/ngày</span><span class="tag">~149 km, ~3,1 giờ</span></div>
 </div>
-<div class="t-stub num">
+</a>
+<a class="poster" href="/ve-xe-ha-noi-di-quang-ninh/">
+<div class="poster-media">
+<svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false"><circle cx="326" cy="52" r="24" fill="var(--sc-sun)" opacity="0.85"/><g opacity="0.8" transform="translate(90 60) scale(0.8)"><ellipse cx="0" cy="0" rx="34" ry="12" fill="var(--sc-cloud)"/><ellipse cx="-20" cy="6" rx="22" ry="9" fill="var(--sc-cloud)"/><ellipse cx="22" cy="7" rx="24" ry="9" fill="var(--sc-cloud)"/></g><rect y="150" width="400" height="44" fill="var(--sc-water)"/><path d="M15 196 Q80 128 145 196 Z" fill="var(--sc-peak-2)"/><path d="M135 196 Q210 112 285 196 Z" fill="var(--sc-peak)"/><path d="M270 196 Q330 140 390 196 Z" fill="var(--sc-peak-2)"/><path d="M150 196 l60 0 -8 12 -44 0 Z" fill="var(--sc-road)"/><path d="M170 196 l0 -26 14 20 Z" fill="var(--sc-cloud)"/><path d="M190 196 l0 -20 -12 20 Z" fill="var(--sc-cloud)" opacity="0.8"/><rect y="194" width="400" height="28" fill="var(--sc-hill-2)"/><rect y="222" width="400" height="28" fill="var(--sc-road)"/><line x1="0" y1="237" x2="400" y2="237" stroke="var(--sc-cloud)" stroke-width="2.5" stroke-dasharray="14 16" opacity="0.55"/><g><rect x="288" y="190" width="88" height="36" rx="9" fill="var(--gold)"/><rect x="296" y="197" width="19" height="13" rx="2.5" fill="var(--sc-cloud)" opacity="0.9"/><rect x="319" y="197" width="19" height="13" rx="2.5" fill="var(--sc-cloud)" opacity="0.9"/><rect x="342" y="197" width="19" height="13" rx="2.5" fill="var(--sc-cloud)" opacity="0.9"/><circle cx="308" cy="227" r="6.5" fill="var(--sc-road)" stroke="var(--sc-cloud)" stroke-width="2"/><circle cx="358" cy="227" r="6.5" fill="var(--sc-road)" stroke="var(--sc-cloud)" stroke-width="2"/></g></svg>
+<span class="kdate num">KS 15/12/2026</span>
+</div>
+<div class="poster-body">
+<h3 class="poster-route num">Hà Nội <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Quảng Ninh</h3>
+<div class="t-tags"><span class="tag">34 nhà xe</span><span class="tag">~526 chuyến/ngày</span><span class="tag">~149 km, ~3,1 giờ</span></div>
+<div class="poster-stub num">
 <span class="lab">GIÁ</span>
 <span class="price">190.000đ – 500.000đ</span>
 <span class="ks">KS 15-12-2026</span>
 </div>
-</a>
-<a class="ticket" href="/ve-xe-ha-noi-di-hue/">
-<span class="notch top" aria-hidden="true"></span><span class="notch bot" aria-hidden="true"></span>
-<div class="t-main">
-<h3 class="t-route num">Hà Nội <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Huế</h3>
-<div class="t-tags"><span class="tag">31 nhà xe</span><span class="tag">~114 chuyến/ngày</span><span class="tag">~766 km, ~18,7 giờ</span></div>
 </div>
-<div class="t-stub num">
+</a>
+<a class="poster" href="/ve-xe-ha-noi-di-hue/">
+<div class="poster-media">
+<svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false"><circle cx="330" cy="54" r="20" fill="var(--sc-sun)" opacity="0.85"/><rect x="146" y="112" width="108" height="82" rx="4" fill="var(--sc-peak-2)"/><rect x="130" y="128" width="18" height="66" rx="3" fill="var(--sc-peak)"/><rect x="252" y="128" width="18" height="66" rx="3" fill="var(--sc-peak)"/><path d="M172 194 v-38 a28 28 0 0 1 56 0 v38 Z" fill="var(--sc-sky)"/><rect x="146" y="104" width="108" height="10" rx="3" fill="var(--sc-peak)"/><rect y="188" width="400" height="22" fill="var(--sc-water)"/><line x1="40" y1="198" x2="140" y2="198" stroke="var(--sc-cloud)" stroke-width="3" opacity="0.6"/><rect y="194" width="400" height="28" fill="var(--sc-hill-2)"/><rect y="222" width="400" height="28" fill="var(--sc-road)"/><line x1="0" y1="237" x2="400" y2="237" stroke="var(--sc-cloud)" stroke-width="2.5" stroke-dasharray="14 16" opacity="0.55"/><g><rect x="288" y="190" width="88" height="36" rx="9" fill="var(--gold)"/><rect x="296" y="197" width="19" height="13" rx="2.5" fill="var(--sc-cloud)" opacity="0.9"/><rect x="319" y="197" width="19" height="13" rx="2.5" fill="var(--sc-cloud)" opacity="0.9"/><rect x="342" y="197" width="19" height="13" rx="2.5" fill="var(--sc-cloud)" opacity="0.9"/><circle cx="308" cy="227" r="6.5" fill="var(--sc-road)" stroke="var(--sc-cloud)" stroke-width="2"/><circle cx="358" cy="227" r="6.5" fill="var(--sc-road)" stroke="var(--sc-cloud)" stroke-width="2"/></g></svg>
+<span class="kdate num">KS 15/12/2026</span>
+</div>
+<div class="poster-body">
+<h3 class="poster-route num">Hà Nội <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Huế</h3>
+<div class="t-tags"><span class="tag">31 nhà xe</span><span class="tag">~114 chuyến/ngày</span><span class="tag">~766 km, ~18,7 giờ</span></div>
+<div class="poster-stub num">
 <span class="lab">GIÁ</span>
 <span class="price">429.000đ – 1.260.000đ</span>
 <span class="ks">KS 15-12-2026</span>
 </div>
-</a>
-<a class="ticket" href="/ve-xe-ha-noi-di-thai-binh/">
-<span class="notch top" aria-hidden="true"></span><span class="notch bot" aria-hidden="true"></span>
-<div class="t-main">
-<h3 class="t-route num">Hà Nội <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Thái Bình</h3>
-<div class="t-tags"><span class="tag">4 hãng xe</span><span class="tag">207 chuyến</span><span class="tag">~119 km / ~2g</span></div>
 </div>
-<div class="t-stub num">
+</a>
+<a class="poster" href="/ve-xe-ha-noi-di-thai-binh/">
+<div class="poster-media">
+<svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false"><circle cx="322" cy="66" r="24" fill="var(--sc-sun)" opacity="0.85"/><rect y="118" width="400" height="26" fill="var(--sc-hill)"/><rect y="144" width="400" height="26" fill="var(--sc-hill-2)"/><rect y="170" width="400" height="24" fill="var(--sc-hill)"/><path d="M96 84 q8 -10 16 0 M120 84 q8 -10 16 0" stroke="var(--sc-peak-2)" stroke-width="2.5" fill="none" stroke-linecap="round"/><rect y="194" width="400" height="28" fill="var(--sc-hill-2)"/><rect y="222" width="400" height="28" fill="var(--sc-road)"/><line x1="0" y1="237" x2="400" y2="237" stroke="var(--sc-cloud)" stroke-width="2.5" stroke-dasharray="14 16" opacity="0.55"/><g><rect x="288" y="190" width="88" height="36" rx="9" fill="var(--gold)"/><rect x="296" y="197" width="19" height="13" rx="2.5" fill="var(--sc-cloud)" opacity="0.9"/><rect x="319" y="197" width="19" height="13" rx="2.5" fill="var(--sc-cloud)" opacity="0.9"/><rect x="342" y="197" width="19" height="13" rx="2.5" fill="var(--sc-cloud)" opacity="0.9"/><circle cx="308" cy="227" r="6.5" fill="var(--sc-road)" stroke="var(--sc-cloud)" stroke-width="2"/><circle cx="358" cy="227" r="6.5" fill="var(--sc-road)" stroke="var(--sc-cloud)" stroke-width="2"/></g></svg>
+<span class="kdate num">KS 14/12/2026</span>
+</div>
+<div class="poster-body">
+<h3 class="poster-route num">Hà Nội <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Thái Bình</h3>
+<div class="t-tags"><span class="tag">4 hãng xe</span><span class="tag">207 chuyến</span><span class="tag">~119 km / ~2g</span></div>
+<div class="poster-stub num">
 <span class="lab">GIÁ TỪ</span>
 <span class="price">150.000đ</span>
 <span class="ks">KS 14-12-2026</span>
 </div>
-</a>
-<a class="ticket" href="/ve-xe-ha-noi-di-ta-xua/">
-<span class="notch top" aria-hidden="true"></span><span class="notch bot" aria-hidden="true"></span>
-<div class="t-main">
-<h3 class="t-route num">Hà Nội <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Tà Xùa</h3>
-<div class="t-tags"><span class="tag">202 km · ~7 giờ</span><span class="tag">~5 chuyến/ngày</span><span class="tag">3–4 hãng xe</span></div>
 </div>
-<div class="t-stub num">
+</a>
+<a class="poster" href="/ve-xe-ha-noi-di-ta-xua/">
+<div class="poster-media">
+<svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false"><circle cx="60" cy="50" r="24" fill="var(--sc-sun)" opacity="0.85"/><path d="M5 196 Q100 80 195 196 Z" fill="var(--sc-peak)"/><path d="M140 196 Q250 64 360 196 Z" fill="var(--sc-peak-2)"/><path d="M295 196 Q380 100 465 196 Z" fill="var(--sc-peak)"/><ellipse cx="60" cy="150" rx="130" ry="26" fill="var(--sc-cloud)" opacity="0.95"/><ellipse cx="250" cy="168" rx="180" ry="30" fill="var(--sc-cloud)" opacity="0.9"/><ellipse cx="140" cy="184" rx="200" ry="24" fill="var(--sc-cloud)" opacity="0.85"/><rect y="194" width="400" height="28" fill="var(--sc-hill-2)"/><rect y="222" width="400" height="28" fill="var(--sc-road)"/><line x1="0" y1="237" x2="400" y2="237" stroke="var(--sc-cloud)" stroke-width="2.5" stroke-dasharray="14 16" opacity="0.55"/><g><rect x="288" y="190" width="88" height="36" rx="9" fill="var(--gold)"/><rect x="296" y="197" width="19" height="13" rx="2.5" fill="var(--sc-cloud)" opacity="0.9"/><rect x="319" y="197" width="19" height="13" rx="2.5" fill="var(--sc-cloud)" opacity="0.9"/><rect x="342" y="197" width="19" height="13" rx="2.5" fill="var(--sc-cloud)" opacity="0.9"/><circle cx="308" cy="227" r="6.5" fill="var(--sc-road)" stroke="var(--sc-cloud)" stroke-width="2"/><circle cx="358" cy="227" r="6.5" fill="var(--sc-road)" stroke="var(--sc-cloud)" stroke-width="2"/></g></svg>
+<span class="kdate num">KS 16/12/2026</span>
+</div>
+<div class="poster-body">
+<h3 class="poster-route num">Hà Nội <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Tà Xùa</h3>
+<div class="t-tags"><span class="tag">202 km · ~7 giờ</span><span class="tag">~5 chuyến/ngày</span><span class="tag">3–4 hãng xe</span></div>
+<div class="poster-stub num">
 <span class="lab">GIÁ</span>
 <span class="price">320.000đ – 385.000đ</span>
 <span class="ks">KS 16-12-2026</span>
 </div>
-</a>
-<a class="ticket" href="/ve-xe-sai-gon-da-lat-gia-nha-xe/">
-<span class="notch top" aria-hidden="true"></span><span class="notch bot" aria-hidden="true"></span>
-<div class="t-main">
-<h3 class="t-route num">Sài Gòn <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Đà Lạt</h3>
-<div class="t-tags"><span class="tag">25 nhà xe</span><span class="tag">~694 chuyến</span><span class="tag">~7,2 giờ</span></div>
 </div>
-<div class="t-stub num">
+</a>
+<a class="poster" href="/ve-xe-sai-gon-da-lat-gia-nha-xe/">
+<div class="poster-media">
+<svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false"><circle cx="66" cy="52" r="24" fill="var(--sc-sun)" opacity="0.85"/><path d="M-10 196 Q120 136 250 196 Z" fill="var(--sc-hill)"/><path d="M200 196 Q320 148 440 196 Z" fill="var(--sc-hill-2)"/><g transform="translate(90 190) scale(1.1)"><path d="M0 -34 L14 -12 L-14 -12 Z" fill="var(--sc-peak-2)"/><path d="M0 -22 L17 4 L-17 4 Z" fill="var(--sc-peak-2)"/><rect x="-2.5" y="4" width="5" height="10" fill="var(--sc-peak-2)"/></g><g transform="translate(130 186) scale(0.9)"><path d="M0 -34 L14 -12 L-14 -12 Z" fill="var(--sc-peak-2)"/><path d="M0 -22 L17 4 L-17 4 Z" fill="var(--sc-peak-2)"/><rect x="-2.5" y="4" width="5" height="10" fill="var(--sc-peak-2)"/></g><g transform="translate(300 190) scale(1.2)"><path d="M0 -34 L14 -12 L-14 -12 Z" fill="var(--sc-peak-2)"/><path d="M0 -22 L17 4 L-17 4 Z" fill="var(--sc-peak-2)"/><rect x="-2.5" y="4" width="5" height="10" fill="var(--sc-peak-2)"/></g><g transform="translate(342 184) scale(0.85)"><path d="M0 -34 L14 -12 L-14 -12 Z" fill="var(--sc-peak-2)"/><path d="M0 -22 L17 4 L-17 4 Z" fill="var(--sc-peak-2)"/><rect x="-2.5" y="4" width="5" height="10" fill="var(--sc-peak-2)"/></g><g opacity="0.8" transform="translate(240 62) scale(0.9)"><ellipse cx="0" cy="0" rx="34" ry="12" fill="var(--sc-cloud)"/><ellipse cx="-20" cy="6" rx="22" ry="9" fill="var(--sc-cloud)"/><ellipse cx="22" cy="7" rx="24" ry="9" fill="var(--sc-cloud)"/></g><rect y="194" width="400" height="28" fill="var(--sc-hill-2)"/><rect y="222" width="400" height="28" fill="var(--sc-road)"/><line x1="0" y1="237" x2="400" y2="237" stroke="var(--sc-cloud)" stroke-width="2.5" stroke-dasharray="14 16" opacity="0.55"/><g><rect x="288" y="190" width="88" height="36" rx="9" fill="var(--gold)"/><rect x="296" y="197" width="19" height="13" rx="2.5" fill="var(--sc-cloud)" opacity="0.9"/><rect x="319" y="197" width="19" height="13" rx="2.5" fill="var(--sc-cloud)" opacity="0.9"/><rect x="342" y="197" width="19" height="13" rx="2.5" fill="var(--sc-cloud)" opacity="0.9"/><circle cx="308" cy="227" r="6.5" fill="var(--sc-road)" stroke="var(--sc-cloud)" stroke-width="2"/><circle cx="358" cy="227" r="6.5" fill="var(--sc-road)" stroke="var(--sc-cloud)" stroke-width="2"/></g></svg>
+<span class="kdate num">KS 14/12/2026</span>
+</div>
+<div class="poster-body">
+<h3 class="poster-route num">Sài Gòn <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Đà Lạt</h3>
+<div class="t-tags"><span class="tag">25 nhà xe</span><span class="tag">~694 chuyến</span><span class="tag">~7,2 giờ</span></div>
+<div class="poster-stub num">
 <span class="lab">GIÁ</span>
 <span class="price">189K–700K</span>
 <span class="ks">KS 14-12-2026</span>
+</div>
 </div>
 </a></div>
 </div>
@@ -593,13 +655,76 @@ footer{margin-top:clamp(2.4rem,5vw,4rem);background:linear-gradient(180deg,var(-
 </aside></div>
 </div>
 </section>
-<section class="paper" id="cap-nhat" aria-labelledby="cn-h">
+<section class="paper" id="du-lieu" aria-labelledby="drawer-h">
 <div class="wrap">
-<div class="sec-head"><div>
-<p class="eyebrow">Nhật ký kiểm tra</p>
-<h2 id="cn-h">Cập nhật gần nhất — 17 trang, mỗi bài một ngày</h2>
-</div></div>
-<ul class="updates"><li><time class="num" datetime="2026-12-16">16/12</time><a href="/futa-giu-cho-ve-tet-2027/">FUTA mở giữ chỗ vé Tết 2027 từ 17/12: cách giữ chỗ, lưu ý và sự thật cần biết</a></li>
+<details class="drawer">
+<summary>
+<span class="mark" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span>
+<span id="drawer-h">Bảng giá đầy đủ, lịch Tết và 17 trang đã kiểm tra</span>
+</summary>
+<div class="drawer-body">
+<p class="drawer-h">Giá theo tuyến — mỗi mức ghi ngày kiểm tra</p>
+<div class="drawer-routes">
+<div class="drawer-route num">
+<a class="drawer-route-link" href="/ve-xe-ha-noi-di-sapa/">Hà Nội <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Sa Pa</a>
+<span class="drawer-price">GIÁ TỪ 212.500đ</span>
+<span class="drawer-tags">19 hãng xe · ~251 chuyến/ngày</span>
+<span class="drawer-ks">KS 14-12-2026</span>
+</div>
+<div class="drawer-route num">
+<a class="drawer-route-link" href="/ve-xe-ha-noi-di-ha-giang/">Hà Nội <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Hà Giang</a>
+<span class="drawer-price">GIÁ 200.000đ – 550.000đ</span>
+<span class="drawer-tags">23 nhà xe · ~147 chuyến/ngày · ~262 km, ~6,2 giờ</span>
+<span class="drawer-ks">KS 15-12-2026</span>
+</div>
+<div class="drawer-route num">
+<a class="drawer-route-link" href="/ve-xe-ha-noi-di-ninh-binh/">Hà Nội <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Ninh Bình</a>
+<span class="drawer-price">GIÁ 90.000đ – 650.000đ</span>
+<span class="drawer-tags">82 km · ~2 giờ · ~717 chuyến/ngày · 29 nhà xe</span>
+<span class="drawer-ks">KS 16-12-2026</span>
+</div>
+<div class="drawer-route num">
+<a class="drawer-route-link" href="/ve-xe-ha-noi-di-quang-ninh/">Hà Nội <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Quảng Ninh</a>
+<span class="drawer-price">GIÁ 190.000đ – 500.000đ</span>
+<span class="drawer-tags">34 nhà xe · ~526 chuyến/ngày · ~149 km, ~3,1 giờ</span>
+<span class="drawer-ks">KS 15-12-2026</span>
+</div>
+<div class="drawer-route num">
+<a class="drawer-route-link" href="/ve-xe-ha-noi-di-hue/">Hà Nội <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Huế</a>
+<span class="drawer-price">GIÁ 429.000đ – 1.260.000đ</span>
+<span class="drawer-tags">31 nhà xe · ~114 chuyến/ngày · ~766 km, ~18,7 giờ</span>
+<span class="drawer-ks">KS 15-12-2026</span>
+</div>
+<div class="drawer-route num">
+<a class="drawer-route-link" href="/ve-xe-ha-noi-di-thai-binh/">Hà Nội <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Thái Bình</a>
+<span class="drawer-price">GIÁ TỪ 150.000đ</span>
+<span class="drawer-tags">4 hãng xe · 207 chuyến · ~119 km / ~2g</span>
+<span class="drawer-ks">KS 14-12-2026</span>
+</div>
+<div class="drawer-route num">
+<a class="drawer-route-link" href="/ve-xe-ha-noi-di-ta-xua/">Hà Nội <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Tà Xùa</a>
+<span class="drawer-price">GIÁ 320.000đ – 385.000đ</span>
+<span class="drawer-tags">202 km · ~7 giờ · ~5 chuyến/ngày · 3–4 hãng xe</span>
+<span class="drawer-ks">KS 16-12-2026</span>
+</div>
+<div class="drawer-route num">
+<a class="drawer-route-link" href="/ve-xe-sai-gon-da-lat-gia-nha-xe/">Sài Gòn <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Đà Lạt</a>
+<span class="drawer-price">GIÁ 189K–700K</span>
+<span class="drawer-tags">25 nhà xe · ~694 chuyến · ~7,2 giờ</span>
+<span class="drawer-ks">KS 14-12-2026</span>
+</div>
+</div>
+<p class="drawer-h">Lịch Tết — các mốc đã công bố</p>
+<ul class="drawer-milestones">
+<li><span class="drawer-date num">17/12/2026 09:00</span><span>Mở cổng giữ chỗ đợt 1 — tuyến Tây Nguyên, Đông Nam Bộ, Tây Nam Bộ</span></li>
+<li><span class="drawer-date num">17/12/2026 14:00</span><span>Mở cổng giữ chỗ đợt 2 — tuyến Miền Trung + mở đăng ký vé khứ hồi toàn hệ thống</span></li>
+<li><span class="drawer-date num">22/01/2027</span><span>Cao điểm di chuyển Tết bắt đầu (22/01 – 20/02/2027)</span></li>
+<li><span class="drawer-date num">06/02/2027</span><span>Mùng 1 Tết Đinh Mùi (Thứ Bảy 06/02/2027)</span></li>
+<li><span class="drawer-date num">10/02/2027</span><span>Kết thúc kỳ nghỉ Tết (04 – 10/02/2027)</span></li>
+</ul>
+<p class="drawer-h">Cập nhật gần nhất — mọi trang, mới nhất trước</p>
+<ul class="updates">
+<li><time class="num" datetime="2026-12-16">16/12</time><a href="/futa-giu-cho-ve-tet-2027/">FUTA mở giữ chỗ vé Tết 2027 từ 17/12: cách giữ chỗ, lưu ý và sự thật cần biết</a></li>
 <li><time class="num" datetime="2026-12-16">16/12</time><a href="/ve-xe-ha-noi-di-ninh-binh/">Vé xe Hà Nội đi Ninh Bình: giá, giờ, limousine, khứ hồi &amp; Tết 2027 (quan sát 16/12/2026)</a></li>
 <li><time class="num" datetime="2026-12-16">16/12</time><a href="/ve-xe-ha-noi-di-ta-xua/">Vé xe đi Tà Xùa: giá, giờ, từ Hà Nội &amp; đón sân bay (quan sát 16/12/2026)</a></li>
 <li><time class="num" datetime="2026-12-15">15/12</time><a href="/ho-tro/">Ủng hộ VTM — nội dung miễn phí, mã QR VietQR (kiểm tra 15/12/2026)</a></li>
@@ -615,7 +740,10 @@ footer{margin-top:clamp(2.4rem,5vw,4rem);background:linear-gradient(180deg,var(-
 <li><time class="num" datetime="2026-12-13">13/12</time><a href="/ve-xe-re-so-sanh-gia-nha-xe/">Vé xe rẻ: cách so sánh giá nhà xe đi Tết 2027 không mất thời gian (cập nhật 13/12/2026)</a></li>
 <li><time class="num" datetime="2026-12-13">13/12</time><a href="/vietnam-tet-2027-bus-guide-en/">Vietnam Tet 2027 (Feb 6) bus tickets: the foreigner&#39;s booking guide</a></li>
 <li><time class="num" datetime="2026-12-12">12/12</time><a href="/lam-affiliate-accesstrade/">ACCESSTRADE là gì, đăng ký có khó không và nhận tiền thế nào? (cập nhật 12/12/2026)</a></li>
-<li><time class="num" datetime="2026-12-12">12/12</time><a href="/ve-xe-tet-2027/">Vé xe Tết 2027: đã mở bán chưa, giá ra sao và đặt sớm thế nào (cập nhật 12/12/2026)</a></li></ul>
+<li><time class="num" datetime="2026-12-12">12/12</time><a href="/ve-xe-tet-2027/">Vé xe Tết 2027: đã mở bán chưa, giá ra sao và đặt sớm thế nào (cập nhật 12/12/2026)</a></li>
+</ul>
+</div>
+</details>
 </div>
 </section>
 </main>
