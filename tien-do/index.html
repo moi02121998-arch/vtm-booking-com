@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="vi" data-zcode-design>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d325a">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta name="description" content="Tiến độ thực của VTM Booking: số trang live, impressions, lượt ping IndexNow, đơn hàng và mốc vé Tết tới — số liệu chốt lúc build 19-12-2026. Chưa có đường ống số liệu thì ghi &quot;chưa báo cáo&quot;, không thay bằng số 0.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<meta property="og:title" content="Tiến độ xây dựng VTM Booking — số liệu chốt lúc build 19-12-2026">
+<meta property="og:description" content="Tiến độ thực của VTM Booking: số trang live, impressions, lượt ping IndexNow, đơn hàng và mốc vé Tết tới — số liệu chốt lúc build 19-12-2026. Chưa có đường ống số liệu thì ghi &quot;chưa báo cáo&quot;, không thay bằng số 0.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vtm-booking.com/tien-do/">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://vtm-booking.com/tien-do/">
+<meta name="generated-at" content="2026-12-19T19:24:32.516Z">
+<title>Tiến độ xây dựng VTM Booking — số liệu chốt lúc build 19-12-2026</title>
+<style>:root {
+  color-scheme: light dark;
+  --font-display: 'Be Vietnam Pro', -apple-system, 'Segoe UI', Roboto, 'Noto Sans', sans-serif;
+  --font-body: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
+  --bg: #faf9f6;
+  --surface: #ffffff;
+  --fg: #212a33;
+  --muted: #5c6672;
+  --border: #e4e1d8;
+  --accent: #0b5cad;
+  --accent-strong: #084a8c;
+  --accent-soft: #eef4fb;
+  --on-accent: #ffffff;
+  --band-top: #0d325a;
+  --band-mid: #0b5cad;
+  --band-low: #0d6cc9;
+  --shadow-1: 0 1px 2px rgba(8, 26, 45, 0.06), 0 3px 10px rgba(8, 26, 45, 0.07);
+  --shadow-2: 0 2px 6px rgba(8, 26, 45, 0.08), 0 16px 36px rgba(8, 26, 45, 0.18);
+  --radius: 12px;
+  --measure: 68ch;
+  --col: 760px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #101419;
+    --surface: #181e26;
+    --fg: #e6e9ec;
+    --muted: #9aa5b1;
+    --border: rgba(255, 255, 255, 0.09);
+    --accent: #7db4e8;
+    --accent-strong: #9cc6ef;
+    --accent-soft: #1a2632;
+    --on-accent: #0e1520;
+    --band-top: #0a1119;
+    --band-mid: #12283e;
+    --band-low: #17334f;
+    --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.3), 0 3px 10px rgba(0, 0, 0, 0.28);
+    --shadow-2: 0 2px 6px rgba(0, 0, 0, 0.35), 0 16px 36px rgba(0, 0, 0, 0.45);
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 1rem; }
+body {
+  position: relative;
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: var(--fg);
+  background: var(--bg);
+}
+/* Brand band: atmospheric gradient behind the chrome so the first screen lands
+   as a designed surface, not a flat document (functional: separates chrome →
+   content; the answer/hero card straddles its lower edge). */
+body::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: clamp(190px, 26vw, 260px);
+  background:
+    radial-gradient(120% 90% at 88% -12%, rgba(255, 255, 255, 0.16), transparent 55%),
+    linear-gradient(158deg, var(--band-top) 0%, var(--band-mid) 58%, var(--band-low) 100%);
+}
+.col { max-width: var(--col); margin: 0 auto; padding: 0 1.25rem; }
+a:focus-visible, .skip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+.skip {
+  position: absolute; left: 1rem; top: -3.5rem; z-index: 10;
+  background: var(--accent); color: var(--on-accent);
+  padding: 0.4rem 0.9rem; border-radius: 8px; font-size: 0.9rem; text-decoration: none;
+}
+.skip:focus { top: 0.75rem; }
+
+/* Chrome rides the band: light-on-dark over the gradient (bare <header> is the
+   markup contract; positioned so it paints above the body::before band) */
+header { position: relative; }
+.head-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-top: 1rem; padding-bottom: 0.9rem; }
+.brand { display: inline-flex; align-items: center; gap: 0.6rem; color: #ffffff; text-decoration: none; }
+.brand .mark {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 2.1rem; height: 2.1rem; border-radius: 9px;
+  background: rgba(255, 255, 255, 0.16); color: #ffffff; flex: none;
+}
+.brand-name { font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; letter-spacing: -0.01em; }
+.head-home {
+  font-size: 0.88rem; color: rgba(255, 255, 255, 0.85); text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.35); border-radius: 999px; padding: 0.32rem 0.85rem; white-space: nowrap;
+}
+nav.crumbs { position: relative; border-bottom: 1px solid rgba(255, 255, 255, 0.14); }
+nav.crumbs ol { list-style: none; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.4rem; margin: 0; padding: 0.6rem 0; font-size: 0.86rem; }
+nav.crumbs li { color: rgba(255, 255, 255, 0.72); }
+nav.crumbs li + li::before { content: '\2192'; margin-right: 0.4rem; color: rgba(255, 255, 255, 0.55); }
+nav.crumbs a { color: rgba(255, 255, 255, 0.78); text-decoration: none; }
+nav.crumbs [aria-current="page"] { color: #ffffff; font-weight: 600; }
+
+/* Content column */
+main { position: relative; padding-top: clamp(1rem, 2.4vw, 2rem); padding-bottom: 2.5rem; }
+main p { margin: 0.5rem 0 0.9rem; max-width: var(--measure); }
+
+/* Dated-answer panel (AEO block) — the floating card of the first screen */
+.aeo-answer {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: var(--shadow-2);
+  padding: 1.55rem 1.6rem 1.4rem;
+  margin: 0 0 1.8rem;
+}
+.answer-eyebrow {
+  display: inline-block; margin: 0 0 0.75rem;
+  background: var(--accent-soft); color: var(--accent);
+  border-radius: 999px; padding: 0.24rem 0.75rem;
+  font-size: 0.7rem; font-weight: 600;
+  letter-spacing: 0.09em; text-transform: uppercase;
+}
+.aeo-answer h1 {
+  margin: 0 0 0.6rem; font-family: var(--font-display); font-weight: 700;
+  font-size: clamp(1.75rem, 1.3rem + 1.6vw, 2.35rem);
+  line-height: 1.14; letter-spacing: -0.02em;
+}
+.answer-date { margin: 0 0 0.9rem; font-size: 0.85rem; color: var(--muted); }
+.short-answer { margin: 0; font-size: 1.12rem; line-height: 1.55; font-weight: 500; }
+
+/* Affiliate CTA card */
+.card-cta {
+  border: 1px solid var(--border); border-radius: var(--radius);
+  background: var(--surface); box-shadow: var(--shadow-1);
+  padding: 1.15rem 1.3rem 1rem; margin: 0 0 1.8rem;
+}
+.card-link {
+  display: inline-block; margin: 0.15rem 0 0.65rem;
+  background: var(--accent); color: var(--on-accent); text-decoration: none;
+  font-weight: 600; font-size: 1rem; letter-spacing: 0.02em;
+  padding: 0.72rem 1.35rem; border-radius: 10px;
+  box-shadow: 0 6px 16px rgba(11, 92, 173, 0.32);
+}
+.card-blurb { margin: 0 0 0.7rem; color: var(--muted); font-size: 0.97rem; }
+.card-disclosure {
+  margin: 0; padding-top: 0.6rem; border-top: 1px dashed var(--border);
+  font-size: 0.82rem; color: var(--muted);
+}
+.page-disclosure { font-size: 0.85rem; color: var(--muted); margin: -0.4rem 0 1.8rem; }
+
+/* Article sections */
+main h2 {
+  font-family: var(--font-display); font-weight: 700;
+  font-size: 1.42rem; line-height: 1.25; letter-spacing: -0.01em;
+  margin: 2.3rem 0 0.8rem; padding-top: 1.4rem; border-top: 1px solid var(--border);
+}
+main h2::after { content: ''; display: block; width: 2.4rem; height: 3px; border-radius: 2px; background: var(--accent); margin-top: 0.5rem; }
+main h2:first-of-type { margin-top: 0; padding-top: 0; border-top: 0; }
+
+/* Vivid content blocks */
+.toc { border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow-1); padding: 1rem 1.3rem 0.9rem; margin: 0 0 1.8rem; }
+.toc-label { margin: 0 0 0.55rem; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); }
+.toc ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.32rem; counter-reset: toc; }
+.toc li { counter-increment: toc; font-size: 0.95rem; }
+.toc li::before {
+  content: counter(toc); display: inline-flex; align-items: center; justify-content: center;
+  width: 1.32rem; height: 1.32rem; border-radius: 50%;
+  background: var(--accent-soft); color: var(--accent);
+  font-size: 0.72rem; font-weight: 600; margin-right: 0.55rem;
+}
+.toc a { color: var(--fg); text-decoration: none; }
+.fact-cards { list-style: none; margin: 0.6rem 0 1.2rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.8rem; }
+.fact-cards li { border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow-1); padding: 0.85rem 1rem 0.75rem; }
+.fact-value { display: block; font-family: var(--font-display); font-weight: 700; font-size: 1.7rem; line-height: 1.1; letter-spacing: -0.02em; color: var(--accent); margin-bottom: 0.3rem; }
+.fact-label { display: block; font-size: 0.84rem; color: var(--muted); line-height: 1.45; }
+.timeline { list-style: none; margin: 0.6rem 0 1.2rem; padding: 0; }
+.timeline li { position: relative; padding: 0 0 1.15rem 1.35rem; border-left: 2px solid var(--border); }
+.timeline li:last-child { padding-bottom: 0.2rem; }
+.timeline li::before { content: ''; position: absolute; left: -7px; top: 0.3em; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 3px var(--bg); }
+.tl-date { display: inline-block; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); background: var(--accent-soft); border-radius: 999px; padding: 0.12rem 0.6rem; margin-bottom: 0.3rem; }
+.tl-title { margin: 0; font-weight: 600; font-size: 1rem; }
+.tl-detail { margin: 0.15rem 0 0; font-size: 0.93rem; color: var(--muted); max-width: 62ch; }
+.table-scroll { overflow-x: auto; margin: 0.6rem 0 0.4rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow-1); }
+table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+th { text-align: left; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); padding: 0.7rem 0.9rem; border-bottom: 2px solid var(--border); white-space: nowrap; }
+td { padding: 0.62rem 0.9rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+tbody tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: var(--accent-soft); }
+td:first-child { font-weight: 500; }
+.table-note { margin: 0.5rem 0 1.2rem; font-size: 0.84rem; color: var(--muted); }
+.callout { border: 1px solid var(--border); border-radius: var(--radius); background: var(--accent-soft); box-shadow: var(--shadow-1); padding: 1.05rem 1.25rem 0.95rem; margin: 0.6rem 0 1.4rem; }
+.callout-title { margin: 0 0 0.3rem; font-family: var(--font-display); font-weight: 700; font-size: 1.2rem; letter-spacing: -0.01em; color: var(--accent); }
+.callout-text { margin: 0; max-width: 65ch; }
+details.faq-item { border: 1px solid var(--border); border-radius: 10px; background: var(--surface); box-shadow: var(--shadow-1); margin: 0 0 0.6rem; }
+details.faq-item summary { cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 0.8rem; padding: 0.8rem 1rem; font-weight: 600; font-size: 1rem; }
+details.faq-item summary::-webkit-details-marker { display: none; }
+details.faq-item summary::after { content: ''; flex: none; width: 0.48em; height: 0.48em; margin-top: -0.2em; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(45deg); }
+details.faq-item[open] summary::after { transform: rotate(225deg); margin-top: 0.2em; }
+.faq-body { margin: 0; padding: 0 1rem 0.9rem; font-size: 0.97rem; max-width: 65ch; }
+
+/* Countdown widget (tet-campaign B1): dated milestone card with a live status
+   line. Static steps reuse the .timeline list styles; the inline script only
+   toggles cd-past/cd-next and writes the status TEXT — never markup. */
+.countdown { border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow-1); padding: 1.05rem 1.25rem 0.95rem; margin: 0 0 1.8rem; }
+.cd-label { margin: 0 0 0.6rem; font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; letter-spacing: -0.01em; }
+.countdown .timeline { margin: 0.2rem 0 0.6rem; }
+.cd-step.cd-past::before { background: var(--border); }
+.cd-step.cd-next::before { background: var(--accent-strong); box-shadow: 0 0 0 3px var(--accent-soft), 0 0 0 6px var(--bg); }
+.cd-step.cd-next .tl-title { color: var(--accent); }
+.cd-status { margin: 0.2rem 0 0; font-weight: 600; color: var(--accent); min-height: 1.3em; }
+.cd-note { margin: 0.55rem 0 0; font-size: 0.84rem; color: var(--muted); }
+
+/* Sources footer — the page closes with the same brand color it opened with */
+footer { margin-top: 1.5rem; background: linear-gradient(180deg, var(--band-top), var(--band-mid) 160%); color: #dbe7f3; }
+footer .col { padding-top: 1.7rem; padding-bottom: 1.8rem; }
+footer h2 {
+  margin: 0 0 0.7rem; font-family: var(--font-body); font-weight: 600;
+  font-size: 0.75rem; letter-spacing: 0.09em; text-transform: uppercase; color: rgba(255, 255, 255, 0.62);
+}
+footer ul { list-style: none; margin: 0; padding: 0; }
+footer li { margin: 0.32rem 0; font-size: 0.92rem; color: rgba(255, 255, 255, 0.82); }
+footer li a { color: #9cc6ef; }
+.src-date { color: rgba(255, 255, 255, 0.55); font-size: 0.85rem; }
+.credit { margin: 1.3rem 0 0; padding-top: 1rem; border-top: 1px solid rgba(255, 255, 255, 0.14); font-size: 0.85rem; color: rgba(255, 255, 255, 0.55); }
+
+/* Landing (home): hero rides the band (white-on-gradient); the min-height is
+   derived from the SAME band expression so the section heading below always
+   lands on the paper background, never on the band edge. */
+.hero { padding: 1.3rem 0 0.3rem; min-height: calc(clamp(190px, 26vw, 260px) - 4rem); }
+.hero h1 {
+  margin: 0 0 0.4rem; font-family: var(--font-display); font-weight: 700; color: #ffffff;
+  font-size: clamp(2rem, 1.4rem + 2.2vw, 2.9rem); line-height: 1.08; letter-spacing: -0.02em;
+}
+.tagline { margin: 0 0 0.5rem; font-size: 1.15rem; color: rgba(255, 255, 255, 0.85); }
+.hero .rule { width: 3.4rem; height: 4px; border-radius: 2px; background: #ffffff; margin: 0.9rem 0 0.2rem; }
+.grid-h {
+  font-family: var(--font-display); font-weight: 700; font-size: 1.3rem; letter-spacing: -0.01em;
+  margin: 1.6rem 0 0.4rem; padding-top: 1.2rem; border-top: 1px solid var(--border);
+}
+.grid-note { margin: 0 0 1rem; font-size: 0.9rem; color: var(--muted); }
+.cards { list-style: none; margin: 0 0 2rem; padding: 0; display: grid; gap: 0.9rem; }
+.cards .card {
+  border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface);
+  box-shadow: var(--shadow-1);
+  padding: 1.05rem 1.2rem 0.9rem;
+}
+.cards .card > a { display: inline-block; font-family: var(--font-display); font-weight: 600; font-size: 1.12rem; line-height: 1.3; letter-spacing: -0.005em; color: var(--fg); text-decoration: none; margin-bottom: 0.3rem; }
+.cards .card-desc { margin: 0 0 0.55rem; color: var(--muted); font-size: 0.95rem; }
+.card-chip {
+  display: inline-block; font-size: 0.78rem; color: var(--accent);
+  background: var(--accent-soft); border-radius: 999px; padding: 0.2rem 0.7rem;
+}
+@media (min-width: 640px) { .cards { grid-template-columns: 1fr 1fr; } }
+@media (prefers-reduced-motion: no-preference) {
+  a, .card-link, .head-home { transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease; }
+  .cards .card { transition: transform 0.15s ease, box-shadow 0.15s ease; }
+  .cards .card:hover { transform: translateY(-2px); box-shadow: var(--shadow-2); }
+  .head-home:hover { color: #ffffff; border-color: rgba(255, 255, 255, 0.75); }
+  .card-link:hover { background: var(--accent-strong); }
+  .cards .card > a:hover { color: var(--accent); }
+}
+/* --- agent-tools (slice 2, 17/12/2026): tool pages + hub. Same editorial
+   tokens; dated fact tiles; honest rail slot replaces the affiliate CTA;
+   plain outbound links never fake a rail. */
+.tool-meta { margin: 0 0 1.4rem; }
+.chips-row { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 0.8rem; }
+.tool-links { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.tool-link {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  border: 1px solid var(--border); background: var(--surface); color: var(--fg);
+  border-radius: 10px; box-shadow: var(--shadow-1);
+  padding: 0.58rem 1.05rem; text-decoration: none; font-weight: 600; font-size: 0.95rem;
+}
+.tool-link svg { color: var(--accent); flex: none; }
+.rail-slot {
+  display: flex; align-items: baseline; gap: 0.55rem;
+  border: 1px dashed var(--border); border-radius: var(--radius);
+  padding: 0.7rem 1rem; margin: 0 0 1.2rem;
+  color: var(--muted); font-size: 0.9rem;
+}
+.rail-slot p { margin: 0; }
+.rail-slot svg { flex: none; color: var(--muted); position: relative; top: 2px; }
+.tool-facts { list-style: none; margin: 0.6rem 0 1.2rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(158px, 1fr)); gap: 0.8rem; }
+.tool-facts li { border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow-1); padding: 0.85rem 1rem 0.75rem; }
+.tf-value { display: block; font-family: var(--font-display); font-weight: 700; font-size: 1.5rem; line-height: 1.15; letter-spacing: -0.02em; color: var(--accent); margin-bottom: 0.25rem; overflow-wrap: anywhere; }
+.tf-value.tf-sm { font-size: 1.12rem; line-height: 1.3; letter-spacing: -0.01em; }
+.tf-value.tf-na { color: var(--muted); font-size: 1.02rem; font-weight: 600; letter-spacing: 0; }
+.tf-label { display: block; font-size: 0.84rem; color: var(--muted); line-height: 1.45; }
+.tf-date { display: inline-block; margin-top: 0.5rem; font-size: 0.72rem; font-weight: 600; color: var(--muted); background: var(--bg); border: 1px solid var(--border); border-radius: 999px; padding: 0.1rem 0.55rem; }
+.duo-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem; margin: 0.6rem 0 1.2rem; }
+.duo-col { border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow-1); padding: 1rem 1.2rem 0.9rem; }
+.duo-col h3 { margin: 0 0 0.55rem; font-family: var(--font-display); font-size: 1.05rem; font-weight: 700; letter-spacing: -0.01em; }
+.duo-col ul { list-style: none; margin: 0; padding: 0; }
+.duo-col li { position: relative; padding: 0.22rem 0 0.22rem 1.05rem; font-size: 0.97rem; }
+.duo-col li::before { content: ''; position: absolute; left: 0; top: 0.62em; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+.duo-na { color: var(--muted); font-size: 0.93rem; margin: 0; }
+.cmp-self { color: var(--muted); font-size: 0.85rem; font-weight: 400; }
+.cmp-na { color: var(--muted); }
+.hub-thesis { border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow-1); padding: 0.95rem 1.2rem; margin: 0 0 1.6rem; max-width: var(--measure); }
+.hub-thesis p { margin: 0; font-size: 0.98rem; }
+.hub-tools { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.9rem; }
+section.cat-group { margin: 2.2rem 0 0; }
+main section.cat-group:first-of-type { margin-top: 0; }
+@media (min-width: 640px) { .hub-tools { grid-template-columns: 1fr 1fr; } }
+.hub-card { border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow-1); padding: 1.05rem 1.2rem 0.9rem; }
+.hub-name { font-family: var(--font-display); font-weight: 600; font-size: 1.12rem; letter-spacing: -0.005em; color: var(--fg); text-decoration: none; }
+.hub-tagline { margin: 0.3rem 0 0.55rem; color: var(--muted); font-size: 0.95rem; }
+.hub-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 0.7rem; margin: 0; font-size: 0.85rem; color: var(--muted); }
+.hub-meta svg { color: var(--accent); flex: none; }
+.hub-stars { display: inline-flex; align-items: center; gap: 0.3rem; color: var(--fg); font-weight: 600; }
+.hub-stars .hub-na { color: var(--muted); font-weight: 600; }
+.hub-ks { font-weight: 600; }
+.cat-count { color: var(--muted); font-size: 0.95rem; font-weight: 500; font-family: var(--font-body); letter-spacing: 0; }
+.cat-desc { margin: 0 0 0.9rem; color: var(--muted); font-size: 0.92rem; }
+.hub-empty { border: 1px dashed var(--border); border-radius: var(--radius); background: var(--surface); padding: 1.2rem 1.3rem; margin: 1.2rem 0 1.6rem; }
+.hub-empty p { margin: 0; color: var(--muted); }
+@media (max-width: 640px) { .duo-cols { grid-template-columns: 1fr; } }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .tool-link { transition: color 0.15s ease, border-color 0.15s ease; }
+  .tool-link:hover { color: var(--accent); border-color: var(--accent); }
+  .hub-card { transition: transform 0.15s ease, box-shadow 0.15s ease; }
+  .hub-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-2); }
+  .hub-name:hover { color: var(--accent); }
+}
+/* --- progress (P-026): /tien-do/ — fact tiles reuse the tool tile system;
+   milestone rows are dated cards. Single column first, grid when it fits. */
+.progress-milestones { list-style: none; margin: 0.6rem 0 1.2rem; padding: 0; display: grid; gap: 0.6rem; }
+.progress-milestones li {
+  border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface);
+  box-shadow: var(--shadow-1); padding: 0.75rem 1rem;
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 0.7rem;
+}
+.pm-date { font-family: var(--font-display); font-weight: 700; color: var(--accent); white-space: nowrap; }
+.pm-title { color: var(--fg); font-size: 0.97rem; }
+.progress-note { color: var(--muted); font-size: 0.85rem; margin: -0.6rem 0 1.4rem; }</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Tiến độ xây dựng VTM Booking — số liệu chốt lúc build 19-12-2026","datePublished":"2026-12-19","description":"Tiến độ thực của VTM Booking: số trang live, impressions, lượt ping IndexNow, đơn hàng và mốc vé Tết tới — số liệu chốt lúc build 19-12-2026. Chưa có đường ống số liệu thì ghi \"chưa báo cáo\", không thay bằng số 0.","inLanguage":"vi","mainEntityOfPage":"https://vtm-booking.com/tien-do/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://vtm-booking.com/"},{"@type":"ListItem","position":2,"name":"Tiến độ","item":"https://vtm-booking.com/tien-do/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#content">Tới nội dung</a>
+<header><div class="col head-row"><a href="/" rel="home" class="brand"><svg class="mark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+  stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <path d="M3 8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4Z"/>
+  <path d="M14 6.5v11" stroke-dasharray="0.1 3.3"/>
+</svg><span class="brand-name">VTM Booking</span></a><a href="/" rel="home" class="head-home">Trang chủ</a></div></header>
+<nav class="crumbs" aria-label="Breadcrumb">
+<div class="col"><ol>
+<li><a href="https://vtm-booking.com/">Trang chủ</a></li>
+<li><span aria-current="page">Tiến độ</span></li>
+</ol></div>
+</nav>
+<main id="content" class="col">
+<section class="aeo-answer" data-answer-date="2026-12-19">
+<p class="answer-eyebrow">TIẾN ĐỘ DỰ ÁN</p>
+<h1>Tiến độ xây dựng VTM Booking</h1>
+<p class="answer-date">Số liệu chốt lúc build: 19-12-2026</p>
+<p class="short-answer">Trang này do máy tạo lại ở mỗi lần build site — những gì đo được hiện số thật, những gì chưa có đường ống số liệu ghi rõ "chưa báo cáo".</p>
+</section>
+<nav class="toc" aria-label="Mục lục">
+<p class="toc-label">Trong bài này</p>
+<ol>
+<li><a href="#sec-1">Số liệu tiến độ</a></li>
+<li><a href="#sec-2">Mốc tới</a></li>
+</ol>
+</nav>
+<h2 id="sec-1">Số liệu tiến độ</h2>
+<ul class="tool-facts">
+<li><span class="tf-value">22</span><span class="tf-label">Trang live (số trang đang phát hành)</span></li>
+<li><span class="tf-value tf-na">chưa báo cáo</span><span class="tf-label">Impressions (Google Search Console — chưa kết nối)</span></li>
+<li><span class="tf-value">386</span><span class="tf-label">Lượt ping IndexNow (tổng theo journal deploy)</span></li>
+<li><span class="tf-value tf-na">chưa báo cáo</span><span class="tf-label">Đơn hàng (đối tác — chưa kết nối)</span></li>
+</ul>
+<p class="progress-note">Impressions và đơn hàng chưa có đường ống số liệu (GSC / đối tác) — hiển thị &quot;chưa báo cáo&quot;, không thay bằng số 0. Số liệu đo được luôn kèm ngày chốt ở khối đầu trang.</p>
+<h2 id="sec-2">Mốc tới</h2>
+<ol class="progress-milestones">
+<li><span class="pm-date">17/12/2026</span><span class="pm-title">FUTA mở giữ chỗ vé Tết — từ 17/12/2026</span></li>
+<li><span class="pm-date">22/01/2027</span><span class="pm-title">Cao điểm di chuyển Tết bắt đầu (22/01 – 20/02/2027)</span></li>
+<li><span class="pm-date">06/02/2027</span><span class="pm-title">Mùng 1 Tết Đinh Mùi (Thứ Bảy 06/02/2027)</span></li>
+<li><span class="pm-date">10/02/2027</span><span class="pm-title">Kết thúc kỳ nghỉ Tết (04 – 10/02/2027)</span></li>
+</ol>
+</main>
+<footer>
+<div class="col">
+<h2>Nguồn &amp; ngày kiểm tra</h2>
+<ul>
+<li><a href="/" rel="noopener">Trang chủ VTM Booking</a></li>
+<li><a href="/futa-giu-cho-ve-tet-2027/" rel="noopener">FUTA mở giữ chỗ vé Tết 2027 từ 17/12: cách giữ chỗ, lưu ý và sự thật cần biết</a> — kiểm tra ngày: <span class="src-date">16-12-2026</span></li>
+<li><a href="/ve-xe-tet-2027/" rel="noopener">Vé xe Tết 2027: đã mở bán chưa, giá ra sao và đặt sớm thế nào (cập nhật 12/12/2026)</a> — kiểm tra ngày: <span class="src-date">12-12-2026</span></li>
+</ul>
+<p class="credit">© 2026 VTM Booking</p>
+</div>
+</footer>
+</body>
+</html>
