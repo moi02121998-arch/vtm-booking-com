@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="vi" data-zcode-design>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d325a">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<meta name="robots" content="max-image-preview:large">
+<link rel="alternate" type="application/rss+xml" title="VTM Booking — Cẩm nang vé Tết &amp; đặt vé" href="https://vtm-booking.com/feed.xml">
+<meta name="description" content="Bảo mật trên VTM Booking (kiểm tra 22/12/2026): không script quảng cáo, không analytics, không tài khoản, không biểu mẫu, không cookie riêng; script trên trang chỉ là dữ liệu có cấu trúc cho công cụ tìm kiếm, riêng trang FUTA có một script nội bộ chạy bộ đếm ngược cục bộ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<meta property="og:title" content="Bảo mật trên VTM Booking — không script quảng cáo, không tài khoản, không cookie riêng (kiểm tra 22/12/2026)">
+<meta property="og:description" content="Bảo mật trên VTM Booking (kiểm tra 22/12/2026): không script quảng cáo, không analytics, không tài khoản, không biểu mẫu, không cookie riêng; script trên trang chỉ là dữ liệu có cấu trúc cho công cụ tìm kiếm, riêng trang FUTA có một script nội bộ chạy bộ đếm ngược cục bộ.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vtm-booking.com/bao-mat/">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://vtm-booking.com/bao-mat/">
+<meta name="generated-at" content="2026-12-22T16:24:10.027Z">
+<title>Bảo mật trên VTM Booking — không script quảng cáo, không tài khoản, không cookie riêng (kiểm tra 22/12/2026)</title>
+<style>:root {
+  color-scheme: light dark;
+  --font-display: 'Be Vietnam Pro', -apple-system, 'Segoe UI', Roboto, 'Noto Sans', sans-serif;
+  --font-body: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
+  --bg: #faf9f6;
+  --surface: #ffffff;
+  --fg: #212a33;
+  --muted: #5c6672;
+  --border: #e4e1d8;
+  --accent: #0b5cad;
+  --accent-strong: #084a8c;
+  --accent-soft: #eef4fb;
+  --on-accent: #ffffff;
+  --band-top: #0d325a;
+  --band-mid: #0b5cad;
+  --band-low: #0d6cc9;
+  --shadow-1: 0 1px 2px rgba(8, 26, 45, 0.06), 0 3px 10px rgba(8, 26, 45, 0.07);
+  --shadow-2: 0 2px 6px rgba(8, 26, 45, 0.08), 0 16px 36px rgba(8, 26, 45, 0.18);
+  --radius: 12px;
+  --measure: 68ch;
+  --col: 760px;
+  /* Soul pass 2026-12-22 (brief design-soul-22-12): motion + imagery tokens,
+     values copied verbatim from design/tokens.css v1.1 sections 6-7 so the site
+     sheet and the approved design data speak one motion language. */
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+  --dur-slow: 400ms;
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --ease-out-soft: cubic-bezier(0.16, 1, 0.3, 1);
+  --motion-distance: 0.75rem;
+  --motion-distance-sm: 0.375rem;
+  --motion-stagger: 70ms;
+  --radius-img: 1rem;
+  --ratio-wide: 16 / 9;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #101419;
+    --surface: #181e26;
+    --fg: #e6e9ec;
+    --muted: #9aa5b1;
+    --border: rgba(255, 255, 255, 0.09);
+    --accent: #7db4e8;
+    --accent-strong: #9cc6ef;
+    --accent-soft: #1a2632;
+    --on-accent: #0e1520;
+    --band-top: #0a1119;
+    --band-mid: #12283e;
+    --band-low: #17334f;
+    --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.3), 0 3px 10px rgba(0, 0, 0, 0.28);
+    --shadow-2: 0 2px 6px rgba(0, 0, 0, 0.35), 0 16px 36px rgba(0, 0, 0, 0.45);
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 1rem; }
+body {
+  position: relative;
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: var(--fg);
+  background: var(--bg);
+}
+/* Brand band: atmospheric gradient behind the chrome so the first screen lands
+   as a designed surface, not a flat document (functional: separates chrome →
+   content; the answer/hero card straddles its lower edge). */
+body::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: clamp(190px, 26vw, 260px);
+  background:
+    radial-gradient(120% 90% at 88% -12%, rgba(255, 255, 255, 0.16), transparent 55%),
+    linear-gradient(158deg, var(--band-top) 0%, var(--band-mid) 58%, var(--band-low) 100%);
+}
+.col { max-width: var(--col); margin: 0 auto; padding: 0 1.25rem; }
+a:focus-visible, .skip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+.skip {
+  position: absolute; left: 1rem; top: -3.5rem; z-index: 10;
+  background: var(--accent); color: var(--on-accent);
+  padding: 0.4rem 0.9rem; border-radius: 8px; font-size: 0.9rem; text-decoration: none;
+}
+.skip:focus { top: 0.75rem; }
+
+/* Chrome rides the band: light-on-dark over the gradient (bare <header> is the
+   markup contract; positioned so it paints above the body::before band) */
+header { position: relative; }
+.head-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-top: 1rem; padding-bottom: 0.9rem; }
+.brand { display: inline-flex; align-items: center; gap: 0.6rem; color: #ffffff; text-decoration: none; }
+.brand .mark {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 2.1rem; height: 2.1rem; border-radius: 9px;
+  background: rgba(255, 255, 255, 0.16); color: #ffffff; flex: none;
+}
+.brand-name { font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; letter-spacing: -0.01em; }
+.head-home {
+  font-size: 0.88rem; color: rgba(255, 255, 255, 0.85); text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.35); border-radius: 999px; padding: 0.32rem 0.85rem; white-space: nowrap;
+}
+nav.crumbs { position: relative; border-bottom: 1px solid rgba(255, 255, 255, 0.14); }
+nav.crumbs ol { list-style: none; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.4rem; margin: 0; padding: 0.6rem 0; font-size: 0.86rem; }
+nav.crumbs li { color: rgba(255, 255, 255, 0.72); }
+nav.crumbs li + li::before { content: '\2192'; margin-right: 0.4rem; color: rgba(255, 255, 255, 0.55); }
+nav.crumbs a { color: rgba(255, 255, 255, 0.78); text-decoration: none; }
+nav.crumbs [aria-current="page"] { color: #ffffff; font-weight: 600; }
+
+/* Content column */
+main { position: relative; padding-top: clamp(1rem, 2.4vw, 2rem); padding-bottom: 2.5rem; }
+main p { margin: 0.5rem 0 0.9rem; max-width: var(--measure); }
+
+/* Dated-answer panel (AEO block) — the floating card of the first screen */
+.aeo-answer {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: var(--shadow-2);
+  padding: 1.55rem 1.6rem 1.4rem;
+  margin: 0 0 1.8rem;
+}
+.answer-eyebrow {
+  display: inline-block; margin: 0 0 0.75rem;
+  background: var(--accent-soft); color: var(--accent);
+  border-radius: 999px; padding: 0.24rem 0.75rem;
+  font-size: 0.7rem; font-weight: 600;
+  letter-spacing: 0.09em; text-transform: uppercase;
+}
+.aeo-answer h1 {
+  margin: 0 0 0.6rem; font-family: var(--font-display); font-weight: 700;
+  font-size: clamp(1.75rem, 1.3rem + 1.6vw, 2.35rem);
+  line-height: 1.14; letter-spacing: -0.02em;
+}
+.answer-date { margin: 0 0 0.9rem; font-size: 0.85rem; color: var(--muted); }
+.short-answer { margin: 0; font-size: 1.12rem; line-height: 1.55; font-weight: 500; }
+
+/* Affiliate CTA card */
+.card-cta {
+  border: 1px solid var(--border); border-radius: var(--radius);
+  background: var(--surface); box-shadow: var(--shadow-1);
+  padding: 1.15rem 1.3rem 1rem; margin: 0 0 1.8rem;
+}
+.card-link {
+  display: inline-block; margin: 0.15rem 0 0.65rem;
+  background: var(--accent); color: var(--on-accent); text-decoration: none;
+  font-weight: 600; font-size: 1rem; letter-spacing: 0.02em;
+  padding: 0.72rem 1.35rem; border-radius: 10px;
+  box-shadow: 0 6px 16px rgba(11, 92, 173, 0.32);
+}
+.card-blurb { margin: 0 0 0.7rem; color: var(--muted); font-size: 0.97rem; }
+.card-disclosure {
+  margin: 0; padding-top: 0.6rem; border-top: 1px dashed var(--border);
+  font-size: 0.82rem; color: var(--muted);
+}
+.page-disclosure { font-size: 0.85rem; color: var(--muted); margin: -0.4rem 0 1.8rem; }
+
+/* Article sections */
+main h2 {
+  font-family: var(--font-display); font-weight: 700;
+  font-size: 1.42rem; line-height: 1.25; letter-spacing: -0.01em;
+  margin: 2.3rem 0 0.8rem; padding-top: 1.4rem; border-top: 1px solid var(--border);
+}
+main h2::after { content: ''; display: block; width: 2.4rem; height: 3px; border-radius: 2px; background: var(--accent); margin-top: 0.5rem; }
+main h2:first-of-type { margin-top: 0; padding-top: 0; border-top: 0; }
+
+/* Vivid content blocks */
+.toc { border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow-1); padding: 1rem 1.3rem 0.9rem; margin: 0 0 1.8rem; }
+.toc-label { margin: 0 0 0.55rem; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); }
+.toc ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.32rem; counter-reset: toc; }
+.toc li { counter-increment: toc; font-size: 0.95rem; }
+.toc li::before {
+  content: counter(toc); display: inline-flex; align-items: center; justify-content: center;
+  width: 1.32rem; height: 1.32rem; border-radius: 50%;
+  background: var(--accent-soft); color: var(--accent);
+  font-size: 0.72rem; font-weight: 600; margin-right: 0.55rem;
+}
+.toc a { color: var(--fg); text-decoration: none; }
+.fact-cards { list-style: none; margin: 0.6rem 0 1.2rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.8rem; }
+.fact-cards li { border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow-1); padding: 0.85rem 1rem 0.75rem; }
+.fact-value { display: block; font-family: var(--font-display); font-weight: 700; font-size: 1.7rem; line-height: 1.1; letter-spacing: -0.02em; color: var(--accent); margin-bottom: 0.3rem; }
+.fact-label { display: block; font-size: 0.84rem; color: var(--muted); line-height: 1.45; }
+.timeline { list-style: none; margin: 0.6rem 0 1.2rem; padding: 0; }
+.timeline li { position: relative; padding: 0 0 1.15rem 1.35rem; border-left: 2px solid var(--border); }
+.timeline li:last-child { padding-bottom: 0.2rem; }
+.timeline li::before { content: ''; position: absolute; left: -7px; top: 0.3em; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 3px var(--bg); }
+.tl-date { display: inline-block; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); background: var(--accent-soft); border-radius: 999px; padding: 0.12rem 0.6rem; margin-bottom: 0.3rem; }
+.tl-title { margin: 0; font-weight: 600; font-size: 1rem; }
+.tl-detail { margin: 0.15rem 0 0; font-size: 0.93rem; color: var(--muted); max-width: 62ch; }
+.table-scroll { overflow-x: auto; margin: 0.6rem 0 0.4rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow-1); }
+table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+th { text-align: left; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); padding: 0.7rem 0.9rem; border-bottom: 2px solid var(--border); white-space: nowrap; }
+td { padding: 0.62rem 0.9rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+tbody tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) { background: var(--accent-soft); }
+td:first-child { font-weight: 500; }
+.table-note { margin: 0.5rem 0 1.2rem; font-size: 0.84rem; color: var(--muted); }
+.callout { border: 1px solid var(--border); border-radius: var(--radius); background: var(--accent-soft); box-shadow: var(--shadow-1); padding: 1.05rem 1.25rem 0.95rem; margin: 0.6rem 0 1.4rem; }
+.callout-title { margin: 0 0 0.3rem; font-family: var(--font-display); font-weight: 700; font-size: 1.2rem; letter-spacing: -0.01em; color: var(--accent); }
+.callout-text { margin: 0; max-width: 65ch; }
+details.faq-item { border: 1px solid var(--border); border-radius: 10px; background: var(--surface); box-shadow: var(--shadow-1); margin: 0 0 0.6rem; }
+details.faq-item summary { cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 0.8rem; padding: 0.8rem 1rem; font-weight: 600; font-size: 1rem; }
+details.faq-item summary::-webkit-details-marker { display: none; }
+details.faq-item summary::after { content: ''; flex: none; width: 0.48em; height: 0.48em; margin-top: -0.2em; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(45deg); }
+details.faq-item[open] summary::after { transform: rotate(225deg); margin-top: 0.2em; }
+.faq-body { margin: 0; padding: 0 1rem 0.9rem; font-size: 0.97rem; max-width: 65ch; }
+
+/* Countdown widget (tet-campaign B1): dated milestone card with a live status
+   line. Static steps reuse the .timeline list styles; the inline script only
+   toggles cd-past/cd-next and writes the status TEXT — never markup. */
+.countdown { border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow-1); padding: 1.05rem 1.25rem 0.95rem; margin: 0 0 1.8rem; }
+.cd-label { margin: 0 0 0.6rem; font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; letter-spacing: -0.01em; }
+.countdown .timeline { margin: 0.2rem 0 0.6rem; }
+.cd-step.cd-past::before { background: var(--border); }
+.cd-step.cd-next::before { background: var(--accent-strong); box-shadow: 0 0 0 3px var(--accent-soft), 0 0 0 6px var(--bg); }
+.cd-step.cd-next .tl-title { color: var(--accent); }
+.cd-status { margin: 0.2rem 0 0; font-weight: 600; color: var(--accent); min-height: 1.3em; }
+.cd-note { margin: 0.55rem 0 0; font-size: 0.84rem; color: var(--muted); }
+
+/* Sources footer — the page closes with the same brand color it opened with */
+footer { margin-top: 1.5rem; background: linear-gradient(180deg, var(--band-top), var(--band-mid) 160%); color: #dbe7f3; }
+footer .col { padding-top: 1.7rem; padding-bottom: 1.8rem; }
+footer h2 {
+  margin: 0 0 0.7rem; font-family: var(--font-body); font-weight: 600;
+  font-size: 0.75rem; letter-spacing: 0.09em; text-transform: uppercase; color: rgba(255, 255, 255, 0.62);
+}
+footer ul { list-style: none; margin: 0; padding: 0; }
+footer li { margin: 0.32rem 0; font-size: 0.92rem; color: rgba(255, 255, 255, 0.82); }
+footer li a { color: #9cc6ef; }
+.src-date { color: rgba(255, 255, 255, 0.55); font-size: 0.85rem; }
+.credit { margin: 1.3rem 0 0; padding-top: 1rem; border-top: 1px solid rgba(255, 255, 255, 0.14); font-size: 0.85rem; color: rgba(255, 255, 255, 0.55); }
+
+/* Landing (home): hero rides the band (white-on-gradient); the min-height is
+   derived from the SAME band expression so the section heading below always
+   lands on the paper background, never on the band edge. */
+.hero { padding: 1.3rem 0 0.3rem; min-height: calc(clamp(190px, 26vw, 260px) - 4rem); }
+.hero h1 {
+  margin: 0 0 0.4rem; font-family: var(--font-display); font-weight: 700; color: #ffffff;
+  font-size: clamp(2rem, 1.4rem + 2.2vw, 2.9rem); line-height: 1.08; letter-spacing: -0.02em;
+}
+.tagline { margin: 0 0 0.5rem; font-size: 1.15rem; color: rgba(255, 255, 255, 0.85); }
+.hero .rule { width: 3.4rem; height: 4px; border-radius: 2px; background: #ffffff; margin: 0.9rem 0 0.2rem; }
+.grid-h {
+  font-family: var(--font-display); font-weight: 700; font-size: 1.3rem; letter-spacing: -0.01em;
+  margin: 1.6rem 0 0.4rem; padding-top: 1.2rem; border-top: 1px solid var(--border);
+}
+.grid-note { margin: 0 0 1rem; font-size: 0.9rem; color: var(--muted); }
+.cards { list-style: none; margin: 0 0 2rem; padding: 0; display: grid; gap: 0.9rem; }
+.cards .card {
+  border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface);
+  box-shadow: var(--shadow-1);
+  padding: 1.05rem 1.2rem 0.9rem;
+}
+.cards .card > a { display: inline-block; font-family: var(--font-display); font-weight: 600; font-size: 1.12rem; line-height: 1.3; letter-spacing: -0.005em; color: var(--fg); text-decoration: none; margin-bottom: 0.3rem; }
+.cards .card-desc { margin: 0 0 0.55rem; color: var(--muted); font-size: 0.95rem; }
+.card-chip {
+  display: inline-block; font-size: 0.78rem; color: var(--accent);
+  background: var(--accent-soft); border-radius: 999px; padding: 0.2rem 0.7rem;
+}
+@media (min-width: 640px) { .cards { grid-template-columns: 1fr 1fr; } }
+@media (prefers-reduced-motion: no-preference) {
+  a, .card-link, .head-home { transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease; }
+  .cards .card { transition: transform 0.15s ease, box-shadow 0.15s ease; }
+  .cards .card:hover { transform: translateY(-2px); box-shadow: var(--shadow-2); }
+  .head-home:hover { color: #ffffff; border-color: rgba(255, 255, 255, 0.75); }
+  .card-link:hover { background: var(--accent-strong); }
+  .cards .card > a:hover { color: var(--accent); }
+}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Bảo mật trên VTM Booking — không script quảng cáo, không tài khoản, không cookie riêng (kiểm tra 22/12/2026)","datePublished":"2026-12-22","description":"Bảo mật trên VTM Booking (kiểm tra 22/12/2026): không script quảng cáo, không analytics, không tài khoản, không biểu mẫu, không cookie riêng; script trên trang chỉ là dữ liệu có cấu trúc cho công cụ tìm kiếm, riêng trang FUTA có một script nội bộ chạy bộ đếm ngược cục bộ.","inLanguage":"vi","mainEntityOfPage":"https://vtm-booking.com/bao-mat/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://vtm-booking.com/"},{"@type":"ListItem","position":2,"name":"Bảo mật trên VTM Booking — không script quảng cáo, không tài khoản, không cookie riêng (kiểm tra 22/12/2026)","item":"https://vtm-booking.com/bao-mat/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Site có theo dõi tôi bằng Google Analytics hay pixel quảng cáo không?","acceptedAnswer":{"@type":"Answer","text":"Không. Kiểm tra trực tiếp ngày 22/12/2026: các trang chỉ có thẻ script dữ liệu có cấu trúc (JSON-LD và dữ liệu trang); không có script quảng cáo hay analytics của bên thứ ba."}},{"@type":"Question","name":"Site có đặt cookie trên máy tôi không?","acceptedAnswer":{"@type":"Answer","text":"VTM không tự đặt cookie nào — phản hồi HTTP không có header Set-Cookie (kiểm tra 22/12/2026). Font chữ hiển thị được nạp từ Google Fonts; sau khi bạn nhấn \"Đặt vé\", nền tảng bên thứ ba có thể dùng cookie riêng theo chính sách của họ."}},{"@type":"Question","name":"Dữ liệu của tôi được lưu ở đâu?","acceptedAnswer":{"@type":"Answer","text":"Không nơi nào trên VTM lưu dữ liệu của bạn, vì site không có biểu mẫu hay tài khoản để bạn gửi dữ liệu."}},{"@type":"Question","name":"Chính sách này có thể thay đổi không?","acceptedAnswer":{"@type":"Answer","text":"Có, khi site thêm tính năng mới (ví dụ một biểu mẫu liên hệ). Mọi thay đổi sẽ được ghi rõ trên đúng trang này với ngày cập nhật mới."}}]}</script>
+</head>
+<body>
+<a class="skip" href="#content">Tới nội dung</a>
+<header><div class="col head-row"><a href="../" rel="home" class="brand"><svg class="mark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+  stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <path d="M3 8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4Z"/>
+  <path d="M14 6.5v11" stroke-dasharray="0.1 3.3"/>
+</svg><span class="brand-name">VTM Booking</span></a><a href="../" rel="home" class="head-home">Trang chủ</a></div></header>
+<nav class="crumbs" aria-label="Breadcrumb">
+<div class="col"><ol>
+<li><a href="../">Trang chủ</a></li>
+<li><span aria-current="page">Bảo mật trên VTM Booking — không script quảng cáo, không tài khoản, không cookie riêng (kiểm tra 22/12/2026)</span></li>
+</ol></div>
+</nav>
+<main id="content" class="col">
+<section class="aeo-answer" data-answer-date="2026-12-22">
+<p class="answer-eyebrow">HỎI – ĐÁP</p>
+<h1>VTM Booking thu thập dữ liệu gì từ bạn?</h1>
+<p class="answer-date">Cập nhật: 22-12-2026</p>
+<p class="short-answer">VTM không chạy script quảng cáo hay phân tích và không đặt cookie riêng. Thẻ script trên trang chỉ chứa dữ liệu có cấu trúc; riêng trang FUTA có một script nội bộ nhỏ chạy bộ đếm ngược. Site không có tài khoản, không có biểu mẫu; liên kết Đặt vé dẫn sang nền tảng bên thứ ba.</p>
+</section>
+
+<p class="page-disclosure">Trang này mô tả dữ liệu VTM thu thập (gần như không có) và được kiểm tra lại mỗi khi site đổi tính năng. VTM không bán vé; liên kết &quot;Đặt vé&quot; trên các trang nội dung là liên kết tiếp thị — sau khi nhấn, bạn thuộc chính sách bảo mật của nền tảng bên thứ ba bạn đến.</p>
+<nav class="toc" aria-label="Mục lục">
+<p class="toc-label">Trong bài này</p>
+<ol>
+<li><a href="#sec-1">Câu trả lời ngắn (ngày 22/12/2026)</a></li>
+<li><a href="#sec-2">Điều gì xảy ra khi bạn nhấn &quot;Đặt vé&quot;</a></li>
+<li><a href="#sec-3">Câu hỏi thường gặp</a></li>
+<li><a href="#sec-4">Dữ kiện có nguồn (kiểm tra ngày 22-12-2026)</a></li>
+<li><a href="#sec-5">Checklist đối chiếu trước khi dùng số liệu</a></li>
+</ol>
+</nav>
+<h2 id="sec-1">Câu trả lời ngắn (ngày 22/12/2026)</h2>
+<p>VTM gần như không thu thập gì từ bạn: site không có tài khoản, không có biểu mẫu, không tự đặt cookie, và không chạy script quảng cáo hay phân tích (analytics) nào. Bạn đọc trang như đọc một tài liệu tĩnh.</p>
+<p>Các thẻ script trên trang chỉ chứa dữ liệu có cấu trúc (JSON-LD và dữ liệu trang) để công cụ tìm kiếm hiểu nội dung. Ngoại lệ duy nhất tính đến 22-12-2026: trang giữ chỗ FUTA có thêm một script nội bộ nhỏ tô các mốc đã qua trong khối đếm ngược — script chạy ngay trên trình duyệt của bạn và không gửi dữ liệu đi đâu.</p>
+<aside class="callout">
+<p class="callout-title">Không tài khoản — không biểu mẫu — không cookie riêng</p>
+<p class="callout-text">Kiểm tra trực tiếp ngày 22-12-2026: phản hồi HTTP của trang không có header Set-Cookie, HTML không có thẻ form/input nào, và không có trang đăng nhập hay đăng ký. Không có chỗ nào trên site để bạn gửi dữ liệu cá nhân, nên cũng không có chỗ nào để lưu nó.</p>
+</aside>
+<h2 id="sec-2">Điều gì xảy ra khi bạn nhấn &quot;Đặt vé&quot;</h2>
+<p>Từ lúc đó bạn rời vtm-booking.com sang nền tảng bên thứ ba (ví dụ Vexere). Nền tảng đó có cookie, công cụ phân tích và chính sách bảo mật riêng — xem &quot;Chính sách bảo mật&quot; của Vexere trên trang của họ; mọi dữ liệu bạn nhập ở đó nằm dưới chính sách của bên đó, không của VTM.</p>
+<p>Việc bạn đến từ liên kết tiếp thị của VTM được nền tảng đó ghi nhận để tính hoa hồng; VTM không nhận được dữ liệu cá nhân nào của bạn từ bước này.</p>
+<ul class="fact-cards">
+<li>
+<span class="fact-value">0 tài khoản</span>
+<span class="fact-label">site không có trang đăng nhập hay đăng ký</span>
+</li>
+<li>
+<span class="fact-value">0 biểu mẫu</span>
+<span class="fact-label">không có thẻ form/input nào trên site (kiểm tra 22-12-2026)</span>
+</li>
+<li>
+<span class="fact-value">0 cookie riêng</span>
+<span class="fact-label">phản hồi HTTP của site không có header Set-Cookie (kiểm tra 22-12-2026)</span>
+</li>
+</ul>
+<h2 id="sec-3">Câu hỏi thường gặp</h2>
+<details class="faq-item">
+<summary>Site có theo dõi tôi bằng Google Analytics hay pixel quảng cáo không?</summary>
+<p class="faq-body">Không. Kiểm tra trực tiếp ngày 22/12/2026: các trang chỉ có thẻ script dữ liệu có cấu trúc (JSON-LD và dữ liệu trang); không có script quảng cáo hay analytics của bên thứ ba.</p>
+</details>
+<details class="faq-item">
+<summary>Site có đặt cookie trên máy tôi không?</summary>
+<p class="faq-body">VTM không tự đặt cookie nào — phản hồi HTTP không có header Set-Cookie (kiểm tra 22/12/2026). Font chữ hiển thị được nạp từ Google Fonts; sau khi bạn nhấn &quot;Đặt vé&quot;, nền tảng bên thứ ba có thể dùng cookie riêng theo chính sách của họ.</p>
+</details>
+<details class="faq-item">
+<summary>Dữ liệu của tôi được lưu ở đâu?</summary>
+<p class="faq-body">Không nơi nào trên VTM lưu dữ liệu của bạn, vì site không có biểu mẫu hay tài khoản để bạn gửi dữ liệu.</p>
+</details>
+<details class="faq-item">
+<summary>Chính sách này có thể thay đổi không?</summary>
+<p class="faq-body">Có, khi site thêm tính năng mới (ví dụ một biểu mẫu liên hệ). Mọi thay đổi sẽ được ghi rõ trên đúng trang này với ngày cập nhật mới.</p>
+</details>
+<h2 id="sec-4">Dữ kiện có nguồn (kiểm tra ngày 22-12-2026)</h2>
+<p>1. Trang chủ vtm-booking.com khi truy cập ngày 22-12-2026 chỉ chứa thẻ script dữ liệu có cấu trúc (application/ld+json và application/json) dành cho công cụ tìm kiếm; site không nhúng script quảng cáo hay script phân tích (analytics) của bên thứ ba nào — nguồn: https://vtm-booking.com/ (live script-tag inventory 22-12-2026) (kiểm tra ngày 2026-12-22)</p>
+<p>2. Ngoại lệ duy nhất trên toàn site tính đến 22-12-2026: trang giữ chỗ FUTA Tết 2027 có thêm một thẻ script nội bộ nhỏ tô các mốc đã qua trong khối đếm ngược; script chạy cục bộ trên trình duyệt và không gửi dữ liệu đi đâu — nguồn: https://vtm-booking.com/futa-giu-cho-ve-tet-2027/ (live fetch 22-12-2026: exactly 1 inline script) (kiểm tra ngày 2026-12-22)</p>
+<p>3. Phản hồi HTTP của trang chủ ngày 22-12-2026 không có header Set-Cookie và HTML trang nội dung không có thẻ form/input nào: site không có tài khoản, không có biểu mẫu và không tự đặt cookie cho người đọc — nguồn: https://vtm-booking.com/ (response headers + HTML check 22-12-2026) (kiểm tra ngày 2026-12-22)</p>
+<p>4. Nhấn &#39;Đặt vé&#39; sẽ rời vtm-booking.com sang nền tảng đặt vé bên thứ ba (ví dụ Vexere); nền tảng đó có thể dùng cookie và công cụ phân tích của riêng mình theo chính sách bảo mật của Vexere — xác nhận trên các liên kết ra đang chạy ngày 22-12-2026 — nguồn: https://vtm-booking.com/futa-giu-cho-ve-tet-2027/ (outbound vexere/affiliate links observed 22-12-2026) (kiểm tra ngày 2026-12-22)</p>
+<h2 id="sec-5">Checklist đối chiếu trước khi dùng số liệu</h2>
+<p>Trước khi tin hoặc hành động theo bất kỳ số nào dưới đây, mở nguồn gốc và đối chiếu lại (ngày kiểm tra: 22-12-2026):</p>
+<p>[ ] Đối chiếu: Trang chủ vtm-booking.com khi truy cập ngày 22-12-2026 chỉ chứa thẻ script dữ liệu có cấu trúc (application/ld+json và application/json) dành cho công cụ tìm kiếm; site không nhúng script quảng cáo hay script phân tích (analytics) của bên thứ ba nào — mở https://vtm-booking.com/ (live script-tag inventory 22-12-2026), so với bản ghi ngày 2026-12-22.</p>
+<p>[ ] Đối chiếu: Ngoại lệ duy nhất trên toàn site tính đến 22-12-2026: trang giữ chỗ FUTA Tết 2027 có thêm một thẻ script nội bộ nhỏ tô các mốc đã qua trong khối đếm ngược; script chạy cục bộ trên trình duyệt và không gửi dữ liệu đi đâu — mở https://vtm-booking.com/futa-giu-cho-ve-tet-2027/ (live fetch 22-12-2026: exactly 1 inline script), so với bản ghi ngày 2026-12-22.</p>
+<p>[ ] Đối chiếu: Phản hồi HTTP của trang chủ ngày 22-12-2026 không có header Set-Cookie và HTML trang nội dung không có thẻ form/input nào: site không có tài khoản, không có biểu mẫu và không tự đặt cookie cho người đọc — mở https://vtm-booking.com/ (response headers + HTML check 22-12-2026), so với bản ghi ngày 2026-12-22.</p>
+<p>[ ] Đối chiếu: Nhấn &#39;Đặt vé&#39; sẽ rời vtm-booking.com sang nền tảng đặt vé bên thứ ba (ví dụ Vexere); nền tảng đó có thể dùng cookie và công cụ phân tích của riêng mình theo chính sách bảo mật của Vexere — xác nhận trên các liên kết ra đang chạy ngày 22-12-2026 — mở https://vtm-booking.com/futa-giu-cho-ve-tet-2027/ (outbound vexere/affiliate links observed 22-12-2026), so với bản ghi ngày 2026-12-22.</p>
+</main>
+<footer>
+<div class="col">
+<h2>Nguồn &amp; ngày kiểm tra</h2>
+<ul>
+<li><a href="../" rel="noopener">Trang chủ vtm-booking.com — đếm thẻ script trực tiếp ngày 22-12-2026: chỉ có script dữ liệu có cấu trúc (ld+json, application/json)</a> — kiểm tra ngày: <span class="src-date">2026-12-22</span></li>
+<li><a href="../futa-giu-cho-ve-tet-2027/" rel="noopener">Trang giữ chỗ vé Tết FUTA 2027 — ngoại lệ duy nhất: 1 thẻ script nội bộ chạy bộ đếm ngược cục bộ (xem trực tiếp 22-12-2026)</a> — kiểm tra ngày: <span class="src-date">2026-12-22</span></li>
+<li><a href="../" rel="noopener">Trang chủ vtm-booking.com — phản hồi HTTP không có header Set-Cookie và HTML không có thẻ form/input (kiểm tra 22-12-2026)</a> — kiểm tra ngày: <span class="src-date">2026-12-22</span></li>
+<li><a href="../futa-giu-cho-ve-tet-2027/" rel="noopener">Trang giữ chỗ vé Tết FUTA 2027 — liên kết &quot;Đặt vé&quot; dẫn sang nền tảng bên thứ ba có chính sách riêng (xem trực tiếp 22-12-2026)</a> — kiểm tra ngày: <span class="src-date">2026-12-22</span></li>
+<li><a href="../" rel="noopener">Trang chủ VTM Booking — kho nội dung vé Tết có ngày cập nhật (liên kết nội bộ)</a> — kiểm tra ngày: <span class="src-date">2026-12-22</span></li>
+</ul>
+<h2>Trang tin cậy</h2>
+<ul>
+<li><a href="../gioi-thieu/">Giới thiệu</a></li>
+<li><a href="../chinh-sach-kiem-chung/">Chính sách kiểm chứng</a></li>
+<li><a href="../dieu-khoan/">Điều khoản</a></li>
+<li><a href="../bao-mat/">Bảo mật</a></li>
+<li><a href="../lien-he/">Liên hệ</a></li>
+<li><a href="../ho-tro/">Hỗ trợ</a></li>
+</ul>
+<p class="credit">© 2026 VTM Booking</p>
+</div>
+</footer>
+</body>
+</html>
