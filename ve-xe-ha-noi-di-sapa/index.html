@@ -18,7 +18,7 @@
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://vtm-booking.com/ve-xe-ha-noi-di-sapa/">
-<meta name="generated-at" content="2026-12-22T02:15:24.944Z">
+<meta name="generated-at" content="2026-12-22T05:12:34.681Z">
 <title>Vé xe Hà Nội đi Sapa: giá, giờ, giường nằm &amp; cabin đôi (quan sát 14/12/2026)</title>
 <style>:root {
   color-scheme: light dark;
@@ -272,12 +272,109 @@ footer li a { color: #9cc6ef; }
   .head-home:hover { color: #ffffff; border-color: rgba(255, 255, 255, 0.75); }
   .card-link:hover { background: var(--accent-strong); }
   .cards .card > a:hover { color: var(--accent); }
+}
+/* --- route template (roadmap 3.1, D29 port of the canonical cut
+   prototypes/web-house-a-route.html): dated answer panel, fact tiles, fare
+   table card, callout, FAQ rows, CTA card + sticky mobile action. Adapted to
+   the site token block: every colour is a var(), the --c-* prototype tokens
+   map to --bg/--surface/--accent-soft/--fg/--muted/--border/--accent. The
+   prototype's per-cell fare labels (ft/fp/c-*) are not ported: page JSON
+   tables carry plain cells, so the fare table keeps its table shape at every
+   width and scrolls inside its card on phones instead of stacking unlabeled. */
+.answer-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; }
+.aeo-answer h1 { margin-bottom: 0; }
+.answer-panel { margin-top: 1.3rem; background: var(--accent-soft); border-top: 4px solid var(--fg); border-radius: var(--radius); padding: 1.2rem; }
+.answer-panel .lead { margin: 0; max-width: none; font-size: 1.12rem; line-height: 1.55; font-weight: 500; }
+main .doc-sec { padding-top: 2.1rem; margin-top: 0.6rem; border-top: 1px solid var(--border); }
+main .doc-sec:first-of-type { padding-top: 0.4rem; margin-top: 0.4rem; }
+main .doc-sec h2 { margin: 0 0 0.8rem; padding-top: 0; border-top: 0; }
+main .doc-sec h2::after { display: none; }
+.sec-head { margin: 0 0 0.9rem; }
+main .prose { display: grid; gap: 0.7rem; max-width: var(--measure); margin: 0.4rem 0 1.1rem; }
+main .prose p { margin: 0; }
+.facts-grid { list-style: none; margin: 0.5rem 0 1.2rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.8rem; }
+.fact {
+  display: grid; gap: 0.3rem; align-content: start;
+  padding: 0.85rem 1rem 0.8rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow-1);
+}
+.fact-value {
+  font-family: var(--font-display); font-weight: 700; font-size: 1.42rem;
+  line-height: 1.15; letter-spacing: -0.02em; color: var(--accent);
+  font-variant-numeric: tabular-nums; overflow-wrap: anywhere;
+}
+.fact-label { font-size: 0.84rem; color: var(--muted); line-height: 1.45; }
+.fare-table {
+  margin: 0.6rem 0 1.2rem; padding: 1rem 1.1rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow-1); overflow-x: auto;
+}
+.fare-table table { border-collapse: collapse; font-size: 0.95rem; }
+.fare-table .table-note { margin: 0.7rem 0 0; padding-top: 0.7rem; border-top: 1px dashed var(--border); }
+main .callout { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.9rem; align-items: start; }
+main .callout > svg { color: var(--accent); flex: none; margin-top: 0.25rem; }
+main .callout > div { min-width: 0; }
+main .callout .callout-title { margin: 0 0 0.3rem; }
+main .callout .callout-text { margin: 0; }
+.faq { display: grid; gap: 0.6rem; margin: 0.6rem 0 1.4rem; }
+main .faq details.faq-item { margin: 0; }
+main .faq details.faq-item summary::after { display: none; }
+main .faq details.faq-item summary svg { flex: none; color: var(--muted); transition: transform var(--dur, 0.15s) ease; }
+main .faq details.faq-item[open] summary svg { transform: rotate(180deg); }
+.sum-label { font-family: var(--font-display); font-weight: 600; font-size: 1rem; line-height: 1.35; }
+main .det-body { padding: 0 1rem 0.9rem; }
+main .det-body p { margin: 0; max-width: 65ch; }
+main .card-cta { display: grid; gap: 0.9rem; }
+.cta-card {
+  display: grid; gap: 0.65rem; align-content: start;
+  padding: 1.15rem 1.2rem 1.05rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow-1); color: var(--fg); text-decoration: none;
+}
+.cta-kicker {
+  justify-self: start; display: inline-flex; align-items: center;
+  padding: 0.18rem 0.7rem; border-radius: 999px;
+  background: var(--accent-soft); color: var(--accent);
+  font-size: 0.72rem; font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase;
+}
+.cta-btn {
+  justify-self: stretch; display: inline-flex; align-items: center; justify-content: center;
+  min-height: 2.75rem; padding: 0.5rem 1.2rem; border-radius: 999px;
+  border: 1px solid var(--fg); background: var(--surface); color: var(--fg);
+  font-family: var(--font-display); font-weight: 700; font-size: 1rem; text-align: center;
+}
+.cta-blurb { margin: 0; color: var(--muted); font-size: 0.95rem; }
+main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed var(--border); font-size: 0.82rem; color: var(--muted); }
+.sticky-bar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+  display: flex; align-items: center; gap: 0.75rem;
+  padding: 0.75rem 1.25rem calc(0.75rem + env(safe-area-inset-bottom, 0px));
+  background: var(--surface); border-top: 1px solid var(--border); box-shadow: var(--shadow-2);
+}
+.sb-main {
+  flex: 1; display: inline-flex; align-items: center; justify-content: center;
+  min-height: 2.75rem; padding: 0.5rem 1.2rem; border-radius: 999px;
+  background: var(--accent); color: var(--on-accent);
+  font-family: var(--font-display); font-weight: 700; font-size: 1rem; text-align: center; text-decoration: none;
+}
+.has-bar footer { padding-bottom: calc(4.75rem + env(safe-area-inset-bottom, 0px)); }
+@media (min-width: 640px) {
+  .cta-btn { justify-self: start; background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  .sticky-bar { display: none; }
+  .has-bar footer { padding-bottom: 3rem; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .cta-card { transition: box-shadow 0.15s ease; }
+  .cta-card:hover { box-shadow: var(--shadow-2); }
+  .fare-table tbody tr:hover { background: var(--bg); }
+  .cta-primary:hover .cta-btn, .sb-main:hover { background: var(--accent-strong); border-color: var(--accent-strong); }
 }</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Vé xe Hà Nội đi Sapa: giá, giờ, giường nằm \u0026 cabin đôi (quan sát 14/12/2026)","datePublished":"2026-12-14","description":"Giá vé xe Hà Nội đi Sapa quan sát 14/12/2026 trên Vexere: giường nằm 212.500đ (SaPa Explore), cabin đôi (giường nằm đôi) 380.000đ–530.000đ của 4 hãng (King Express, S Trip, HK BUSLINES, Sao Việt), G8 SAPA OPEN TOUR 380.000đ–450.000đ; ~251 chuyến/ngày, ~341 km, ~5,6 giờ. Giá ngày thường — vé Tết Đinh Mùi 2027 tuyến này chưa công bố.","inLanguage":"vi","mainEntityOfPage":"https://vtm-booking.com/ve-xe-ha-noi-di-sapa/"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://vtm-booking.com/"},{"@type":"ListItem","position":2,"name":"Vé xe Hà Nội đi Sapa: giá, giờ, giường nằm \u0026 cabin đôi (quan sát 14/12/2026)","item":"https://vtm-booking.com/ve-xe-ha-noi-di-sapa/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Vé xe Hà Nội đi Sapa bao nhiêu tiền?","acceptedAnswer":{"@type":"Answer","text":"Tại ngày kiểm tra 14/12/2026, dải giá quan sát trên trang tuyến Vexere là 212.500đ – 570.000đ (trung bình 391.250đ) cho toàn tuyến 19 hãng. Theo dòng xe: giường nằm từ 212.500đ (SaPa Explore) và 250.000đ (King Express Bus); cabin đôi (giường nằm đôi) 380.000đ – 530.000đ (King Express 380.000đ, S Trip 390.000đ, HK BUSLINES 400.000đ, Sao Việt 450.000đ); limousine và ghế ngồi thấy từ 290.000đ – 570.000đ tùy hãng. Giá ngày thường tháng 12/2026 — xác thực giá theo ngày đi của bạn tại bước đặt."}},{"@type":"Question","name":"Xe đi Sapa cabin đôi (giường nằm đôi) có hãng nào?","acceptedAnswer":{"@type":"Answer","text":"Quan sát ngày 14/12/2026 trên trang lọc giường nằm đôi của Vexere: đúng 4 hãng bán trực tuyến — King Express Bus 380.000đ (07:01 – 23:01), S Trip Việt Nam 390.000đ (06:30 – 23:30), HK BUSLINES 400.000đ (00:00 – 23:45), Sao Việt 450.000đ (06:00 – 23:59). Nhóm này khoảng 107 chuyến/ngày, đánh giá trung bình 4,6/5 (8.647 phản hồi), thời gian hiển thị trên trang lọc ~6,2 giờ."}},{"@type":"Question","name":"Xe Hà Nội đi Sapa mấy tiếng, giờ nào chạy?","acceptedAnswer":{"@type":"Answer","text":"Trang tuyến Vexere (kiểm tra 14/12/2026) ghi khoảng 341 km, thời gian di chuyển trung bình ~5,6 giờ, trung bình ~251 chuyến/ngày trải từ 00:00 đến 23:59. Các khung giờ đêm quan sát gồm 00:00 – 01:30 và 22:00 – 23:59 (đi đêm tới Sa Pa sáng hôm sau); khung 06:30 – 08:45 có nhiều hãng chạy chuyến ngày. Dòng cabin đôi hiển thị ~6,2 giờ trên trang lọc giường nằm đôi."}},{"@type":"Question","name":"G8 SAPA OPEN TOUR giá bao nhiêu, có chạy tuyến này không? Còn Interbus Line?","acceptedAnswer":{"@type":"Answer","text":"G8 SAPA OPEN TOUR có trên trang tuyến Vexere ngày 14/12/2026: giường nằm 450.000đ, ghế ngồi 380.000đ, limousine 380.000đ; khung giờ quan sát 00:00 – 01:30, 04:00 – 04:05, 07:15, 23:15; đánh giá 4,7/5 (3.668 đánh giá). Tên Interbus Line thì KHÔNG xuất hiện trong danh sách nhà xe của trang tuyến tổng, trang lọc giường nằm và trang tiếng Anh tại ngày kiểm tra — hãy tra lại trang tuyến khi bạn đặt để xem danh sách hãng đang mở bán."}},{"@type":"Question","name":"Hanoi to Sapa bus: price and schedule?","acceptedAnswer":{"@type":"Answer","text":"Checked Dec 14, 2026 on Vexere (EN page of the same route): prices VND 212,500 – 570,000 (average 391,250), schedule 00:00 – 23:59 with ~251 buses/day from 19 companies, distance 341 km, ~5.6 hours; seat types seater, limousine, sleeper and limousine sleeper (double cabin). Sleeper from VND 212,500 (SaPa Explore); double-cabin (limousine sleeper) is sold online by 4 operators — King Express Bus 380,000, S Trip Viet Nam 390,000, HK BUSLINES 400,000, Sao Viet 450,000 (range 380,000 – 530,000). G8 SAPA OPEN TOUR: sleeper 450,000 / seater \u0026 limousine 380,000 (4.7/5, 3,668 reviews). These are December 2026 normal-day prices; Tet 2027 fares for this route were not yet published at the check date — always verify the final price for your travel date at booking."}}]}</script>
 </head>
-<body>
+<body class="t-route has-bar">
 <a class="skip" href="#content">Tới nội dung</a>
 <header><div class="col head-row"><a href="../" rel="home" class="brand"><svg class="mark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
   stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -292,94 +389,117 @@ footer li a { color: #9cc6ef; }
 </nav>
 <main id="content" class="col">
 <section class="aeo-answer" data-answer-date="2026-12-14">
+<div class="answer-top">
 <p class="answer-eyebrow">HỎI – ĐÁP</p>
-<h1>Vé xe Hà Nội đi Sapa giá bao nhiêu, mấy giờ, xe giường nằm và cabin đôi có gì (hanoi to sapa bus price / booking / schedule)?</h1>
 <p class="answer-date">Cập nhật: 14-12-2026</p>
-<p class="short-answer">Tại ngày kiểm tra 14/12/2026, tuyến Hà Nội – Sa Pa (Lào Cai) trên Vexere có 19 nhà xe (17 hãng hỗ trợ đặt vé trực tuyến), trung bình khoảng 251 chuyến/ngày chạy từ 00:00 đến 23:59, quãng đường khoảng 341 km, thời gian khoảng 5,6 giờ; dải giá quan sát 212.500đ – 570.000đ (trung bình 391.250đ, đánh giá chung 4,3/5 từ 15.888 đánh giá). Giường nằm quan sát thấp nhất: SaPa Explore 212.500đ/vé. Nhóm cabin đôi (giường nằm đôi) chỉ có 4 hãng mở bán trực tuyến — King Express Bus 380.000đ, S Trip Việt Nam 390.000đ, HK BUSLINES 400.000đ, Sao Việt 450.000đ (dải 380.000đ–530.000đ, trung bình 455.000đ, ~107 chuyến/ngày, 4,6/5). G8 SAPA OPEN TOUR bán giường nằm 450.000đ, ghế ngồi và limousine 380.000đ (4,7/5 từ 3.668 đánh giá). Tên Interbus Line không xuất hiện trong danh sách nhà xe quan sát trên các trang tuyến đã kiểm tra. Toàn bộ là giá ngày thường tháng 12/2026; vé Tết Đinh Mùi 2027 cho tuyến này chưa được công bố — tra giá theo ngày cụ thể trên Vexere.</p>
+</div>
+<h1>Vé xe Hà Nội đi Sapa giá bao nhiêu, mấy giờ, xe giường nằm và cabin đôi có gì (hanoi to sapa bus price / booking / schedule)?</h1>
+<div class="answer-panel">
+<p class="lead">Tại ngày kiểm tra 14/12/2026, tuyến Hà Nội – Sa Pa (Lào Cai) trên Vexere có 19 nhà xe (17 hãng hỗ trợ đặt vé trực tuyến), trung bình khoảng 251 chuyến/ngày chạy từ 00:00 đến 23:59, quãng đường khoảng 341 km, thời gian khoảng 5,6 giờ; dải giá quan sát 212.500đ – 570.000đ (trung bình 391.250đ, đánh giá chung 4,3/5 từ 15.888 đánh giá). Giường nằm quan sát thấp nhất: SaPa Explore 212.500đ/vé. Nhóm cabin đôi (giường nằm đôi) chỉ có 4 hãng mở bán trực tuyến — King Express Bus 380.000đ, S Trip Việt Nam 390.000đ, HK BUSLINES 400.000đ, Sao Việt 450.000đ (dải 380.000đ–530.000đ, trung bình 455.000đ, ~107 chuyến/ngày, 4,6/5). G8 SAPA OPEN TOUR bán giường nằm 450.000đ, ghế ngồi và limousine 380.000đ (4,7/5 từ 3.668 đánh giá). Tên Interbus Line không xuất hiện trong danh sách nhà xe quan sát trên các trang tuyến đã kiểm tra. Toàn bộ là giá ngày thường tháng 12/2026; vé Tết Đinh Mùi 2027 cho tuyến này chưa được công bố — tra giá theo ngày cụ thể trên Vexere.</p>
+</div>
 </section>
-<aside class="card-cta">
-<p><a class="card-link" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">Vexere - Đặt vé online trên Web</a></p>
-<p class="card-blurb">Đặt vé xe Tết Đinh Mùi 2027 trên Vexere: hơn 3000 hãng xe, nhắc lịch mở bán sớm, kịp về quê đoàn viên.</p>
+<aside class="card-cta" aria-label="Đặt vé">
+<a class="cta-card cta-primary" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">
+<span class="cta-kicker">Đặt vé</span>
+<span class="cta-btn">Vexere - Đặt vé online trên Web</span>
+<span class="cta-blurb">Đặt vé xe Tết Đinh Mùi 2027 trên Vexere: hơn 3000 hãng xe, nhắc lịch mở bán sớm, kịp về quê đoàn viên.</span>
+</a>
 <p class="card-disclosure">📣 Quảng cáo — bài có chứa liên kết tiếp thị; chúng tôi có thể nhận hoa hồng khi bạn mua qua liên kết.</p>
 </aside>
 <p class="page-disclosure">Trang này có chứa liên kết tiếp thị (affiliate) tới Vexere (thẻ đặt vé phía trên); VTM Booking có thể nhận hoa hồng khi bạn đặt vé qua liên kết mà không phát sinh thêm chi phí cho bạn. Toàn bộ giá vé dưới đây là giá ngày thường quan sát ngày 14/12/2026 (không phải bảng giá Tết Đinh Mùi 2027); mức giá trên banner hoặc các chương trình khuyến mãi là giá tham khảo, xác thực tại bước đặt.</p>
-<nav class="toc" aria-label="Mục lục">
-<p class="toc-label">Trong bài này</p>
-<ol>
-<li><a href="#sec-1">Tổng quan tuyến Hà Nội đi Sa Pa trên Vexere (kiểm tra 14/12/2026)</a></li>
-<li><a href="#sec-2">Dải giá theo dòng xe: giường nằm, cabin đôi, limousine, ghế ngồi (quan sát 14/12/2026)</a></li>
-<li><a href="#sec-3">Xe đi Sapa cabin đôi (giường nằm đôi): 4 hãng đang bán trực tuyến (quan sát 14/12/2026)</a></li>
-<li><a href="#sec-4">Tìm &quot;sapa sleeper bus g8&quot; hay &quot;interbus line&quot;: nhà xe nào trên Vexere ngày 14/12/2026?</a></li>
-<li><a href="#sec-5">Bảng giá &amp; giờ chi tiết các nhà xe Hà Nội – Sa Pa (quan sát ngày 14/12/2026)</a></li>
-<li><a href="#sec-6">Giờ chạy &amp; mẫu lịch trình: nên đi đêm hay đi ngày?</a></li>
-<li><a href="#sec-7">Cách đặt vé xe Hà Nội đi Sapa trên Vexere (5 bước theo hướng dẫn của trang tuyến)</a></li>
-<li><a href="#sec-8">Vé xe Tết Đinh Mùi 2027 tuyến Hà Nội – Sa Pa: trạng thái mở bán (kiểm tra 14/12/2026)</a></li>
-<li><a href="#sec-9">Câu hỏi thường gặp</a></li>
-<li><a href="#sec-10">English summary: Hanoi to Sapa bus (checked Dec 14, 2026)</a></li>
-<li><a href="#sec-11">Dữ kiện có nguồn (kiểm tra ngày 14-12-2026)</a></li>
-<li><a href="#sec-12">Bảng tổng hợp (kiểm tra 14-12-2026)</a></li>
-</ol>
-</nav>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-1">Tổng quan tuyến Hà Nội đi Sa Pa trên Vexere (kiểm tra 14/12/2026)</h2>
-<p>Nói thẳng để bạn đỡ phải mở nhiều tab: tại ngày kiểm tra 14/12/2026, trang tuyến Hà Nội – Sa Pa (Lào Cai) trên Vexere liệt kê 19 nhà xe (17 hãng hỗ trợ đặt vé trực tuyến), trung bình khoảng 251 chuyến/ngày chạy từ 00:00 đến 23:59, quãng đường khoảng 341 km, thời gian di chuyển trung bình khoảng 5,6 giờ; dải giá quan sát toàn tuyến 212.500đ – 570.000đ (giá vé trung bình 391.250đ), điểm đánh giá chung 4,3/5 từ 15.888 đánh giá.</p>
-<p>Tuyến này đủ cả 4 dòng xe trên trang lọc của Vexere: ghế ngồi, limousine, giường nằm và giường nằm đôi (cabin đôi). Khác với tuyến Hà Nội – Thái Bình (chỉ có ghế ngồi và limousine), người đi Sa Pa có thể chọn ngủ nằm suốt hành trình hoặc hẳn một cabin riêng cho hai người.</p>
-<p>Tất cả các mức giá niêm yết dưới đây đều được kiểm tra trực tiếp trên trang tuyến và các trang lọc của Vexere ngày 14/12/2026 — là giá ngày thường tháng 12/2026, không phải bảng giá cao điểm Tết Đinh Mùi 2027 (vé Tết cho tuyến này vẫn chưa được công bố tại ngày kiểm tra).</p>
-<ul class="fact-cards">
-<li>
+</div>
+<ul class="facts-grid">
+<li class="fact">
 <span class="fact-value">19 hãng xe</span>
 <span class="fact-label">Trên trang tuyến Vexere, 17 hãng hỗ trợ đặt vé trực tuyến</span>
 </li>
-<li>
+<li class="fact">
 <span class="fact-value">212.500đ</span>
 <span class="fact-label">Giá giường nằm quan sát thấp nhất 14/12/2026 (SaPa Explore)</span>
 </li>
-<li>
+<li class="fact">
 <span class="fact-value">380.000đ – 530.000đ</span>
 <span class="fact-label">Dải giá cabin đôi (giường nằm đôi) quan sát 14/12/2026</span>
 </li>
-<li>
+<li class="fact">
 <span class="fact-value">~251 chuyến/ngày</span>
 <span class="fact-label">Chạy 00:00 – 23:59, ~341 km, ~5,6 giờ</span>
 </li>
 </ul>
+<div class="prose">
+<p>Nói thẳng để bạn đỡ phải mở nhiều tab: tại ngày kiểm tra 14/12/2026, trang tuyến Hà Nội – Sa Pa (Lào Cai) trên Vexere liệt kê 19 nhà xe (17 hãng hỗ trợ đặt vé trực tuyến), trung bình khoảng 251 chuyến/ngày chạy từ 00:00 đến 23:59, quãng đường khoảng 341 km, thời gian di chuyển trung bình khoảng 5,6 giờ; dải giá quan sát toàn tuyến 212.500đ – 570.000đ (giá vé trung bình 391.250đ), điểm đánh giá chung 4,3/5 từ 15.888 đánh giá.</p>
+<p>Tuyến này đủ cả 4 dòng xe trên trang lọc của Vexere: ghế ngồi, limousine, giường nằm và giường nằm đôi (cabin đôi). Khác với tuyến Hà Nội – Thái Bình (chỉ có ghế ngồi và limousine), người đi Sa Pa có thể chọn ngủ nằm suốt hành trình hoặc hẳn một cabin riêng cho hai người.</p>
+<p>Tất cả các mức giá niêm yết dưới đây đều được kiểm tra trực tiếp trên trang tuyến và các trang lọc của Vexere ngày 14/12/2026 — là giá ngày thường tháng 12/2026, không phải bảng giá cao điểm Tết Đinh Mùi 2027 (vé Tết cho tuyến này vẫn chưa được công bố tại ngày kiểm tra).</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-2">Dải giá theo dòng xe: giường nằm, cabin đôi, limousine, ghế ngồi (quan sát 14/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Bảng dưới tổng hợp dải giá theo từng dòng xe, đối chiếu từ trang lọc tương ứng và bảng giá các hãng trên trang tuyến Vexere ngày 14/12/2026. Mức &quot;quan sát thấp nhất/cao nhất&quot; là số thấp nhất/cao nhất hiển thị trong các danh sách đã kiểm tra đúng ngày đó — không phải cam kết giá khi bạn đặt vào ngày khác.</p>
-<div class="table-scroll">
+</div>
+<div class="fare-table">
 <table>
-<thead><tr><th>Dòng xe</th><th>Dải giá quan sát 14/12/2026 (nguồn)</th><th>Số chuyến/ngày (trang lọc)</th><th>Đánh giá trung bình (trang lọc)</th><th>Ghi chú</th></tr></thead>
+<thead><tr><th scope="col">Dòng xe</th><th scope="col">Dải giá quan sát 14/12/2026 (nguồn)</th><th scope="col">Số chuyến/ngày (trang lọc)</th><th scope="col">Đánh giá trung bình (trang lọc)</th><th scope="col">Ghi chú</th></tr></thead>
 <tbody><tr><td>Giường nằm</td><td>212.500đ – 570.000đ (trang tuyến + trang lọc giường nằm; thấp nhất: SaPa Explore 212.500đ)</td><td>~211 chuyến (00:00 – 23:59)</td><td>4,4/5 (15.227 phản hồi trên trang lọc giường nằm)</td><td>12 hãng đặt trực tuyến trên trang lọc giường nằm</td></tr>
 <tr><td>Cabin đôi (giường nằm đôi)</td><td>380.000đ – 530.000đ, trung bình 455.000đ (trang lọc giường nằm đôi)</td><td>~107 chuyến (00:00 – 23:59)</td><td>4,6/5 (8.647 phản hồi trên trang lọc giường nằm đôi)</td><td>Đúng 4 hãng: King Express Bus, S Trip Việt Nam, HK BUSLINES, Sao Việt</td></tr>
 <tr><td>Limousine</td><td>290.000đ – 570.000đ theo bảng giá từng hãng trên trang tuyến (FUTA HÀ SƠN 290.000đ … Eco Sapa Limousine 570.000đ)</td><td>— (không tách riêng trên các trang lọc đã kiểm tra)</td><td>— (xem đánh giá từng hãng ở bảng dưới)</td><td>16 hãng khai thác dòng limousine theo phần hỏi đáp của trang tuyến</td></tr>
 <tr><td>Ghế ngồi</td><td>350.000đ – 570.000đ theo bảng giá từng hãng trên trang tuyến (HK BUSLINES 350.000đ … Eco Sapa Limousine 570.000đ)</td><td>— (không tách riêng trên các trang lọc đã kiểm tra)</td><td>— (xem đánh giá từng hãng ở bảng dưới)</td><td>9 hãng khai thác dòng ghế ngồi theo phần hỏi đáp của trang tuyến</td></tr></tbody>
 </table>
-</div>
 <p class="table-note">Nguồn: trang tuyến tổng, trang lọc giường nằm và trang lọc giường nằm đôi trên vexere.com/vi-VN, kiểm tra ngày 14/12/2026. Toàn bộ là giá ngày thường tháng 12/2026, không phải bảng giá Tết Đinh Mùi 2027; xác thực giá cuối cùng tại bước đặt.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-3">Xe đi Sapa cabin đôi (giường nằm đôi): 4 hãng đang bán trực tuyến (quan sát 14/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Đây là nhóm xe trả lời trọn câu hỏi &quot;xe đi sapa cabin đôi&quot; — dòng giường nằm đôi mà Vexere mô tả là mỗi giường thiết kế như một phòng ngủ riêng cho cặp đôi. Tại ngày kiểm tra 14/12/2026, trang lọc giường nằm đôi Hà Nội – Sa Pa chỉ có đúng 4 hãng mở bán trực tuyến, dải giá 380.000đ – 530.000đ (trung bình 455.000đ), khoảng 107 chuyến/ngày, đánh giá trung bình 4,6/5 (8.647 phản hồi).</p>
 <p>Mức chênh giữa hãng rẻ nhất và hãng còn lại trong nhóm là 10.000đ – 70.000đ/vé (380.000đ – 450.000đ trong bảng tổng hợp trang lọc), nên lựa chọn thực tế rơi vào khung giờ và điểm đón gần bạn hơn là giá. Riêng S Trip Việt Nam và HK BUSLINES nằm trong danh sách hãng có khuyến mãi trên trang lọc này (ưu đãi theo chương trình — xác thực tại bước đặt).</p>
-<div class="table-scroll">
+</div>
+<div class="fare-table">
 <table>
-<thead><tr><th>Hãng (cabin đôi)</th><th>Giá quan sát 14/12/2026</th><th>Giờ chạy</th><th>Điểm đón HN → điểm trả Sa Pa</th><th>Đánh giá Vexere (trang tuyến)</th></tr></thead>
+<thead><tr><th scope="col">Hãng (cabin đôi)</th><th scope="col">Giá quan sát 14/12/2026</th><th scope="col">Giờ chạy</th><th scope="col">Điểm đón HN → điểm trả Sa Pa</th><th scope="col">Đánh giá Vexere (trang tuyến)</th></tr></thead>
 <tbody><tr><td>King Express Bus</td><td>380.000đ (Vexere, 14/12/2026)</td><td>07:01 – 23:01</td><td>Số 210 Trần Quang Khải → 458 Điện Biên Phủ</td><td>4,5/5 (455 đánh giá)</td></tr>
 <tr><td>S Trip Việt Nam</td><td>390.000đ (Vexere, 14/12/2026)</td><td>06:30 – 23:30</td><td>Số 80 Hồng Tiến → 697 Điện Biên Phủ</td><td>4,8/5 (186 đánh giá)</td></tr>
 <tr><td>HK BUSLINES</td><td>400.000đ (Vexere, 14/12/2026)</td><td>00:00 – 23:45</td><td>Số 96 đường Võ Chí Công → 732 Điện Biên Phủ</td><td>4,6/5 (4.015 đánh giá)</td></tr>
 <tr><td>Sao Việt</td><td>450.000đ (Vexere, 14/12/2026)</td><td>06:00 – 23:59</td><td>Số 7 Phạm Văn Đồng → Số 3 Nguyễn Đăng Khuê (N2 đối diện chợ đêm Sapa)</td><td>4,5/5 (3.983 đánh giá)</td></tr></tbody>
 </table>
-</div>
 <p class="table-note">Nguồn: bảng tổng hợp trên trang lọc giường nằm đôi Hà Nội – Sa Pa, Vexere (kiểm tra 14/12/2026). Dải giá trên trang lọc 380.000đ – 530.000đ gồm cả các mức theo vị trí/ngày khác nhau — giá cuối xác thực tại bước đặt.</p>
+</div>
+<aside class="callout">
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.6v.2"/></svg>
+<div><p class="callout-title">Cabin đôi chỉ có 4 hãng — nếu hết chuyến thì sao?</p><p class="callout-text">Tại ngày kiểm tra 14/12/2026, chỉ King Express Bus, S Trip Việt Nam, HK BUSLINES và Sao Việt bán giường nằm đôi trực tuyến cho tuyến này. Nếu khung giờ bạn muốn đã kín, các lựa chọn thay thế là giường nằm thường (12 hãng trên trang lọc, từ 212.500đ) hoặc limousine/ghế ngồi của 19 hãng trên trang tuyến.</p></div>
+</aside>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-4">Tìm &quot;sapa sleeper bus g8&quot; hay &quot;interbus line&quot;: nhà xe nào trên Vexere ngày 14/12/2026?</h2>
+</div>
+<div class="prose">
 <p>G8 SAPA OPEN TOUR là một trong những hãng đánh giá dày nhất tuyến tại ngày kiểm tra: 4,7/5 từ 3.668 đánh giá. Mức giá quan sát trên trang tuyến: giường nằm 450.000đ/vé, ghế ngồi 380.000đ/vé, limousine 380.000đ/vé; khung giờ xuất phát Hà Nội quan sát trong danh sách chuyến gồm 00:00, 00:15, 00:30, 00:44, 01:00, 01:30, 04:00, 04:05, 07:15 và 23:15 (trang tuyến ghi tổng giờ chạy 00:00 – 23:50, khoảng 5,6 giờ); đón tại Số 105 đường Hoàng Quốc Việt, trả tại Phố Nguyễn Đăng Khuê (đường N2, đối diện bến xe Sapa mới), phường Hàm Rồng, thị xã Sapa.</p>
 <p>Với người tìm &quot;sapa sleeper bus by interbus line&quot;: tên Interbus Line KHÔNG xuất hiện trong danh sách nhà xe của trang tuyến tổng (19 hãng), trang lọc giường nằm (12 hãng đặt trực tuyến) và trang tiếng Anh của Vexere cho tuyến Hà Nội – Sa Pa tại ngày kiểm tra 14/12/2026. Đây là quan sát phủ định đúng thời điểm đó — hãy mở trang tuyến (thẻ đặt vé ở đầu bài hoặc liên kết ở phần Nguồn) để xem danh sách hãng đang mở bán khi bạn tra.</p>
 <p>Tương tự, người tìm &quot;vé xe đi sapa hà sơn hải vân&quot;: tên hãng quan sát được trên trang tuyến là &quot;Hà Sơn (Vinh - Sapa)&quot; (giường nằm và limousine 300.000đ/vé, giờ quan sát 00:15, 13:20, 23:35, 23:50, đánh giá 3,4/5 từ 244 đánh giá) — tên &quot;Hà Sơn Hải Vân&quot; không có trong danh sách đã kiểm tra.</p>
+</div>
 <aside class="callout">
-<p class="callout-title">Tên hãng trên Vexere có thể khác tên bạn đang tìm</p>
-<p class="callout-text">Danh sách 19 hãng quan sát ngày 14/12/2026 gồm: Thăng Long Hà Nội Limousine, Sapa Express, S Trip Việt Nam, G8 SAPA OPEN TOUR, FUTA HÀ SƠN, Cường Phát Limousine, HK BUSLINES, King Express Bus, Sao Việt, Phong Khánh, Sapa Group Bus, SaPa Explore, Hà Sơn (Vinh - Sapa), Kết Đoàn Travel, Phúc Lâm Limousine, Trung Kiên (Hải Dương), Eco Sapa Limousine (17 hãng đặt trực tuyến) và Sapa Dragon Express, Newstar Travel xuất hiện trong các danh sách dòng xe của trang. Tra đúng ngày đi để thấy danh sách mới nhất.</p>
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.6v.2"/></svg>
+<div><p class="callout-title">Tên hãng trên Vexere có thể khác tên bạn đang tìm</p><p class="callout-text">Danh sách 19 hãng quan sát ngày 14/12/2026 gồm: Thăng Long Hà Nội Limousine, Sapa Express, S Trip Việt Nam, G8 SAPA OPEN TOUR, FUTA HÀ SƠN, Cường Phát Limousine, HK BUSLINES, King Express Bus, Sao Việt, Phong Khánh, Sapa Group Bus, SaPa Explore, Hà Sơn (Vinh - Sapa), Kết Đoàn Travel, Phúc Lâm Limousine, Trung Kiên (Hải Dương), Eco Sapa Limousine (17 hãng đặt trực tuyến) và Sapa Dragon Express, Newstar Travel xuất hiện trong các danh sách dòng xe của trang. Tra đúng ngày đi để thấy danh sách mới nhất.</p></div>
 </aside>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-5">Bảng giá &amp; giờ chi tiết các nhà xe Hà Nội – Sa Pa (quan sát ngày 14/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Bảng dưới gom đủ 19 hãng xuất hiện trên trang tuyến và các danh sách dòng xe của Vexere ngày 14/12/2026. Ô &quot;—&quot; nghĩa là dòng xe đó không xuất hiện trong bảng giá của hãng này trên các trang đã kiểm tra; mỗi mức giá đều đến từ trang tuyến Vexere đúng ngày 14/12/2026.</p>
-<div class="table-scroll">
+</div>
+<div class="fare-table">
 <table>
-<thead><tr><th>Nhà xe</th><th>Giờ chạy (trang tuyến)</th><th>Giường nằm</th><th>Cabin đôi (giường nằm đôi)</th><th>Limousine</th><th>Ghế ngồi</th><th>Đánh giá Vexere</th></tr></thead>
+<thead><tr><th scope="col">Nhà xe</th><th scope="col">Giờ chạy (trang tuyến)</th><th scope="col">Giường nằm</th><th scope="col">Cabin đôi (giường nằm đôi)</th><th scope="col">Limousine</th><th scope="col">Ghế ngồi</th><th scope="col">Đánh giá Vexere</th></tr></thead>
 <tbody><tr><td>SaPa Explore</td><td>06:45 – 22:30 (danh sách chuyến)</td><td>212.500đ</td><td>—</td><td>—</td><td>—</td><td>3,6/5 (333)</td></tr>
 <tr><td>King Express Bus</td><td>07:00 – 23:01</td><td>250.000đ</td><td>380.000đ</td><td>380.000đ</td><td>—</td><td>4,5/5 (455)</td></tr>
 <tr><td>Trung Kiên (Hải Dương)</td><td>07:25 – 20:45 (danh sách chuyến)</td><td>255.000đ</td><td>—</td><td>—</td><td>—</td><td>1,4/5 (5)</td></tr>
@@ -400,51 +520,96 @@ footer li a { color: #9cc6ef; }
 <tr><td>Kết Đoàn Travel</td><td>00:10 – 20:30 (danh sách chuyến)</td><td>520.000đ</td><td>—</td><td>520.000đ</td><td>—</td><td>2,5/5 (89)</td></tr>
 <tr><td>Eco Sapa Limousine</td><td>06:45 – 15:00 (danh sách chuyến)</td><td>—</td><td>—</td><td>570.000đ</td><td>570.000đ</td><td>1,3/5 (126)</td></tr></tbody>
 </table>
-</div>
 <p class="table-note">Nguồn: bảng tổng hợp thông tin nhà xe và phần giới thiệu từng hãng trên trang tuyến Hà Nội – Sa Pa, Vexere (kiểm tra ngày 14/12/2026). Cột &quot;Giờ chạy&quot; lấy từ bảng tổng hợp; các ô ghi &quot;(danh sách chuyến)&quot; là khoảng sớm nhất–muộn nhất trong danh sách giờ xuất phát của hãng. Giá có thể đổi theo ngày đi và khuyến mãi — xác thực tại bước đặt.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-6">Giờ chạy &amp; mẫu lịch trình: nên đi đêm hay đi ngày?</h2>
+</div>
+<div class="prose">
 <p>Trang tuyến ghi trung bình khoảng 251 chuyến/ngày trải từ 00:00 đến 23:59 — tuyến này chạy cả ngày lẫn đêm, không bó trong khung giờ bến xe. Theo phần hỏi đáp của trang tuyến, chuyến sớm nhất (0:00) và muộn nhất (23:59) tại ngày kiểm tra đều thuộc HK BUSLINES.</p>
 <p>Mẫu &quot;đi đêm đến sáng&quot;: các khung 00:00 – 01:30 và 22:00 – 23:59 dày chuyến (G8, HK BUSLINES, SaPa Explore 22:00/22:30, Kết Đoàn sau 20:00, Hà Sơn 23:35/23:50), thời gian chạy khoảng 5,6 giờ — lên xe tối ở Hà Nội là tới Sa Pa sáng hôm sau, hợp với lịch 2 ngày 1 đêm ở Sa Pa.</p>
 <p>Mẫu &quot;đi ngày&quot;: khung 06:30 – 08:45 có nhiều hãng (S Trip 06:30, SaPa Explore/Thăng Long/Eco Sapa 06:45, Newstar/Sapa Express/Sapa Dragon 07:00, King Express 07:00 – 07:01, Trung Kiên 07:25 – 07:45, HK BUSLINES 07:00, FUTA HÀ SƠN 07:30, G8 07:15) — hợp nếu bạn muốn ngắm đường núi ban ngày hoặc đã đặt phòng Sa Pa từ đêm trước.</p>
 <p>Trên trang lọc giường nằm đôi, thông số hiển thị là ~335 km / ~6,2 giờ — thời gian di chuyển lâu hơn mốc ~5,6 giờ của trang tuyến tổng (dù quãng đường hiển thị ngắn hơn ~341 km); nên tính dư thời gian di chuyển của riêng dòng cabin đôi khi xếp lịch đón ở Sa Pa.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-7">Cách đặt vé xe Hà Nội đi Sapa trên Vexere (5 bước theo hướng dẫn của trang tuyến)</h2>
+</div>
+<div class="prose">
 <p>Hướng dẫn đặt vé hiển thị trên chính trang tuyến Vexere (kiểm tra 14/12/2026) gồm 5 bước: (1) truy cập website Vexere hoặc mở app trên CH Play / App Store; (2) chọn điểm đi, điểm đến, ngày đi rồi bấm tìm vé; (3) chọn hãng xe và giờ khởi hành phù hợp; (4) chọn vị trí giường/ghế, điểm đón, điểm trả và nhập thông tin hành khách; (5) chọn hình thức thanh toán và hoàn tất.</p>
 <p>Vexere liệt kê nhiều hình thức thanh toán: thẻ quốc tế (Visa/Master/JCB), thẻ ATM đăng ký internet banking, chuyển khoản ngân hàng, các ví MoMo/ZaloPay/AirPay/VNPay và tiền mặt tại cửa hàng tiện lợi, siêu thị. Sau khi thanh toán thành công, Vexere gửi xác nhận qua SMS/email; hướng dẫn trên trang ghi nhớ có mặt tại điểm đón trước 30 phút giờ khởi hành.</p>
 <p>Bạn có thể bắt đầu từ thẻ đặt vé Vexere ở đầu bài (liên kết tiếp thị) hoặc các đường dẫn tuyến trực tiếp ở phần Nguồn cuối trang. Trang chủ Vexere ngày 14/12/2026 hiển thị thẻ tuyến phổ biến &quot;Hà Nội - Sa Pa: Từ 220.000đ&quot; (kèm mốc 250.000đ) — mức banner tham khảo, có thể khác giá theo ngày đi bạn chọn; Vexere đồng thời nêu chính sách &quot;Cam kết hoàn 150% nếu nhà xe không cung cấp dịch vụ vận chuyển (*)&quot; (điều kiện theo đúng nội dung (*) trên trang Vexere).</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-8">Vé xe Tết Đinh Mùi 2027 tuyến Hà Nội – Sa Pa: trạng thái mở bán (kiểm tra 14/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Phần này là bối cảnh cho đợt cao điểm Tết — KHÔNG phải dự báo hay bảng giá vé Tết 2027 cho tuyến Hà Nội – Sa Pa.</p>
 <p>Trạng thái trên trang tuyến Vexere ngày 14/12/2026: mục &quot;Đặt vé xe Tết 2027 từ Hà Nội đi Sa Pa&quot; ghi rõ &quot;Vé xe tết 2027 từ Hà Nội đi Sa Pa vẫn chưa được công bố&quot; và hẹn cập nhật giá vé, lịch trình, ngày giờ bán vé khi có thông tin từ các hãng xe. Vì vậy mọi mức giá trong bài (212.500đ – 570.000đ) là giá ngày thường tháng 12/2026.</p>
 <p>Bối cảnh thời điểm: theo cẩm nang &quot;Getting Around Vietnam During Tet 2027&quot; của EcotripAsia (kiểm tra 14/12/2026), Tet 2027 rơi vào Thứ Bảy 06/02/2027, Tet Eve là 05/02/2027; đợt cao điểm di chuyển kéo dài khoảng một tháng, với kỳ Tết đường sắt 23/01 – 25/02/2027 và cao điểm hàng không 22/01 – 20/02/2027; xe khách cùng các phương án di chuyển lấp đầy trước hết trong những ngày sát trước Tet Eve. Khi Vexere công bố vé Tết cho tuyến này, hãy tra đúng ngày đi trên Vexere để thấy giá thật.</p>
+</div>
 <aside class="callout">
-<p class="callout-title">Không suy đoán giá vé xe Tết 2027</p>
-<p class="callout-text">Các mức 212.500đ – 570.000đ trong bài là giá ngày thường quan sát ngày 14/12/2026. Nếu bạn đặt cho tuần giáp Tết Đinh Mùi 2027 (quanh 04 – 10/02/2027), hãy chọn đúng ngày khởi hành trên Vexere và xác thực giá cuối + điều kiện đổi trả ngay tại bước đặt.</p>
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.6v.2"/></svg>
+<div><p class="callout-title">Không suy đoán giá vé xe Tết 2027</p><p class="callout-text">Các mức 212.500đ – 570.000đ trong bài là giá ngày thường quan sát ngày 14/12/2026. Nếu bạn đặt cho tuần giáp Tết Đinh Mùi 2027 (quanh 04 – 10/02/2027), hãy chọn đúng ngày khởi hành trên Vexere và xác thực giá cuối + điều kiện đổi trả ngay tại bước đặt.</p></div>
 </aside>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-9">Câu hỏi thường gặp</h2>
+</div>
+<div class="faq">
 <details class="faq-item">
-<summary>Vé xe Hà Nội đi Sapa bao nhiêu tiền?</summary>
-<p class="faq-body">Tại ngày kiểm tra 14/12/2026, dải giá quan sát trên trang tuyến Vexere là 212.500đ – 570.000đ (trung bình 391.250đ) cho toàn tuyến 19 hãng. Theo dòng xe: giường nằm từ 212.500đ (SaPa Explore) và 250.000đ (King Express Bus); cabin đôi (giường nằm đôi) 380.000đ – 530.000đ (King Express 380.000đ, S Trip 390.000đ, HK BUSLINES 400.000đ, Sao Việt 450.000đ); limousine và ghế ngồi thấy từ 290.000đ – 570.000đ tùy hãng. Giá ngày thường tháng 12/2026 — xác thực giá theo ngày đi của bạn tại bước đặt.</p>
+<summary><span class="sum-label">Vé xe Hà Nội đi Sapa bao nhiêu tiền?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Tại ngày kiểm tra 14/12/2026, dải giá quan sát trên trang tuyến Vexere là 212.500đ – 570.000đ (trung bình 391.250đ) cho toàn tuyến 19 hãng. Theo dòng xe: giường nằm từ 212.500đ (SaPa Explore) và 250.000đ (King Express Bus); cabin đôi (giường nằm đôi) 380.000đ – 530.000đ (King Express 380.000đ, S Trip 390.000đ, HK BUSLINES 400.000đ, Sao Việt 450.000đ); limousine và ghế ngồi thấy từ 290.000đ – 570.000đ tùy hãng. Giá ngày thường tháng 12/2026 — xác thực giá theo ngày đi của bạn tại bước đặt.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Xe đi Sapa cabin đôi (giường nằm đôi) có hãng nào?</summary>
-<p class="faq-body">Quan sát ngày 14/12/2026 trên trang lọc giường nằm đôi của Vexere: đúng 4 hãng bán trực tuyến — King Express Bus 380.000đ (07:01 – 23:01), S Trip Việt Nam 390.000đ (06:30 – 23:30), HK BUSLINES 400.000đ (00:00 – 23:45), Sao Việt 450.000đ (06:00 – 23:59). Nhóm này khoảng 107 chuyến/ngày, đánh giá trung bình 4,6/5 (8.647 phản hồi), thời gian hiển thị trên trang lọc ~6,2 giờ.</p>
+<summary><span class="sum-label">Xe đi Sapa cabin đôi (giường nằm đôi) có hãng nào?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Quan sát ngày 14/12/2026 trên trang lọc giường nằm đôi của Vexere: đúng 4 hãng bán trực tuyến — King Express Bus 380.000đ (07:01 – 23:01), S Trip Việt Nam 390.000đ (06:30 – 23:30), HK BUSLINES 400.000đ (00:00 – 23:45), Sao Việt 450.000đ (06:00 – 23:59). Nhóm này khoảng 107 chuyến/ngày, đánh giá trung bình 4,6/5 (8.647 phản hồi), thời gian hiển thị trên trang lọc ~6,2 giờ.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Xe Hà Nội đi Sapa mấy tiếng, giờ nào chạy?</summary>
-<p class="faq-body">Trang tuyến Vexere (kiểm tra 14/12/2026) ghi khoảng 341 km, thời gian di chuyển trung bình ~5,6 giờ, trung bình ~251 chuyến/ngày trải từ 00:00 đến 23:59. Các khung giờ đêm quan sát gồm 00:00 – 01:30 và 22:00 – 23:59 (đi đêm tới Sa Pa sáng hôm sau); khung 06:30 – 08:45 có nhiều hãng chạy chuyến ngày. Dòng cabin đôi hiển thị ~6,2 giờ trên trang lọc giường nằm đôi.</p>
+<summary><span class="sum-label">Xe Hà Nội đi Sapa mấy tiếng, giờ nào chạy?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Trang tuyến Vexere (kiểm tra 14/12/2026) ghi khoảng 341 km, thời gian di chuyển trung bình ~5,6 giờ, trung bình ~251 chuyến/ngày trải từ 00:00 đến 23:59. Các khung giờ đêm quan sát gồm 00:00 – 01:30 và 22:00 – 23:59 (đi đêm tới Sa Pa sáng hôm sau); khung 06:30 – 08:45 có nhiều hãng chạy chuyến ngày. Dòng cabin đôi hiển thị ~6,2 giờ trên trang lọc giường nằm đôi.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>G8 SAPA OPEN TOUR giá bao nhiêu, có chạy tuyến này không? Còn Interbus Line?</summary>
-<p class="faq-body">G8 SAPA OPEN TOUR có trên trang tuyến Vexere ngày 14/12/2026: giường nằm 450.000đ, ghế ngồi 380.000đ, limousine 380.000đ; khung giờ quan sát 00:00 – 01:30, 04:00 – 04:05, 07:15, 23:15; đánh giá 4,7/5 (3.668 đánh giá). Tên Interbus Line thì KHÔNG xuất hiện trong danh sách nhà xe của trang tuyến tổng, trang lọc giường nằm và trang tiếng Anh tại ngày kiểm tra — hãy tra lại trang tuyến khi bạn đặt để xem danh sách hãng đang mở bán.</p>
+<summary><span class="sum-label">G8 SAPA OPEN TOUR giá bao nhiêu, có chạy tuyến này không? Còn Interbus Line?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>G8 SAPA OPEN TOUR có trên trang tuyến Vexere ngày 14/12/2026: giường nằm 450.000đ, ghế ngồi 380.000đ, limousine 380.000đ; khung giờ quan sát 00:00 – 01:30, 04:00 – 04:05, 07:15, 23:15; đánh giá 4,7/5 (3.668 đánh giá). Tên Interbus Line thì KHÔNG xuất hiện trong danh sách nhà xe của trang tuyến tổng, trang lọc giường nằm và trang tiếng Anh tại ngày kiểm tra — hãy tra lại trang tuyến khi bạn đặt để xem danh sách hãng đang mở bán.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Hanoi to Sapa bus: price and schedule?</summary>
-<p class="faq-body">Checked Dec 14, 2026 on Vexere (EN page of the same route): prices VND 212,500 – 570,000 (average 391,250), schedule 00:00 – 23:59 with ~251 buses/day from 19 companies, distance 341 km, ~5.6 hours; seat types seater, limousine, sleeper and limousine sleeper (double cabin). Sleeper from VND 212,500 (SaPa Explore); double-cabin (limousine sleeper) is sold online by 4 operators — King Express Bus 380,000, S Trip Viet Nam 390,000, HK BUSLINES 400,000, Sao Viet 450,000 (range 380,000 – 530,000). G8 SAPA OPEN TOUR: sleeper 450,000 / seater &amp; limousine 380,000 (4.7/5, 3,668 reviews). These are December 2026 normal-day prices; Tet 2027 fares for this route were not yet published at the check date — always verify the final price for your travel date at booking.</p>
+<summary><span class="sum-label">Hanoi to Sapa bus: price and schedule?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Checked Dec 14, 2026 on Vexere (EN page of the same route): prices VND 212,500 – 570,000 (average 391,250), schedule 00:00 – 23:59 with ~251 buses/day from 19 companies, distance 341 km, ~5.6 hours; seat types seater, limousine, sleeper and limousine sleeper (double cabin). Sleeper from VND 212,500 (SaPa Explore); double-cabin (limousine sleeper) is sold online by 4 operators — King Express Bus 380,000, S Trip Viet Nam 390,000, HK BUSLINES 400,000, Sao Viet 450,000 (range 380,000 – 530,000). G8 SAPA OPEN TOUR: sleeper 450,000 / seater &amp; limousine 380,000 (4.7/5, 3,668 reviews). These are December 2026 normal-day prices; Tet 2027 fares for this route were not yet published at the check date — always verify the final price for your travel date at booking.</p>
+</div>
 </details>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-10">English summary: Hanoi to Sapa bus (checked Dec 14, 2026)</h2>
+</div>
+<div class="prose">
 <p>Route facts verified on Vexere on Dec 14, 2026 (vi-VN and en-US pages of route 124t24241): Hanoi to SaPa - Lao Cai, ~341 km, ~5.6 hours, ~251 buses/day from 00:00 to 23:59, 19 operators (17 bookable online), price range VND 212,500 – 570,000 (average 391,250), overall rating 4.3/5 from 15,888 reviews. Seat types: seater, limousine, sleeper, limousine sleeper (double cabin).</p>
 <p>Cheapest sleeper observed: SaPa Explore at VND 212,500; King Express Bus sleeper at VND 250,000. Double cabin (limousine sleeper) — the premium overnight option — is sold online by exactly 4 operators: King Express Bus 380,000, S Trip Viet Nam 390,000, HK BUSLINES 400,000, Sao Viet 450,000 (filter-page range 380,000 – 530,000, average 455,000, ~107 trips/day, 4.6/5 from 8,647 reviews). G8 SAPA OPEN TOUR: sleeper 450,000, seater 380,000, limousine 380,000 (4.7/5, 3,668 reviews).</p>
 <p>&quot;Interbus Line&quot; did not appear in the operator lists of the route page, the sleeper filter or the English page at the check date; the closest Ha Son-branded operator observed is &quot;Ha Son (Vinh - Sapa)&quot; (sleeper &amp; limousine VND 300,000, 3.4/5). Booking: use the tagged Vexere card at the top of this page (affiliate link) or the direct route links in the sources footer; prices are normal-day December 2026 fares — Tet 2027 fares for this route were not yet published at the check date, so verify the final price for your date at booking.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-11">Dữ kiện có nguồn (kiểm tra ngày 14-12-2026)</h2>
+</div>
+<div class="prose">
 <p>1. Trên trang tuyến chính thức Hà Nội – Sa Pa (Lào Cai) của Vexere (kiểm tra ngày 14-12-2026), tuyến có tổng cộng 19 nhà xe, trong đó 17 hãng hỗ trợ đặt vé trực tuyến; thông tin tuyến ghi quãng đường khoảng 341 km, thời gian di chuyển trung bình khoảng 5,6 giờ, trung bình khoảng 251 chuyến/ngày chạy từ 00:00 đến 23:59, dải giá quan sát 212.500đ – 570.000đ (giá vé trung bình 391.250đ), điểm đánh giá chung 4,3/5 từ 15.888 đánh giá; 4 dòng xe trên tuyến gồm ghế ngồi, limousine, giường nằm và giường nằm đôi. — nguồn: https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-sa-pa-lao-cai-124t24241.html (kiểm tra ngày 2026-12-14)</p>
 <p>2. Trang lọc xe giường nằm Hà Nội – Sa Pa trên Vexere (kiểm tra ngày 14-12-2026) hiển thị dải giá 212.500đ – 570.000đ, giờ chạy 00:00 – 23:59, khoảng 211 chuyến/ngày, quãng đường lọc 339 km (~5,6 giờ), đánh giá trung bình 4,4/5 (15.227 phản hồi); 12 hãng có vé bán trực tuyến trên trang lọc gồm S Trip Việt Nam, G8 SAPA OPEN TOUR, FUTA HÀ SƠN, HK BUSLINES, King Express Bus, Sao Việt, Phong Khánh, Sapa Group Bus, SaPa Explore, Hà Sơn (Vinh - Sapa), Kết Đoàn Travel, Trung Kiên (Hải Dương); phần mô tả trang liệt kê thêm Sapa Dragon Express. — nguồn: https://vexere.com/vi-VN/ve-xe-giuong-nam-tu-ha-noi-di-sa-pa-lao-cai-124t24241.html (kiểm tra ngày 2026-12-14)</p>
 <p>3. Trang lọc xe giường nằm đôi (cabin đôi) Hà Nội – Sa Pa trên Vexere (kiểm tra ngày 14-12-2026) hiển thị dải giá 380.000đ – 530.000đ (giá vé trung bình 455.000đ), khoảng 107 chuyến/ngày, giờ chạy 00:00 – 23:59, quãng đường lọc 335 km (~6,2 giờ), đánh giá trung bình 4,6/5 (8.647 phản hồi); đúng 4 hãng khai thác dòng giường nằm đôi đặt vé trực tuyến: S Trip Việt Nam, HK BUSLINES, King Express Bus, Sao Việt; riêng S Trip Việt Nam và HK BUSLINES nằm trong danh sách hãng có khuyến mãi trên trang này. — nguồn: https://vexere.com/vi-VN/ve-xe-giuong-nam-doi-tu-ha-noi-di-sa-pa-lao-cai-124t24241.html (kiểm tra ngày 2026-12-14)</p>
@@ -459,7 +624,13 @@ footer li a { color: #9cc6ef; }
 <p>12. Theo cẩm nang &#39;Getting Around Vietnam During Tet 2027&#39; của EcotripAsia (kiểm tra ngày 14-12-2026): Tet 2027 rơi vào Thứ Bảy 06/02/2027 và Tet Eve là 05/02/2027; đợt cao điểm di chuyển kéo dài khoảng một tháng quanh Tết, với kỳ Tết đường sắt 23/01 – 25/02/2027 và cao điểm hàng không 22/01 – 20/02/2027; xe khách cùng các phương án di chuyển lấp đầy trước hết trong những ngày sát trước Tet Eve (05/02). — nguồn: https://ecotripasia.com/before-you-go/getting-around-vietnam-during-tet (kiểm tra ngày 2026-12-14)</p>
 <p>13. Trang tiếng Anh của cùng tuyến trên Vexere (en-US, kiểm tra ngày 14-12-2026) xác nhận cùng số liệu: prices VND 212,500 – 570,000, bus schedule 00:00 – 23:59 of 19 bus companies, seat types seater / limousine / sleeper / limousine sleeper, distance 341 km, time taken ~5.6 hours, average price VND 391,250, number of buses 251/day; tiêu đề trang tiếng Anh ghi &#39;Book bus from Hanoi to SaPa - Lao Cai 19 bus operators&#39;. — nguồn: https://vexere.com/en-US/bus-ticket-booking-from-ha-noi-to-sa-pa-lao-cai-124t24241.html (kiểm tra ngày 2026-12-14)</p>
 <p>14. Quan sát phủ định (đúng ngày kiểm tra 14-12-2026): tên &#39;Interbus Line&#39; không xuất hiện trong danh sách nhà xe của trang tuyến tổng Hà Nội – Sa Pa (19 hãng), trang lọc giường nằm (12 hãng đặt online) và trang tiếng Anh của Vexere cho tuyến này; các trang cũng không liệt kê tên &#39;Hà Sơn Hải Vân&#39; — tên hãng Hà Sơn quan sát được là &#39;Hà Sơn (Vinh - Sapa)&#39; (giường nằm và limousine 300.000đ/vé, 3,4/5, 244 đánh giá). — nguồn: https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-sa-pa-lao-cai-124t24241.html (kiểm tra ngày 2026-12-14)</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-12">Bảng tổng hợp (kiểm tra 14-12-2026)</h2>
+</div>
+<div class="prose">
 <p>Đọc theo cột: dữ kiện | nguồn | ngày kiểm tra.</p>
 <p>Trên trang tuyến chính thức Hà Nội – Sa Pa (Lào Cai) của Vexere (kiểm tra ngày 14-12-2026), tuyến có tổng cộng 19 nhà xe, trong đó 17 hãng hỗ trợ đặt vé trực tuyến; thông tin tuyến ghi quãng đường khoảng 341 km, thời gian di chuyển trung bình khoảng 5,6 giờ, trung bình khoảng 251 chuyến/ngày chạy từ 00:00 đến 23:59, dải giá quan sát 212.500đ – 570.000đ (giá vé trung bình 391.250đ), điểm đánh giá chung 4,3/5 từ 15.888 đánh giá; 4 dòng xe trên tuyến gồm ghế ngồi, limousine, giường nằm và giường nằm đôi. | https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-sa-pa-lao-cai-124t24241.html | 2026-12-14</p>
 <p>Trang lọc xe giường nằm Hà Nội – Sa Pa trên Vexere (kiểm tra ngày 14-12-2026) hiển thị dải giá 212.500đ – 570.000đ, giờ chạy 00:00 – 23:59, khoảng 211 chuyến/ngày, quãng đường lọc 339 km (~5,6 giờ), đánh giá trung bình 4,4/5 (15.227 phản hồi); 12 hãng có vé bán trực tuyến trên trang lọc gồm S Trip Việt Nam, G8 SAPA OPEN TOUR, FUTA HÀ SƠN, HK BUSLINES, King Express Bus, Sao Việt, Phong Khánh, Sapa Group Bus, SaPa Explore, Hà Sơn (Vinh - Sapa), Kết Đoàn Travel, Trung Kiên (Hải Dương); phần mô tả trang liệt kê thêm Sapa Dragon Express. | https://vexere.com/vi-VN/ve-xe-giuong-nam-tu-ha-noi-di-sa-pa-lao-cai-124t24241.html | 2026-12-14</p>
@@ -475,6 +646,8 @@ footer li a { color: #9cc6ef; }
 <p>Theo cẩm nang &#39;Getting Around Vietnam During Tet 2027&#39; của EcotripAsia (kiểm tra ngày 14-12-2026): Tet 2027 rơi vào Thứ Bảy 06/02/2027 và Tet Eve là 05/02/2027; đợt cao điểm di chuyển kéo dài khoảng một tháng quanh Tết, với kỳ Tết đường sắt 23/01 – 25/02/2027 và cao điểm hàng không 22/01 – 20/02/2027; xe khách cùng các phương án di chuyển lấp đầy trước hết trong những ngày sát trước Tet Eve (05/02). | https://ecotripasia.com/before-you-go/getting-around-vietnam-during-tet | 2026-12-14</p>
 <p>Trang tiếng Anh của cùng tuyến trên Vexere (en-US, kiểm tra ngày 14-12-2026) xác nhận cùng số liệu: prices VND 212,500 – 570,000, bus schedule 00:00 – 23:59 of 19 bus companies, seat types seater / limousine / sleeper / limousine sleeper, distance 341 km, time taken ~5.6 hours, average price VND 391,250, number of buses 251/day; tiêu đề trang tiếng Anh ghi &#39;Book bus from Hanoi to SaPa - Lao Cai 19 bus operators&#39;. | https://vexere.com/en-US/bus-ticket-booking-from-ha-noi-to-sa-pa-lao-cai-124t24241.html | 2026-12-14</p>
 <p>Quan sát phủ định (đúng ngày kiểm tra 14-12-2026): tên &#39;Interbus Line&#39; không xuất hiện trong danh sách nhà xe của trang tuyến tổng Hà Nội – Sa Pa (19 hãng), trang lọc giường nằm (12 hãng đặt online) và trang tiếng Anh của Vexere cho tuyến này; các trang cũng không liệt kê tên &#39;Hà Sơn Hải Vân&#39; — tên hãng Hà Sơn quan sát được là &#39;Hà Sơn (Vinh - Sapa)&#39; (giường nằm và limousine 300.000đ/vé, 3,4/5, 244 đánh giá). | https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-sa-pa-lao-cai-124t24241.html | 2026-12-14</p>
+</div>
+</section>
 </main>
 <footer>
 <div class="col">
@@ -506,5 +679,8 @@ footer li a { color: #9cc6ef; }
 <p class="credit">© 2026 VTM Booking</p>
 </div>
 </footer>
+<div class="sticky-bar" role="group" aria-label="Đặt vé nhanh">
+<a class="sb-main" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">Vexere - Đặt vé online trên Web</a>
+</div>
 </body>
 </html>

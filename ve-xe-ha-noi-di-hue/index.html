@@ -18,7 +18,7 @@
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://vtm-booking.com/ve-xe-ha-noi-di-hue/">
-<meta name="generated-at" content="2026-12-22T02:15:24.944Z">
+<meta name="generated-at" content="2026-12-22T05:12:34.681Z">
 <title>Vé xe Hà Nội đi Huế: giá, giờ, nhà xe (quan sát 15/12/2026)</title>
 <style>:root {
   color-scheme: light dark;
@@ -272,12 +272,109 @@ footer li a { color: #9cc6ef; }
   .head-home:hover { color: #ffffff; border-color: rgba(255, 255, 255, 0.75); }
   .card-link:hover { background: var(--accent-strong); }
   .cards .card > a:hover { color: var(--accent); }
+}
+/* --- route template (roadmap 3.1, D29 port of the canonical cut
+   prototypes/web-house-a-route.html): dated answer panel, fact tiles, fare
+   table card, callout, FAQ rows, CTA card + sticky mobile action. Adapted to
+   the site token block: every colour is a var(), the --c-* prototype tokens
+   map to --bg/--surface/--accent-soft/--fg/--muted/--border/--accent. The
+   prototype's per-cell fare labels (ft/fp/c-*) are not ported: page JSON
+   tables carry plain cells, so the fare table keeps its table shape at every
+   width and scrolls inside its card on phones instead of stacking unlabeled. */
+.answer-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; }
+.aeo-answer h1 { margin-bottom: 0; }
+.answer-panel { margin-top: 1.3rem; background: var(--accent-soft); border-top: 4px solid var(--fg); border-radius: var(--radius); padding: 1.2rem; }
+.answer-panel .lead { margin: 0; max-width: none; font-size: 1.12rem; line-height: 1.55; font-weight: 500; }
+main .doc-sec { padding-top: 2.1rem; margin-top: 0.6rem; border-top: 1px solid var(--border); }
+main .doc-sec:first-of-type { padding-top: 0.4rem; margin-top: 0.4rem; }
+main .doc-sec h2 { margin: 0 0 0.8rem; padding-top: 0; border-top: 0; }
+main .doc-sec h2::after { display: none; }
+.sec-head { margin: 0 0 0.9rem; }
+main .prose { display: grid; gap: 0.7rem; max-width: var(--measure); margin: 0.4rem 0 1.1rem; }
+main .prose p { margin: 0; }
+.facts-grid { list-style: none; margin: 0.5rem 0 1.2rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.8rem; }
+.fact {
+  display: grid; gap: 0.3rem; align-content: start;
+  padding: 0.85rem 1rem 0.8rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow-1);
+}
+.fact-value {
+  font-family: var(--font-display); font-weight: 700; font-size: 1.42rem;
+  line-height: 1.15; letter-spacing: -0.02em; color: var(--accent);
+  font-variant-numeric: tabular-nums; overflow-wrap: anywhere;
+}
+.fact-label { font-size: 0.84rem; color: var(--muted); line-height: 1.45; }
+.fare-table {
+  margin: 0.6rem 0 1.2rem; padding: 1rem 1.1rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow-1); overflow-x: auto;
+}
+.fare-table table { border-collapse: collapse; font-size: 0.95rem; }
+.fare-table .table-note { margin: 0.7rem 0 0; padding-top: 0.7rem; border-top: 1px dashed var(--border); }
+main .callout { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.9rem; align-items: start; }
+main .callout > svg { color: var(--accent); flex: none; margin-top: 0.25rem; }
+main .callout > div { min-width: 0; }
+main .callout .callout-title { margin: 0 0 0.3rem; }
+main .callout .callout-text { margin: 0; }
+.faq { display: grid; gap: 0.6rem; margin: 0.6rem 0 1.4rem; }
+main .faq details.faq-item { margin: 0; }
+main .faq details.faq-item summary::after { display: none; }
+main .faq details.faq-item summary svg { flex: none; color: var(--muted); transition: transform var(--dur, 0.15s) ease; }
+main .faq details.faq-item[open] summary svg { transform: rotate(180deg); }
+.sum-label { font-family: var(--font-display); font-weight: 600; font-size: 1rem; line-height: 1.35; }
+main .det-body { padding: 0 1rem 0.9rem; }
+main .det-body p { margin: 0; max-width: 65ch; }
+main .card-cta { display: grid; gap: 0.9rem; }
+.cta-card {
+  display: grid; gap: 0.65rem; align-content: start;
+  padding: 1.15rem 1.2rem 1.05rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow-1); color: var(--fg); text-decoration: none;
+}
+.cta-kicker {
+  justify-self: start; display: inline-flex; align-items: center;
+  padding: 0.18rem 0.7rem; border-radius: 999px;
+  background: var(--accent-soft); color: var(--accent);
+  font-size: 0.72rem; font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase;
+}
+.cta-btn {
+  justify-self: stretch; display: inline-flex; align-items: center; justify-content: center;
+  min-height: 2.75rem; padding: 0.5rem 1.2rem; border-radius: 999px;
+  border: 1px solid var(--fg); background: var(--surface); color: var(--fg);
+  font-family: var(--font-display); font-weight: 700; font-size: 1rem; text-align: center;
+}
+.cta-blurb { margin: 0; color: var(--muted); font-size: 0.95rem; }
+main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed var(--border); font-size: 0.82rem; color: var(--muted); }
+.sticky-bar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+  display: flex; align-items: center; gap: 0.75rem;
+  padding: 0.75rem 1.25rem calc(0.75rem + env(safe-area-inset-bottom, 0px));
+  background: var(--surface); border-top: 1px solid var(--border); box-shadow: var(--shadow-2);
+}
+.sb-main {
+  flex: 1; display: inline-flex; align-items: center; justify-content: center;
+  min-height: 2.75rem; padding: 0.5rem 1.2rem; border-radius: 999px;
+  background: var(--accent); color: var(--on-accent);
+  font-family: var(--font-display); font-weight: 700; font-size: 1rem; text-align: center; text-decoration: none;
+}
+.has-bar footer { padding-bottom: calc(4.75rem + env(safe-area-inset-bottom, 0px)); }
+@media (min-width: 640px) {
+  .cta-btn { justify-self: start; background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  .sticky-bar { display: none; }
+  .has-bar footer { padding-bottom: 3rem; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .cta-card { transition: box-shadow 0.15s ease; }
+  .cta-card:hover { box-shadow: var(--shadow-2); }
+  .fare-table tbody tr:hover { background: var(--bg); }
+  .cta-primary:hover .cta-btn, .sb-main:hover { background: var(--accent-strong); border-color: var(--accent-strong); }
 }</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Vé xe Hà Nội đi Huế: giá, giờ, nhà xe (quan sát 15/12/2026)","datePublished":"2026-12-15","description":"Giá vé xe Hà Nội đi Huế quan sát 15/12/2026 trên Vexere: 31 nhà xe, ~114 chuyến/ngày (5:00 – 22:15), ~766 km, ~18,7 giờ, dải giá 429.000đ – 1.260.000đ, trung bình 844.500đ. Giường nằm 22 hãng từ 450.000đ, limousine 27 hãng từ 429.000đ, cabin đôi (giường nằm đôi) 13 hãng từ 429.000đ; tuyến không có xe ghế ngồi. Giá ngày thường — vé Tết Đinh Mùi 2027 tuyến này chưa công bố.","inLanguage":"vi","mainEntityOfPage":"https://vtm-booking.com/ve-xe-ha-noi-di-hue/"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://vtm-booking.com/"},{"@type":"ListItem","position":2,"name":"Vé xe Hà Nội đi Huế: giá, giờ, nhà xe (quan sát 15/12/2026)","item":"https://vtm-booking.com/ve-xe-ha-noi-di-hue/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Vé xe Hà Nội đi Huế bao nhiêu tiền?","acceptedAnswer":{"@type":"Answer","text":"Tại ngày kiểm tra 15/12/2026, dải giá quan sát trên trang tuyến Vexere là 429.000đ – 1.260.000đ (trang ghi giá vé trung bình 844.500đ) cho 31 nhà xe. Hỏi đáp của trang nêu hãng rẻ nhất: \"Vé xe rẻ nhất có mức giá là 429.000 đồng của nhà xe Tân Quang Dũng.\" (thẻ hãng ghi 429.000đ – 550.000đ). Theo dòng xe: giường nằm từ 450.000đ (22 hãng), limousine từ 429.000đ (27 hãng), cabin đôi (giường nằm đôi) từ 429.000đ (13 hãng); mức cao nhất bảng là Ngọc Phát 1.260.000đ. Giá ngày thường tháng 12/2026 — xác thực theo ngày đi tại bước đặt."}},{"@type":"Question","name":"Xe Hà Nội đi Huế mấy tiếng, một ngày mấy chuyến?","acceptedAnswer":{"@type":"Answer","text":"Trang tuyến Vexere (kiểm tra 15/12/2026) ghi khoảng 766 km, thời gian \"khoảng 18.7 tiếng, nếu mật độ giao thông thuận lợi\" (viết theo mốc trang là ~18,7 giờ), trung bình khoảng 114 chuyến/ngày trong khung 5:00 – 22:15. Chuyến sớm nhất theo hỏi đáp: 5:00 của G8 SAPA OPEN TOUR; khung 16:30 – 18:30 dày chuyến chiều tối. Đây là tuyến đêm dài — nên định mốc đến theo giờ xuất phát và kiểm tra giờ đến thật trên thẻ chuyến."}},{"@type":"Question","name":"Xe giường nằm, cabin đôi, limousine Hà Nội đi Huế có hãng nào?","acceptedAnswer":{"@type":"Answer","text":"Hỏi đáp trang tuyến nêu nhà xe được đánh giá tốt nhất: \"Tân Bảo Yến, Minh Mập Luxury, Sâm Hương\". Theo khối dòng xe của trang: giường nằm 22 hãng (từ 450.000đ — Phương Anh Travel (Huế)), limousine 27 hãng (từ 429.000đ — Tân Quang Dũng), giường nằm đôi (cabin đôi) 13 hãng (từ 429.000đ — Tân Quang Dũng); tuyến không có xe ghế ngồi. Nhóm đánh giá dày nhất bảng: Tân Kim Chi 4.651, HK BUSLINES 4.033, G8 SAPA OPEN TOUR 3.681. Danh sách đầy đủ 31 hãng ở bảng chi tiết phía trên."}},{"@type":"Question","name":"Vé xe Tết 2027 Hà Nội đi Huế đã bán chưa, giá bao nhiêu?","acceptedAnswer":{"@type":"Answer","text":"Chưa. Mục \"Đặt vé xe Tết 2027 từ Hà Nội đi Huế\" trên trang tuyến ghi \"Vé xe tết 2027 từ Hà Nội đi Huế vẫn chưa được công bố.\" tại ngày kiểm tra 15/12/2026. Mọi mức giá trong bài là giá ngày thường; ngữ cảnh Tết Đinh Mùi 2027 (Tết Thứ Bảy 06/02/2027, Eve Thứ Sáu 05/02/2027) lấy từ trang Eco Trip Asia cập nhật 27/11/2026. Khi Vexere công bố vé Tết tuyến này, hãy tra đúng ngày đi trên trang để thấy giá thật."}},{"@type":"Question","name":"Vé xe Huế về Hà Nội khác gì chiều đi?","acceptedAnswer":{"@type":"Answer","text":"Bài này quan sát chiều Hà Nội → Huế (kiểm tra 15/12/2026); chiều ngược Huế → Hà Nội có trang tuyến riêng trên Vexere với số hãng, giờ và giá riêng của chiều đó — tra trực tiếp trên Vexere theo ngày đi, đừng dùng số của chiều xuôi để suy cho chiều ngược."}},{"@type":"Question","name":"Hanoi to Hue bus: price and schedule?","acceptedAnswer":{"@type":"Answer","text":"Checked Dec 15, 2026 on Vexere (EN page of the same route): 31 companies, prices VND 429,000 – 1,260,000 (average fare VND 844,500), 114 trips per day departing 05:00 – 22:15, distance 766 km, about 18.7 hours travel time if traffic is smooth. Seat types: sleeper (22 operators, from VND 450,000), limousine (27 operators, from VND 429,000), double sleeper cabin (13 operators, from VND 429,000); no seater buses on this route. The route's aggregate rating block reads 4.0/5 from 22,469 passengers. E-tickets in smartphone or tablet are acceptable when you book on Vexere. These are December 2026 normal-day prices; Tet 2027 fares for this route were not yet published at the check date — always verify the final price for your travel date at booking."}}]}</script>
 </head>
-<body>
+<body class="t-route has-bar">
 <a class="skip" href="#content">Tới nội dung</a>
 <header><div class="col head-row"><a href="../" rel="home" class="brand"><svg class="mark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
   stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -292,87 +389,100 @@ footer li a { color: #9cc6ef; }
 </nav>
 <main id="content" class="col">
 <section class="aeo-answer" data-answer-date="2026-12-15">
+<div class="answer-top">
 <p class="answer-eyebrow">HỎI – ĐÁP</p>
-<h1>Vé xe Hà Nội đi Huế giá bao nhiêu, mấy giờ, nhà xe nào chạy?</h1>
 <p class="answer-date">Cập nhật: 15-12-2026</p>
-<p class="short-answer">Tại ngày kiểm tra 15/12/2026, trang tuyến Hà Nội – Huế (Thừa Thiên Huế) trên Vexere có 31 nhà xe khai thác, chạy trung bình khoảng 114 chuyến/ngày (hỏi đáp của trang ghi khung 5:00 đến 22:15), quãng đường khoảng 766 km, thời gian di chuyển khoảng 18,7 giờ &quot;nếu mật độ giao thông thuận lợi&quot;; dải giá quan sát 429.000đ – 1.260.000đ (trang ghi giá trung bình 844.500đ; khối đánh giá tổng hợp của trang chấm tuyến 4,0/5 từ 22.469 hành khách). Rẻ nhất theo hỏi đáp của trang: Tân Quang Dũng 429.000đ; mức cao nhất trong bảng: Ngọc Phát 1.260.000đ. Điểm đặc biệt: trang ghi tuyến này chưa có xe ghế ngồi — toàn bộ xe đều có giường. Giá ngày thường tháng 12/2026; vé Tết Đinh Mùi 2027 cho tuyến này chưa được công bố — tra giá theo ngày đi cụ thể trên Vexere.</p>
+</div>
+<h1>Vé xe Hà Nội đi Huế giá bao nhiêu, mấy giờ, nhà xe nào chạy?</h1>
+<div class="answer-panel">
+<p class="lead">Tại ngày kiểm tra 15/12/2026, trang tuyến Hà Nội – Huế (Thừa Thiên Huế) trên Vexere có 31 nhà xe khai thác, chạy trung bình khoảng 114 chuyến/ngày (hỏi đáp của trang ghi khung 5:00 đến 22:15), quãng đường khoảng 766 km, thời gian di chuyển khoảng 18,7 giờ &quot;nếu mật độ giao thông thuận lợi&quot;; dải giá quan sát 429.000đ – 1.260.000đ (trang ghi giá trung bình 844.500đ; khối đánh giá tổng hợp của trang chấm tuyến 4,0/5 từ 22.469 hành khách). Rẻ nhất theo hỏi đáp của trang: Tân Quang Dũng 429.000đ; mức cao nhất trong bảng: Ngọc Phát 1.260.000đ. Điểm đặc biệt: trang ghi tuyến này chưa có xe ghế ngồi — toàn bộ xe đều có giường. Giá ngày thường tháng 12/2026; vé Tết Đinh Mùi 2027 cho tuyến này chưa được công bố — tra giá theo ngày đi cụ thể trên Vexere.</p>
+</div>
 </section>
-<aside class="card-cta">
-<p><a class="card-link" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">Vexere - Đặt vé online trên Web</a></p>
-<p class="card-blurb">Đặt vé xe Tết Đinh Mùi 2027 trên Vexere: hơn 3000 hãng xe, nhắc lịch mở bán sớm, kịp về quê đoàn viên.</p>
+<aside class="card-cta" aria-label="Đặt vé">
+<a class="cta-card cta-primary" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">
+<span class="cta-kicker">Đặt vé</span>
+<span class="cta-btn">Vexere - Đặt vé online trên Web</span>
+<span class="cta-blurb">Đặt vé xe Tết Đinh Mùi 2027 trên Vexere: hơn 3000 hãng xe, nhắc lịch mở bán sớm, kịp về quê đoàn viên.</span>
+</a>
 <p class="card-disclosure">📣 Quảng cáo — bài có chứa liên kết tiếp thị; chúng tôi có thể nhận hoa hồng khi bạn mua qua liên kết.</p>
 </aside>
 <p class="page-disclosure">Trang này có chứa liên kết tiếp thị (affiliate) tới Vexere (thẻ đặt vé phía trên); VTM Booking có thể nhận hoa hồng khi bạn đặt vé qua liên kết mà không phát sinh thêm chi phí cho bạn. Toàn bộ giá vé dưới đây là giá ngày thường quan sát ngày 15/12/2026 (không phải bảng giá Tết Đinh Mùi 2027); mức giá trên banner hoặc các chương trình khuyến mãi là giá tham khảo, xác thực tại bước đặt. Khi hai trang của Vexere hiển thị số khác nhau (trang tuyến / trang lọc / khối tiêu đề), bài ghi đúng nguồn của từng số, không trộn.</p>
-<nav class="toc" aria-label="Mục lục">
-<p class="toc-label">Trong bài này</p>
-<ol>
-<li><a href="#sec-1">Tổng quan tuyến Hà Nội đi Huế trên Vexere (kiểm tra 15/12/2026)</a></li>
-<li><a href="#sec-2">Dải giá theo dòng xe: giường nằm, limousine, cabin đôi — và &quot;không có ghế ngồi&quot; (quan sát 15/12/2026)</a></li>
-<li><a href="#sec-3">Các trang lọc của Vexere: mỗi trang ghi số riêng (kiểm tra 15/12/2026)</a></li>
-<li><a href="#sec-4">&quot;Nhà xe uy tín đi Huế&quot; — chọn theo số của trang tuyến (kiểm tra 15/12/2026)</a></li>
-<li><a href="#sec-5">Bảng giá &amp; giờ chi tiết 31 nhà xe Hà Nội – Huế (quan sát ngày 15/12/2026)</a></li>
-<li><a href="#sec-6">Giờ chạy &amp; mẫu lịch trình: tuyến đêm ~18,7 giờ (kiểm tra 15/12/2026)</a></li>
-<li><a href="#sec-7">Cách đặt vé xe Hà Nội đi Huế trên Vexere (5 bước theo hướng dẫn của trang tuyến)</a></li>
-<li><a href="#sec-8">Vé xe Tết Đinh Mùi 2027 tuyến Hà Nội – Huế: trạng thái mở bán (kiểm tra 15/12/2026)</a></li>
-<li><a href="#sec-9">Câu hỏi thường gặp</a></li>
-<li><a href="#sec-10">English summary: Hanoi to Hue bus (checked Dec 15, 2026)</a></li>
-<li><a href="#sec-11">Dữ kiện có nguồn (kiểm tra ngày 15-12-2026)</a></li>
-<li><a href="#sec-12">Bảng tổng hợp (kiểm tra 15-12-2026)</a></li>
-</ol>
-</nav>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-1">Tổng quan tuyến Hà Nội đi Huế trên Vexere (kiểm tra 15/12/2026)</h2>
-<p>Nói thẳng để bạn đỡ phải mở nhiều tab: tại ngày kiểm tra 15/12/2026, trang tuyến &quot;Hà Nội đi Huế - Thừa Thiên Huế&quot; trên Vexere ghi 31 nhà xe khai thác (mục hỏi đáp: &quot;Hiện tại có 31 nhà xe khai thác tuyến đường.&quot;), trung bình khoảng 114 chuyến/ngày (hỏi đáp: &quot;Trung bình mỗi ngày có khoảng 114 chuyến xe bắt đầu từ 5:00 đến 22:15.&quot;), quãng đường khoảng 766 km, thời gian di chuyển &quot;khoảng 18.7 tiếng, nếu mật độ giao thông thuận lợi&quot;. Dải giá toàn tuyến 429.000đ – 1.260.000đ, trang ghi giá trung bình 844.500đ; hỏi đáp của trang gọi hãng rẻ nhất tuyến: &quot;Vé xe rẻ nhất có mức giá là 429.000 đồng của nhà xe Tân Quang Dũng.&quot; Khối đánh giá tổng hợp (dữ liệu có cấu trúc JSON-LD của chính trang) chấm tuyến 4,0/5 từ 22.469 hành khách.</p>
-<p>Đây là tuyến đường trường và về cơ bản là tuyến &quot;ăn ngủ trên xe&quot;: ~766 km với thời gian trang ghi ~18,7 giờ. Hỏi đáp của trang ghi rõ &quot;Hiện tại chưa có nhà xe nào có loại xe ghế ngồi khai thác tuyến Hà Nội đi Huế&quot; — mọi lựa chọn đều là xe có giường: giường nằm (22 hãng theo khối dòng xe), limousine (27 hãng) và giường nằm đôi / cabin đôi (13 hãng). Hãng mức cao nhất trong bảng giá: Ngọc Phát 1.260.000đ; nhóm 5/5 điểm trên thẻ (Tân Bảo Yến, Minh Mập Luxury) có số đánh giá còn mỏng — chi tiết ở bảng dưới.</p>
-<p>Tất cả các mức giá niêm yết dưới đây đều được kiểm tra trực tiếp trên trang tuyến và các trang lọc của Vexere ngày 15/12/2026 (khối nội dung trang tự ghi &quot;Ngày cập nhật: 14/12/2026&quot;) — là giá ngày thường tháng 12/2026, không phải bảng giá cao điểm Tết Đinh Mùi 2027 (vé Tết cho tuyến này chưa được công bố tại ngày kiểm tra). Một điểm dữ liệu Vexere chưa tự nhất quán ngay trên trang tuyến: dòng tiêu đề khối nội dung ghi &quot;Đặt mua vé xe 34 nhà xe đi Huế - Thừa Thiên Huế từ Hà Nội…&quot; trong khi dữ liệu tuyến và hỏi đáp cùng trang ghi 31 nhà xe — bài dùng 31 (số của bảng và hỏi đáp) và ghi dòng tiêu đề đúng như hiển thị để bạn khỏi thắc mắc khi mở trang.</p>
-<ul class="fact-cards">
-<li>
+</div>
+<ul class="facts-grid">
+<li class="fact">
 <span class="fact-value">31 nhà xe</span>
 <span class="fact-label">Mục hỏi đáp trang tuyến: &quot;Hiện tại có 31 nhà xe khai thác tuyến đường.&quot;</span>
 </li>
-<li>
+<li class="fact">
 <span class="fact-value">429.000đ – 1.260.000đ</span>
 <span class="fact-label">Dải giá quan sát 15/12/2026; trang ghi giá trung bình 844.500đ</span>
 </li>
-<li>
+<li class="fact">
 <span class="fact-value">~114 chuyến/ngày</span>
 <span class="fact-label">Hỏi đáp trang tuyến: khung 5:00 đến 22:15</span>
 </li>
-<li>
+<li class="fact">
 <span class="fact-value">~766 km, ~18,7 giờ</span>
 <span class="fact-label">Theo hỏi đáp trang tuyến (khi mật độ giao thông thuận lợi)</span>
 </li>
 </ul>
+<div class="prose">
+<p>Nói thẳng để bạn đỡ phải mở nhiều tab: tại ngày kiểm tra 15/12/2026, trang tuyến &quot;Hà Nội đi Huế - Thừa Thiên Huế&quot; trên Vexere ghi 31 nhà xe khai thác (mục hỏi đáp: &quot;Hiện tại có 31 nhà xe khai thác tuyến đường.&quot;), trung bình khoảng 114 chuyến/ngày (hỏi đáp: &quot;Trung bình mỗi ngày có khoảng 114 chuyến xe bắt đầu từ 5:00 đến 22:15.&quot;), quãng đường khoảng 766 km, thời gian di chuyển &quot;khoảng 18.7 tiếng, nếu mật độ giao thông thuận lợi&quot;. Dải giá toàn tuyến 429.000đ – 1.260.000đ, trang ghi giá trung bình 844.500đ; hỏi đáp của trang gọi hãng rẻ nhất tuyến: &quot;Vé xe rẻ nhất có mức giá là 429.000 đồng của nhà xe Tân Quang Dũng.&quot; Khối đánh giá tổng hợp (dữ liệu có cấu trúc JSON-LD của chính trang) chấm tuyến 4,0/5 từ 22.469 hành khách.</p>
+<p>Đây là tuyến đường trường và về cơ bản là tuyến &quot;ăn ngủ trên xe&quot;: ~766 km với thời gian trang ghi ~18,7 giờ. Hỏi đáp của trang ghi rõ &quot;Hiện tại chưa có nhà xe nào có loại xe ghế ngồi khai thác tuyến Hà Nội đi Huế&quot; — mọi lựa chọn đều là xe có giường: giường nằm (22 hãng theo khối dòng xe), limousine (27 hãng) và giường nằm đôi / cabin đôi (13 hãng). Hãng mức cao nhất trong bảng giá: Ngọc Phát 1.260.000đ; nhóm 5/5 điểm trên thẻ (Tân Bảo Yến, Minh Mập Luxury) có số đánh giá còn mỏng — chi tiết ở bảng dưới.</p>
+<p>Tất cả các mức giá niêm yết dưới đây đều được kiểm tra trực tiếp trên trang tuyến và các trang lọc của Vexere ngày 15/12/2026 (khối nội dung trang tự ghi &quot;Ngày cập nhật: 14/12/2026&quot;) — là giá ngày thường tháng 12/2026, không phải bảng giá cao điểm Tết Đinh Mùi 2027 (vé Tết cho tuyến này chưa được công bố tại ngày kiểm tra). Một điểm dữ liệu Vexere chưa tự nhất quán ngay trên trang tuyến: dòng tiêu đề khối nội dung ghi &quot;Đặt mua vé xe 34 nhà xe đi Huế - Thừa Thiên Huế từ Hà Nội…&quot; trong khi dữ liệu tuyến và hỏi đáp cùng trang ghi 31 nhà xe — bài dùng 31 (số của bảng và hỏi đáp) và ghi dòng tiêu đề đúng như hiển thị để bạn khỏi thắc mắc khi mở trang.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-2">Dải giá theo dòng xe: giường nằm, limousine, cabin đôi — và &quot;không có ghế ngồi&quot; (quan sát 15/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Bảng dưới lấy từ khối dòng xe của trang tuyến Vexere ngày 15/12/2026. Mức &quot;từ …&quot; là giá thấp nhất hiển thị trong khối dòng xe — không phải cam kết giá khi bạn đặt vào ngày khác; giá cuối cùng xác thực tại bước đặt theo ngày đi bạn chọn.</p>
-<div class="table-scroll">
+</div>
+<div class="fare-table">
 <table>
-<thead><tr><th>Dòng xe</th><th>Giá thấp nhất quan sát 15/12/2026 (khối dòng xe trang tuyến)</th><th>Số hãng khai thác</th><th>Đánh giá chung dòng</th><th>Ghi chú</th></tr></thead>
+<thead><tr><th scope="col">Dòng xe</th><th scope="col">Giá thấp nhất quan sát 15/12/2026 (khối dòng xe trang tuyến)</th><th scope="col">Số hãng khai thác</th><th scope="col">Đánh giá chung dòng</th><th scope="col">Ghi chú</th></tr></thead>
 <tbody><tr><td>Giường nằm</td><td>từ 450.000đ (rẻ nhất dòng: Phương Anh Travel (Huế))</td><td>22 hãng khai thác theo khối dòng xe</td><td>3,7/5 (13.512 phản hồi)</td><td>Dòng &quot;chuẩn&quot; của tuyến đường trường; phần lớn hãng chạy khung chiều tối</td></tr>
 <tr><td>Limousine</td><td>từ 429.000đ (rẻ nhất dòng: Tân Quang Dũng)</td><td>27 hãng khai thác theo khối dòng xe</td><td>3,8/5 (21.805 phản hồi)</td><td>Nhóm hãng dày nhất tuyến; mức thấp nhất của toàn tuyến cũng nằm ở dòng này</td></tr>
 <tr><td>Cabin đôi (giường nằm đôi)</td><td>từ 429.000đ (rẻ nhất dòng: Tân Quang Dũng)</td><td>13 hãng khai thác theo khối dòng xe</td><td>4,2/5 (15.183 phản hồi)</td><td>Nhóm điểm đánh giá trung bình cao nhất trong ba dòng có số liệu; mức cao nhất toàn tuyến (Ngọc Phát 1.260.000đ) thuộc nhóm này</td></tr>
 <tr><td>Ghế ngồi</td><td>— (không có)</td><td>0 hãng</td><td>—</td><td>Mục hỏi đáp trang tuyến: &quot;Hiện tại chưa có nhà xe nào có loại xe ghế ngồi khai thác tuyến Hà Nội đi Huế&quot;</td></tr></tbody>
 </table>
-</div>
 <p class="table-note">Nguồn: khối dòng xe và mục hỏi đáp của trang tuyến Hà Nội – Huế - Thừa Thiên Huế trên vexere.com/vi-VN, kiểm tra ngày 15/12/2026 (khối nội dung ghi &quot;Ngày cập nhật: 14/12/2026&quot;). Toàn bộ là giá ngày thường tháng 12/2026, không phải bảng giá Tết Đinh Mùi 2027; xác thực giá cuối cùng tại bước đặt.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-3">Các trang lọc của Vexere: mỗi trang ghi số riêng (kiểm tra 15/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Ngoài trang tuyến tổng, Vexere có ba trang lọc riêng cho tuyến Hà Nội – Huế (giường nằm, giường nằm đôi, limousine). Ba trang này tự ghi số của từng trang và không khớp hoàn toàn trang tuyến tổng — ví dụ trang tuyến ghi ~766 km còn trang lọc giường nằm ghi 938 km, trang lọc limousine ghi 793 km, trang lọc giường nằm đôi ghi 494 km. Đây là cách Vexere hiển thị, không phải lỗi của bài: bảng dưới ghi đúng từng trang theo đúng những gì trang đó hiển thị ngày 15/12/2026 (mỗi trang đều mang khối &quot;Ngày cập nhật: 14/12/2026&quot;), bạn không nên trộn số giữa các trang.</p>
 <p>Cùng kiểu lệch số về số hãng/chuyến: trang tuyến tổng ghi 31 nhà xe và ~114 chuyến/ngày; trang lọc giường nằm ghi 115 chuyến mỗi ngày với khối mở đầu &quot;Tổng hợp TOP 30 xe Giường nằm đi Huế từ Hà Nội tốt nhất hiện nay 12/2026&quot;; trang lọc giường nằm đôi ghi 54 chuyến mỗi ngày với khối &quot;Tổng hợp TOP 13 xe Giường nằm đôi đi Huế từ Hà Nội tốt nhất hiện nay 12/2026&quot;; trang lọc limousine ghi 93 chuyến mỗi ngày với khối &quot;Tổng hợp TOP 27 xe limousine đi Huế từ Hà Nội tốt nhất hiện nay 12/2026&quot;. Khi đặt, hãy lọc đúng dòng xe và chọn ngày đi cụ thể để xem danh sách chuyến thật của ngày đó.</p>
-<div class="table-scroll">
+</div>
+<div class="fare-table">
 <table>
-<thead><tr><th>Trang Vexere</th><th>Chuyến/ngày (trang đó ghi)</th><th>Khối mở đầu (trang đó ghi)</th><th>Quãng đường (trang đó ghi)</th><th>Khối &quot;Ngày cập nhật&quot;</th></tr></thead>
+<thead><tr><th scope="col">Trang Vexere</th><th scope="col">Chuyến/ngày (trang đó ghi)</th><th scope="col">Khối mở đầu (trang đó ghi)</th><th scope="col">Quãng đường (trang đó ghi)</th><th scope="col">Khối &quot;Ngày cập nhật&quot;</th></tr></thead>
 <tbody><tr><td>Trang lọc xe giường nằm</td><td>115 chuyến mỗi ngày</td><td>Tổng hợp TOP 30 xe Giường nằm đi Huế từ Hà Nội tốt nhất hiện nay 12/2026</td><td>938 km</td><td>14/12/2026</td></tr>
 <tr><td>Trang lọc xe giường nằm đôi (cabin đôi)</td><td>54 chuyến mỗi ngày</td><td>Tổng hợp TOP 13 xe Giường nằm đôi đi Huế từ Hà Nội tốt nhất hiện nay 12/2026</td><td>494 km</td><td>14/12/2026</td></tr>
 <tr><td>Trang lọc xe limousine</td><td>93 chuyến mỗi ngày</td><td>Tổng hợp TOP 27 xe limousine đi Huế từ Hà Nội tốt nhất hiện nay 12/2026</td><td>793 km</td><td>14/12/2026</td></tr>
 <tr><td>Trang tuyến tổng (so sánh)</td><td>~114 chuyến/ngày</td><td>31 nhà xe theo dữ liệu và hỏi đáp</td><td>766 km</td><td>14/12/2026</td></tr></tbody>
 </table>
-</div>
 <p class="table-note">Nguồn: bốn trang Vexere của tuyến Hà Nội – Huế (trang tuyến tổng + ba trang lọc), kiểm tra ngày 15/12/2026. Số liệu theo đúng từng trang hiển thị; các trang của Vexere chưa tự nhất quán với nhau, bài không tự &quot;làm tròn&quot; hay chọn số theo ý.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-4">&quot;Nhà xe uy tín đi Huế&quot; — chọn theo số của trang tuyến (kiểm tra 15/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Hỏi đáp của trang tuyến trả lời câu &quot;Nhà xe đi Huế - Thừa Thiên Huế từ Hà Nội được đánh giá tốt nhất?&quot; như sau: &quot;Xe đi Huế - Thừa Thiên Huế từ Hà Nội được đánh giá chất lượng tốt nhất là những nhà xe Tân Bảo Yến, Minh Mập Luxury, Sâm Hương.&quot; Khối đánh giá tổng hợp của trang cũng ghi hãng tốt nhất tuyến &quot;được đánh giá 5.0/5 bởi 28 hành khách&quot; (Tân Bảo Yến). Bảng dưới đối chiếu đúng số trên thẻ từng hãng trong bảng tổng hợp của trang, kèm nhóm có số lượng đánh giá dày nhất bảng — Tân Kim Chi 4.651 và HK BUSLINES 4.033 — để bạn đọc cả hai mặt: điểm cao và số đánh giá nhiều.</p>
 <p>Đọc bảng: Tân Bảo Yến 5/5 (28 đánh giá) là điểm cao nhất bảng về điểm số — cùng mốc 5/5 với Minh Mập Luxury nhưng số đánh giá dày hơn; tuy vậy cả hai đều còn ít đánh giá so với nhóm đầu bảng về số lượng. Nếu muốn chọn theo &quot;số người đã trải nghiệm&quot;, nhóm Tân Kim Chi 4,5/5 (4.651), HK BUSLINES 4,6/5 (4.033) và G8 SAPA OPEN TOUR 4,6/5 (3.681) là nhóm đánh giá dày nhất bảng; Việt Lào (Đà Nẵng) 4,7/5 (1.428) là mức cao điểm trong nhóm dày này. Hai hãng chưa có đánh giá nào trên trang (0/5 từ 0) được ghi suông ở bảng chi tiết phía dưới.</p>
-<div class="table-scroll">
+</div>
+<div class="fare-table">
 <table>
-<thead><tr><th>Nhà xe (theo bảng tổng hợp trang tuyến)</th><th>Điểm Vexere</th><th>Số đánh giá</th><th>Ghi chú</th></tr></thead>
+<thead><tr><th scope="col">Nhà xe (theo bảng tổng hợp trang tuyến)</th><th scope="col">Điểm Vexere</th><th scope="col">Số đánh giá</th><th scope="col">Ghi chú</th></tr></thead>
 <tbody><tr><td>Tân Bảo Yến — hãng đầu tiên hỏi đáp trang nêu &quot;đánh giá chất lượng tốt nhất&quot;</td><td>5</td><td>28</td><td>Giờ chạy 16:00; giá 650.000đ</td></tr>
 <tr><td>Minh Mập Luxury — hãng thứ hai trong câu trả lời &quot;tốt nhất&quot; của trang</td><td>5</td><td>11</td><td>Giờ chạy 17:00 – 18:30; giá 450.000đ – 600.000đ</td></tr>
 <tr><td>Sâm Hương — hãng thứ ba trong câu trả lời &quot;tốt nhất&quot; của trang</td><td>4,9</td><td>113</td><td>Giờ chạy 17:00 – 18:30; giá 450.000đ – 650.000đ</td></tr>
@@ -381,13 +491,23 @@ footer li a { color: #9cc6ef; }
 <tr><td>G8 SAPA OPEN TOUR — nhóm số đánh giá dày nhất bảng; đồng thời là chuyến sớm nhất tuyến theo hỏi đáp (5:00)</td><td>4,6</td><td>3681</td><td>Giờ chạy 05:00 – 20:30; giá 800.000đ</td></tr>
 <tr><td>Tân Kim Chi — hãng có số lượng đánh giá nhiều nhất bảng</td><td>4,5</td><td>4651</td><td>Giờ chạy 19:45 – 20:15; giá 550.000đ – 650.000đ</td></tr></tbody>
 </table>
-</div>
 <p class="table-note">Nguồn: bảng tổng hợp thông tin nhà xe, khối đánh giá tổng hợp và mục hỏi đáp của trang tuyến Hà Nội – Huế trên Vexere, kiểm tra ngày 15/12/2026. Điểm và số đánh giá lấy đúng theo thẻ từng hãng; chưa xác thực ngoài trang.</p>
+</div>
+<aside class="callout">
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.6v.2"/></svg>
+<div><p class="callout-title">Điểm 5/5 chưa đủ — hãy nhìn cả số đánh giá</p><p class="callout-text">Trên bảng quan sát ngày 15/12/2026, hai hãng đạt 5/5 (Tân Bảo Yến 28 đánh giá, Minh Mập Luxury 11 đánh giá) có mẫu đánh giá còn mỏng; nhóm 4,5 – 4,7 với hàng nghìn đánh giá (Tân Kim Chi 4.651, HK BUSLINES 4.033, G8 SAPA OPEN TOUR 3.681, Việt Lào 1.428) là nền đánh giá dày hơn. Điểm số trên Vexere thay đổi theo thời gian — kiểm tra lại thẻ hãng tại bước đặt.</p></div>
+</aside>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-5">Bảng giá &amp; giờ chi tiết 31 nhà xe Hà Nội – Huế (quan sát ngày 15/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Bảng dưới gom đủ 31 hãng xuất hiện trên bảng tổng hợp thông tin nhà xe của trang tuyến Vexere ngày 15/12/2026, xếp theo giá quan sát tăng dần. Cột giá là mức niêm yết hiển thị trên thẻ hãng (mức thấp nhất – cao nhất của hãng); dòng xe khai thác theo khối dòng xe của trang; điểm đón/trả lấy điểm đầu tiên hiển thị trên thẻ (thẻ có thể có thêm điểm khác — mở đúng chuyến bạn chọn để xem đầy đủ). Cột đánh giá &quot;0/5 (0)&quot; nghĩa là hãng chưa có đánh giá nào trên trang tại thời điểm kiểm tra.</p>
-<div class="table-scroll">
+</div>
+<div class="fare-table">
 <table>
-<thead><tr><th>Nhà xe</th><th>Giờ chạy (thẻ hãng)</th><th>Giá quan sát (thẻ hãng)</th><th>Điểm đón → điểm trả (điểm đầu trên thẻ)</th><th>Loại xe khai thác (khối dòng xe)</th><th>Đánh giá Vexere (thẻ hãng)</th></tr></thead>
+<thead><tr><th scope="col">Nhà xe</th><th scope="col">Giờ chạy (thẻ hãng)</th><th scope="col">Giá quan sát (thẻ hãng)</th><th scope="col">Điểm đón → điểm trả (điểm đầu trên thẻ)</th><th scope="col">Loại xe khai thác (khối dòng xe)</th><th scope="col">Đánh giá Vexere (thẻ hãng)</th></tr></thead>
 <tbody><tr><td>Tân Quang Dũng</td><td>07:00 – 20:00</td><td>429.000đ – 550.000đ</td><td>58 Trần Vỹ → 128 Kim Long (+4 điểm khác trên thẻ)</td><td>limousine + giường nằm đôi</td><td>3,9/5 (3.174)</td></tr>
 <tr><td>Minh Mập</td><td>18:00 – 18:46</td><td>450.000đ – 600.000đ</td><td>98 Trần Vỹ, Mai Dịch, Cầu Giấy → 01 Lê Duẩn, Phú Xuân, Huế, Vietnam (+1 điểm khác trên thẻ)</td><td>giường nằm + limousine + giường nằm đôi</td><td>4,5/5 (123)</td></tr>
 <tr><td>Minh Mập Luxury</td><td>17:00 – 18:30</td><td>450.000đ – 600.000đ</td><td>61 Phạm Văn Đồng → 45 Lê Lợi, Thuận Hóa (+2 điểm khác trên thẻ)</td><td>giường nằm + limousine</td><td>5/5 (11)</td></tr>
@@ -420,64 +540,119 @@ footer li a { color: #9cc6ef; }
 <tr><td>Hoàng Long (Bắc - Trung - Nam)</td><td>08:00 – 20:00</td><td>900.000đ</td><td>01 Ngọc Hồi → Dọc QL 1A</td><td>giường nằm</td><td>4,9/5 (172)</td></tr>
 <tr><td>Ngọc Phát</td><td>17:00</td><td>1.260.000đ</td><td>01 Ngọc Hồi → Dọc QL 1A</td><td>limousine + giường nằm đôi</td><td>3,5/5 (66)</td></tr></tbody>
 </table>
-</div>
 <p class="table-note">Nguồn: bảng tổng hợp thông tin nhà xe trên trang tuyến Hà Nội đi Huế - Thừa Thiên Huế, Vexere (kiểm tra ngày 15/12/2026, khối nội dung ghi &quot;Ngày cập nhật: 14/12/2026&quot;). Giá có thể đổi theo ngày đi và khuyến mãi — xác thực tại bước đặt.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-6">Giờ chạy &amp; mẫu lịch trình: tuyến đêm ~18,7 giờ (kiểm tra 15/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Hỏi đáp của trang tuyến ghi khung chuyến rõ nhất: &quot;Trung bình mỗi ngày có khoảng 114 chuyến xe bắt đầu từ 5:00 đến 22:15.&quot; và &quot;Chuyến xe có giờ xuất phát sớm nhất vào lúc 5:00 là của nhà xe G8 SAPA OPEN TOUR.&quot; Thời gian di chuyển trang ghi khoảng 18,7 giờ nếu đường thuận lợi.</p>
 <p>Mẫu chọn giờ theo bài này (quan sát bảng tổng hợp cùng ngày): nhóm giường nằm/limousine chạy chiều tối tập trung nhiều nhất ở khung 16:30 – 18:30 (Cửa Ông Bus và Cửa Ông Limousine 16:30 – 17:30, Quang Dũng VIP Limousine 16:00 – 18:00, Minh Mập Luxury và Sâm Hương 17:00 – 18:30, Queen Cafe 18:00 – 18:35, Phương Anh Travel (Huế) 18:30) — hợp người muốn lên xe sau giờ làm; nhóm sáng sớm gồm G8 SAPA OPEN TOUR (5:00 – 20:30 theo thẻ), Tân Quang Dũng (7:00 – 20:00), Thành Liên Buslines (7:00 – 20:00), TNT Travel Bus (8:00 – 21:00), Hoàng Long (Bắc - Trung - Nam) (8:00 – 20:00). Bài không tự nhân giờ đến: giờ đến thật của từng chuyến hiển thị ngay tại bước chọn chuyến trên Vexere theo ngày đi — hãy mở thẻ chuyến trước khi thanh toán.</p>
 <p>Vì tuyến không có xe ghế ngồi (theo hỏi đáp trang tuyến), &quot;đi ngày&quot; vẫn là xe có giường. Với ~18,7 giờ di chuyển, người dễ mất ngủ nên ưu tiên giường nằm/cabin đôi thay vì limousine ghế nằm tư thế; nếu tới Huế để làm việc ngay buổi sáng, hãy chọn giờ xuất phát sao cho mốc đến rơi sáng hôm sau và kiểm tra lại chính xác giờ đến trên thẻ chuyến của ngày đi cụ thể.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-7">Cách đặt vé xe Hà Nội đi Huế trên Vexere (5 bước theo hướng dẫn của trang tuyến)</h2>
+</div>
+<div class="prose">
 <p>Hướng dẫn đặt vé hiển thị trên chính trang tuyến Vexere (kiểm tra 15/12/2026) gồm 5 bước: (1) truy cập website Vexere hoặc mở app trên CH Play / App Store; (2) chọn điểm đi, điểm đến, ngày đi rồi bấm &quot;TÌM VÉ XE&quot;; (3) chọn hãng xe và giờ khởi hành phù hợp; (4) chọn vị trí/giường ghế, điểm đón, điểm trả và nhập thông tin hành khách; (5) chọn hình thức thanh toán và tiến hành thanh toán.</p>
 <p>Trang ghi hỗ trợ 06 hình thức thanh toán: tiền mặt tại cửa hàng tiện lợi và siêu thị gần nhà; thẻ quốc tế (Visa, Master Card, JCB); thẻ ATM đã đăng ký thanh toán trực tuyến (Internet Banking); chuyển khoản ngân hàng; ví MoMo, ZaloPay, AirPay, VNPay. Trang hiển thị cơ chế &quot;Xác nhận tức thì&quot;, &quot;KHÔNG CẦN THANH TOÁN TRƯỚC&quot; và chính sách &quot;Cam kết hoàn 150% nếu nhà xe không cung cấp dịch vụ vận chuyển (*)&quot; (điều kiện theo đúng nội dung (*) trên trang Vexere). Số điện thoại đặt mua vé ghi trên trang: 1900 888684.</p>
 <p>Sau khi đặt vé online, vé điện tử nhận qua email được chấp nhận khi lên xe (theo phần hỏi đáp tiếng Anh của trang). Bạn có thể bắt đầu từ thẻ đặt vé Vexere ở đầu bài (liên kết tiếp thị) hoặc các đường dẫn tuyến trực tiếp ở phần Nguồn cuối trang.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-8">Vé xe Tết Đinh Mùi 2027 tuyến Hà Nội – Huế: trạng thái mở bán (kiểm tra 15/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Phần này là bối cảnh cho đợt cao điểm Tết — KHÔNG phải dự báo hay bảng giá vé Tết 2027 cho tuyến Hà Nội – Huế.</p>
 <p>Trạng thái trên trang tuyến Vexere ngày 15/12/2026: mục &quot;Đặt vé xe Tết 2027 từ Hà Nội đi Huế&quot; ghi rõ &quot;Vé xe tết 2027 từ Hà Nội đi Huế vẫn chưa được công bố.&quot; Vexere hẹn thông báo giá vé, lịch trình và ngày giờ mở bán của các hãng đi tuyến này ngay khi có thông tin. Vì vậy mọi mức giá trong bài (429.000đ – 1.260.000đ) là giá ngày thường tháng 12/2026.</p>
 <p>Bối cảnh thời điểm: theo trang &quot;Travel During Tet in Vietnam 2027: Trains, Buses &amp; Flights&quot; của Eco Trip Asia (ghi &quot;Updated 27 Nov 2026&quot;, kiểm tra 15/12/2026), Tết 2027 rơi vào Thứ Bảy 06/02/2027 và Tet Eve là Thứ Sáu 05/02/2027; kỳ Tết đường sắt 23/01 – 25/02/2027, cao điểm hàng không 22/01 – 20/02/2027; vé nhiều hãng đã mở bán từ trước. Trang cũng nêu dòng thời gian: 9–11/02/2027 (ngày 4 – 6 Tết) là &quot;Return journeys and spring trips begin&quot; — người dân bắt đầu về thành phố; 20–25/02/2027 &quot;airline and railway Tet periods end&quot; — các kỳ Tết của hàng không và đường sắt khép lại. Với tuyến Hà Nội – Huế, đặc thù là khách du lịch Huế đi trước Tết và người Trị Thiên – Huế về quê sát Tết; khi Vexere mở bán vé Tết cho tuyến này, hãy tra đúng ngày đi để thấy giá thật.</p>
+</div>
 <aside class="callout">
-<p class="callout-title">Không suy đoán giá vé xe Tết 2027</p>
-<p class="callout-text">Các mức giá trong bài là giá ngày thường quan sát ngày 15/12/2026. Nếu bạn đặt cho tuần giáp Tết Đinh Mùi 2027 (quanh 04 – 10/02/2027), hãy chọn đúng ngày khởi hành trên Vexere và xác thực giá cuối + điều kiện đổi trả ngay tại bước đặt — kể cả khi giá đã hiện, đó là giá của ngày bạn chọn, không phải &quot;bảng giá Tết&quot; chung.</p>
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.6v.2"/></svg>
+<div><p class="callout-title">Không suy đoán giá vé xe Tết 2027</p><p class="callout-text">Các mức giá trong bài là giá ngày thường quan sát ngày 15/12/2026. Nếu bạn đặt cho tuần giáp Tết Đinh Mùi 2027 (quanh 04 – 10/02/2027), hãy chọn đúng ngày khởi hành trên Vexere và xác thực giá cuối + điều kiện đổi trả ngay tại bước đặt — kể cả khi giá đã hiện, đó là giá của ngày bạn chọn, không phải &quot;bảng giá Tết&quot; chung.</p></div>
 </aside>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-9">Câu hỏi thường gặp</h2>
+</div>
+<div class="faq">
 <details class="faq-item">
-<summary>Vé xe Hà Nội đi Huế bao nhiêu tiền?</summary>
-<p class="faq-body">Tại ngày kiểm tra 15/12/2026, dải giá quan sát trên trang tuyến Vexere là 429.000đ – 1.260.000đ (trang ghi giá vé trung bình 844.500đ) cho 31 nhà xe. Hỏi đáp của trang nêu hãng rẻ nhất: &quot;Vé xe rẻ nhất có mức giá là 429.000 đồng của nhà xe Tân Quang Dũng.&quot; (thẻ hãng ghi 429.000đ – 550.000đ). Theo dòng xe: giường nằm từ 450.000đ (22 hãng), limousine từ 429.000đ (27 hãng), cabin đôi (giường nằm đôi) từ 429.000đ (13 hãng); mức cao nhất bảng là Ngọc Phát 1.260.000đ. Giá ngày thường tháng 12/2026 — xác thực theo ngày đi tại bước đặt.</p>
+<summary><span class="sum-label">Vé xe Hà Nội đi Huế bao nhiêu tiền?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Tại ngày kiểm tra 15/12/2026, dải giá quan sát trên trang tuyến Vexere là 429.000đ – 1.260.000đ (trang ghi giá vé trung bình 844.500đ) cho 31 nhà xe. Hỏi đáp của trang nêu hãng rẻ nhất: &quot;Vé xe rẻ nhất có mức giá là 429.000 đồng của nhà xe Tân Quang Dũng.&quot; (thẻ hãng ghi 429.000đ – 550.000đ). Theo dòng xe: giường nằm từ 450.000đ (22 hãng), limousine từ 429.000đ (27 hãng), cabin đôi (giường nằm đôi) từ 429.000đ (13 hãng); mức cao nhất bảng là Ngọc Phát 1.260.000đ. Giá ngày thường tháng 12/2026 — xác thực theo ngày đi tại bước đặt.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Xe Hà Nội đi Huế mấy tiếng, một ngày mấy chuyến?</summary>
-<p class="faq-body">Trang tuyến Vexere (kiểm tra 15/12/2026) ghi khoảng 766 km, thời gian &quot;khoảng 18.7 tiếng, nếu mật độ giao thông thuận lợi&quot; (viết theo mốc trang là ~18,7 giờ), trung bình khoảng 114 chuyến/ngày trong khung 5:00 – 22:15. Chuyến sớm nhất theo hỏi đáp: 5:00 của G8 SAPA OPEN TOUR; khung 16:30 – 18:30 dày chuyến chiều tối. Đây là tuyến đêm dài — nên định mốc đến theo giờ xuất phát và kiểm tra giờ đến thật trên thẻ chuyến.</p>
+<summary><span class="sum-label">Xe Hà Nội đi Huế mấy tiếng, một ngày mấy chuyến?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Trang tuyến Vexere (kiểm tra 15/12/2026) ghi khoảng 766 km, thời gian &quot;khoảng 18.7 tiếng, nếu mật độ giao thông thuận lợi&quot; (viết theo mốc trang là ~18,7 giờ), trung bình khoảng 114 chuyến/ngày trong khung 5:00 – 22:15. Chuyến sớm nhất theo hỏi đáp: 5:00 của G8 SAPA OPEN TOUR; khung 16:30 – 18:30 dày chuyến chiều tối. Đây là tuyến đêm dài — nên định mốc đến theo giờ xuất phát và kiểm tra giờ đến thật trên thẻ chuyến.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Xe giường nằm, cabin đôi, limousine Hà Nội đi Huế có hãng nào?</summary>
-<p class="faq-body">Hỏi đáp trang tuyến nêu nhà xe được đánh giá tốt nhất: &quot;Tân Bảo Yến, Minh Mập Luxury, Sâm Hương&quot;. Theo khối dòng xe của trang: giường nằm 22 hãng (từ 450.000đ — Phương Anh Travel (Huế)), limousine 27 hãng (từ 429.000đ — Tân Quang Dũng), giường nằm đôi (cabin đôi) 13 hãng (từ 429.000đ — Tân Quang Dũng); tuyến không có xe ghế ngồi. Nhóm đánh giá dày nhất bảng: Tân Kim Chi 4.651, HK BUSLINES 4.033, G8 SAPA OPEN TOUR 3.681. Danh sách đầy đủ 31 hãng ở bảng chi tiết phía trên.</p>
+<summary><span class="sum-label">Xe giường nằm, cabin đôi, limousine Hà Nội đi Huế có hãng nào?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Hỏi đáp trang tuyến nêu nhà xe được đánh giá tốt nhất: &quot;Tân Bảo Yến, Minh Mập Luxury, Sâm Hương&quot;. Theo khối dòng xe của trang: giường nằm 22 hãng (từ 450.000đ — Phương Anh Travel (Huế)), limousine 27 hãng (từ 429.000đ — Tân Quang Dũng), giường nằm đôi (cabin đôi) 13 hãng (từ 429.000đ — Tân Quang Dũng); tuyến không có xe ghế ngồi. Nhóm đánh giá dày nhất bảng: Tân Kim Chi 4.651, HK BUSLINES 4.033, G8 SAPA OPEN TOUR 3.681. Danh sách đầy đủ 31 hãng ở bảng chi tiết phía trên.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Vé xe Tết 2027 Hà Nội đi Huế đã bán chưa, giá bao nhiêu?</summary>
-<p class="faq-body">Chưa. Mục &quot;Đặt vé xe Tết 2027 từ Hà Nội đi Huế&quot; trên trang tuyến ghi &quot;Vé xe tết 2027 từ Hà Nội đi Huế vẫn chưa được công bố.&quot; tại ngày kiểm tra 15/12/2026. Mọi mức giá trong bài là giá ngày thường; ngữ cảnh Tết Đinh Mùi 2027 (Tết Thứ Bảy 06/02/2027, Eve Thứ Sáu 05/02/2027) lấy từ trang Eco Trip Asia cập nhật 27/11/2026. Khi Vexere công bố vé Tết tuyến này, hãy tra đúng ngày đi trên trang để thấy giá thật.</p>
+<summary><span class="sum-label">Vé xe Tết 2027 Hà Nội đi Huế đã bán chưa, giá bao nhiêu?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Chưa. Mục &quot;Đặt vé xe Tết 2027 từ Hà Nội đi Huế&quot; trên trang tuyến ghi &quot;Vé xe tết 2027 từ Hà Nội đi Huế vẫn chưa được công bố.&quot; tại ngày kiểm tra 15/12/2026. Mọi mức giá trong bài là giá ngày thường; ngữ cảnh Tết Đinh Mùi 2027 (Tết Thứ Bảy 06/02/2027, Eve Thứ Sáu 05/02/2027) lấy từ trang Eco Trip Asia cập nhật 27/11/2026. Khi Vexere công bố vé Tết tuyến này, hãy tra đúng ngày đi trên trang để thấy giá thật.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Vé xe Huế về Hà Nội khác gì chiều đi?</summary>
-<p class="faq-body">Bài này quan sát chiều Hà Nội → Huế (kiểm tra 15/12/2026); chiều ngược Huế → Hà Nội có trang tuyến riêng trên Vexere với số hãng, giờ và giá riêng của chiều đó — tra trực tiếp trên Vexere theo ngày đi, đừng dùng số của chiều xuôi để suy cho chiều ngược.</p>
+<summary><span class="sum-label">Vé xe Huế về Hà Nội khác gì chiều đi?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Bài này quan sát chiều Hà Nội → Huế (kiểm tra 15/12/2026); chiều ngược Huế → Hà Nội có trang tuyến riêng trên Vexere với số hãng, giờ và giá riêng của chiều đó — tra trực tiếp trên Vexere theo ngày đi, đừng dùng số của chiều xuôi để suy cho chiều ngược.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Hanoi to Hue bus: price and schedule?</summary>
-<p class="faq-body">Checked Dec 15, 2026 on Vexere (EN page of the same route): 31 companies, prices VND 429,000 – 1,260,000 (average fare VND 844,500), 114 trips per day departing 05:00 – 22:15, distance 766 km, about 18.7 hours travel time if traffic is smooth. Seat types: sleeper (22 operators, from VND 450,000), limousine (27 operators, from VND 429,000), double sleeper cabin (13 operators, from VND 429,000); no seater buses on this route. The route&#39;s aggregate rating block reads 4.0/5 from 22,469 passengers. E-tickets in smartphone or tablet are acceptable when you book on Vexere. These are December 2026 normal-day prices; Tet 2027 fares for this route were not yet published at the check date — always verify the final price for your travel date at booking.</p>
+<summary><span class="sum-label">Hanoi to Hue bus: price and schedule?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Checked Dec 15, 2026 on Vexere (EN page of the same route): 31 companies, prices VND 429,000 – 1,260,000 (average fare VND 844,500), 114 trips per day departing 05:00 – 22:15, distance 766 km, about 18.7 hours travel time if traffic is smooth. Seat types: sleeper (22 operators, from VND 450,000), limousine (27 operators, from VND 429,000), double sleeper cabin (13 operators, from VND 429,000); no seater buses on this route. The route&#39;s aggregate rating block reads 4.0/5 from 22,469 passengers. E-tickets in smartphone or tablet are acceptable when you book on Vexere. These are December 2026 normal-day prices; Tet 2027 fares for this route were not yet published at the check date — always verify the final price for your travel date at booking.</p>
+</div>
 </details>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-10">English summary: Hanoi to Hue bus (checked Dec 15, 2026)</h2>
+</div>
+<div class="prose">
 <p>Route facts verified on Vexere on Dec 15, 2026 (vi-VN route page &quot;ve-xe-khach-tu-ha-noi-di-hue-thua-thien-hue-124t26471&quot; and its en-US twin): Hanoi to Hue (Thua Thien Hue), 31 companies, ~114 trips/day from 05:00 to 22:15, 766 km, ~18.7 hours, price range VND 429,000 – 1,260,000 (average VND 844,500); aggregate rating block 4.0/5 from 22,469 passengers; cheapest fare per the page FAQ: VND 429,000 (Tan Quang Dung). The page content block stamp reads &quot;Ngày cập nhật: 14/12/2026&quot;.</p>
 <p>Seat types: sleeper (22 operators, from VND 450,000, 3,7/5 from 13,512 reviews), limousine (27 operators, from VND 429,000, 3,8/5 from 21,805 reviews) and double sleeper cabin (13 operators, from VND 429,000, 4,2/5 from 15,183 reviews); no seater buses operate this route per the page FAQ. Filter pages of the same route show their own numbers and disagree internally with the main route page (sleeper filter: 115 trips/day, 938 km; double-cabin filter: 54 trips/day, 494 km; limousine filter: 93 trips/day, 793 km) — each figure above is attributed to its own page.</p>
 <p>Trust notes: the page FAQ names Tan Bao Yen, Minh Map Luxury and Sam Huong as the best-rated operators (5.0/5 from 28, 5.0/5 from 11 and 4.9/5 from 113 reviews — thin samples); the deepest review pools are Tan Kim Chi (4,651), HK Buslines (4,033) and G8 Sapa Open Tour (3,681). E-tickets in smartphone or tablet are acceptable when you book on Vexere. Tet 2027 (Sat Feb 6, 2027; Eve Fri Feb 5; rail window Jan 23 – Feb 25, aviation peak Jan 22 – Feb 20 per Eco Trip Asia, updated Nov 27, 2026) fares for this route were not yet published at the check date — book via the tagged Vexere card (affiliate link) and verify the final price for your date.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-11">Dữ kiện có nguồn (kiểm tra ngày 15-12-2026)</h2>
+</div>
+<div class="prose">
 <p>1. Trên trang tuyến chính thức &quot;Hà Nội đi Huế - Thừa Thiên Huế&quot; của Vexere (https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-hue-thua-thien-hue-124t26471.html, kiểm tra ngày 15/12/2026, khối nội dung ghi &quot;Ngày cập nhật: 14/12/2026&quot;): dữ liệu tuyến ghi 31 nhà xe, khoảng 766 km, trung bình khoảng 114 chuyến/ngày, dải giá 429.000đ – 1.260.000đ, giá trung bình 844.500đ, thời gian khoảng 18.7 tiếng; khối đánh giá tổng hợp (JSON-LD của trang) chấm 4,0/5 từ 22.469 hành khách.</p>
 <p>2. Khối dòng xe, bảng tổng hợp và mục hỏi đáp của cùng trang tuyến (kiểm tra ngày 15/12/2026): giường nằm 22 hãng từ 450.000đ, limousine 27 hãng từ 429.000đ, giường nằm đôi 13 hãng từ 429.000đ, không có xe ghế ngồi; hỏi đáp nêu hãng &quot;đánh giá chất lượng tốt nhất&quot;: Tân Bảo Yến, Minh Mập Luxury, Sâm Hương; hãng rẻ nhất: Tân Quang Dũng 429.000đ; từng hãng có điểm đón/trả và giờ chạy hiển thị trên thẻ (bảng chi tiết trong bài lấy đúng theo thẻ).</p>
 <p>3. Mục &quot;Đặt vé xe Tết 2027 từ Hà Nội đi Huế&quot; trên cùng trang (kiểm tra ngày 15/12/2026) ghi &quot;Vé xe tết 2027 từ Hà Nội đi Huế vẫn chưa được công bố.&quot; — bài không nêu bất kỳ mức giá Tết nào cho tuyến này; ngữ cảnh Tết 2027 (ngày Tết, kỳ đường sắt/hàng không) lấy từ trang Eco Trip Asia ghi &quot;Updated 27 Nov 2026&quot; (kiểm tra ngày 15/12/2026).</p>
 <p>4. Mục hỏi đáp của trang tuyến về thời gian (https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-hue-thua-thien-hue-124t26471.html, kiểm tra ngày 15/12/2026): &quot;Thời gian di chuyển bằng xe khách từ Hà Nội đi Huế - Thừa Thiên Huế khoảng 18.7 tiếng, nếu mật độ giao thông thuận lợi.&quot; — bài dùng đúng mốc ~18,7 giờ của trang, không suy diễn thêm giờ đến.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-12">Bảng tổng hợp (kiểm tra 15-12-2026)</h2>
+</div>
+<div class="prose">
 <p>Tóm tắt quan sát ngày 15/12/2026 (mỗi dòng khớp đúng một nguồn đã kiểm tra; chi tiết và vị trí trích trong bài xem ở phần &quot;Dữ kiện có nguồn&quot; phía trên và bản đồ provenance của từng nguồn):</p>
 <p>Kết quả đối chiếu 1: Trên trang tuyến chính thức &quot;Hà Nội đi Huế - Thừa Thiên Huế&quot; của Vexere (https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-hue-thua-thien-hue-124t26471.html, kiểm tra ngày 15/12/2026, khối nội dung ghi &quot;Ngày cập nhật: 14/12/2026&quot;): dữ liệu tuyến ghi 31 nhà xe, khoảng 766 km, trung bình khoảng 114 chuyến/ngày, dải giá 429.000đ – 1.260.000đ, giá trung bình 844.500đ, thời gian khoảng 18.7 tiếng; khối đánh giá tổng hợp (JSON-LD của trang) chấm 4,0/5 từ 22.469 hành khách.</p>
 <p>Kết quả đối chiếu 2: Khối dòng xe, bảng tổng hợp và mục hỏi đáp của cùng trang tuyến (kiểm tra ngày 15/12/2026): giường nằm 22 hãng từ 450.000đ, limousine 27 hãng từ 429.000đ, giường nằm đôi 13 hãng từ 429.000đ, không có xe ghế ngồi; hỏi đáp nêu hãng &quot;đánh giá chất lượng tốt nhất&quot;: Tân Bảo Yến, Minh Mập Luxury, Sâm Hương; hãng rẻ nhất: Tân Quang Dũng 429.000đ; từng hãng có điểm đón/trả và giờ chạy hiển thị trên thẻ (bảng chi tiết trong bài lấy đúng theo thẻ).</p>
 <p>Kết quả đối chiếu 3: Mục &quot;Đặt vé xe Tết 2027 từ Hà Nội đi Huế&quot; trên cùng trang (kiểm tra ngày 15/12/2026) ghi &quot;Vé xe tết 2027 từ Hà Nội đi Huế vẫn chưa được công bố.&quot; — bài không nêu bất kỳ mức giá Tết nào cho tuyến này; ngữ cảnh Tết 2027 (ngày Tết, kỳ đường sắt/hàng không) lấy từ trang Eco Trip Asia ghi &quot;Updated 27 Nov 2026&quot; (kiểm tra ngày 15/12/2026).</p>
 <p>Kết quả đối chiếu 4: Mục hỏi đáp của trang tuyến về thời gian (https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-hue-thua-thien-hue-124t26471.html, kiểm tra ngày 15/12/2026): &quot;Thời gian di chuyển bằng xe khách từ Hà Nội đi Huế - Thừa Thiên Huế khoảng 18.7 tiếng, nếu mật độ giao thông thuận lợi.&quot; — bài dùng đúng mốc ~18,7 giờ của trang, không suy diễn thêm giờ đến.</p>
+</div>
+</section>
 </main>
 <footer>
 <div class="col">
@@ -501,5 +676,8 @@ footer li a { color: #9cc6ef; }
 <p class="credit">© 2026 VTM Booking</p>
 </div>
 </footer>
+<div class="sticky-bar" role="group" aria-label="Đặt vé nhanh">
+<a class="sb-main" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">Vexere - Đặt vé online trên Web</a>
+</div>
 </body>
 </html>

@@ -18,7 +18,7 @@
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://vtm-booking.com/ve-xe-sai-gon-da-lat-gia-nha-xe/">
-<meta name="generated-at" content="2026-12-22T02:15:24.944Z">
+<meta name="generated-at" content="2026-12-22T05:12:34.681Z">
 <title>Vé xe Sài Gòn đi Đà Lạt giá bao nhiêu? Bảng giá 25 nhà xe &amp; kinh nghiệm mua khứ hồi (cập nhật 14/12/2026)</title>
 <style>:root {
   color-scheme: light dark;
@@ -272,12 +272,109 @@ footer li a { color: #9cc6ef; }
   .head-home:hover { color: #ffffff; border-color: rgba(255, 255, 255, 0.75); }
   .card-link:hover { background: var(--accent-strong); }
   .cards .card > a:hover { color: var(--accent); }
+}
+/* --- route template (roadmap 3.1, D29 port of the canonical cut
+   prototypes/web-house-a-route.html): dated answer panel, fact tiles, fare
+   table card, callout, FAQ rows, CTA card + sticky mobile action. Adapted to
+   the site token block: every colour is a var(), the --c-* prototype tokens
+   map to --bg/--surface/--accent-soft/--fg/--muted/--border/--accent. The
+   prototype's per-cell fare labels (ft/fp/c-*) are not ported: page JSON
+   tables carry plain cells, so the fare table keeps its table shape at every
+   width and scrolls inside its card on phones instead of stacking unlabeled. */
+.answer-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; }
+.aeo-answer h1 { margin-bottom: 0; }
+.answer-panel { margin-top: 1.3rem; background: var(--accent-soft); border-top: 4px solid var(--fg); border-radius: var(--radius); padding: 1.2rem; }
+.answer-panel .lead { margin: 0; max-width: none; font-size: 1.12rem; line-height: 1.55; font-weight: 500; }
+main .doc-sec { padding-top: 2.1rem; margin-top: 0.6rem; border-top: 1px solid var(--border); }
+main .doc-sec:first-of-type { padding-top: 0.4rem; margin-top: 0.4rem; }
+main .doc-sec h2 { margin: 0 0 0.8rem; padding-top: 0; border-top: 0; }
+main .doc-sec h2::after { display: none; }
+.sec-head { margin: 0 0 0.9rem; }
+main .prose { display: grid; gap: 0.7rem; max-width: var(--measure); margin: 0.4rem 0 1.1rem; }
+main .prose p { margin: 0; }
+.facts-grid { list-style: none; margin: 0.5rem 0 1.2rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.8rem; }
+.fact {
+  display: grid; gap: 0.3rem; align-content: start;
+  padding: 0.85rem 1rem 0.8rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow-1);
+}
+.fact-value {
+  font-family: var(--font-display); font-weight: 700; font-size: 1.42rem;
+  line-height: 1.15; letter-spacing: -0.02em; color: var(--accent);
+  font-variant-numeric: tabular-nums; overflow-wrap: anywhere;
+}
+.fact-label { font-size: 0.84rem; color: var(--muted); line-height: 1.45; }
+.fare-table {
+  margin: 0.6rem 0 1.2rem; padding: 1rem 1.1rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow-1); overflow-x: auto;
+}
+.fare-table table { border-collapse: collapse; font-size: 0.95rem; }
+.fare-table .table-note { margin: 0.7rem 0 0; padding-top: 0.7rem; border-top: 1px dashed var(--border); }
+main .callout { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.9rem; align-items: start; }
+main .callout > svg { color: var(--accent); flex: none; margin-top: 0.25rem; }
+main .callout > div { min-width: 0; }
+main .callout .callout-title { margin: 0 0 0.3rem; }
+main .callout .callout-text { margin: 0; }
+.faq { display: grid; gap: 0.6rem; margin: 0.6rem 0 1.4rem; }
+main .faq details.faq-item { margin: 0; }
+main .faq details.faq-item summary::after { display: none; }
+main .faq details.faq-item summary svg { flex: none; color: var(--muted); transition: transform var(--dur, 0.15s) ease; }
+main .faq details.faq-item[open] summary svg { transform: rotate(180deg); }
+.sum-label { font-family: var(--font-display); font-weight: 600; font-size: 1rem; line-height: 1.35; }
+main .det-body { padding: 0 1rem 0.9rem; }
+main .det-body p { margin: 0; max-width: 65ch; }
+main .card-cta { display: grid; gap: 0.9rem; }
+.cta-card {
+  display: grid; gap: 0.65rem; align-content: start;
+  padding: 1.15rem 1.2rem 1.05rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow-1); color: var(--fg); text-decoration: none;
+}
+.cta-kicker {
+  justify-self: start; display: inline-flex; align-items: center;
+  padding: 0.18rem 0.7rem; border-radius: 999px;
+  background: var(--accent-soft); color: var(--accent);
+  font-size: 0.72rem; font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase;
+}
+.cta-btn {
+  justify-self: stretch; display: inline-flex; align-items: center; justify-content: center;
+  min-height: 2.75rem; padding: 0.5rem 1.2rem; border-radius: 999px;
+  border: 1px solid var(--fg); background: var(--surface); color: var(--fg);
+  font-family: var(--font-display); font-weight: 700; font-size: 1rem; text-align: center;
+}
+.cta-blurb { margin: 0; color: var(--muted); font-size: 0.95rem; }
+main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed var(--border); font-size: 0.82rem; color: var(--muted); }
+.sticky-bar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+  display: flex; align-items: center; gap: 0.75rem;
+  padding: 0.75rem 1.25rem calc(0.75rem + env(safe-area-inset-bottom, 0px));
+  background: var(--surface); border-top: 1px solid var(--border); box-shadow: var(--shadow-2);
+}
+.sb-main {
+  flex: 1; display: inline-flex; align-items: center; justify-content: center;
+  min-height: 2.75rem; padding: 0.5rem 1.2rem; border-radius: 999px;
+  background: var(--accent); color: var(--on-accent);
+  font-family: var(--font-display); font-weight: 700; font-size: 1rem; text-align: center; text-decoration: none;
+}
+.has-bar footer { padding-bottom: calc(4.75rem + env(safe-area-inset-bottom, 0px)); }
+@media (min-width: 640px) {
+  .cta-btn { justify-self: start; background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  .sticky-bar { display: none; }
+  .has-bar footer { padding-bottom: 3rem; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .cta-card { transition: box-shadow 0.15s ease; }
+  .cta-card:hover { box-shadow: var(--shadow-2); }
+  .fare-table tbody tr:hover { background: var(--bg); }
+  .cta-primary:hover .cta-btn, .sb-main:hover { background: var(--accent-strong); border-color: var(--accent-strong); }
 }</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Vé xe Sài Gòn đi Đà Lạt giá bao nhiêu? Bảng giá 25 nhà xe \u0026 kinh nghiệm mua khứ hồi (cập nhật 14/12/2026)","datePublished":"2026-12-14","description":"Bảng giá 25 nhà xe Sài Gòn đi Đà Lạt kiểm tra trực tiếp trên Vexere ngày 14/12/2026 (từ 189.000đ đến 700.000đ ngày thường), thời gian chạy, kinh nghiệm mua vé khứ hồi và lưu ý bối cảnh dịp Tết 2027.","inLanguage":"vi","mainEntityOfPage":"https://vtm-booking.com/ve-xe-sai-gon-da-lat-gia-nha-xe/"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://vtm-booking.com/"},{"@type":"ListItem","position":2,"name":"Vé xe Sài Gòn đi Đà Lạt giá bao nhiêu? Bảng giá 25 nhà xe \u0026 kinh nghiệm mua khứ hồi (cập nhật 14/12/2026)","item":"https://vtm-booking.com/ve-xe-sai-gon-da-lat-gia-nha-xe/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Vé xe Sài Gòn đi Đà Lạt hôm nay giá bao nhiêu?","acceptedAnswer":{"@type":"Answer","text":"Kiểm tra trực tiếp trên trang tuyến tiếng Việt của Vexere ngày 14/12/2026, giá vé ngày thường dao động từ 189.000đ đến 700.000đ (giá trung bình hiển thị 444.500đ). Nhóm giường nằm tiêu chuẩn như Điền Linh từ 280.000đ, Phương Trang 320.000đ; nhóm limousine phòng đơn/đôi phổ biến từ 300.000đ – 500.000đ. Các mức khuyến mãi như 189.000đ là giá tham khảo và cần xác thực lại tại bước đặt."}},{"@type":"Question","name":"Nhà xe nào rẻ nhất, nhà xe nào nhiều đánh giá tốt, và trên Vexere có bán vé Thành Bưởi không?","acceptedAnswer":{"@type":"Answer","text":"Ngày 14/12/2026 trên Vexere: rẻ nhất theo giá sàn là Điều Hòa (189.000đ) và Trung Đức Phát Limousine (199.000đ) — cả hai thuộc nhóm khuyến mãi. Nhóm nhiều đánh giá cao gồm Tiến Oanh (4,8/5 — 15.638 đánh giá), An Anh Limousine (4,8/5 — 10.971), Phương Trang (4,8/5 — 5.872), Đà Lạt ơi (4,8/5 — 5.062) và Bình Minh Tải (4,7/5 — 7.311). Nhà xe Thành Bưởi không có trong danh sách 25 hãng đang niêm yết trên trang tuyến này của Vexere tại thời điểm kiểm tra."}},{"@type":"Question","name":"Đi xe khách từ Sài Gòn lên Đà Lạt mất bao lâu, có chuyến chạy đêm không?","acceptedAnswer":{"@type":"Answer","text":"Quãng đường khoảng 324 km, thời gian di chuyển trung bình trên Vexere là khoảng 7,2 giờ (chuyến mẫu của các hãng dao động từ 5 giờ đến 8 giờ tùy điểm đón trả). Tuyến có khoảng 694 chuyến/ngày chạy liên tục từ 00:00 đến 23:59 nên rất nhiều lựa chọn chuyến đêm xuất phát khung 22:00 – 23:59."}},{"@type":"Question","name":"Có nên mua vé khứ hồi Sài Gòn – Đà Lạt không, chính sách đổi trả thế nào?","acceptedAnswer":{"@type":"Answer","text":"Vexere hỗ trợ đặt hai chiều bằng nút \"Thêm ngày về\" (chiều về có 24 nhà xe, ~758 chuyến/ngày, từ 189.000đ), nhưng trang tuyến không công bố mức giảm giá cố định riêng cho vé khứ hồi và cũng không công khai bảng phí hủy chi tiết từng hãng ngoài bước đặt (6/25 chuyến mẫu ngày 19–20/12 gắn cờ không hoàn). Vì vậy chỉ nên mua khứ hồi khi chắc ngày về (đặc biệt dịp Tết/cuối tuần để giữ chỗ); nếu lịch còn thay đổi, hãy đọc kỹ điều kiện hoàn/hủy ở bước thanh toán hoặc gọi tổng đài hỗ trợ đổi trả của Vexere 1900 888684."}},{"@type":"Question","name":"Giá vé xe Tết 2027 Sài Gòn đi Đà Lạt đã công bố cố định chưa?","acceptedAnswer":{"@type":"Answer","text":"Chưa có bảng giá Tết 2027 tĩnh trên trang tuyến. Ngày 14/12/2026, Vexere đã mở mục vé xe Tết Đinh Mùi 2027 (banner đặt sớm giảm đến 25%) nhưng trang vexere.com/vexetet yêu cầu nhập đúng tuyến và ngày đi để xem kế hoạch mở bán và giá từng chuyến. Về bối cảnh lịch sử, nguồn Vietnam Tourism ghi nhận giá xe khách dịp Tết có thể tăng gấp 2–3 lần ngày thường — hãy tra đúng ngày dự kiến đi để lấy giá thật."}}]}</script>
 </head>
-<body>
+<body class="t-route has-bar">
 <a class="skip" href="#content">Tới nội dung</a>
 <header><div class="col head-row"><a href="../" rel="home" class="brand"><svg class="mark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
   stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -292,57 +389,62 @@ footer li a { color: #9cc6ef; }
 </nav>
 <main id="content" class="col">
 <section class="aeo-answer" data-answer-date="2026-12-14">
+<div class="answer-top">
 <p class="answer-eyebrow">HỎI – ĐÁP</p>
-<h1>Vé xe Sài Gòn đi Đà Lạt giá bao nhiêu, nhà xe nào, có nên mua khứ hồi?</h1>
 <p class="answer-date">Cập nhật: 14-12-2026</p>
-<p class="short-answer">Kiểm tra trực tiếp trang tuyến Sài Gòn – Đà Lạt của Vexere ngày 14/12/2026: có 25 nhà xe khai thác (~694 chuyến/ngày, chạy từ 00:00 đến 23:59, quãng đường ~324 km, trung bình ~7,2 giờ). Giá sàn ngày thường niêm yết từ 189.000đ đến 700.000đ (rẻ nhất là Điều Hòa 189.000đ và Trung Đức Phát Limousine 199.000đ — cả hai đều thuộc nhóm khuyến mãi, giá tham khảo và cần xác thực tại bước đặt; Phương Trang niêm yết 320.000đ, Điền Linh Limousine từ 280.000đ, An Anh Limousine từ 360.000đ). Về vé khứ hồi: Vexere có tùy chọn &#39;Thêm ngày về&#39; (chiều Đà Lạt – Sài Gòn có 24 nhà xe, ~758 chuyến/ngày, từ 189.000đ), nhưng trang tuyến không công bố mức giảm cố định cho vé khứ hồi và cũng không công khai biểu phí hủy/đổi chi tiết của từng nhà xe — chỉ nên khóa khứ hồi khi chắc ngày về (đặc biệt dịp Tết/cuối tuần) và đọc kỹ điều kiện hoàn/hủy tại bước đặt.</p>
+</div>
+<h1>Vé xe Sài Gòn đi Đà Lạt giá bao nhiêu, nhà xe nào, có nên mua khứ hồi?</h1>
+<div class="answer-panel">
+<p class="lead">Kiểm tra trực tiếp trang tuyến Sài Gòn – Đà Lạt của Vexere ngày 14/12/2026: có 25 nhà xe khai thác (~694 chuyến/ngày, chạy từ 00:00 đến 23:59, quãng đường ~324 km, trung bình ~7,2 giờ). Giá sàn ngày thường niêm yết từ 189.000đ đến 700.000đ (rẻ nhất là Điều Hòa 189.000đ và Trung Đức Phát Limousine 199.000đ — cả hai đều thuộc nhóm khuyến mãi, giá tham khảo và cần xác thực tại bước đặt; Phương Trang niêm yết 320.000đ, Điền Linh Limousine từ 280.000đ, An Anh Limousine từ 360.000đ). Về vé khứ hồi: Vexere có tùy chọn &#39;Thêm ngày về&#39; (chiều Đà Lạt – Sài Gòn có 24 nhà xe, ~758 chuyến/ngày, từ 189.000đ), nhưng trang tuyến không công bố mức giảm cố định cho vé khứ hồi và cũng không công khai biểu phí hủy/đổi chi tiết của từng nhà xe — chỉ nên khóa khứ hồi khi chắc ngày về (đặc biệt dịp Tết/cuối tuần) và đọc kỹ điều kiện hoàn/hủy tại bước đặt.</p>
+</div>
 </section>
-<aside class="card-cta">
-<p><a class="card-link" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">Vexere - Đặt vé online trên Web</a></p>
-<p class="card-blurb">Đặt vé xe Tết Đinh Mùi 2027 trên Vexere: hơn 3000 hãng xe, nhắc lịch mở bán sớm, kịp về quê đoàn viên.</p>
+<aside class="card-cta" aria-label="Đặt vé">
+<a class="cta-card cta-primary" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">
+<span class="cta-kicker">Đặt vé</span>
+<span class="cta-btn">Vexere - Đặt vé online trên Web</span>
+<span class="cta-blurb">Đặt vé xe Tết Đinh Mùi 2027 trên Vexere: hơn 3000 hãng xe, nhắc lịch mở bán sớm, kịp về quê đoàn viên.</span>
+</a>
 <p class="card-disclosure">📣 Quảng cáo — bài có chứa liên kết tiếp thị; chúng tôi có thể nhận hoa hồng khi bạn mua qua liên kết.</p>
 </aside>
 <p class="page-disclosure">Trang này có chứa liên kết tiếp thị (affiliate); VTM Booking có thể nhận hoa hồng khi bạn đặt vé qua liên kết mà không làm tăng giá vé. Mọi mức giá, số chuyến và đánh giá đều được kiểm tra trực tiếp ngày 14/12/2026 trên nguồn công khai (xem mục nguồn cuối trang); giá khuyến mãi có thể thay đổi theo giờ và ngày đi — hãy xác thực lại tại bước đặt.</p>
-<nav class="toc" aria-label="Mục lục">
-<p class="toc-label">Trong bài này</p>
-<ol>
-<li><a href="#sec-1">Tổng quan tuyến Sài Gòn – Đà Lạt (kiểm tra ngày 14/12/2026)</a></li>
-<li><a href="#sec-2">Bảng so sánh giá 25 nhà xe Sài Gòn đi Đà Lạt hôm nay (14/12/2026)</a></li>
-<li><a href="#sec-3">Chọn dòng xe và nhà xe theo nhu cầu</a></li>
-<li><a href="#sec-4">Có nên mua vé khứ hồi Sài Gòn – Đà Lạt không? (đối chiếu chiều về &amp; chính sách đổi/hủy)</a></li>
-<li><a href="#sec-5">Lưu ý giá vé dịp Tết 2027 (bối cảnh lịch sử — không bịa giá Tết)</a></li>
-<li><a href="#sec-6">Câu hỏi thường gặp khi mua vé xe Sài Gòn – Đà Lạt</a></li>
-<li><a href="#sec-7">Dữ kiện có nguồn (kiểm tra ngày 14-12-2026)</a></li>
-<li><a href="#sec-8">Bảng tổng hợp (kiểm tra 14-12-2026)</a></li>
-</ol>
-</nav>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-1">Tổng quan tuyến Sài Gòn – Đà Lạt (kiểm tra ngày 14/12/2026)</h2>
-<p>Theo dữ liệu niêm yết trên trang tuyến chính thức tiếng Việt của Vexere ngày 14/12/2026, hành trình Sài Gòn đi Đà Lạt – Lâm Đồng dài khoảng 324 km, mất trung bình khoảng 7,2 giờ nếu giao thông thuận lợi, với khoảng 694 chuyến mỗi ngày rải đều từ 00:00 đến 23:59 (chuyến sớm nhất 00:00 và trễ nhất 23:59 đều thuộc Điền Linh Limousine). Điểm đánh giá trung bình toàn tuyến đạt 4,6/5 trên 88.718 phản hồi hành khách.</p>
-<p>Giá sàn ngày thường dao động từ 189.000đ đến 700.000đ (giá trung bình hiển thị trên trang tuyến là 444.500đ). Trong đó, 14/25 nhà xe đang gắn cờ &quot;Nhà xe khuyến mãi&quot; với giá giảm luân phiên theo chuyến và khung giờ — các mức giá khuyến mãi này được ghi rõ là &quot;giá tham khảo, xác thực tại bước đặt&quot; ở bảng bên dưới.</p>
-<p>Lưu ý minh bạch với người tìm kiếm nhà xe Thành Bưởi: tại ngày kiểm tra 14/12/2026, Thành Bưởi không xuất hiện trong danh sách 25 nhà xe trên trang tuyến Sài Gòn – Đà Lạt của Vexere; nếu bạn tìm mua vé online trên Vexere, hãy chọn trong 25 hãng đang mở bán bên dưới.</p>
-<ul class="fact-cards">
-<li>
+</div>
+<ul class="facts-grid">
+<li class="fact">
 <span class="fact-value">189K–700K</span>
 <span class="fact-label">Dải giá sàn ngày thường trên Vexere (kiểm tra 14/12/2026)</span>
 </li>
-<li>
+<li class="fact">
 <span class="fact-value">25 nhà xe</span>
 <span class="fact-label">Đang niêm yết trên tuyến Sài Gòn → Đà Lạt (Vexere vi-VN)</span>
 </li>
-<li>
+<li class="fact">
 <span class="fact-value">~694 chuyến</span>
 <span class="fact-label">Tần suất trung bình mỗi ngày, chạy từ 00:00 đến 23:59</span>
 </li>
-<li>
+<li class="fact">
 <span class="fact-value">~7,2 giờ</span>
 <span class="fact-label">Thời gian di chuyển trung bình cho quãng đường ~324 km</span>
 </li>
 </ul>
+<div class="prose">
+<p>Theo dữ liệu niêm yết trên trang tuyến chính thức tiếng Việt của Vexere ngày 14/12/2026, hành trình Sài Gòn đi Đà Lạt – Lâm Đồng dài khoảng 324 km, mất trung bình khoảng 7,2 giờ nếu giao thông thuận lợi, với khoảng 694 chuyến mỗi ngày rải đều từ 00:00 đến 23:59 (chuyến sớm nhất 00:00 và trễ nhất 23:59 đều thuộc Điền Linh Limousine). Điểm đánh giá trung bình toàn tuyến đạt 4,6/5 trên 88.718 phản hồi hành khách.</p>
+<p>Giá sàn ngày thường dao động từ 189.000đ đến 700.000đ (giá trung bình hiển thị trên trang tuyến là 444.500đ). Trong đó, 14/25 nhà xe đang gắn cờ &quot;Nhà xe khuyến mãi&quot; với giá giảm luân phiên theo chuyến và khung giờ — các mức giá khuyến mãi này được ghi rõ là &quot;giá tham khảo, xác thực tại bước đặt&quot; ở bảng bên dưới.</p>
+<p>Lưu ý minh bạch với người tìm kiếm nhà xe Thành Bưởi: tại ngày kiểm tra 14/12/2026, Thành Bưởi không xuất hiện trong danh sách 25 nhà xe trên trang tuyến Sài Gòn – Đà Lạt của Vexere; nếu bạn tìm mua vé online trên Vexere, hãy chọn trong 25 hãng đang mở bán bên dưới.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-2">Bảng so sánh giá 25 nhà xe Sài Gòn đi Đà Lạt hôm nay (14/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Toàn bộ 25 nhà xe đang niêm yết trên trang tuyến Sài Gòn → Đà Lạt của Vexere ngày 14/12/2026, sắp theo giá sàn niêm yết từ thấp đến cao. Cột chuyến mẫu ghi nhận lịch hiển thị cho ngày 19–20/12/2026 cùng thời lượng chạy từng chuyến mẫu.</p>
-<div class="table-scroll">
+</div>
+<div class="fare-table">
 <table>
-<thead><tr><th>Nhà xe</th><th>Giá sàn niêm yết / chuyến mẫu (nguồn Vexere, 14/12/2026)</th><th>Loại xe &amp; đánh giá</th><th>Thời lượng mẫu &amp; khung giờ chạy</th><th>Ghi chú giá &amp; hoàn/hủy</th></tr></thead>
+<thead><tr><th scope="col">Nhà xe</th><th scope="col">Giá sàn niêm yết / chuyến mẫu (nguồn Vexere, 14/12/2026)</th><th scope="col">Loại xe &amp; đánh giá</th><th scope="col">Thời lượng mẫu &amp; khung giờ chạy</th><th scope="col">Ghi chú giá &amp; hoàn/hủy</th></tr></thead>
 <tbody><tr><td>Điều Hòa</td><td>Từ 189.000đ (mẫu 20/12: 369.000đ, gốc 550.000đ)</td><td>Giường nằm đôi, Limousine 24 phòng — 4,8/5 (936)</td><td>~6 giờ 22 phút (TB tuyến 7,2h); nhiều chuyến 00:19–23:59</td><td>Khuyến mãi — giá tham khảo, xác thực tại bước đặt; mẫu: có hoàn</td></tr>
 <tr><td>Trung Đức Phát Limousine</td><td>Từ 199.000đ (mẫu 20/12: 200.000đ, gốc 250.000đ)</td><td>Giường nằm đôi, Limousine 22 phòng đôi (WC) — 4,8/5 (52)</td><td>7,5 giờ; chạy đêm/sáng sớm 00:05–05:00 &amp; 23:00–23:59</td><td>Khuyến mãi — giá tham khảo, xác thực tại bước đặt; mẫu: không hoàn</td></tr>
 <tr><td>Điền Linh Limousine</td><td>Từ 280.000đ giường nằm/limousine; 330.000đ giường đôi (mẫu: 300.000đ)</td><td>Giường nằm, Limousine 36 giường, giường đôi — 4,4/5 (6.730)</td><td>7,5 giờ; sớm nhất 00:00 đến trễ nhất 23:59 (nhiều chuyến ngày)</td><td>Giá ngày thường; mẫu: có hoàn</td></tr>
@@ -369,28 +471,40 @@ footer li a { color: #9cc6ef; }
 <tr><td>Hoa Bình (Nam Ban)</td><td>500.000đ (mẫu 20/12: 500.000đ)</td><td>Giường 34 phòng — chưa có đánh giá (0)</td><td>5 giờ; 06:00, 11:00, 22:00</td><td>Giá ngày thường; mẫu: có hoàn</td></tr>
 <tr><td>An Hoà Hiệp</td><td>550.000đ (mẫu 20/12: 550.000đ)</td><td>Giường nằm, Limousine 24 phòng — 3,1/5 (200)</td><td>6 giờ 45 phút; khung đêm 23:36</td><td>Giá ngày thường; mẫu: có hoàn</td></tr></tbody>
 </table>
-</div>
 <p class="table-note">Nguồn: trang tuyến Sài Gòn → Đà Lạt tiếng Việt trên Vexere (vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-da-lat-lam-dong-129t23991.html), kiểm tra trực tiếp ngày 14/12/2026. Tất cả là giá ngày thường — KHÔNG phải giá dịp Tết 2027. Cột &quot;mẫu: có hoàn / không hoàn&quot; phản ánh cờ refundable của chuyến mẫu ngày 19–20/12/2026, có thể khác theo hạng ghế hoặc dịp lễ.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-3">Chọn dòng xe và nhà xe theo nhu cầu</h2>
+</div>
+<div class="prose">
 <p>Nếu bạn ưu tiên lượng đánh giá thực tế lớn và điểm cao (kiểm tra ngày 14/12/2026): Tiến Oanh (4,8/5 trên 15.638 đánh giá), An Anh Limousine (4,8/5 trên 10.971 đánh giá), Phong Phú (4,5/5 trên 10.304 đánh giá), Bình Minh Tải (4,7/5 trên 7.311 đánh giá), Điền Linh Limousine (4,4/5 trên 6.730 đánh giá), Phương Trang (4,8/5 trên 5.872 đánh giá) và Đà Lạt ơi (4,8/5 trên 5.062 đánh giá) là nhóm có dữ liệu phản hồi dày nhất trên tuyến.</p>
 <p>Nếu ưu tiên giá sàn thấp nhất ngày thường: Điều Hòa (từ 189.000đ) và Trung Đức Phát Limousine (từ 199.000đ) dẫn đầu về giá niêm yết, nhưng cả hai đều nằm trong danh sách khuyến mãi và giá thực tế biến động theo giờ (ví dụ chuyến mẫu 20/12 của Điều Hòa là 369.000đ so với giá gốc 550.000đ) — nên luôn đối chiếu tổng tiền cuối cùng tại bước đặt.</p>
-<div class="table-scroll">
+</div>
+<div class="fare-table">
 <table>
-<thead><tr><th>Dòng xe trên tuyến</th><th>Số hãng khai thác</th><th>Điểm trung bình (Vexere, 14/12/2026)</th><th>Giá sàn thấp nhất niêm yết</th></tr></thead>
+<thead><tr><th scope="col">Dòng xe trên tuyến</th><th scope="col">Số hãng khai thác</th><th scope="col">Điểm trung bình (Vexere, 14/12/2026)</th><th scope="col">Giá sàn thấp nhất niêm yết</th></tr></thead>
 <tbody><tr><td>Limousine (phòng đơn / phòng đôi / 8–9 chỗ)</td><td>23 hãng</td><td>4,5/5 (88.703 phản hồi)</td><td>189.000đ (Điều Hòa — giá tham khảo, xác thực tại bước đặt)</td></tr>
 <tr><td>Giường nằm đôi (cabin đôi)</td><td>17 hãng</td><td>4,6/5 (75.975 phản hồi)</td><td>189.000đ (Điều Hòa — giá tham khảo, xác thực tại bước đặt)</td></tr>
 <tr><td>Giường nằm tiêu chuẩn</td><td>10 hãng</td><td>4,0/5 (28.186 phản hồi)</td><td>280.000đ (Điền Linh Limousine)</td></tr>
 <tr><td>Ghế ngồi VIP (Solati 8–9 chỗ)</td><td>Minh Nghĩa, LH Minh Trí Limousine</td><td>4,7–4,8/5 theo hãng</td><td>400.000đ (LH Minh Trí) – 500.000đ (Minh Nghĩa)</td></tr></tbody>
 </table>
-</div>
 <p class="table-note">Nguồn: tổng hợp từ trang tuyến Sài Gòn → Đà Lạt trên Vexere, kiểm tra ngày 14/12/2026.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-4">Có nên mua vé khứ hồi Sài Gòn – Đà Lạt không? (đối chiếu chiều về &amp; chính sách đổi/hủy)</h2>
+</div>
+<div class="prose">
 <p>Trên Vexere, công cụ tìm kiếm có nút &quot;Thêm ngày về&quot; cho phép đặt liền hai chiều trong cùng phiên. Kiểm tra thực tế chiều về Đà Lạt → Sài Gòn ngày 14/12/2026 cho thấy lượng xe tương đương chiều đi (24 nhà xe, ~758 chuyến/ngày, giá sàn 189.000đ – 675.000đ).</p>
 <p>Điều ĐÃ xác thực được ngày 14/12/2026: trang tuyến Sài Gòn – Đà Lạt của Vexere nêu &quot;hỗ trợ đổi trả vé miễn phí&quot; qua tổng đài 1900 888684, và trang chính sách tranh chấp nêu &quot;Cam kết hoàn đến 150% giá trị thanh toán đối với trường hợp khách hàng không được nhà xe cung cấp dịch vụ vận chuyển&quot; (áp dụng theo điều kiện). Riêng trong 25 chuyến mẫu ngày 19–20/12/2026, có 19 chuyến gắn cờ cho phép hoàn (refundable=1) và 6 chuyến gắn cờ không hoàn (Trung Đức Phát Limousine, Bốn Luyện Express, Tân Niên, Tư Tiến, Hoàng Thủy, Huệ Nghĩa).</p>
 <p>Điều CHƯA được công bố công khai trên các trang kiểm tra ngày 14/12/2026 (nêu rõ để bạn tự đối chiếu): (1) không có mức giảm giá cố định cho vé xe khách khứ hồi (khác với vé tàu có chính sách giảm thêm chiều về); (2) biểu phí hủy/đổi chi tiết theo từng mốc giờ của từng nhà xe không hiển thị đầy đủ trên trang tuyến hay trang hồ sơ hãng (ngay cả trang /xe-phuong-trang/chinh-sach-huy-ve cũng hướng dẫn liên hệ tổng đài 1900 96 96 81 khung 7:00 – 23:00 khi cần thay đổi thông tin). Ngoài ra, theo số liệu Vexere chia sẻ trên VietnamNet (08/10/2026), dịp Tết 2026 có tới ~20% giao dịch vé tàu phát sinh nhu cầu đổi hoặc hoàn vé.</p>
-<div class="table-scroll">
+</div>
+<div class="fare-table">
 <table>
-<thead><tr><th>Tiêu chí đối chiếu</th><th>Chiều đi (Sài Gòn → Đà Lạt)</th><th>Chiều về (Đà Lạt → Sài Gòn)</th></tr></thead>
+<thead><tr><th scope="col">Tiêu chí đối chiếu</th><th scope="col">Chiều đi (Sài Gòn → Đà Lạt)</th><th scope="col">Chiều về (Đà Lạt → Sài Gòn)</th></tr></thead>
 <tbody><tr><td>Số nhà xe trên Vexere (14/12/2026)</td><td>25 nhà xe</td><td>24 nhà xe</td></tr>
 <tr><td>Tần suất trung bình / ngày</td><td>~694 chuyến</td><td>~758 chuyến</td></tr>
 <tr><td>Quãng đường &amp; thời gian TB</td><td>~324 km / ~7,2 giờ</td><td>~341 km / ~7,8 giờ</td></tr>
@@ -398,37 +512,64 @@ footer li a { color: #9cc6ef; }
 <tr><td>Mức giảm riêng cho vé khứ hồi</td><td>Chưa thấy công bố công khai trên trang tuyến</td><td>Chưa thấy công bố công khai trên trang tuyến</td></tr>
 <tr><td>Biểu phí hủy/đổi theo giờ từng hãng</td><td>Chưa công khai đầy đủ ngoài bước đặt — kiểm tra trước khi thanh toán</td><td>Chưa công khai đầy đủ ngoài bước đặt — kiểm tra trước khi thanh toán</td></tr></tbody>
 </table>
-</div>
 <p class="table-note">Nguồn: hai trang tuyến tiếng Việt trên Vexere (129t23991 và 2399t1291), kiểm tra ngày 14/12/2026.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-5">Lưu ý giá vé dịp Tết 2027 (bối cảnh lịch sử — không bịa giá Tết)</h2>
+</div>
+<div class="prose">
 <p>Mọi con số trong bảng 25 nhà xe phía trên đều là giá ngày thường kiểm tra ngày 14/12/2026, KHÔNG phải giá vé Tết Đinh Mùi 2027. Về bối cảnh lịch sử để bạn dự trù ngân sách: tài liệu hướng dẫn xe khách Việt Nam trên Vietnam Tourism (ghi nhận trong kho nghiên cứu ngày 11/12/2026) cho biết giá vé xe khách vào dịp Tết và lễ lớn tại Việt Nam có thể tăng gấp 2–3 lần so với ngày thường và thường hết chỗ trước nhiều tuần — đây là bối cảnh tham khảo lịch sử, không phải báo giá chính thức Tết 2027 của tuyến Sài Gòn – Đà Lạt.</p>
 <p>Trạng thái thực tế trên Vexere ngày 14/12/2026: trang chủ hiển thị &quot;Các nhà xe, tuyến đường đã mở bán vé xe Tết Đinh Mùi 2027&quot; cùng banner &quot;Đặt vé Tết sớm - Giảm liền đến 25%&quot;, trong khi trang vexere.com/vexetet nêu rõ &quot;Chọn nơi xuất phát, nơi đến và ngày đi để xem kế hoạch bán vé Tết&quot;. Muốn biết đúng giá ngày đi Tết 2027, bạn cần nhập đúng ngày khởi hành trong công cụ đặt vé và kiểm tra điều kiện hoàn/hủy ngay trên chuyến đó.</p>
+</div>
 <aside class="callout">
-<p class="callout-title">Tóm gọn quyết định mua khứ hồi &amp; đặt dịp Tết</p>
-<p class="callout-text">Ngày thường, nếu lịch về chưa chắc chắn: nên đặt trước chiều đi và kiểm tra điều kiện hoàn/hủy từng hãng trước khi khóa chiều về (vì chưa có mức giảm khứ hồi cố định được công bố công khai, và 6/25 chuyến mẫu gắn cờ không hoàn). Dịp cuối tuần cao điểm hoặc Tết 2027, khi đã chốt ngày về: nên đặt luôn hai chiều sớm để giữ chỗ khung giờ đẹp, đồng thời xác thực giá thực tế và chính sách đổi trả tại bước thanh toán.</p>
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.6v.2"/></svg>
+<div><p class="callout-title">Tóm gọn quyết định mua khứ hồi &amp; đặt dịp Tết</p><p class="callout-text">Ngày thường, nếu lịch về chưa chắc chắn: nên đặt trước chiều đi và kiểm tra điều kiện hoàn/hủy từng hãng trước khi khóa chiều về (vì chưa có mức giảm khứ hồi cố định được công bố công khai, và 6/25 chuyến mẫu gắn cờ không hoàn). Dịp cuối tuần cao điểm hoặc Tết 2027, khi đã chốt ngày về: nên đặt luôn hai chiều sớm để giữ chỗ khung giờ đẹp, đồng thời xác thực giá thực tế và chính sách đổi trả tại bước thanh toán.</p></div>
 </aside>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-6">Câu hỏi thường gặp khi mua vé xe Sài Gòn – Đà Lạt</h2>
+</div>
+<div class="faq">
 <details class="faq-item">
-<summary>Vé xe Sài Gòn đi Đà Lạt hôm nay giá bao nhiêu?</summary>
-<p class="faq-body">Kiểm tra trực tiếp trên trang tuyến tiếng Việt của Vexere ngày 14/12/2026, giá vé ngày thường dao động từ 189.000đ đến 700.000đ (giá trung bình hiển thị 444.500đ). Nhóm giường nằm tiêu chuẩn như Điền Linh từ 280.000đ, Phương Trang 320.000đ; nhóm limousine phòng đơn/đôi phổ biến từ 300.000đ – 500.000đ. Các mức khuyến mãi như 189.000đ là giá tham khảo và cần xác thực lại tại bước đặt.</p>
+<summary><span class="sum-label">Vé xe Sài Gòn đi Đà Lạt hôm nay giá bao nhiêu?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Kiểm tra trực tiếp trên trang tuyến tiếng Việt của Vexere ngày 14/12/2026, giá vé ngày thường dao động từ 189.000đ đến 700.000đ (giá trung bình hiển thị 444.500đ). Nhóm giường nằm tiêu chuẩn như Điền Linh từ 280.000đ, Phương Trang 320.000đ; nhóm limousine phòng đơn/đôi phổ biến từ 300.000đ – 500.000đ. Các mức khuyến mãi như 189.000đ là giá tham khảo và cần xác thực lại tại bước đặt.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Nhà xe nào rẻ nhất, nhà xe nào nhiều đánh giá tốt, và trên Vexere có bán vé Thành Bưởi không?</summary>
-<p class="faq-body">Ngày 14/12/2026 trên Vexere: rẻ nhất theo giá sàn là Điều Hòa (189.000đ) và Trung Đức Phát Limousine (199.000đ) — cả hai thuộc nhóm khuyến mãi. Nhóm nhiều đánh giá cao gồm Tiến Oanh (4,8/5 — 15.638 đánh giá), An Anh Limousine (4,8/5 — 10.971), Phương Trang (4,8/5 — 5.872), Đà Lạt ơi (4,8/5 — 5.062) và Bình Minh Tải (4,7/5 — 7.311). Nhà xe Thành Bưởi không có trong danh sách 25 hãng đang niêm yết trên trang tuyến này của Vexere tại thời điểm kiểm tra.</p>
+<summary><span class="sum-label">Nhà xe nào rẻ nhất, nhà xe nào nhiều đánh giá tốt, và trên Vexere có bán vé Thành Bưởi không?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Ngày 14/12/2026 trên Vexere: rẻ nhất theo giá sàn là Điều Hòa (189.000đ) và Trung Đức Phát Limousine (199.000đ) — cả hai thuộc nhóm khuyến mãi. Nhóm nhiều đánh giá cao gồm Tiến Oanh (4,8/5 — 15.638 đánh giá), An Anh Limousine (4,8/5 — 10.971), Phương Trang (4,8/5 — 5.872), Đà Lạt ơi (4,8/5 — 5.062) và Bình Minh Tải (4,7/5 — 7.311). Nhà xe Thành Bưởi không có trong danh sách 25 hãng đang niêm yết trên trang tuyến này của Vexere tại thời điểm kiểm tra.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Đi xe khách từ Sài Gòn lên Đà Lạt mất bao lâu, có chuyến chạy đêm không?</summary>
-<p class="faq-body">Quãng đường khoảng 324 km, thời gian di chuyển trung bình trên Vexere là khoảng 7,2 giờ (chuyến mẫu của các hãng dao động từ 5 giờ đến 8 giờ tùy điểm đón trả). Tuyến có khoảng 694 chuyến/ngày chạy liên tục từ 00:00 đến 23:59 nên rất nhiều lựa chọn chuyến đêm xuất phát khung 22:00 – 23:59.</p>
+<summary><span class="sum-label">Đi xe khách từ Sài Gòn lên Đà Lạt mất bao lâu, có chuyến chạy đêm không?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Quãng đường khoảng 324 km, thời gian di chuyển trung bình trên Vexere là khoảng 7,2 giờ (chuyến mẫu của các hãng dao động từ 5 giờ đến 8 giờ tùy điểm đón trả). Tuyến có khoảng 694 chuyến/ngày chạy liên tục từ 00:00 đến 23:59 nên rất nhiều lựa chọn chuyến đêm xuất phát khung 22:00 – 23:59.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Có nên mua vé khứ hồi Sài Gòn – Đà Lạt không, chính sách đổi trả thế nào?</summary>
-<p class="faq-body">Vexere hỗ trợ đặt hai chiều bằng nút &quot;Thêm ngày về&quot; (chiều về có 24 nhà xe, ~758 chuyến/ngày, từ 189.000đ), nhưng trang tuyến không công bố mức giảm giá cố định riêng cho vé khứ hồi và cũng không công khai bảng phí hủy chi tiết từng hãng ngoài bước đặt (6/25 chuyến mẫu ngày 19–20/12 gắn cờ không hoàn). Vì vậy chỉ nên mua khứ hồi khi chắc ngày về (đặc biệt dịp Tết/cuối tuần để giữ chỗ); nếu lịch còn thay đổi, hãy đọc kỹ điều kiện hoàn/hủy ở bước thanh toán hoặc gọi tổng đài hỗ trợ đổi trả của Vexere 1900 888684.</p>
+<summary><span class="sum-label">Có nên mua vé khứ hồi Sài Gòn – Đà Lạt không, chính sách đổi trả thế nào?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Vexere hỗ trợ đặt hai chiều bằng nút &quot;Thêm ngày về&quot; (chiều về có 24 nhà xe, ~758 chuyến/ngày, từ 189.000đ), nhưng trang tuyến không công bố mức giảm giá cố định riêng cho vé khứ hồi và cũng không công khai bảng phí hủy chi tiết từng hãng ngoài bước đặt (6/25 chuyến mẫu ngày 19–20/12 gắn cờ không hoàn). Vì vậy chỉ nên mua khứ hồi khi chắc ngày về (đặc biệt dịp Tết/cuối tuần để giữ chỗ); nếu lịch còn thay đổi, hãy đọc kỹ điều kiện hoàn/hủy ở bước thanh toán hoặc gọi tổng đài hỗ trợ đổi trả của Vexere 1900 888684.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Giá vé xe Tết 2027 Sài Gòn đi Đà Lạt đã công bố cố định chưa?</summary>
-<p class="faq-body">Chưa có bảng giá Tết 2027 tĩnh trên trang tuyến. Ngày 14/12/2026, Vexere đã mở mục vé xe Tết Đinh Mùi 2027 (banner đặt sớm giảm đến 25%) nhưng trang vexere.com/vexetet yêu cầu nhập đúng tuyến và ngày đi để xem kế hoạch mở bán và giá từng chuyến. Về bối cảnh lịch sử, nguồn Vietnam Tourism ghi nhận giá xe khách dịp Tết có thể tăng gấp 2–3 lần ngày thường — hãy tra đúng ngày dự kiến đi để lấy giá thật.</p>
+<summary><span class="sum-label">Giá vé xe Tết 2027 Sài Gòn đi Đà Lạt đã công bố cố định chưa?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Chưa có bảng giá Tết 2027 tĩnh trên trang tuyến. Ngày 14/12/2026, Vexere đã mở mục vé xe Tết Đinh Mùi 2027 (banner đặt sớm giảm đến 25%) nhưng trang vexere.com/vexetet yêu cầu nhập đúng tuyến và ngày đi để xem kế hoạch mở bán và giá từng chuyến. Về bối cảnh lịch sử, nguồn Vietnam Tourism ghi nhận giá xe khách dịp Tết có thể tăng gấp 2–3 lần ngày thường — hãy tra đúng ngày dự kiến đi để lấy giá thật.</p>
+</div>
 </details>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-7">Dữ kiện có nguồn (kiểm tra ngày 14-12-2026)</h2>
+</div>
+<div class="prose">
 <p>1. Trên trang tuyến chính thức tiếng Việt của Vexere (vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-da-lat-lam-dong-129t23991.html, kiểm tra ngày 14/12/2026), tuyến Sài Gòn đi Đà Lạt – Lâm Đồng có 25 nhà xe khai thác, trung bình khoảng 694 chuyến/ngày từ 00:00 đến 23:59, quãng đường khoảng 324 km, thời gian di chuyển trung bình khoảng 7,2 giờ, điểm đánh giá chung 4,6/5 từ 88.718 hành khách. — nguồn: https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-da-lat-lam-dong-129t23991.html (kiểm tra ngày 2026-12-14)</p>
 <p>2. Dải giá vé ngày thường niêm yết trên trang tuyến Sài Gòn – Đà Lạt của Vexere là từ 189.000đ đến 700.000đ (giá trung bình hiển thị 444.500đ); 4 dòng xe gồm ghế ngồi, limousine (23 hãng), giường nằm (10 hãng) và giường nằm đôi (17 hãng). Chuyến sớm nhất 00:00 và trễ nhất 23:59 đều thuộc Điền Linh Limousine. — nguồn: https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-da-lat-lam-dong-129t23991.html (kiểm tra ngày 2026-12-14)</p>
 <p>3. Nhóm nhà xe giá sàn thấp nhất và tầm trung phổ biến trên trang tuyến Sài Gòn – Đà Lạt của Vexere ngày 14/12/2026: Điều Hòa từ 189.000đ (giường nằm đôi/limousine; chuyến mẫu 20/12 giảm 369.000đ từ giá gốc 550.000đ, 6 giờ 22 phút, 4,8/5 trên 936 đánh giá — khuyến mãi), Trung Đức Phát Limousine từ 199.000đ (chuyến mẫu 20/12 giảm 200.000đ từ 250.000đ, 7,5 giờ, 4,8/5 trên 52 đánh giá — khuyến mãi), Điền Linh Limousine từ 280.000đ giường nằm/limousine và 330.000đ giường đôi (chuyến mẫu 300.000đ, 7,5 giờ, 4,4/5 trên 6.730 đánh giá), Bình Minh Tải từ 289.000đ (chuyến mẫu 300.000đ từ 395.000đ, 6 giờ 46 phút, 4,7/5 trên 7.311 đánh giá — khuyến mãi), Hoàng Thủy từ 300.000đ (chuyến mẫu 300.000đ từ 500.000đ, 6 giờ 50 phút, 4,7/5 trên 4.999 đánh giá — khuyến mãi), Yến Thông từ 300.000đ giường nằm và 400.000đ giường đôi/limousine (chuyến mẫu 400.000đ, 7 giờ, 4,5/5 trên 58 đánh giá), Tuấn Hiệp từ 300.000đ giường nằm, 380.000đ limousine và 430.000đ giường đôi (chuyến mẫu 19/12 giảm 360.000đ từ 380.000đ, 5,5 giờ, 4,3/5 trên 1.784 đánh giá — khuyến mãi). — nguồn: https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-da-lat-lam-dong-129t23991.html (kiểm tra ngày 2026-12-14)</p>
@@ -442,7 +583,13 @@ footer li a { color: #9cc6ef; }
 <p>11. Theo số liệu Vexere chia sẻ trên VietnamNet (08/10/2026, ghi nhận trong research/vn-buyer-model-2026-12-11.md), dịp Tết 2026 có khoảng 20% giao dịch vé tàu cần đổi hoặc hoàn vé và 78% người mua là khách dùng nền tảng lần đầu — là dữ kiện thực tế cần cân nhắc trước khi khóa sớm vé khứ hồi nếu lịch về chưa cố định. — nguồn: https://vietnamnet.vn/en/vexere-shares-5-checks-for-booking-vietnam-train-tickets-safely-2562978.html (kiểm tra ngày 2026-12-11)</p>
 <p>12. Về bối cảnh giá vé dịp Tết (tham khảo lịch sử, không phải giá Tết 2027 cho tuyến Sài Gòn – Đà Lạt): bài hướng dẫn đặt xe khách Việt Nam trên Vietnam Tourism (ghi nhận trong research/vn-buyer-model-2026-12-11.md §3) cho biết giá vé xe khách vào dịp Tết và ngày lễ tại Việt Nam có thể tăng gấp 2–3 lần so với ngày thường và dễ hết chỗ trước nhiều tuần. — nguồn: https://www.vietnamtourism.com/en/vexere-vietnam-bus-the-complete-guide-to-booking-and-riding-in-2026 (kiểm tra ngày 2026-12-11)</p>
 <p>13. Kiểm tra trực tiếp trang chủ Vexere tiếng Việt (vexere.com/vi-VN/) và trang vé Tết (vexere.com/vexetet) ngày 14/12/2026: trang chủ hiển thị mục &#39;Các nhà xe, tuyến đường đã mở bán vé xe Tết Đinh Mùi 2027&#39; và banner &#39;Đặt vé Tết sớm - Giảm liền đến 25%&#39;; trang vexere.com/vexetet nêu &#39;Chọn nơi xuất phát, nơi đến và ngày đi để xem kế hoạch bán vé Tết&#39; — giá vé Tết 2027 cụ thể của từng nhà xe không hiển thị tĩnh trên trang tuyến mà chỉ xem được khi nhập đúng ngày khởi hành trong công cụ tra cứu. — nguồn: https://vexere.com/vexetet (kiểm tra ngày 2026-12-14)</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-8">Bảng tổng hợp (kiểm tra 14-12-2026)</h2>
+</div>
+<div class="prose">
 <p>Đọc theo cột: dữ kiện | nguồn | ngày kiểm tra.</p>
 <p>Trên trang tuyến chính thức tiếng Việt của Vexere (vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-da-lat-lam-dong-129t23991.html, kiểm tra ngày 14/12/2026), tuyến Sài Gòn đi Đà Lạt – Lâm Đồng có 25 nhà xe khai thác, trung bình khoảng 694 chuyến/ngày từ 00:00 đến 23:59, quãng đường khoảng 324 km, thời gian di chuyển trung bình khoảng 7,2 giờ, điểm đánh giá chung 4,6/5 từ 88.718 hành khách. | https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-da-lat-lam-dong-129t23991.html | 2026-12-14</p>
 <p>Dải giá vé ngày thường niêm yết trên trang tuyến Sài Gòn – Đà Lạt của Vexere là từ 189.000đ đến 700.000đ (giá trung bình hiển thị 444.500đ); 4 dòng xe gồm ghế ngồi, limousine (23 hãng), giường nằm (10 hãng) và giường nằm đôi (17 hãng). Chuyến sớm nhất 00:00 và trễ nhất 23:59 đều thuộc Điền Linh Limousine. | https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-da-lat-lam-dong-129t23991.html | 2026-12-14</p>
@@ -457,6 +604,8 @@ footer li a { color: #9cc6ef; }
 <p>Theo số liệu Vexere chia sẻ trên VietnamNet (08/10/2026, ghi nhận trong research/vn-buyer-model-2026-12-11.md), dịp Tết 2026 có khoảng 20% giao dịch vé tàu cần đổi hoặc hoàn vé và 78% người mua là khách dùng nền tảng lần đầu — là dữ kiện thực tế cần cân nhắc trước khi khóa sớm vé khứ hồi nếu lịch về chưa cố định. | https://vietnamnet.vn/en/vexere-shares-5-checks-for-booking-vietnam-train-tickets-safely-2562978.html | 2026-12-11</p>
 <p>Về bối cảnh giá vé dịp Tết (tham khảo lịch sử, không phải giá Tết 2027 cho tuyến Sài Gòn – Đà Lạt): bài hướng dẫn đặt xe khách Việt Nam trên Vietnam Tourism (ghi nhận trong research/vn-buyer-model-2026-12-11.md §3) cho biết giá vé xe khách vào dịp Tết và ngày lễ tại Việt Nam có thể tăng gấp 2–3 lần so với ngày thường và dễ hết chỗ trước nhiều tuần. | https://www.vietnamtourism.com/en/vexere-vietnam-bus-the-complete-guide-to-booking-and-riding-in-2026 | 2026-12-11</p>
 <p>Kiểm tra trực tiếp trang chủ Vexere tiếng Việt (vexere.com/vi-VN/) và trang vé Tết (vexere.com/vexetet) ngày 14/12/2026: trang chủ hiển thị mục &#39;Các nhà xe, tuyến đường đã mở bán vé xe Tết Đinh Mùi 2027&#39; và banner &#39;Đặt vé Tết sớm - Giảm liền đến 25%&#39;; trang vexere.com/vexetet nêu &#39;Chọn nơi xuất phát, nơi đến và ngày đi để xem kế hoạch bán vé Tết&#39; — giá vé Tết 2027 cụ thể của từng nhà xe không hiển thị tĩnh trên trang tuyến mà chỉ xem được khi nhập đúng ngày khởi hành trong công cụ tra cứu. | https://vexere.com/vexetet | 2026-12-14</p>
+</div>
+</section>
 </main>
 <footer>
 <div class="col">
@@ -482,5 +631,8 @@ footer li a { color: #9cc6ef; }
 <p class="credit">© 2026 VTM Booking</p>
 </div>
 </footer>
+<div class="sticky-bar" role="group" aria-label="Đặt vé nhanh">
+<a class="sb-main" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">Vexere - Đặt vé online trên Web</a>
+</div>
 </body>
 </html>

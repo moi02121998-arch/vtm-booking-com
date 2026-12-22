@@ -18,7 +18,7 @@
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://vtm-booking.com/ve-xe-ha-noi-di-ninh-binh/">
-<meta name="generated-at" content="2026-12-22T02:15:24.944Z">
+<meta name="generated-at" content="2026-12-22T05:12:34.681Z">
 <title>Vé xe Hà Nội đi Ninh Bình: giá, giờ, limousine, khứ hồi &amp; Tết 2027 (quan sát 16/12/2026)</title>
 <style>:root {
   color-scheme: light dark;
@@ -272,12 +272,109 @@ footer li a { color: #9cc6ef; }
   .head-home:hover { color: #ffffff; border-color: rgba(255, 255, 255, 0.75); }
   .card-link:hover { background: var(--accent-strong); }
   .cards .card > a:hover { color: var(--accent); }
+}
+/* --- route template (roadmap 3.1, D29 port of the canonical cut
+   prototypes/web-house-a-route.html): dated answer panel, fact tiles, fare
+   table card, callout, FAQ rows, CTA card + sticky mobile action. Adapted to
+   the site token block: every colour is a var(), the --c-* prototype tokens
+   map to --bg/--surface/--accent-soft/--fg/--muted/--border/--accent. The
+   prototype's per-cell fare labels (ft/fp/c-*) are not ported: page JSON
+   tables carry plain cells, so the fare table keeps its table shape at every
+   width and scrolls inside its card on phones instead of stacking unlabeled. */
+.answer-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; }
+.aeo-answer h1 { margin-bottom: 0; }
+.answer-panel { margin-top: 1.3rem; background: var(--accent-soft); border-top: 4px solid var(--fg); border-radius: var(--radius); padding: 1.2rem; }
+.answer-panel .lead { margin: 0; max-width: none; font-size: 1.12rem; line-height: 1.55; font-weight: 500; }
+main .doc-sec { padding-top: 2.1rem; margin-top: 0.6rem; border-top: 1px solid var(--border); }
+main .doc-sec:first-of-type { padding-top: 0.4rem; margin-top: 0.4rem; }
+main .doc-sec h2 { margin: 0 0 0.8rem; padding-top: 0; border-top: 0; }
+main .doc-sec h2::after { display: none; }
+.sec-head { margin: 0 0 0.9rem; }
+main .prose { display: grid; gap: 0.7rem; max-width: var(--measure); margin: 0.4rem 0 1.1rem; }
+main .prose p { margin: 0; }
+.facts-grid { list-style: none; margin: 0.5rem 0 1.2rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.8rem; }
+.fact {
+  display: grid; gap: 0.3rem; align-content: start;
+  padding: 0.85rem 1rem 0.8rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow-1);
+}
+.fact-value {
+  font-family: var(--font-display); font-weight: 700; font-size: 1.42rem;
+  line-height: 1.15; letter-spacing: -0.02em; color: var(--accent);
+  font-variant-numeric: tabular-nums; overflow-wrap: anywhere;
+}
+.fact-label { font-size: 0.84rem; color: var(--muted); line-height: 1.45; }
+.fare-table {
+  margin: 0.6rem 0 1.2rem; padding: 1rem 1.1rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow-1); overflow-x: auto;
+}
+.fare-table table { border-collapse: collapse; font-size: 0.95rem; }
+.fare-table .table-note { margin: 0.7rem 0 0; padding-top: 0.7rem; border-top: 1px dashed var(--border); }
+main .callout { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.9rem; align-items: start; }
+main .callout > svg { color: var(--accent); flex: none; margin-top: 0.25rem; }
+main .callout > div { min-width: 0; }
+main .callout .callout-title { margin: 0 0 0.3rem; }
+main .callout .callout-text { margin: 0; }
+.faq { display: grid; gap: 0.6rem; margin: 0.6rem 0 1.4rem; }
+main .faq details.faq-item { margin: 0; }
+main .faq details.faq-item summary::after { display: none; }
+main .faq details.faq-item summary svg { flex: none; color: var(--muted); transition: transform var(--dur, 0.15s) ease; }
+main .faq details.faq-item[open] summary svg { transform: rotate(180deg); }
+.sum-label { font-family: var(--font-display); font-weight: 600; font-size: 1rem; line-height: 1.35; }
+main .det-body { padding: 0 1rem 0.9rem; }
+main .det-body p { margin: 0; max-width: 65ch; }
+main .card-cta { display: grid; gap: 0.9rem; }
+.cta-card {
+  display: grid; gap: 0.65rem; align-content: start;
+  padding: 1.15rem 1.2rem 1.05rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow-1); color: var(--fg); text-decoration: none;
+}
+.cta-kicker {
+  justify-self: start; display: inline-flex; align-items: center;
+  padding: 0.18rem 0.7rem; border-radius: 999px;
+  background: var(--accent-soft); color: var(--accent);
+  font-size: 0.72rem; font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase;
+}
+.cta-btn {
+  justify-self: stretch; display: inline-flex; align-items: center; justify-content: center;
+  min-height: 2.75rem; padding: 0.5rem 1.2rem; border-radius: 999px;
+  border: 1px solid var(--fg); background: var(--surface); color: var(--fg);
+  font-family: var(--font-display); font-weight: 700; font-size: 1rem; text-align: center;
+}
+.cta-blurb { margin: 0; color: var(--muted); font-size: 0.95rem; }
+main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed var(--border); font-size: 0.82rem; color: var(--muted); }
+.sticky-bar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+  display: flex; align-items: center; gap: 0.75rem;
+  padding: 0.75rem 1.25rem calc(0.75rem + env(safe-area-inset-bottom, 0px));
+  background: var(--surface); border-top: 1px solid var(--border); box-shadow: var(--shadow-2);
+}
+.sb-main {
+  flex: 1; display: inline-flex; align-items: center; justify-content: center;
+  min-height: 2.75rem; padding: 0.5rem 1.2rem; border-radius: 999px;
+  background: var(--accent); color: var(--on-accent);
+  font-family: var(--font-display); font-weight: 700; font-size: 1rem; text-align: center; text-decoration: none;
+}
+.has-bar footer { padding-bottom: calc(4.75rem + env(safe-area-inset-bottom, 0px)); }
+@media (min-width: 640px) {
+  .cta-btn { justify-self: start; background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  .sticky-bar { display: none; }
+  .has-bar footer { padding-bottom: 3rem; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .cta-card { transition: box-shadow 0.15s ease; }
+  .cta-card:hover { box-shadow: var(--shadow-2); }
+  .fare-table tbody tr:hover { background: var(--bg); }
+  .cta-primary:hover .cta-btn, .sb-main:hover { background: var(--accent-strong); border-color: var(--accent-strong); }
 }</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Vé xe Hà Nội đi Ninh Bình: giá, giờ, limousine, khứ hồi \u0026 Tết 2027 (quan sát 16/12/2026)","datePublished":"2026-12-16","description":"Giá vé xe Hà Nội đi Ninh Bình quan sát 16/12/2026 trên Vexere: 82 km, ~2 giờ, ~717 chuyến/ngày (0:30 – 23:52), 29 nhà xe, dải giá 90.000đ – 650.000đ (trung bình 370.000đ). Limousine ~499 chuyến/ngày từ 140.000đ (Bình Minh Limousine); giường nằm ~83 chuyến/ngày từ 150.000đ (Tiến Tiến); có hãng đón tại sân bay Nội Bài (Zotadi, HKA GO, Tràng An Limousine T1); khứ hồi trong ngày quan sát được qua Tràng An Limousine 180.000đ/chiều. Vé Tết Đinh Mùi 2027 chưa công bố.","inLanguage":"vi","mainEntityOfPage":"https://vtm-booking.com/ve-xe-ha-noi-di-ninh-binh/"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://vtm-booking.com/"},{"@type":"ListItem","position":2,"name":"Vé xe Hà Nội đi Ninh Bình: giá, giờ, limousine, khứ hồi \u0026 Tết 2027 (quan sát 16/12/2026)","item":"https://vtm-booking.com/ve-xe-ha-noi-di-ninh-binh/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Vé xe Hà Nội đi Ninh Bình bao nhiêu tiền?","acceptedAnswer":{"@type":"Answer","text":"Tại ngày kiểm tra 16/12/2026, dải giá quan sát trên trang tuyến Vexere là 90.000đ – 650.000đ (dữ liệu cấu trúc khai báo 90000 → 650000 VND), giá vé trung bình của tuyến ghi 370.000đ. Theo dòng xe: ghế ngồi thấp nhất 90.000đ (Thành Hưng), phổ biến 150.000đ – 180.000đ; limousine 140.000đ – 650.000đ (thấp nhất Bình Minh Limousine, phổ biến 180.000đ); giường nằm 150.000đ – 650.000đ (thấp nhất Tiến Tiến); giường nằm đôi 273.000đ – 350.000đ (3 hãng). Giá ngày thường tháng 12/2026 — xác thực giá theo ngày đi của bạn tại bước đặt."}},{"@type":"Question","name":"Vé xe Hà Nội đi Ninh Bình mấy giờ một chuyến, mấy tiếng tới nơi?","acceptedAnswer":{"@type":"Answer","text":"Trang tuyến Vexere (kiểm tra 16/12/2026) ghi trung bình ~717 chuyến/ngày chạy từ 0:30 đến 23:52 của 29 nhà xe; thời gian di chuyển khoảng 2 giờ \"nếu mật độ giao thông thuận lợi\", quãng đường 82 km. Riêng Tràng An Limousine ghi thời gian ~1.3 giờ mỗi chiều; các thẻ hãng hiển thị 1h20m – 2h20m tùy hãng. Chuyến sớm nhất 0:30, muộn nhất 23:52 (FAQ ghi cả hai khung này của Nam Quỳnh Anh, trong khi bảng tổng hợp cùng trang ghi 23:52 thuộc FUTA HÀ SƠN — hai phần của nguồn chưa thống nhất)."}},{"@type":"Question","name":"Vé xe limousine Hà Nội đi Ninh Bình giá bao nhiêu, có hãng nào?","acceptedAnswer":{"@type":"Answer","text":"Trang lọc limousine của Vexere (16/12/2026): ~499 chuyến/ngày (0:30 – 23:52), giá 140.000đ – 650.000đ, rẻ nhất 140.000đ của Bình Minh Limousine; FAQ trang tuyến ghi 22 hãng limousine (Bình Minh, Nam Định, Bình An, Duy Khang, Tràng An, Hoa Lư, FUTA HÀ SƠN, X.E Việt Nam...). Nhóm chạy dày giá phổ biến 180.000đ: X.E Việt Nam (05:25 - 20:40), Zotadi (07:00 - 23:30), Tràng An Limousine (04:50 - 20:00), Hoa Lư Limousine (06:00 - 20:00). Lưu ý: phần giới thiệu của trang lọc ghi \"499 nhà xe\" (lặp số chuyến — lỗi mẫu của nguồn)."}},{"@type":"Question","name":"Vé xe giường nằm Hà Nội đi Ninh Bình có hãng nào, giá gì?","acceptedAnswer":{"@type":"Answer","text":"Trang lọc giường nằm của Vexere (16/12/2026): ~83 chuyến/ngày, 0:30 – 23:52, \"bởi 10 nhà xe\" (Hưng Long, Châu Tịnh, FUTA HÀ SƠN, Việt Lào (Đà Nẵng), G8 SAPA OPEN TOUR...), giá 150.000đ – 650.000đ, rẻ nhất 150.000đ của Tiến Tiến. Mâu thuẫn nguồn: FAQ trang tuyến tổng ghi dòng giường nằm chỉ 8 hãng — hai trang của cùng nguồn chưa thống nhất số hãng tại ngày kiểm tra. Với chặng 2 giờ, ghế ngồi/limousine vẫn là lựa chọn phổ biến cho hành trình trong ngày."}},{"@type":"Question","name":"Xe Hà Nội đi Ninh Bình hãng nào rẻ nhất?","acceptedAnswer":{"@type":"Answer","text":"Theo FAQ của trang tuyến Vexere (kiểm tra 16/12/2026): \"Vé xe rẻ nhất có mức giá là 90.000 đồng của nhà xe Thành Hưng (Ninh Bình)\" — ghế ngồi, 07:00 / 07:45 từ Bến xe Yên Nghĩa (đón thêm Xuân Mai) tới Bến xe Nho Quan, 5.0/5 nhưng chỉ từ 2 đánh giá. Các mức rẻ phổ biến khác: 150.000đ của Hà Thành Limousine (trả Phố Cổ Hoa Lư), Nam Định Limousine (150.000đ cả ghế và limousine), Tiến Tiến (150.000đ, 07:20 - 19:10), 130.000đ của HKA GO trong bảng tổng hợp. Nếu đích là Tràng An/Tam Cốc, cân nhắc hãng trả Bến thuyền Tràng An (Bình An 160.000đ) hoặc KDL Tam Cốc Bích Động (Daiichi 200.000đ) để bớt quãng đường nối."}},{"@type":"Question","name":"Đi Ninh Bình trong ngày khứ hồi được không?","acceptedAnswer":{"@type":"Answer","text":"Lịch quan sát được ngày 16/12/2026 cho phép: Tràng An Limousine chạy đúng hai chiều — Hà Nội → Ninh Bình 05:50 - 20:00 (giờ chi tiết 05:50 – 14:50 và 06:00 – 15:00) và Ninh Bình → Hà Nội 05:00 - 20:00 (giờ chi tiết 05:00 – 14:00), cùng giá 180.000đ/chiều, ~1.3 giờ mỗi chiều; toàn tuyến chạy 0:30 – 23:52 với ~717 chuyến/ngày nên còn nhiều lựa chọn về muộn. Trên hộp tìm kiếm Vexere có nút \"Thêm ngày về\" để khóa cả hai chiều trong một lần tra. Vé Tết 2027 tuyến này chưa mở bán — lịch khứ hồi Tết sẽ chỉ rõ khi công bố."}},{"@type":"Question","name":"Có xe Hà Nội đi Ninh Bình đón tại sân bay Nội Bài không?","acceptedAnswer":{"@type":"Answer","text":"CÓ — khác với tuyến Hà Nội – Tà Xùa (không trang nào liệt kê điểm đón Nội Bài khi kiểm tra cùng ngày). Ngày 16/12/2026, trang tuyến Hà Nội – Ninh Bình ghi: Zotadi đón \"Sân bay Nội Bài\" (180.000đ, các giờ 07:00 – 10:30, trả Tam Điệp / Tràng An); HKA GO đón \"Sân bay Nội Bài\" cùng 3 điểm khác (bảng ghi 06:45 - 19:40, 130.000đ); Tràng An Limousine đón \"Sảnh Nội Địa (T1) - Sân bay Nội Bài\" (180.000đ). Điểm đón là sảnh ĐẾN ga T1 (nội địa) — nếu hạ cánh T2, cần di chuyển sang T1 hoặc hỏi hãng; giờ đón theo giờ chuyến, không theo giờ bay — chọn chuyến trễ giờ hạ cánh ít nhất 1 – 1,5 tiếng và xác nhận với tổng đài 1900 888684."}},{"@type":"Question","name":"Chuyến xe nào xuống Bến thuyền Tràng An, Tam Cốc hoặc gần Chùa Bái Đính?","acceptedAnswer":{"@type":"Answer","text":"Theo điểm trả ghi trên trang tuyến Vexere ngày 16/12/2026: Bình An Limousine (160.000đ, 06:00 - 20:15) trả ngay \"Bến thuyền Tràng An\"; Daiichi Travel (200.000đ, 08:00 - 16:00) trả \"Điểm bán vé KDL Tam Cốc Bích Động\"; Zotadi trả \"Tràng An\" và \"Tam Điệp\"; Tam Coc Queen Travel (310.000đ) trả \"Tam Coc Rd, Tam Coc\"; Go24h và HKA GO trả \"Phố cổ Hoa Lư\" (HKA GO còn trả \"Vòng xoay Tam Cốc\"). Về Chùa Bái Đính: đánh giá khách trên thẻ hãng X.E Việt Nam mô tả xe trung chuyển từ 251 Lương Văn Thăng đến Chùa Bái Đính ~20km hai chiều với phụ phí 45.000đ — là trải nghiệm một hành khách ghi trên trang, hãy xác nhận lại với hãng khi đặt."}},{"@type":"Question","name":"Đặt vé xe Hà Nội đi Ninh Bình như thế nào?","acceptedAnswer":{"@type":"Answer","text":"Theo hướng dẫn 5 bước trên chính trang tuyến Vexere (kiểm tra 16/12/2026): (1) vào website Vexere hoặc app CH Play/App Store; (2) chọn điểm đi - điểm đến - ngày đi, bấm \"TÌM VÉ XE\" (có nút \"Thêm ngày về\" nếu đi khứ hồi); (3) chọn hãng và giờ khởi hành; (4) chọn giường/ghế, điểm đón, điểm trả, nhập thông tin hành khách; (5) chọn thanh toán trong 06 hình thức: tiền mặt tại cửa hàng tiện lợi/siêu thị, Visa/Master/JCB, thẻ ATM internet banking, chuyển khoản, ví MoMo/ZaloPay/AirPay/VNPay. Sau thanh toán bạn nhận SMS/email xác nhận; có mặt tại điểm đón trước 30 phút. Tổng đài: 1900 888684; kiểm tra vé: vexere.com/vi-VN/booking/ticketinfo. Banner trang ghi \"Cam kết hoàn 150% nếu nhà xe không cung cấp dịch vụ vận chuyển (*)\" — điều kiện theo nội dung (*) trên trang."}},{"@type":"Question","name":"Vé xe Tết 2027 Hà Nội – Ninh Bình đã mở bán chưa?","acceptedAnswer":{"@type":"Answer","text":"CHƯA — tại ngày kiểm tra 16/12/2026, mục \"Đặt vé xe Tết 2027 từ Hà Nội đi Ninh Bình\" trên Vexere ghi \"vẫn chưa được công bố\", và thông báo hẹn cập nhật giá vé, lịch trình, ngày giờ bán vé cho cả hai chiều \"Hà Nội - Ninh Bình và Ninh Bình - Hà Nội\" ngay khi có thông tin từ các hãng. Vì vậy mọi mức giá trong bài là giá ngày thường tháng 12/2026. Khi vé Tết mở bán, tra lại đúng ngày đi của bạn — giá Tết có thể khác hẳn giá ngày thường."}},{"@type":"Question","name":"Hanoi to Ninh Binh bus: price, schedule, limousine, airport pickup, Tet 2027?","acceptedAnswer":{"@type":"Answer","text":"Checked Dec 16, 2026 on Vexere (route page stamped \"Ngày cập nhật: 15/12/2026\"): Hanoi – Ninh Binh is a high-frequency short-haul route — route box reads 82 km, ~2 hours, average fare VND 370,000, ~717 trips/day from 0:30 to 23:52 by 29 operators (page title says 29, intro text says 32 — source-internal mismatch; structured data lists 26 online-booking operators), overall rating 4.6/5 from 19,113 passengers, observed fare range VND 90,000 – 650,000 (cheapest VND 90,000, Thanh Hung seater). Limousine line: ~499 trips/day, VND 140,000 – 650,000 (cheapest VND 140,000, Binh Minh Limousine; route FAQ counts 22 limo operators). Sleeper line: ~83 trips/day, VND 150,000 – 650,000 (cheapest VND 150,000, Tien Tien; source pages disagree — 8 vs 10 operators). Airport: unlike the Hanoi–Ta Xua route checked the same day, this route HAS Noi Bai pickups — Zotadi (\"San bay Noi Bai\"), HKA GO, and Trang An Limousine (\"Sanh Noi Dia (T1) - San bay Noi Bai\"). Same-day round trip is observed via Trang An Limousine: outbound 05:50 – 20:00, return 05:00 – 20:00, VND 180,000 each way, ~1.3 hours per leg; the operator also lists a dedicated \"Ha Noi di Trang An - Bai Dinh\" sub-route. Tet 2027 fares for this route were not yet published at the check date — verify the final price for your date at booking."}}]}</script>
 </head>
-<body>
+<body class="t-route has-bar">
 <a class="skip" href="#content">Tới nội dung</a>
 <header><div class="col head-row"><a href="../" rel="home" class="brand"><svg class="mark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
   stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -292,190 +389,281 @@ footer li a { color: #9cc6ef; }
 </nav>
 <main id="content" class="col">
 <section class="aeo-answer" data-answer-date="2026-12-16">
+<div class="answer-top">
 <p class="answer-eyebrow">HỎI – ĐÁP</p>
-<h1>ledger/demand.jsonl ts 2026-12-16T00:31:28.417990+00:00 rows (day-6 probe, google-vn-autocomplete, gate_verdict PASS): vé xe hà nội ninh bình (short-haul route head — Tràng An/Bái Đính Tet pilgrimage), vé xe hà nội ninh bình bao nhiêu (price question), vé xe limousine hà nội ninh bình (premium short-haul intent), vé xe khách hà nội ninh bình (generic variant), vé xe hà nội đi ninh bình (route variant), đặt vé xe hà nội ninh bình (booking intent), vé xe rẻ hà nội ninh bình (price-first intent), vé xe khứ hồi hà nội ninh bình (round-trip intent), vé xe giường nằm hà nội ninh bình (sleeper variant); plus ts 2026-12-14T00:32:05.339059+00:00 row: vé xe hà nội ninh bình (day-2 probe).</h1>
 <p class="answer-date">Cập nhật: 16-12-2026</p>
-<p class="short-answer">Tại ngày kiểm tra 16/12/2026 (các trang Vexere ghi &quot;Ngày cập nhật: 15/12/2026&quot;), Hà Nội – Ninh Bình là tuyến ngắn ngày LỚN, trái ngược tuyến núi nhỏ của wave trước: hộp thông tin tuyến ghi 82 km, ~2 giờ, giá vé trung bình 370.000đ, ~717 chuyến/ngày chạy 0:30 – 23:52 của 29 nhà xe (tiêu đề trang ghi &quot;29 hãng xe&quot;; phần mở đầu cùng trang lại viết &quot;32 nhà xe&quot; — mâu thuẫn của nguồn); dải giá quan sát 90.000đ – 650.000đ (rẻ nhất 90.000đ — Thành Hưng (Ninh Bình), ghế ngồi). Dòng limousine: ~499 chuyến/ngày, 140.000đ – 650.000đ (rẻ nhất 140.000đ — Bình Minh Limousine), trang tuyến nêu 22 hãng limousine; dòng giường nằm: ~83 chuyến/ngày, 150.000đ – 650.000đ (rẻ nhất 150.000đ — Tiến Tiến), hai trang của cùng nguồn chưa thống nhất số hãng (8 theo FAQ trang tuyến vs 10 theo trang lọc). Khác biệt lớn so với tuyến Tà Xùa: CÓ điểm đón tại sân bay Nội Bài (Zotadi, HKA GO, Tràng An Limousine — sảnh nội địa T1). Khứ hồi trong ngày quan sát được qua chính Tràng An Limousine: chiều đi 05:50 – 20:00 và chiều về 05:00 – 20:00, cùng giá 180.000đ, ~1,3 giờ, hãng này còn liệt kê riêng tuyến &quot;Hà Nội đi Tràng An - Bái Đính - Ninh Bình&quot;. Vé Tết Đinh Mùi 2027 cho tuyến này vẫn chưa được công bố — mọi giá trong bài là giá ngày thường 12/2026.</p>
+</div>
+<h1>ledger/demand.jsonl ts 2026-12-16T00:31:28.417990+00:00 rows (day-6 probe, google-vn-autocomplete, gate_verdict PASS): vé xe hà nội ninh bình (short-haul route head — Tràng An/Bái Đính Tet pilgrimage), vé xe hà nội ninh bình bao nhiêu (price question), vé xe limousine hà nội ninh bình (premium short-haul intent), vé xe khách hà nội ninh bình (generic variant), vé xe hà nội đi ninh bình (route variant), đặt vé xe hà nội ninh bình (booking intent), vé xe rẻ hà nội ninh bình (price-first intent), vé xe khứ hồi hà nội ninh bình (round-trip intent), vé xe giường nằm hà nội ninh bình (sleeper variant); plus ts 2026-12-14T00:32:05.339059+00:00 row: vé xe hà nội ninh bình (day-2 probe).</h1>
+<div class="answer-panel">
+<p class="lead">Tại ngày kiểm tra 16/12/2026 (các trang Vexere ghi &quot;Ngày cập nhật: 15/12/2026&quot;), Hà Nội – Ninh Bình là tuyến ngắn ngày LỚN, trái ngược tuyến núi nhỏ của wave trước: hộp thông tin tuyến ghi 82 km, ~2 giờ, giá vé trung bình 370.000đ, ~717 chuyến/ngày chạy 0:30 – 23:52 của 29 nhà xe (tiêu đề trang ghi &quot;29 hãng xe&quot;; phần mở đầu cùng trang lại viết &quot;32 nhà xe&quot; — mâu thuẫn của nguồn); dải giá quan sát 90.000đ – 650.000đ (rẻ nhất 90.000đ — Thành Hưng (Ninh Bình), ghế ngồi). Dòng limousine: ~499 chuyến/ngày, 140.000đ – 650.000đ (rẻ nhất 140.000đ — Bình Minh Limousine), trang tuyến nêu 22 hãng limousine; dòng giường nằm: ~83 chuyến/ngày, 150.000đ – 650.000đ (rẻ nhất 150.000đ — Tiến Tiến), hai trang của cùng nguồn chưa thống nhất số hãng (8 theo FAQ trang tuyến vs 10 theo trang lọc). Khác biệt lớn so với tuyến Tà Xùa: CÓ điểm đón tại sân bay Nội Bài (Zotadi, HKA GO, Tràng An Limousine — sảnh nội địa T1). Khứ hồi trong ngày quan sát được qua chính Tràng An Limousine: chiều đi 05:50 – 20:00 và chiều về 05:00 – 20:00, cùng giá 180.000đ, ~1,3 giờ, hãng này còn liệt kê riêng tuyến &quot;Hà Nội đi Tràng An - Bái Đính - Ninh Bình&quot;. Vé Tết Đinh Mùi 2027 cho tuyến này vẫn chưa được công bố — mọi giá trong bài là giá ngày thường 12/2026.</p>
+</div>
 </section>
-<aside class="card-cta">
-<p><a class="card-link" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">Vexere - Đặt vé online trên Web</a></p>
-<p class="card-blurb">Đặt vé xe Tết Đinh Mùi 2027 trên Vexere: hơn 3000 hãng xe, nhắc lịch mở bán sớm, kịp về quê đoàn viên.</p>
+<aside class="card-cta" aria-label="Đặt vé">
+<a class="cta-card cta-primary" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">
+<span class="cta-kicker">Đặt vé</span>
+<span class="cta-btn">Vexere - Đặt vé online trên Web</span>
+<span class="cta-blurb">Đặt vé xe Tết Đinh Mùi 2027 trên Vexere: hơn 3000 hãng xe, nhắc lịch mở bán sớm, kịp về quê đoàn viên.</span>
+</a>
 <p class="card-disclosure">📣 Quảng cáo — bài có chứa liên kết tiếp thị; chúng tôi có thể nhận hoa hồng khi bạn mua qua liên kết.</p>
 </aside>
 <p class="page-disclosure">Trang này có chứa liên kết tiếp thị (affiliate) tới Vexere (thẻ đặt vé phía trên); VTM Booking có thể nhận hoa hồng khi bạn đặt vé qua liên kết mà không phát sinh thêm chi phí cho bạn. Toàn bộ giá vé dưới đây là giá ngày thường quan sát ngày 16/12/2026 (không phải bảng giá Tết Đinh Mùi 2027 — vé Tết tuyến này chưa được công bố tại ngày kiểm tra); mức giá trên banner hoặc các chương trình khuyến mãi là giá tham khảo, xác thực tại bước đặt.</p>
-<nav class="toc" aria-label="Mục lục">
-<p class="toc-label">Trong bài này</p>
-<ol>
-<li><a href="#sec-1">Tổng quan tuyến Hà Nội đi Ninh Bình trên Vexere (kiểm tra 16/12/2026)</a></li>
-<li><a href="#sec-2">Giá vé xe Hà Nội đi Ninh Bình bao nhiêu? (quan sát 16/12/2026)</a></li>
-<li><a href="#sec-3">Vé xe limousine Hà Nội đi Ninh Bình: giá, hãng, mật độ (quan sát 16/12/2026)</a></li>
-<li><a href="#sec-4">Vé xe giường nằm Hà Nội đi Ninh Bình: giá, hãng, mâu thuẫn số liệu (quan sát 16/12/2026)</a></li>
-<li><a href="#sec-5">Xe giường nằm đôi (cabin đôi) Hà Nội – Ninh Bình: 3 hãng, giá nào (quan sát 16/12/2026)</a></li>
-<li><a href="#sec-6">Điểm đón – điểm trả: xuống đúng Tràng An, Tam Cốc, Hoa Lư (quan sát 16/12/2026)</a></li>
-<li><a href="#sec-7">Xe Hà Nội đi Ninh Bình đón tại sân bay Nội Bài: quan sát thực tế ngày 16/12/2026</a></li>
-<li><a href="#sec-8">Đi trong ngày khứ hồi Hà Nội – Ninh Bình: lịch quan sát được (kiểm tra 16/12/2026)</a></li>
-<li><a href="#sec-9">Hãng xe Hà Nội đi Ninh Bình nào được đánh giá tốt? (quan sát 16/12/2026)</a></li>
-<li><a href="#sec-10">Cách đặt vé xe Hà Nội đi Ninh Bình trên Vexere (5 bước theo hướng dẫn của trang tuyến)</a></li>
-<li><a href="#sec-11">Vé xe Tết Đinh Mùi 2027 tuyến Hà Nội – Ninh Bình: trạng thái mở bán (kiểm tra 16/12/2026)</a></li>
-<li><a href="#sec-12">Câu hỏi thường gặp</a></li>
-<li><a href="#sec-13">English summary: Hanoi to Ninh Binh bus (checked Dec 16, 2026)</a></li>
-<li><a href="#sec-14">Dữ kiện có nguồn (kiểm tra ngày 16-12-2026)</a></li>
-<li><a href="#sec-15">Bảng tổng hợp (kiểm tra 16-12-2026)</a></li>
-</ol>
-</nav>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-1">Tổng quan tuyến Hà Nội đi Ninh Bình trên Vexere (kiểm tra 16/12/2026)</h2>
-<p>Nói thẳng để bạn đỡ phải mở nhiều tab: tại ngày kiểm tra 16/12/2026 (các trang Vexere ghi &quot;Ngày cập nhật: 15/12/2026&quot;), Hà Nội – Ninh Bình là tuyến ngắn ngày NHỎ về quãng đường nhưng RỘNG về lựa chọn — hộp &quot;Thông tin tuyến đường&quot; của trang tuyến ghi 82 km, thời gian di chuyển 2 giờ, giá vé trung bình 370.000 VNĐ, số lượng chuyến xe 717 chuyến, số lượng nhà xe 29 nhà xe; giờ chạy trải từ 0:30 đến 23:52 (dữ liệu cấu trúc của trang khai báo &quot;từ 00:30 -&gt; 23:52&quot;); điểm đánh giá chung của tuyến 4.6/5 từ 19.113 hành khách. Đây là mật độ chuyến mà tuyến xa như Tà Xùa (~5 chuyến/ngày) không thể so được — vì thế ngay cả khi bỏ một chuyến, bạn vẫn còn cả chục chuyến khác trong ngày.</p>
-<p>Chú ý một điểm bất thường của chính nguồn: tiêu đề trang ghi &quot;29 hãng xe&quot;, hộp thông tin ghi &quot;29 nhà xe&quot;, nhưng phần mở đầu của cùng trang lại viết &quot;Đặt mua vé xe 32 nhà xe đi Ninh Bình từ Hà Nội ... 717 chuyến mỗi ngày&quot; — hai con số 29 và 32 cùng xuất hiện trên cùng một trang; danh sách &quot;Nhà xe hỗ trợ đặt vé online&quot; trong dữ liệu cấu trúc liệt kê 26 hãng. Đây là mâu thuẫn của chính trang Vexere tại đúng ngày kiểm tra; con số đáng tin hơn là danh sách hãng bạn nhìn thấy khi tra đúng ngày đi.</p>
-<p>Tuyến này hợp với dạng đi hành hương Tràng An - Bái Đính trong ngày: quãng đường 82 km ~2 giờ theo nguồn, các hãng limousine chạy suốt ngày (05:50 – 20:00 ở Tràng An Limousine, 05:00 – 20:00 chiều về), và điểm trả khách của nhiều hãng nằm ngay vùng du lịch (Bến thuyền Tràng An, Tam Cốc, KDL Tam Cốc Bích Động, Phố cổ Hoa Lư — chi tiết ở phần điểm đón - trả dưới đây).</p>
-<p>Tất cả các mức giá niêm yết dưới đây đều được kiểm tra trực tiếp trên trang tuyến và các trang lọc của Vexere ngày 16/12/2026 — là giá ngày thường tháng 12/2026, không phải bảng giá cao điểm Tết Đinh Mùi 2027 (vé Tết cho tuyến này vẫn chưa được công bố tại ngày kiểm tra).</p>
-<ul class="fact-cards">
-<li>
+</div>
+<ul class="facts-grid">
+<li class="fact">
 <span class="fact-value">82 km · ~2 giờ</span>
 <span class="fact-label">Thông số tuyến ghi trên hộp thông tin của trang tuyến Vexere</span>
 </li>
-<li>
+<li class="fact">
 <span class="fact-value">90.000đ – 650.000đ</span>
 <span class="fact-label">Dải giá quan sát 16/12/2026 (giá trung bình tuyến 370.000đ)</span>
 </li>
-<li>
+<li class="fact">
 <span class="fact-value">~717 chuyến/ngày</span>
 <span class="fact-label">Chạy 0:30 – 23:52 theo trang tuyến — tuyến ngắn ngày có mật độ cao nhất đã kiểm tra</span>
 </li>
-<li>
+<li class="fact">
 <span class="fact-value">29 nhà xe</span>
 <span class="fact-label">26 hãng trong danh sách đặt online; tiêu đề 29, phần mở đầu 32 — số liệu nguồn chưa thống nhất</span>
 </li>
 </ul>
+<div class="prose">
+<p>Nói thẳng để bạn đỡ phải mở nhiều tab: tại ngày kiểm tra 16/12/2026 (các trang Vexere ghi &quot;Ngày cập nhật: 15/12/2026&quot;), Hà Nội – Ninh Bình là tuyến ngắn ngày NHỎ về quãng đường nhưng RỘNG về lựa chọn — hộp &quot;Thông tin tuyến đường&quot; của trang tuyến ghi 82 km, thời gian di chuyển 2 giờ, giá vé trung bình 370.000 VNĐ, số lượng chuyến xe 717 chuyến, số lượng nhà xe 29 nhà xe; giờ chạy trải từ 0:30 đến 23:52 (dữ liệu cấu trúc của trang khai báo &quot;từ 00:30 -&gt; 23:52&quot;); điểm đánh giá chung của tuyến 4.6/5 từ 19.113 hành khách. Đây là mật độ chuyến mà tuyến xa như Tà Xùa (~5 chuyến/ngày) không thể so được — vì thế ngay cả khi bỏ một chuyến, bạn vẫn còn cả chục chuyến khác trong ngày.</p>
+<p>Chú ý một điểm bất thường của chính nguồn: tiêu đề trang ghi &quot;29 hãng xe&quot;, hộp thông tin ghi &quot;29 nhà xe&quot;, nhưng phần mở đầu của cùng trang lại viết &quot;Đặt mua vé xe 32 nhà xe đi Ninh Bình từ Hà Nội ... 717 chuyến mỗi ngày&quot; — hai con số 29 và 32 cùng xuất hiện trên cùng một trang; danh sách &quot;Nhà xe hỗ trợ đặt vé online&quot; trong dữ liệu cấu trúc liệt kê 26 hãng. Đây là mâu thuẫn của chính trang Vexere tại đúng ngày kiểm tra; con số đáng tin hơn là danh sách hãng bạn nhìn thấy khi tra đúng ngày đi.</p>
+<p>Tuyến này hợp với dạng đi hành hương Tràng An - Bái Đính trong ngày: quãng đường 82 km ~2 giờ theo nguồn, các hãng limousine chạy suốt ngày (05:50 – 20:00 ở Tràng An Limousine, 05:00 – 20:00 chiều về), và điểm trả khách của nhiều hãng nằm ngay vùng du lịch (Bến thuyền Tràng An, Tam Cốc, KDL Tam Cốc Bích Động, Phố cổ Hoa Lư — chi tiết ở phần điểm đón - trả dưới đây).</p>
+<p>Tất cả các mức giá niêm yết dưới đây đều được kiểm tra trực tiếp trên trang tuyến và các trang lọc của Vexere ngày 16/12/2026 — là giá ngày thường tháng 12/2026, không phải bảng giá cao điểm Tết Đinh Mùi 2027 (vé Tết cho tuyến này vẫn chưa được công bố tại ngày kiểm tra).</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-2">Giá vé xe Hà Nội đi Ninh Bình bao nhiêu? (quan sát 16/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Trả lời thẳng câu hỏi &quot;vé xe Hà Nội đi Ninh Bình bao nhiêu&quot;: tại ngày kiểm tra 16/12/2026, dải giá quan sát trên trang tuyến Vexere là 90.000đ – 650.000đ (dữ liệu cấu trúc của trang khai báo &quot;giá vé 90000 -&gt; 650000 VND&quot;), giá vé trung bình của tuyến ghi 370.000 VNĐ. Mức 650.000đ cao nhất xuất hiện trong dải khai báo của nguồn; các mức phổ biến trong bảng tổng hợp của trang nằm quanh 150.000đ – 350.000đ tùy hãng và dòng xe.</p>
 <p>Bảng dưới tổng hợp dải giá theo từng dòng xe, đối chiếu từ trang lọc tương ứng và bảng giá các hãng trên trang tuyến Vexere ngày 16/12/2026. Mức &quot;quan sát thấp nhất&quot; là số thấp nhất hiển thị trong các danh sách đã kiểm tra đúng ngày đó — không phải cam kết giá khi bạn đặt vào ngày khác; giá có thể đổi theo ngày đi, vị trí ghế và khuyến mãi.</p>
-<div class="table-scroll">
+</div>
+<div class="fare-table">
 <table>
-<thead><tr><th>Dòng xe</th><th>Dải giá quan sát 16/12/2026 (nguồn)</th><th>Mức thấp nhất quan sát được</th><th>Mật độ chuyến (trang lọc / FAQ)</th><th>Ghi chú</th></tr></thead>
+<thead><tr><th scope="col">Dòng xe</th><th scope="col">Dải giá quan sát 16/12/2026 (nguồn)</th><th scope="col">Mức thấp nhất quan sát được</th><th scope="col">Mật độ chuyến (trang lọc / FAQ)</th><th scope="col">Ghi chú</th></tr></thead>
 <tbody><tr><td>Ghế ngồi</td><td>90.000đ – 350.000đ (bảng tổng hợp trang tuyến)</td><td>90.000đ — Thành Hưng (Ninh Bình), 07:00 / 07:45, Bến xe Yên Nghĩa → Bến xe Nho Quan</td><td>— (không có trang lọc riêng trong các trang đã kiểm tra)</td><td>FAQ trang tuyến ghi 19 hãng khai thác dòng ghế ngồi; nhiều hãng phổ cập mức 150.000đ (Hà Thành Limousine, Nam Định Limousine, Tiến Tiến)</td></tr>
 <tr><td>Limousine</td><td>140.000đ – 650.000đ (trang lọc limousine)</td><td>140.000đ — Bình Minh Limousine</td><td>~499 chuyến/ngày (0:30 – 23:52)</td><td>FAQ trang tuyến ghi 22 hãng limousine; nhiều hãng bán 180.000đ (X.E Việt Nam, Zotadi, Tràng An Limousine, Hoa Lư Limousine)</td></tr>
 <tr><td>Giường nằm</td><td>150.000đ – 650.000đ (trang lọc giường nằm)</td><td>150.000đ — Tiến Tiến</td><td>~83 chuyến/ngày (0:30 – 23:52)</td><td>Số hãng chưa thống nhất trong nguồn: FAQ trang tuyến ghi 8 hãng, trang lọc ghi 10 nhà xe</td></tr>
 <tr><td>Giường nằm đôi (cabin đôi)</td><td>273.000đ – 350.000đ (bảng tổng hợp + hồ sơ hãng trên trang tuyến)</td><td>273.000đ — Tân Quang Dũng</td><td>— (không có trang lọc riêng trong các trang đã kiểm tra)</td><td>FAQ trang tuyến ghi 3 hãng: Việt Lào (Đà Nẵng) 300.000đ, Tân Quang Dũng 273.000đ, Hiếu Viện 350.000đ</td></tr></tbody>
 </table>
-</div>
 <p class="table-note">Nguồn: trang tuyến tổng và hai trang lọc (limousine, giường nằm) trên vexere.com/vi-VN, kiểm tra ngày 16/12/2026. Toàn bộ là giá ngày thường tháng 12/2026, không phải bảng giá Tết Đinh Mùi 2027; xác thực giá cuối cùng tại bước đặt.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-3">Vé xe limousine Hà Nội đi Ninh Bình: giá, hãng, mật độ (quan sát 16/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Trả lời cho ý định &quot;vé xe limousine hà nội ninh bình&quot;: trang lọc limousine của Vexere (kiểm tra 16/12/2026) ghi ~499 chuyến limousine mỗi ngày &quot;khởi hành liên tục từ 0:30 đến 23:52&quot;, quãng đường trang này ghi khoảng 78 km, giá vé limousine &quot;dao động từ 140000 đồng - 650000 đồng&quot;, và &quot;Giá vé xe limousine đi Ninh Bình từ Hà Nội rẻ nhất là 140000 của hãng xe Bình Minh Limousine&quot;.</p>
 <p>Các mức giá limousine quan sát trên bảng tổng hợp của trang tuyến đều quanh 180.000đ cho nhóm hãng chạy dày: X.E Việt Nam (180.000đ, 05:25 - 20:40), Zotadi (180.000đ, 07:00 - 23:30), Tràng An Limousine (180.000đ, 04:50 - 20:00), Hoa Lư Limousine (180.000đ, 06:00 - 20:00); nhóm giá cao hơn: Hưng Long 350.000đ (09:30 - 23:30), Go24h 350.000đ (05:00 - 22:00, Số 01 Tràng Tiền → Phố cổ Hoa Lư).</p>
 <p>Hai điểm cần đọc kỹ trên chính nguồn: (1) phần giới thiệu của trang lọc limousine ghi &quot;499 chuyến ... bởi 499 nhà xe&quot; — số nhà xe bị lặp đúng bằng số chuyến (lỗi mẫu hiển thị của nguồn; FAQ trang tuyến tổng ghi 22 hãng limousine); (2) danh sách hãng limousine của trang lọc còn có &quot;Quyết Thắng (Hà Tĩnh)&quot; — tên không nằm trong danh sách 22 hãng của trang tuyến tổng. Với giá 140.000đ của Bình Minh Limousine: FAQ trang tuyến xếp hãng này vào nhóm limousine nhưng mức 140.000đ thấp hơn cả nhóm 180.000đ phổ biến — tra kỹ dòng xe và điểm đón khi chọn.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-4">Vé xe giường nằm Hà Nội đi Ninh Bình: giá, hãng, mâu thuẫn số liệu (quan sát 16/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Trả lời cho ý định &quot;vé xe giường nằm hà nội ninh bình&quot;: trang lọc giường nằm của Vexere (kiểm tra 16/12/2026) ghi trung bình ~83 chuyến/ngày &quot;bắt đầu từ 0:30 đến 23:52&quot; &quot;bởi 10 nhà xe: xe Hưng Long, Châu Tịnh, FUTA HÀ SƠN, Việt Lào (Đà Nẵng), G8 SAPA OPEN TOUR vận hành&quot;; hộp thông tin của trang này ghi &quot;Số lượng nhà xe Giường nằm tuyến Hà Nội - Ninh Bình 10 nhà xe&quot;; giá vé giường nằm &quot;dao động từ 150000 đồng - 650000 đồng&quot;, &quot;giá rẻ nhất có mức giá là 150.000 đồng của nhà xe Tiến Tiến&quot; (bảng tổng hợp của trang tuyến ghi Tiến Tiến 07:20 - 19:10, 150.000đ, 4/5).</p>
 <p>Mâu thuẫn cần biết trước khi chọn: FAQ của trang tuyến tổng lại ghi dòng giường nằm chỉ &quot;8 hãng xe&quot; (Tiến Tiến, FUTA HÀ SƠN, G8 SAPA OPEN TOUR, Châu Tịnh, Hiếu Viện, Hưng Long, Bình Thảo, Nam Quỳnh Anh) — trong khi trang lọc ghi 10 nhà xe; hai trang của cùng nguồn Vexere chưa thống nhất số hãng dòng giường nằm tại ngày kiểm tra. Ngoài ra dòng giới thiệu của trang lọc ghi &quot;83 chuyến ... bởi 83 nhà xe&quot; — cùng kiểu lặp số chuyến thành số nhà xe như trang lọc limousine (lỗi mẫu hiển thị của nguồn).</p>
 <p>Đặt line giường nằm cho tuyến 82 km này cần cân nhắc: phần lớn chuyến ngắn 2 giờ nên ghế ngồi và limousine đã đủ cho hành trình hành hương trong ngày; nhóm giường nằm hữu dụng nhất là các khung đêm đầu tiên (0:30 – 01:20 của Nam Quỳnh Anh và FUTA HÀ SƠN — bảng tổng hợp ghi Nam Quỳnh Anh 00:30 - 23:00, FUTA HÀ SƠN 01:20 - 23:52) nếu bạn muốn tới Ninh Bình từ rất sớm.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-5">Xe giường nằm đôi (cabin đôi) Hà Nội – Ninh Bình: 3 hãng, giá nào (quan sát 16/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Trả lời câu hỏi dòng cabin đôi: FAQ của trang tuyến Vexere (kiểm tra 16/12/2026) ghi &quot;Hiện tại có 3 hãng xe khai thác dòng xe Limousine giường đôi trên tuyến đường này là xe Tân Quang Dũng, Việt Lào (Đà Nẵng), Hiếu Viện&quot;. Số liệu bảng tổng hợp và hồ sơ của chính trang: Việt Lào (Đà Nẵng) — 1 giờ xuất phát 08:30 (đến 10:30), &quot;giường nằm đôi 300000đ/vé&quot; và &quot;limousine 300000đ/vé&quot;, đón 82 P. Trần Vỹ (Văn phòng Hà Nội), trả Bến xe Đồng Gừng / ĐT491C, Van Lam, Hoa Lư, đánh giá 4.7/5 từ 1424 đánh giá; Tân Quang Dũng — bảng ghi 07:00 - 20:00, 58 Trần Vỹ → Bến xe Đồng Gừng, 273.000đ, 3.9/5; Hiếu Viện — bảng ghi 13:30 - 16:06, 01 Ngọc Hồi → Đường 491, 350.000đ, 4.6/5.</p>
 <p>Khác với tuyến núi (Tà Xùa: cabin đôi chỉ chạy đêm 21:46 – 22:00), cabin đôi của tuyến ngắn Hà Nội – Ninh Bình quan sát được chạy giờ daylight (08:30 ở Việt Lào; 07:00 - 20:00 ở Tân Quang Dũng; 13:30 - 16:06 ở Hiếu Viện) — phù hợp nhóm đi cặp đôi muốn không gian riêng cho chặng 2 giờ, không phải dạng &quot;lên xe ngủ qua đêm&quot;.</p>
-<div class="table-scroll">
+</div>
+<div class="fare-table">
 <table>
-<thead><tr><th>Hãng (giường nằm đôi)</th><th>Giá quan sát 16/12/2026</th><th>Giờ chạy (bảng tổng hợp/hồ sơ)</th><th>Điểm đón → điểm trả</th><th>Đánh giá Vexere</th></tr></thead>
+<thead><tr><th scope="col">Hãng (giường nằm đôi)</th><th scope="col">Giá quan sát 16/12/2026</th><th scope="col">Giờ chạy (bảng tổng hợp/hồ sơ)</th><th scope="col">Điểm đón → điểm trả</th><th scope="col">Đánh giá Vexere</th></tr></thead>
 <tbody><tr><td>Việt Lào (Đà Nẵng)</td><td>300.000đ (hồ sơ: giường nằm đôi và limousine cùng 300000đ/vé)</td><td>08:30 (đến 10:30)</td><td>82 P. Trần Vỹ (Văn phòng Hà Nội) → Bến xe Đồng Gừng / ĐT491C, Van Lam, Hoa Lư</td><td>4.7/5 (1424 đánh giá)</td></tr>
 <tr><td>Tân Quang Dũng</td><td>273.000đ (bảng tổng hợp)</td><td>07:00 - 20:00</td><td>58 Trần Vỹ → Bến xe Đồng Gừng</td><td>3.9/5</td></tr>
 <tr><td>Hiếu Viện</td><td>350.000đ (bảng tổng hợp)</td><td>13:30 - 16:06</td><td>01 Ngọc Hồi → Đường 491</td><td>4.6/5</td></tr></tbody>
 </table>
-</div>
 <p class="table-note">Nguồn: FAQ dòng xe, bảng tổng hợp và hồ sơ từng hãng trên trang tuyến Hà Nội – Ninh Bình, Vexere (kiểm tra 16/12/2026). Giá có thể đổi theo ngày đi và khuyến mãi — xác thực tại bước đặt.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-6">Điểm đón – điểm trả: xuống đúng Tràng An, Tam Cốc, Hoa Lư (quan sát 16/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Đây là phần đáng chọn kỹ nhất cho chuyến hành hương Tràng An - Bái Đính: cùng tuyến nhưng các hãng trả khách ở các điểm khác nhau, trong đó nhiều điểm nằm ngay vùng du lịch Ninh Bình. Quan sát trên bảng tổng hợp và hồ sơ hãng của trang tuyến Vexere ngày 16/12/2026: Bình An Limousine trả tại &quot;Bến thuyền Tràng An, Tràng An&quot; (160.000đ, 06:00 - 20:15, đón 160 Trần Quang Khải phố cổ Hà Nội — thẻ hãng ghi dòng &quot;Limousine 29 Ghế VIP&quot; và &quot;Limousine 11&quot;); Daiichi Travel trả tại &quot;Điểm bán vé KDL Tam Cốc Bích Động, Van Lam, Hoa Lư&quot; (200.000đ, 08:00 - 16:00, đón 172 Trần Quang Khải); Zotadi trả &quot;Tràng An&quot; và &quot;Tam Điệp&quot; (thẻ hãng ghi điểm đến &quot;Tràng An&quot;, dòng &quot;Limo Green&quot;); Tam Coc Queen Travel trả &quot;Tam Coc Rd, Tam Coc, Hoa Lư&quot; (310.000đ); Go24h trả &quot;Phố cổ Hoa Lư&quot; (350.000đ); HKA GO trả &quot;Phố cổ Hoa Lư&quot; và &quot;Vòng xoay Tam Cốc (cây xăng)&quot;; Việt Lào (Đà Nẵng) trả &quot;ĐT491C, Van Lam, Hoa Lư&quot; (300.000đ).</p>
 <p>Điểm đón phía Hà Nội trải từ phố cổ ra phía nam: 160 Trần Quang Khải và 172 Trần Quang Khải (phố cổ), Số 72 Trần Nhân Tông (Hai Bà Trưng), Số 01 Tràng Tiền, Văn phòng Phố Vọng và 56 Phố Vọng, CC N5 Đồng Tàu Thịnh Liệt, Bến xe Nước Ngầm / 01 Ngọc Hồi, Bến xe Yên Nghĩa, Mỹ Đình (66 Nguyễn Hoàng, Số 1 ngõ 2 Đình Thôn), 105 Hoàng Quốc Việt, 82/58 Trần Vỹ... — chọn điểm đón gần bạn trước, rồi mới so giá.</p>
 <p>Riêng chuyến về Chùa Bái Đính: trong các trang đã kiểm tra, nội dung liên quan trực tiếp đến Bái Đính là một đánh giá khách hiển thị ngay trên thẻ hãng X.E Việt Nam — mô tả hãng hỗ trợ xe trung chuyển từ văn phòng 251 Lương Văn Thăng (phường Hoa Lư) đến Chùa Bái Đính (phường Tây Hoa Lư) ~20km, đưa đón 2 chiều, &quot;phí thu thêm chỉ có 45.000đ&quot;. Đây là trải nghiệm của một hành khách ghi trên trang tại ngày kiểm tra, không phải bảng giá công bố của hãng — nếu Bái Đính là điểm đến chính của bạn, hãy xác nhận lại dịch vụ trung chuyển này với hãng khi đặt.</p>
+</div>
 <aside class="callout">
-<p class="callout-title">Điểm trả gần bến thuyền Tràng An nhất trong danh sách đã kiểm tra</p>
-<p class="callout-text">Bình An Limousine (160.000đ, 06:00 - 20:15) trả khách ngay &quot;Bến thuyền Tràng An, Tràng An&quot;; Daiichi Travel (200.000đ, 08:00 - 16:00) trả tại điểm bán vé KDL Tam Cốc Bích Động. Hai điểm này cho quãng bộ ngắn nhất tới khu du lịch theo danh sách điểm trả đã kiểm tra ngày 16/12/2026.</p>
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.6v.2"/></svg>
+<div><p class="callout-title">Điểm trả gần bến thuyền Tràng An nhất trong danh sách đã kiểm tra</p><p class="callout-text">Bình An Limousine (160.000đ, 06:00 - 20:15) trả khách ngay &quot;Bến thuyền Tràng An, Tràng An&quot;; Daiichi Travel (200.000đ, 08:00 - 16:00) trả tại điểm bán vé KDL Tam Cốc Bích Động. Hai điểm này cho quãng bộ ngắn nhất tới khu du lịch theo danh sách điểm trả đã kiểm tra ngày 16/12/2026.</p></div>
 </aside>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-7">Xe Hà Nội đi Ninh Bình đón tại sân bay Nội Bài: quan sát thực tế ngày 16/12/2026</h2>
+</div>
+<div class="prose">
 <p>Khác với tuyến Hà Nội – Tà Xùa mà VTM Booking kiểm tra cùng ngày (không trang nào của tuyến đó liệt kê điểm đón Nội Bài), tuyến Hà Nội – Ninh Bình CÓ hãng đón tại sân bay theo các trang đã kiểm tra ngày 16/12/2026: hồ sơ hãng Zotadi ghi điểm đón &quot;Sân bay Nội Bài&quot; cùng &quot;Văn phòng Zotadi&quot;, điểm trả &quot;Tam Điệp&quot; và &quot;Tràng An&quot;, vé ghế ngồi 180.000đ, các giờ hiển thị 07:00 – 10:30, đánh giá 4.8/5 (71 đánh giá); hồ sơ HKA GO ghi điểm đón gồm &quot;Sân bay Nội Bài&quot; cùng &quot;Caffe Nhất Long&quot;, &quot;Ocean Park 1&quot;, &quot;Vincom Plaza Long Biên&quot; (bảng tổng hợp ghi HKA GO 06:45 - 19:40, 130.000đ, 4.7/5); hồ sơ Tràng An Limousine ghi điểm đón &quot;Sảnh Nội Địa (T1) - Sân bay Nội Bài&quot; cùng &quot;Văn phòng 23 Tú Mỡ&quot; và &quot;Văn phòng Phố Vọng&quot;, vé 180.000đ.</p>
 <p>Hai lưu ý khi hạ cánh và ghé thẳng Ninh Bình: (1) điểm đón ghi rõ nhất là sảnh ĐẾN (arrivals) ga T1 — sảnh nội địa; nếu bạn hạ cánh ở ga T2 (quốc tế), cần di chuyển sang T1 hoặc hỏi hãng về điểm đón thay thế trước khi đặt — mức này không nằm trong các trang đã kiểm tra nên bài không nêu con số; (2) giờ đón sân bay hiển thị trong hồ sơ là các giờ chuyến của hãng (07:00 – 10:30 ở Zotadi), không phải giờ đón theo chuyến bay — chọn giờ chuyến trễ hơn giờ hạ cánh của bạn ít nhất 1 – 1,5 tiếng để kịp ra điểm đón, và xác nhận lại với hãng qua tổng đài Vexere 1900 888684.</p>
+</div>
 <aside class="callout">
-<p class="callout-title">Vì sao bài này ghi rõ &quot;có&quot; đón sân bay nhưng vẫn kêu gọi xác nhận?</p>
-<p class="callout-text">Trang này chỉ ghi những gì nguồn hiển thị đúng ngày kiểm tra. Ngày 16/12/2026, ba hãng Zotadi, HKA GO, Tràng An Limousine có điểm đón ghi tên &quot;Sân bay Nội Bài&quot; / &quot;Sảnh Nội Địa (T1)&quot; trên trang tuyến. Điều kiện kèm theo (phụ phí nếu có, điểm hẹn cụ thể, hành lý) không nằm trong các trang đã kiểm tra — hãy xác nhận khi đặt thay vì tự suy đoán.</p>
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.6v.2"/></svg>
+<div><p class="callout-title">Vì sao bài này ghi rõ &quot;có&quot; đón sân bay nhưng vẫn kêu gọi xác nhận?</p><p class="callout-text">Trang này chỉ ghi những gì nguồn hiển thị đúng ngày kiểm tra. Ngày 16/12/2026, ba hãng Zotadi, HKA GO, Tràng An Limousine có điểm đón ghi tên &quot;Sân bay Nội Bài&quot; / &quot;Sảnh Nội Địa (T1)&quot; trên trang tuyến. Điều kiện kèm theo (phụ phí nếu có, điểm hẹn cụ thể, hành lý) không nằm trong các trang đã kiểm tra — hãy xác nhận khi đặt thay vì tự suy đoán.</p></div>
 </aside>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-8">Đi trong ngày khứ hồi Hà Nội – Ninh Bình: lịch quan sát được (kiểm tra 16/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Trả lời cho ý định &quot;vé xe khứ hồi hà nội ninh bình&quot;: lịch khứ hồi trong ngày quan sát được rõ nhất qua chính Tràng An Limousine — hãng chạy đúng 2 tuyến &quot;Hà Nội - Ninh Bình&quot; và &quot;Ninh Bình - Hà Nội&quot; (trang hãng ghi &quot;Các tuyến đường của nhà xe Tràng An Limousine bao gồm: đi Ninh Bình từ Hà Nội, đi Hà Nội từ Ninh Bình&quot;). Chiều đi: bảng giá hãng ghi &quot;tuyến Hà Nội - Ninh Bình ghế ngồi, limousine 05:50 - 20:00 180,000 VND&quot;, giờ xuất phát hiển thị 05:50 – 14:50 và 06:00 – 15:00 (hai bộ giờ ghi trên trang), thời gian khoảng 1.3 giờ, đón &quot;Văn phòng 23 Tú Mỡ&quot; và &quot;Văn phòng Phố Vọng&quot;, trả &quot;Văn phòng Ninh Bình&quot;. Chiều về: &quot;tuyến Ninh Bình - Hà Nội ghế ngồi, limousine 05:00 - 20:00 180,000 VND&quot;, giờ xuất phát 05:00 – 14:00 (liên tục theo giờ), ~1.3 giờ, đón &quot;Văn phòng Ninh Bình&quot; (địa chỉ Số 47 Nguyễn Huệ, Nam Bình), trả &quot;23 Tú Mỡ&quot; và &quot;Phố Vọng&quot;.</p>
 <p>Lịch một ngày hành hương Tràng An - Bái Đính hợp lý theo đúng số liệu nguồn: chuyến sáng từ Hà Nội (05:50 – 07:50 ở Tràng An Limousine, hoặc giờ sớm hơn của hãng khác — tuyến chạy từ 0:30), tới nơi sau ~1,3 – 2 giờ; chiều ngược lại bắt đầu 05:00 – 14:00 (Tràng An Limousine) và tuyến nói chung chạy tới 23:52, nên còn nhiều chuyến về muộn sau giờ thăm quan. Ghi chú minh bạch: bảng giờ của cùng hãng có lệch giữa các phần của nguồn — bảng giá hãng ghi 05:50 - 20:00 / 05:00 - 20:00 (hai đầu khung), hồ sơ hiển thị chi tiết từng giờ tới 14:50/15:00 và 14:00; hãy tra đúng ngày đi để thấy giờ thật còn chỗ.</p>
 <p>Cách đặt khứ hồi trên chính trang tìm kiếm của Vexere: hộp tìm kiếm có nút &quot;Thêm ngày về&quot; ngay cạnh ô ngày đi — chọn ngày về ngay từ đầu để xem giá cả hai chiều trong một lần tra. Ngoài Tràng An Limousine, các hãng chạy dày khác (X.E Việt Nam 05:25 - 20:40, Hà Thành Limousine 06:00 - 20:00, Nam Định Limousine 05:35 - 19:35, Zotadi 07:00 - 23:30) đều đủ khung để đi sáng - về tối trong ngày.</p>
-<div class="table-scroll">
+</div>
+<div class="fare-table">
 <table>
-<thead><tr><th>Chiều (Tràng An Limousine)</th><th>Khung giờ (bảng giá hãng)</th><th>Giờ chi tiết hiển thị (hồ sơ)</th><th>Giá</th><th>Thời gian</th></tr></thead>
+<thead><tr><th scope="col">Chiều (Tràng An Limousine)</th><th scope="col">Khung giờ (bảng giá hãng)</th><th scope="col">Giờ chi tiết hiển thị (hồ sơ)</th><th scope="col">Giá</th><th scope="col">Thời gian</th></tr></thead>
 <tbody><tr><td>Hà Nội → Ninh Bình</td><td>05:50 - 20:00</td><td>05:50, 06:50, 07:50, 08:50, 09:50, 10:50, 11:50, 12:50, 13:50, 14:50 và 06:00 → 15:00 (theo giờ)</td><td>180.000đ (ghế ngồi và limousine cùng giá)</td><td>~1.3 giờ</td></tr>
 <tr><td>Ninh Bình → Hà Nội</td><td>05:00 - 20:00</td><td>05:00, 06:00, 07:00, 08:00, 09:00, 10:00, 11:00, 12:00, 13:00, 14:00</td><td>180.000đ (ghế ngồi và limousine cùng giá)</td><td>~1.3 giờ</td></tr></tbody>
 </table>
-</div>
 <p class="table-note">Nguồn: trang hãng Tràng An Limousine trên vexere.com/vi-VN (kiểm tra 16/12/2026; trang không hiển thị dòng &quot;Ngày cập nhật&quot;). Giờ có thể đổi theo ngày đi — tra lại đúng ngày của bạn trước khi đặt.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-9">Hãng xe Hà Nội đi Ninh Bình nào được đánh giá tốt? (quan sát 16/12/2026)</h2>
+</div>
+<div class="prose">
 <p>FAQ của trang tuyến Vexere (kiểm tra 16/12/2026) trả lời &quot;nhà xe đi Ninh Bình từ Hà Nội được đánh giá chất lượng tốt nhất là những nhà xe Thành Hưng (Ninh Bình), Hà Thành Limousine (Nam Định), Nam Định Limousine&quot;. Số liệu chi tiết của chính các hãng này trong phần hồ sơ: Thành Hưng 5.0/5 từ 2 đánh giá (con số rất nhỏ — xếp hạng &quot;tốt nhất&quot; dựa trên mẫu đánh giá nhỏ, đọc với sự cân nhắc đó); Hà Thành Limousine 5.0/5 từ 44 đánh giá (150.000đ, 06:00 – 15:00 theo giờ, đón CC N5 Đồng Tàu, trả Phố Cổ Hoa Lư); Nam Định Limousine 4.9/5 từ 181 đánh giá (150.000đ cả ghế ngồi và limousine, 05:35 – 12:35 cùng 15:35, 17:05, đón đối diện 247 Lê Duẩn, trả Ngã tư Chợ Lợn).</p>
 <p>Nhóm rating cao có mẫu đánh giá lớn: X.E Việt Nam 4.8/5 với 2.379 đánh giá trên thẻ hãng (hồ sơ ghi &quot;4.8/5 dựa trên 2373 đánh giá&quot; — hai số của cùng nguồn), tuyến 05:25 - 20:40, 180.000đ cả ghế ngồi và limousine, nhãn &quot;Xác nhận tức thì&quot;; Zotadi 4.8/5 (71 đánh giá, dòng &quot;Limo Green&quot;, 07:00 - 23:30, 180.000đ); Tràng An Limousine — chính hãng này cho thấy ba bộ số đánh giá khác nhau trên cùng nguồn cùng ngày: 4.6/5 (1305 đánh giá) trên thẻ hãng ở trang tuyến, 4.5/5 (1288 đánh giá) trong hồ sơ của trang tuyến, và 4.3/5 (1306 đánh giá) trên trang hãng riêng của hãng. Với các con số chưa khớp, hướng đọc an toàn là xem phần nhận xét chi tiết của hãng trên trang hãng trước khi chọn.</p>
 <p>Hạng mục &quot;rẻ nhất&quot;: FAQ trang tuyến ghi &quot;Vé xe rẻ nhất có mức giá là 90.000 đồng của nhà xe Thành Hưng (Ninh Bình)&quot; — ghế ngồi 90.000đ, 07:00 / 07:45 từ Bến xe Yên Nghĩa (đón thêm Xuân Mai) tới Bến xe Nho Quan. Lưu ý: Bến xe Nho Quan là điểm trả vùng Nho Quan, KHÔNG phải trung tâm Tràng An - Tam Cốc; nếu đích của bạn là khu du lịch Tràng An, các hãng trả Bến thuyền Tràng An / Tam Cốc ở phần trên sẽ gần đích hơn dù giá cao hơn.</p>
+</div>
 <aside class="callout">
-<p class="callout-title">Ba điểm số liệu chưa khớp của nguồn (ghi lại nguyên trạng 16/12/2026)</p>
-<p class="callout-text">(1) Số hãng: tiêu đề 29 vs phần mở đầu 32 vs danh sách online 26; (2) dòng giường nằm: FAQ trang tuyến 8 hãng vs trang lọc 10 nhà xe; (3) rating Tràng An Limousine: 4.6 (1305) — 4.5 (1288) — 4.3 (1306) trên ba chỗ của cùng nguồn. Bài giữ nguyên các số của từng phần nguồn thay vì &quot;làm tròn&quot; thành một con số duy nhất.</p>
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.6v.2"/></svg>
+<div><p class="callout-title">Ba điểm số liệu chưa khớp của nguồn (ghi lại nguyên trạng 16/12/2026)</p><p class="callout-text">(1) Số hãng: tiêu đề 29 vs phần mở đầu 32 vs danh sách online 26; (2) dòng giường nằm: FAQ trang tuyến 8 hãng vs trang lọc 10 nhà xe; (3) rating Tràng An Limousine: 4.6 (1305) — 4.5 (1288) — 4.3 (1306) trên ba chỗ của cùng nguồn. Bài giữ nguyên các số của từng phần nguồn thay vì &quot;làm tròn&quot; thành một con số duy nhất.</p></div>
 </aside>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-10">Cách đặt vé xe Hà Nội đi Ninh Bình trên Vexere (5 bước theo hướng dẫn của trang tuyến)</h2>
+</div>
+<div class="prose">
 <p>Hướng dẫn đặt vé hiển thị trên chính trang tuyến Vexere (kiểm tra 16/12/2026) gồm 5 bước: (1) truy cập website Vexere hoặc mở app trên CH Play / App Store; (2) chọn điểm đi, điểm đến, ngày đi rồi bấm &quot;TÌM VÉ XE&quot;; (3) chọn hãng xe và giờ khởi hành phù hợp; (4) chọn vị trí giường/ghế, điểm đón, điểm trả và nhập thông tin hành khách; (5) chọn hình thức thanh toán và hoàn tất.</p>
 <p>Vexere ghi hỗ trợ 06 hình thức thanh toán: tiền mặt tại cửa hàng tiện lợi và siêu thị, thẻ quốc tế (Visa, Master Card, JCB), thẻ ATM đăng ký thanh toán trực tuyến (internet banking), chuyển khoản ngân hàng, và các ví MoMo/ZaloPay/AirPay/VNPay. Sau khi thanh toán thành công, Vexere gửi tin nhắn/email xác nhận; hướng dẫn trên trang ghi nhớ có mặt tại điểm đón trước 30 phút giờ khởi hành; trang kiểm tra tình trạng vé: vexere.com/vi-VN/booking/ticketinfo. Tổng đài tư vấn, đặt vé ghi trên trang: 1900 888684.</p>
 <p>Bạn có thể bắt đầu từ thẻ đặt vé Vexere ở đầu bài (liên kết tiếp thị) hoặc các đường dẫn tuyến trực tiếp ở phần Nguồn cuối trang. Banner đầu trang tuyến ghi chính sách &quot;Cam kết hoàn 150% nếu nhà xe không cung cấp dịch vụ vận chuyển (*)&quot; — điều kiện theo đúng nội dung (*) trên trang Vexere; các thẻ hãng của tuyến còn hiển thị nhãn &quot;Xác nhận tức thì&quot; và &quot;KHÔNG CẦN THANH TOÁN TRƯỚC&quot; (quan sát trên thẻ Bình An Limousine). Với tuyến dày chuyến như này, ưu tiên của bạn là khóa đúng điểm đón - điểm trả chứ không phải giành chỗ sớm — nhưng nếu đi cuối tuần hoặc cao điểm lễ, đặt sớm vẫn giúp chọn đúng khung giờ đẹp.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-11">Vé xe Tết Đinh Mùi 2027 tuyến Hà Nội – Ninh Bình: trạng thái mở bán (kiểm tra 16/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Phần này là bối cảnh cho đợt cao điểm Tết — KHÔNG phải dự báo hay bảng giá vé Tết 2027 cho tuyến Hà Nội – Ninh Bình.</p>
 <p>Trạng thái trên trang tuyến Vexere ngày 16/12/2026: mục &quot;Đặt vé xe Tết 2027 từ Hà Nội đi Ninh Bình&quot; ghi &quot;Vé xe tết 2027 từ Hà Nội đi Ninh Bình vẫn chưa được công bố. Vexere.com sẽ sớm thông báo ... giá vé, lịch trình, ngày giờ bán vé của các hãng xe khách đi tuyến đường Hà Nội - Ninh Bình và Ninh Bình - Hà Nội ngay khi có thông tin từ các hãng xe&quot; — tức chưa mở bán cho CẢ HAI CHIỀU tại ngày kiểm tra. Vì vậy mọi mức giá trong bài (90.000đ – 650.000đ) là giá ngày thường tháng 12/2026.</p>
 <p>Với kế hoạch hành hương Tràng An - Bái Đính dịp Tết Đinh Mùi 2027, ý nghĩa thực tế của trạng thái &quot;chưa công bố&quot; là: chưa thể khóa giá vé Tết theo các con số trong bài; khi Vexere mở bán vé Tết cho tuyến này, các con số có thể khác hẳn giá ngày thường. Hành động hợp lý là theo dõi mục vé Tết của trang tuyến, đặt ngay khi mở bán (đặt qua thẻ vé ở đầu bài hoặc đường dẫn tuyến ở phần Nguồn), và giữ xác nhận vé + điều kiện đổi trả đúng như hướng dẫn 5 bước ở phần đặt vé.</p>
+</div>
 <aside class="callout">
-<p class="callout-title">Không suy đoán giá vé xe Tết 2027</p>
-<p class="callout-text">Các mức 90.000đ – 650.000đ trong bài là giá ngày thường quan sát ngày 16/12/2026. Nếu bạn đặt cho tuần giáp Tết Đinh Mùi 2027 (quanh 04 – 10/02/2027), hãy chọn đúng ngày khởi hành trên Vexere và xác thực giá cuối + điều kiện đổi trả ngay tại bước đặt.</p>
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.6v.2"/></svg>
+<div><p class="callout-title">Không suy đoán giá vé xe Tết 2027</p><p class="callout-text">Các mức 90.000đ – 650.000đ trong bài là giá ngày thường quan sát ngày 16/12/2026. Nếu bạn đặt cho tuần giáp Tết Đinh Mùi 2027 (quanh 04 – 10/02/2027), hãy chọn đúng ngày khởi hành trên Vexere và xác thực giá cuối + điều kiện đổi trả ngay tại bước đặt.</p></div>
 </aside>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-12">Câu hỏi thường gặp</h2>
+</div>
+<div class="faq">
 <details class="faq-item">
-<summary>Vé xe Hà Nội đi Ninh Bình bao nhiêu tiền?</summary>
-<p class="faq-body">Tại ngày kiểm tra 16/12/2026, dải giá quan sát trên trang tuyến Vexere là 90.000đ – 650.000đ (dữ liệu cấu trúc khai báo 90000 → 650000 VND), giá vé trung bình của tuyến ghi 370.000đ. Theo dòng xe: ghế ngồi thấp nhất 90.000đ (Thành Hưng), phổ biến 150.000đ – 180.000đ; limousine 140.000đ – 650.000đ (thấp nhất Bình Minh Limousine, phổ biến 180.000đ); giường nằm 150.000đ – 650.000đ (thấp nhất Tiến Tiến); giường nằm đôi 273.000đ – 350.000đ (3 hãng). Giá ngày thường tháng 12/2026 — xác thực giá theo ngày đi của bạn tại bước đặt.</p>
+<summary><span class="sum-label">Vé xe Hà Nội đi Ninh Bình bao nhiêu tiền?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Tại ngày kiểm tra 16/12/2026, dải giá quan sát trên trang tuyến Vexere là 90.000đ – 650.000đ (dữ liệu cấu trúc khai báo 90000 → 650000 VND), giá vé trung bình của tuyến ghi 370.000đ. Theo dòng xe: ghế ngồi thấp nhất 90.000đ (Thành Hưng), phổ biến 150.000đ – 180.000đ; limousine 140.000đ – 650.000đ (thấp nhất Bình Minh Limousine, phổ biến 180.000đ); giường nằm 150.000đ – 650.000đ (thấp nhất Tiến Tiến); giường nằm đôi 273.000đ – 350.000đ (3 hãng). Giá ngày thường tháng 12/2026 — xác thực giá theo ngày đi của bạn tại bước đặt.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Vé xe Hà Nội đi Ninh Bình mấy giờ một chuyến, mấy tiếng tới nơi?</summary>
-<p class="faq-body">Trang tuyến Vexere (kiểm tra 16/12/2026) ghi trung bình ~717 chuyến/ngày chạy từ 0:30 đến 23:52 của 29 nhà xe; thời gian di chuyển khoảng 2 giờ &quot;nếu mật độ giao thông thuận lợi&quot;, quãng đường 82 km. Riêng Tràng An Limousine ghi thời gian ~1.3 giờ mỗi chiều; các thẻ hãng hiển thị 1h20m – 2h20m tùy hãng. Chuyến sớm nhất 0:30, muộn nhất 23:52 (FAQ ghi cả hai khung này của Nam Quỳnh Anh, trong khi bảng tổng hợp cùng trang ghi 23:52 thuộc FUTA HÀ SƠN — hai phần của nguồn chưa thống nhất).</p>
+<summary><span class="sum-label">Vé xe Hà Nội đi Ninh Bình mấy giờ một chuyến, mấy tiếng tới nơi?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Trang tuyến Vexere (kiểm tra 16/12/2026) ghi trung bình ~717 chuyến/ngày chạy từ 0:30 đến 23:52 của 29 nhà xe; thời gian di chuyển khoảng 2 giờ &quot;nếu mật độ giao thông thuận lợi&quot;, quãng đường 82 km. Riêng Tràng An Limousine ghi thời gian ~1.3 giờ mỗi chiều; các thẻ hãng hiển thị 1h20m – 2h20m tùy hãng. Chuyến sớm nhất 0:30, muộn nhất 23:52 (FAQ ghi cả hai khung này của Nam Quỳnh Anh, trong khi bảng tổng hợp cùng trang ghi 23:52 thuộc FUTA HÀ SƠN — hai phần của nguồn chưa thống nhất).</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Vé xe limousine Hà Nội đi Ninh Bình giá bao nhiêu, có hãng nào?</summary>
-<p class="faq-body">Trang lọc limousine của Vexere (16/12/2026): ~499 chuyến/ngày (0:30 – 23:52), giá 140.000đ – 650.000đ, rẻ nhất 140.000đ của Bình Minh Limousine; FAQ trang tuyến ghi 22 hãng limousine (Bình Minh, Nam Định, Bình An, Duy Khang, Tràng An, Hoa Lư, FUTA HÀ SƠN, X.E Việt Nam...). Nhóm chạy dày giá phổ biến 180.000đ: X.E Việt Nam (05:25 - 20:40), Zotadi (07:00 - 23:30), Tràng An Limousine (04:50 - 20:00), Hoa Lư Limousine (06:00 - 20:00). Lưu ý: phần giới thiệu của trang lọc ghi &quot;499 nhà xe&quot; (lặp số chuyến — lỗi mẫu của nguồn).</p>
+<summary><span class="sum-label">Vé xe limousine Hà Nội đi Ninh Bình giá bao nhiêu, có hãng nào?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Trang lọc limousine của Vexere (16/12/2026): ~499 chuyến/ngày (0:30 – 23:52), giá 140.000đ – 650.000đ, rẻ nhất 140.000đ của Bình Minh Limousine; FAQ trang tuyến ghi 22 hãng limousine (Bình Minh, Nam Định, Bình An, Duy Khang, Tràng An, Hoa Lư, FUTA HÀ SƠN, X.E Việt Nam...). Nhóm chạy dày giá phổ biến 180.000đ: X.E Việt Nam (05:25 - 20:40), Zotadi (07:00 - 23:30), Tràng An Limousine (04:50 - 20:00), Hoa Lư Limousine (06:00 - 20:00). Lưu ý: phần giới thiệu của trang lọc ghi &quot;499 nhà xe&quot; (lặp số chuyến — lỗi mẫu của nguồn).</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Vé xe giường nằm Hà Nội đi Ninh Bình có hãng nào, giá gì?</summary>
-<p class="faq-body">Trang lọc giường nằm của Vexere (16/12/2026): ~83 chuyến/ngày, 0:30 – 23:52, &quot;bởi 10 nhà xe&quot; (Hưng Long, Châu Tịnh, FUTA HÀ SƠN, Việt Lào (Đà Nẵng), G8 SAPA OPEN TOUR...), giá 150.000đ – 650.000đ, rẻ nhất 150.000đ của Tiến Tiến. Mâu thuẫn nguồn: FAQ trang tuyến tổng ghi dòng giường nằm chỉ 8 hãng — hai trang của cùng nguồn chưa thống nhất số hãng tại ngày kiểm tra. Với chặng 2 giờ, ghế ngồi/limousine vẫn là lựa chọn phổ biến cho hành trình trong ngày.</p>
+<summary><span class="sum-label">Vé xe giường nằm Hà Nội đi Ninh Bình có hãng nào, giá gì?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Trang lọc giường nằm của Vexere (16/12/2026): ~83 chuyến/ngày, 0:30 – 23:52, &quot;bởi 10 nhà xe&quot; (Hưng Long, Châu Tịnh, FUTA HÀ SƠN, Việt Lào (Đà Nẵng), G8 SAPA OPEN TOUR...), giá 150.000đ – 650.000đ, rẻ nhất 150.000đ của Tiến Tiến. Mâu thuẫn nguồn: FAQ trang tuyến tổng ghi dòng giường nằm chỉ 8 hãng — hai trang của cùng nguồn chưa thống nhất số hãng tại ngày kiểm tra. Với chặng 2 giờ, ghế ngồi/limousine vẫn là lựa chọn phổ biến cho hành trình trong ngày.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Xe Hà Nội đi Ninh Bình hãng nào rẻ nhất?</summary>
-<p class="faq-body">Theo FAQ của trang tuyến Vexere (kiểm tra 16/12/2026): &quot;Vé xe rẻ nhất có mức giá là 90.000 đồng của nhà xe Thành Hưng (Ninh Bình)&quot; — ghế ngồi, 07:00 / 07:45 từ Bến xe Yên Nghĩa (đón thêm Xuân Mai) tới Bến xe Nho Quan, 5.0/5 nhưng chỉ từ 2 đánh giá. Các mức rẻ phổ biến khác: 150.000đ của Hà Thành Limousine (trả Phố Cổ Hoa Lư), Nam Định Limousine (150.000đ cả ghế và limousine), Tiến Tiến (150.000đ, 07:20 - 19:10), 130.000đ của HKA GO trong bảng tổng hợp. Nếu đích là Tràng An/Tam Cốc, cân nhắc hãng trả Bến thuyền Tràng An (Bình An 160.000đ) hoặc KDL Tam Cốc Bích Động (Daiichi 200.000đ) để bớt quãng đường nối.</p>
+<summary><span class="sum-label">Xe Hà Nội đi Ninh Bình hãng nào rẻ nhất?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Theo FAQ của trang tuyến Vexere (kiểm tra 16/12/2026): &quot;Vé xe rẻ nhất có mức giá là 90.000 đồng của nhà xe Thành Hưng (Ninh Bình)&quot; — ghế ngồi, 07:00 / 07:45 từ Bến xe Yên Nghĩa (đón thêm Xuân Mai) tới Bến xe Nho Quan, 5.0/5 nhưng chỉ từ 2 đánh giá. Các mức rẻ phổ biến khác: 150.000đ của Hà Thành Limousine (trả Phố Cổ Hoa Lư), Nam Định Limousine (150.000đ cả ghế và limousine), Tiến Tiến (150.000đ, 07:20 - 19:10), 130.000đ của HKA GO trong bảng tổng hợp. Nếu đích là Tràng An/Tam Cốc, cân nhắc hãng trả Bến thuyền Tràng An (Bình An 160.000đ) hoặc KDL Tam Cốc Bích Động (Daiichi 200.000đ) để bớt quãng đường nối.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Đi Ninh Bình trong ngày khứ hồi được không?</summary>
-<p class="faq-body">Lịch quan sát được ngày 16/12/2026 cho phép: Tràng An Limousine chạy đúng hai chiều — Hà Nội → Ninh Bình 05:50 - 20:00 (giờ chi tiết 05:50 – 14:50 và 06:00 – 15:00) và Ninh Bình → Hà Nội 05:00 - 20:00 (giờ chi tiết 05:00 – 14:00), cùng giá 180.000đ/chiều, ~1.3 giờ mỗi chiều; toàn tuyến chạy 0:30 – 23:52 với ~717 chuyến/ngày nên còn nhiều lựa chọn về muộn. Trên hộp tìm kiếm Vexere có nút &quot;Thêm ngày về&quot; để khóa cả hai chiều trong một lần tra. Vé Tết 2027 tuyến này chưa mở bán — lịch khứ hồi Tết sẽ chỉ rõ khi công bố.</p>
+<summary><span class="sum-label">Đi Ninh Bình trong ngày khứ hồi được không?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Lịch quan sát được ngày 16/12/2026 cho phép: Tràng An Limousine chạy đúng hai chiều — Hà Nội → Ninh Bình 05:50 - 20:00 (giờ chi tiết 05:50 – 14:50 và 06:00 – 15:00) và Ninh Bình → Hà Nội 05:00 - 20:00 (giờ chi tiết 05:00 – 14:00), cùng giá 180.000đ/chiều, ~1.3 giờ mỗi chiều; toàn tuyến chạy 0:30 – 23:52 với ~717 chuyến/ngày nên còn nhiều lựa chọn về muộn. Trên hộp tìm kiếm Vexere có nút &quot;Thêm ngày về&quot; để khóa cả hai chiều trong một lần tra. Vé Tết 2027 tuyến này chưa mở bán — lịch khứ hồi Tết sẽ chỉ rõ khi công bố.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Có xe Hà Nội đi Ninh Bình đón tại sân bay Nội Bài không?</summary>
-<p class="faq-body">CÓ — khác với tuyến Hà Nội – Tà Xùa (không trang nào liệt kê điểm đón Nội Bài khi kiểm tra cùng ngày). Ngày 16/12/2026, trang tuyến Hà Nội – Ninh Bình ghi: Zotadi đón &quot;Sân bay Nội Bài&quot; (180.000đ, các giờ 07:00 – 10:30, trả Tam Điệp / Tràng An); HKA GO đón &quot;Sân bay Nội Bài&quot; cùng 3 điểm khác (bảng ghi 06:45 - 19:40, 130.000đ); Tràng An Limousine đón &quot;Sảnh Nội Địa (T1) - Sân bay Nội Bài&quot; (180.000đ). Điểm đón là sảnh ĐẾN ga T1 (nội địa) — nếu hạ cánh T2, cần di chuyển sang T1 hoặc hỏi hãng; giờ đón theo giờ chuyến, không theo giờ bay — chọn chuyến trễ giờ hạ cánh ít nhất 1 – 1,5 tiếng và xác nhận với tổng đài 1900 888684.</p>
+<summary><span class="sum-label">Có xe Hà Nội đi Ninh Bình đón tại sân bay Nội Bài không?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>CÓ — khác với tuyến Hà Nội – Tà Xùa (không trang nào liệt kê điểm đón Nội Bài khi kiểm tra cùng ngày). Ngày 16/12/2026, trang tuyến Hà Nội – Ninh Bình ghi: Zotadi đón &quot;Sân bay Nội Bài&quot; (180.000đ, các giờ 07:00 – 10:30, trả Tam Điệp / Tràng An); HKA GO đón &quot;Sân bay Nội Bài&quot; cùng 3 điểm khác (bảng ghi 06:45 - 19:40, 130.000đ); Tràng An Limousine đón &quot;Sảnh Nội Địa (T1) - Sân bay Nội Bài&quot; (180.000đ). Điểm đón là sảnh ĐẾN ga T1 (nội địa) — nếu hạ cánh T2, cần di chuyển sang T1 hoặc hỏi hãng; giờ đón theo giờ chuyến, không theo giờ bay — chọn chuyến trễ giờ hạ cánh ít nhất 1 – 1,5 tiếng và xác nhận với tổng đài 1900 888684.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Chuyến xe nào xuống Bến thuyền Tràng An, Tam Cốc hoặc gần Chùa Bái Đính?</summary>
-<p class="faq-body">Theo điểm trả ghi trên trang tuyến Vexere ngày 16/12/2026: Bình An Limousine (160.000đ, 06:00 - 20:15) trả ngay &quot;Bến thuyền Tràng An&quot;; Daiichi Travel (200.000đ, 08:00 - 16:00) trả &quot;Điểm bán vé KDL Tam Cốc Bích Động&quot;; Zotadi trả &quot;Tràng An&quot; và &quot;Tam Điệp&quot;; Tam Coc Queen Travel (310.000đ) trả &quot;Tam Coc Rd, Tam Coc&quot;; Go24h và HKA GO trả &quot;Phố cổ Hoa Lư&quot; (HKA GO còn trả &quot;Vòng xoay Tam Cốc&quot;). Về Chùa Bái Đính: đánh giá khách trên thẻ hãng X.E Việt Nam mô tả xe trung chuyển từ 251 Lương Văn Thăng đến Chùa Bái Đính ~20km hai chiều với phụ phí 45.000đ — là trải nghiệm một hành khách ghi trên trang, hãy xác nhận lại với hãng khi đặt.</p>
+<summary><span class="sum-label">Chuyến xe nào xuống Bến thuyền Tràng An, Tam Cốc hoặc gần Chùa Bái Đính?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Theo điểm trả ghi trên trang tuyến Vexere ngày 16/12/2026: Bình An Limousine (160.000đ, 06:00 - 20:15) trả ngay &quot;Bến thuyền Tràng An&quot;; Daiichi Travel (200.000đ, 08:00 - 16:00) trả &quot;Điểm bán vé KDL Tam Cốc Bích Động&quot;; Zotadi trả &quot;Tràng An&quot; và &quot;Tam Điệp&quot;; Tam Coc Queen Travel (310.000đ) trả &quot;Tam Coc Rd, Tam Coc&quot;; Go24h và HKA GO trả &quot;Phố cổ Hoa Lư&quot; (HKA GO còn trả &quot;Vòng xoay Tam Cốc&quot;). Về Chùa Bái Đính: đánh giá khách trên thẻ hãng X.E Việt Nam mô tả xe trung chuyển từ 251 Lương Văn Thăng đến Chùa Bái Đính ~20km hai chiều với phụ phí 45.000đ — là trải nghiệm một hành khách ghi trên trang, hãy xác nhận lại với hãng khi đặt.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Đặt vé xe Hà Nội đi Ninh Bình như thế nào?</summary>
-<p class="faq-body">Theo hướng dẫn 5 bước trên chính trang tuyến Vexere (kiểm tra 16/12/2026): (1) vào website Vexere hoặc app CH Play/App Store; (2) chọn điểm đi - điểm đến - ngày đi, bấm &quot;TÌM VÉ XE&quot; (có nút &quot;Thêm ngày về&quot; nếu đi khứ hồi); (3) chọn hãng và giờ khởi hành; (4) chọn giường/ghế, điểm đón, điểm trả, nhập thông tin hành khách; (5) chọn thanh toán trong 06 hình thức: tiền mặt tại cửa hàng tiện lợi/siêu thị, Visa/Master/JCB, thẻ ATM internet banking, chuyển khoản, ví MoMo/ZaloPay/AirPay/VNPay. Sau thanh toán bạn nhận SMS/email xác nhận; có mặt tại điểm đón trước 30 phút. Tổng đài: 1900 888684; kiểm tra vé: vexere.com/vi-VN/booking/ticketinfo. Banner trang ghi &quot;Cam kết hoàn 150% nếu nhà xe không cung cấp dịch vụ vận chuyển (*)&quot; — điều kiện theo nội dung (*) trên trang.</p>
+<summary><span class="sum-label">Đặt vé xe Hà Nội đi Ninh Bình như thế nào?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Theo hướng dẫn 5 bước trên chính trang tuyến Vexere (kiểm tra 16/12/2026): (1) vào website Vexere hoặc app CH Play/App Store; (2) chọn điểm đi - điểm đến - ngày đi, bấm &quot;TÌM VÉ XE&quot; (có nút &quot;Thêm ngày về&quot; nếu đi khứ hồi); (3) chọn hãng và giờ khởi hành; (4) chọn giường/ghế, điểm đón, điểm trả, nhập thông tin hành khách; (5) chọn thanh toán trong 06 hình thức: tiền mặt tại cửa hàng tiện lợi/siêu thị, Visa/Master/JCB, thẻ ATM internet banking, chuyển khoản, ví MoMo/ZaloPay/AirPay/VNPay. Sau thanh toán bạn nhận SMS/email xác nhận; có mặt tại điểm đón trước 30 phút. Tổng đài: 1900 888684; kiểm tra vé: vexere.com/vi-VN/booking/ticketinfo. Banner trang ghi &quot;Cam kết hoàn 150% nếu nhà xe không cung cấp dịch vụ vận chuyển (*)&quot; — điều kiện theo nội dung (*) trên trang.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Vé xe Tết 2027 Hà Nội – Ninh Bình đã mở bán chưa?</summary>
-<p class="faq-body">CHƯA — tại ngày kiểm tra 16/12/2026, mục &quot;Đặt vé xe Tết 2027 từ Hà Nội đi Ninh Bình&quot; trên Vexere ghi &quot;vẫn chưa được công bố&quot;, và thông báo hẹn cập nhật giá vé, lịch trình, ngày giờ bán vé cho cả hai chiều &quot;Hà Nội - Ninh Bình và Ninh Bình - Hà Nội&quot; ngay khi có thông tin từ các hãng. Vì vậy mọi mức giá trong bài là giá ngày thường tháng 12/2026. Khi vé Tết mở bán, tra lại đúng ngày đi của bạn — giá Tết có thể khác hẳn giá ngày thường.</p>
+<summary><span class="sum-label">Vé xe Tết 2027 Hà Nội – Ninh Bình đã mở bán chưa?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>CHƯA — tại ngày kiểm tra 16/12/2026, mục &quot;Đặt vé xe Tết 2027 từ Hà Nội đi Ninh Bình&quot; trên Vexere ghi &quot;vẫn chưa được công bố&quot;, và thông báo hẹn cập nhật giá vé, lịch trình, ngày giờ bán vé cho cả hai chiều &quot;Hà Nội - Ninh Bình và Ninh Bình - Hà Nội&quot; ngay khi có thông tin từ các hãng. Vì vậy mọi mức giá trong bài là giá ngày thường tháng 12/2026. Khi vé Tết mở bán, tra lại đúng ngày đi của bạn — giá Tết có thể khác hẳn giá ngày thường.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Hanoi to Ninh Binh bus: price, schedule, limousine, airport pickup, Tet 2027?</summary>
-<p class="faq-body">Checked Dec 16, 2026 on Vexere (route page stamped &quot;Ngày cập nhật: 15/12/2026&quot;): Hanoi – Ninh Binh is a high-frequency short-haul route — route box reads 82 km, ~2 hours, average fare VND 370,000, ~717 trips/day from 0:30 to 23:52 by 29 operators (page title says 29, intro text says 32 — source-internal mismatch; structured data lists 26 online-booking operators), overall rating 4.6/5 from 19,113 passengers, observed fare range VND 90,000 – 650,000 (cheapest VND 90,000, Thanh Hung seater). Limousine line: ~499 trips/day, VND 140,000 – 650,000 (cheapest VND 140,000, Binh Minh Limousine; route FAQ counts 22 limo operators). Sleeper line: ~83 trips/day, VND 150,000 – 650,000 (cheapest VND 150,000, Tien Tien; source pages disagree — 8 vs 10 operators). Airport: unlike the Hanoi–Ta Xua route checked the same day, this route HAS Noi Bai pickups — Zotadi (&quot;San bay Noi Bai&quot;), HKA GO, and Trang An Limousine (&quot;Sanh Noi Dia (T1) - San bay Noi Bai&quot;). Same-day round trip is observed via Trang An Limousine: outbound 05:50 – 20:00, return 05:00 – 20:00, VND 180,000 each way, ~1.3 hours per leg; the operator also lists a dedicated &quot;Ha Noi di Trang An - Bai Dinh&quot; sub-route. Tet 2027 fares for this route were not yet published at the check date — verify the final price for your date at booking.</p>
+<summary><span class="sum-label">Hanoi to Ninh Binh bus: price, schedule, limousine, airport pickup, Tet 2027?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Checked Dec 16, 2026 on Vexere (route page stamped &quot;Ngày cập nhật: 15/12/2026&quot;): Hanoi – Ninh Binh is a high-frequency short-haul route — route box reads 82 km, ~2 hours, average fare VND 370,000, ~717 trips/day from 0:30 to 23:52 by 29 operators (page title says 29, intro text says 32 — source-internal mismatch; structured data lists 26 online-booking operators), overall rating 4.6/5 from 19,113 passengers, observed fare range VND 90,000 – 650,000 (cheapest VND 90,000, Thanh Hung seater). Limousine line: ~499 trips/day, VND 140,000 – 650,000 (cheapest VND 140,000, Binh Minh Limousine; route FAQ counts 22 limo operators). Sleeper line: ~83 trips/day, VND 150,000 – 650,000 (cheapest VND 150,000, Tien Tien; source pages disagree — 8 vs 10 operators). Airport: unlike the Hanoi–Ta Xua route checked the same day, this route HAS Noi Bai pickups — Zotadi (&quot;San bay Noi Bai&quot;), HKA GO, and Trang An Limousine (&quot;Sanh Noi Dia (T1) - San bay Noi Bai&quot;). Same-day round trip is observed via Trang An Limousine: outbound 05:50 – 20:00, return 05:00 – 20:00, VND 180,000 each way, ~1.3 hours per leg; the operator also lists a dedicated &quot;Ha Noi di Trang An - Bai Dinh&quot; sub-route. Tet 2027 fares for this route were not yet published at the check date — verify the final price for your date at booking.</p>
+</div>
 </details>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-13">English summary: Hanoi to Ninh Binh bus (checked Dec 16, 2026)</h2>
+</div>
+<div class="prose">
 <p>Route facts verified on Vexere on Dec 16, 2026 (vi-VN route page 124t1421 plus its limousine and sleeper filter pages, all stamped &quot;Ngày cập nhật: 15/12/2026&quot;): Hanoi to Ninh Binh, route box 82 km, ~2 hours, average fare VND 370,000, ~717 trips/day from 0:30 to 23:52, fare range VND 90,000 – 650,000 in structured data, overall rating 4.6/5 from 19,113 passengers. The source is inconsistent on operator count: title and route box say 29, intro text says 32, the online-booking list has 26 — the page also attributes both the 0:30 and 23:52 extremes to Nam Quynh Anh in its FAQ while its own summary table shows FUTA HA SON holding 01:20 – 23:52.</p>
 <p>Line-level numbers: limousine — ~499 trips/day (00:30 – 23:52), VND 140,000 – 650,000, cheapest VND 140,000 (Binh Minh Limousine), ~78 km per that filter page; the filter page also garbles &quot;499 trips by 499 operators&quot; (template bug — the route FAQ counts 22 limo operators, and the filter list adds Quyet Thang (Ha Tinh), absent from the route page&#39;s 22-name list). Sleeper — ~83 trips/day, VND 150,000 – 650,000, cheapest VND 150,000 (Tien Tien), ~87 km per that filter page; the route FAQ says 8 sleeper operators while the filter page says 10 — same source, same day, unresolved. Cabin double: 3 operators per the route FAQ — Viet Lao (Da Nang) VND 300,000 (08:30), Tan Quang Dung VND 273,000, Hieu Vien VND 350,000. The three checked pages give three route lengths (82 / 78 / 87 km) — reported as observed.</p>
 <p>Destination-side drop-off points sit inside the Trang An – Bai Dinh – Tam Coc sightseeing zone: Binh An Limousine drops at &quot;Ben thuyen Trang An&quot; (VND 160,000, 06:00 – 20:15), Daiichi Travel at &quot;Diem ban ve KDL Tam Coc Bich Dong&quot; (VND 200,000), Zotadi at &quot;Trang An&quot; and &quot;Tam Diep&quot;, Tam Coc Queen Travel in Tam Coc (VND 310,000), Go24h and HKA GO at Pho co Hoa Lu. Airport pickup EXISTS on this route (unlike Hanoi–Ta Xua checked the same day): Zotadi and HKA GO list &quot;San bay Noi Bai&quot; pickups; Trang An Limousine lists &quot;Sanh Noi Dia (T1) - San bay Noi Bai&quot; (domestic Terminal 1 arrivals). Same-day round trip observed via Trang An Limousine — outbound 05:50 – 20:00 and return 05:00 – 20:00, VND 180,000 per leg, ~1.3 hours per leg, office office Ninh Binh at 47 Nguyen Hue; its operator page also lists a dedicated Hanoi – Trang An - Bai Dinh sub-route. The operator shows three rating figures across the source (4.6/1305 on the route card, 4.5/1288 in the route profile, 4.3/1306 on its own page). A passenger review on the X.E Viet Nam card describes a Bái Đính shuttle (~20 km each way, VND 45,000 round-trip surcharge) — a traveler report, not a published fare table. Tet 2027 fares for this route were not yet published at the check date — verify the final price for your date at booking.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-14">Dữ kiện có nguồn (kiểm tra ngày 16-12-2026)</h2>
+</div>
+<div class="prose">
 <p>1. Trên trang tuyến chính thức Hà Nội – Ninh Bình của Vexere (kiểm tra ngày 16-12-2026; trang ghi &quot;Ngày cập nhật: 15/12/2026&quot;), hộp &quot;Thông tin tuyến đường&quot; ghi: chiều dài tuyến đường 82 km, thời gian di chuyển 2 giờ, giá vé trung bình 370.000 VNĐ, số lượng chuyến xe 717 chuyến, số lượng nhà xe 29 nhà xe; tiêu đề trang ghi &quot;Đặt vé xe từ Hà Nội đi Ninh Bình 29 hãng xe&quot;; riêng phần mở đầu của cùng trang lại viết &quot;Đặt mua vé xe 32 nhà xe đi Ninh Bình từ Hà Nội chất lượng cao và giá vé ưu đãi nhất: 717 chuyến mỗi ngày&quot; — hai con số 29 và 32 cùng xuất hiện trên cùng một trang; dữ liệu cấu trúc JSON-LD của trang khai báo giá 90.000 – 650.000 VND, khung giờ từ 00:30 đến 23:52 &quot;của 29 hãng xe&quot;, điểm đánh giá chung 4.6/5 từ 19.113 hành khách, danh sách &quot;Nhà xe hỗ trợ đặt vé online&quot; gồm 26 hãng. — nguồn: https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-ninh-binh-124t1421.html (kiểm tra ngày 2026-12-16)</p>
 <p>2. Phần hỏi đáp trên trang tuyến Hà Nội – Ninh Bình của Vexere (kiểm tra 16-12-2026) ghi: trung bình mỗi ngày khoảng 717 chuyến &quot;bắt đầu từ 0:30 đến 23:52&quot;; chuyến xuất phát sớm nhất 0:30 và chuyến muộn nhất 23:52 đều được phần hỏi đáp ghi là &quot;của nhà xe Nam Quỳnh Anh&quot;; tuy nhiên bảng tổng hợp thông tin nhà xe của cùng trang lại ghi Nam Quỳnh Anh chạy &quot;00:30 - 23:00&quot; trong khi khung 23:52 thuộc FUTA HÀ SƠN (dòng &quot;01:20 - 23:52&quot;) — hai phần của cùng một trang chưa thống nhất về hãng nào chạy chuyến 23:52 tại ngày kiểm tra. — nguồn: https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-ninh-binh-124t1421.html (kiểm tra ngày 2026-12-16)</p>
 <p>3. Phần hỏi đáp trên trang tuyến Hà Nội – Ninh Bình của Vexere (kiểm tra 16-12-2026) trả lời: nhà xe được đánh giá tốt nhất là &quot;những nhà xe Thành Hưng (Ninh Bình), Hà Thành Limousine (Nam Định), Nam Định Limousine&quot;; vé xe rẻ nhất &quot;có mức giá là 90.000 đồng của nhà xe Thành Hưng (Ninh Bình)&quot;; thời gian di chuyển &quot;khoảng 2 tiếng, nếu mật độ giao thông thuận lợi&quot;; khoảng cách &quot;có chiều dài khoảng 82 km&quot;. — nguồn: https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-ninh-binh-124t1421.html (kiểm tra ngày 2026-12-16)</p>
@@ -494,7 +682,13 @@ footer li a { color: #9cc6ef; }
 <p>16. Ba hãng dòng &quot;Limousine giường đôi&quot; (cabin đôi) mà trang tuyến Hà Nội – Ninh Bình nêu tên (kiểm tra 16-12-2026), với số liệu bảng tổng hợp và hồ sơ của chính trang: Việt Lào (Đà Nẵng) — hồ sơ ghi 1 giờ xuất phát 08:30 (đến 10:30), &quot;giường nằm đôi 300000đ/vé&quot; và &quot;limousine 300000đ/vé&quot;, đón &quot;Văn phòng Hà Nội&quot; (82 P. Trần Vỹ), trả &quot;Bến xe Đồng Gừng&quot;, &quot;4.7/5 dựa trên 1424 đánh giá&quot;; Tân Quang Dũng — bảng ghi 07:00 - 20:00, 58 Trần Vỹ → Bến xe Đồng Gừng, 273.000đ, 3.9/5; Hiếu Viện — bảng ghi 13:30 - 16:06, 01 Ngọc Hồi → Đường 491, 350.000đ, 4.6/5. — nguồn: https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-ninh-binh-124t1421.html (kiểm tra ngày 2026-12-16)</p>
 <p>17. Các thẻ hãng đầu trang tuyến Hà Nội – Ninh Bình của Vexere (kiểm tra 16-12-2026) hiển thị các nhãn đặt vé: &quot;Xác nhận tức thì&quot; (thẻ X.E Việt Nam, Bình An Limousine, Zotadi, Duy Khang Travel, Tràng An Limousine), &quot;KHÔNG CẦN THANH TOÁN TRƯỚC&quot; (thẻ Bình An Limousine); banner đầu trang ghi chính sách &quot;Cam kết hoàn 150% nếu nhà xe không cung cấp dịch vụ vận chuyển (*)&quot; (điều kiện theo đúng nội dung (*) trên trang Vexere); thẻ Zotadi ghi dòng &quot;Limo Green&quot;, thời gian 2h, điểm đến &quot;Tràng An&quot;; thẻ Bình An Limousine ghi &quot;Limousine 29 Ghế VIP&quot; và &quot;Limousine 11&quot;, đón &quot;160 Trần Quang Khải&quot;, 2h20m, đến &quot;Bến thuyền Tràng An&quot;; thẻ Duy Khang Travel ghi 3.7/5 (49 đánh giá), &quot;Limousine 11 chỗ&quot;, 1h20m, đến &quot;Văn phòng Ninh Bình&quot;; thẻ Tràng An Limousine ghi &quot;Limousine 12 chỗ&quot;, đón &quot;Văn phòng Phố Vọng&quot;, 1h20m. — nguồn: https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-ninh-binh-124t1421.html (kiểm tra ngày 2026-12-16)</p>
 <p>18. Hồ sơ hãng trong phần &quot;Tư vấn TOP&quot; của trang tuyến Hà Nội – Ninh Bình (kiểm tra 16-12-2026) cho các hãng giá rẻ: Thành Hưng (Ninh Bình) — giờ xuất phát 07:00, 07:45 (đến 9:00, 9:45), khoảng 2 giờ, đón &quot;Bến xe Yên Nghĩa&quot; và &quot;Xuân Mai&quot;, trả &quot;Bến xe Nho Quan&quot;, &quot;ghế ngồi 90000đ/vé&quot;, &quot;5.0/5 dựa trên 2 đánh giá&quot; (con số đánh giá rất nhỏ — phần hỏi đáp cùng trang xếp hãng này vào nhóm đánh giá tốt nhất); Hà Thành Limousine (Nam Định) — giờ xuất phát 06:00 – 15:00 (theo giờ), 2 giờ, đón &quot;CC N5 Đồng Tàu, Thịnh Liệt&quot;, trả &quot;Phố Cổ Hoa Lư&quot;, &quot;ghế ngồi 150000đ/vé&quot;, &quot;5.0/5 dựa trên 44 đánh giá&quot;; Nam Định Limousine — giờ xuất phát 05:35 – 12:35 cùng 15:35, 17:05, 2 giờ, đón &quot;Đối diện 247 Lê Duẩn&quot;, trả &quot;Ngã tư Chợ Lợn&quot;, &quot;ghế ngồi 150000đ/vé&quot; và &quot;limousine 150000đ/vé&quot;, &quot;4.9/5 dựa trên 181 đánh giá&quot;. — nguồn: https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-ninh-binh-124t1421.html (kiểm tra ngày 2026-12-16)</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-15">Bảng tổng hợp (kiểm tra 16-12-2026)</h2>
+</div>
+<div class="prose">
 <p>Đọc theo cột: dữ kiện | nguồn | ngày kiểm tra.</p>
 <p>Trên trang tuyến chính thức Hà Nội – Ninh Bình của Vexere (kiểm tra ngày 16-12-2026; trang ghi &quot;Ngày cập nhật: 15/12/2026&quot;), hộp &quot;Thông tin tuyến đường&quot; ghi: chiều dài tuyến đường 82 km, thời gian di chuyển 2 giờ, giá vé trung bình 370.000 VNĐ, số lượng chuyến xe 717 chuyến, số lượng nhà xe 29 nhà xe; tiêu đề trang ghi &quot;Đặt vé xe từ Hà Nội đi Ninh Bình 29 hãng xe&quot;; riêng phần mở đầu của cùng trang lại viết &quot;Đặt mua vé xe 32 nhà xe đi Ninh Bình từ Hà Nội chất lượng cao và giá vé ưu đãi nhất: 717 chuyến mỗi ngày&quot; — hai con số 29 và 32 cùng xuất hiện trên cùng một trang; dữ liệu cấu trúc JSON-LD của trang khai báo giá 90.000 – 650.000 VND, khung giờ từ 00:30 đến 23:52 &quot;của 29 hãng xe&quot;, điểm đánh giá chung 4.6/5 từ 19.113 hành khách, danh sách &quot;Nhà xe hỗ trợ đặt vé online&quot; gồm 26 hãng. | https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-ninh-binh-124t1421.html | 2026-12-16</p>
 <p>Phần hỏi đáp trên trang tuyến Hà Nội – Ninh Bình của Vexere (kiểm tra 16-12-2026) ghi: trung bình mỗi ngày khoảng 717 chuyến &quot;bắt đầu từ 0:30 đến 23:52&quot;; chuyến xuất phát sớm nhất 0:30 và chuyến muộn nhất 23:52 đều được phần hỏi đáp ghi là &quot;của nhà xe Nam Quỳnh Anh&quot;; tuy nhiên bảng tổng hợp thông tin nhà xe của cùng trang lại ghi Nam Quỳnh Anh chạy &quot;00:30 - 23:00&quot; trong khi khung 23:52 thuộc FUTA HÀ SƠN (dòng &quot;01:20 - 23:52&quot;) — hai phần của cùng một trang chưa thống nhất về hãng nào chạy chuyến 23:52 tại ngày kiểm tra. | https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-ninh-binh-124t1421.html | 2026-12-16</p>
@@ -514,6 +708,8 @@ footer li a { color: #9cc6ef; }
 <p>Ba hãng dòng &quot;Limousine giường đôi&quot; (cabin đôi) mà trang tuyến Hà Nội – Ninh Bình nêu tên (kiểm tra 16-12-2026), với số liệu bảng tổng hợp và hồ sơ của chính trang: Việt Lào (Đà Nẵng) — hồ sơ ghi 1 giờ xuất phát 08:30 (đến 10:30), &quot;giường nằm đôi 300000đ/vé&quot; và &quot;limousine 300000đ/vé&quot;, đón &quot;Văn phòng Hà Nội&quot; (82 P. Trần Vỹ), trả &quot;Bến xe Đồng Gừng&quot;, &quot;4.7/5 dựa trên 1424 đánh giá&quot;; Tân Quang Dũng — bảng ghi 07:00 - 20:00, 58 Trần Vỹ → Bến xe Đồng Gừng, 273.000đ, 3.9/5; Hiếu Viện — bảng ghi 13:30 - 16:06, 01 Ngọc Hồi → Đường 491, 350.000đ, 4.6/5. | https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-ninh-binh-124t1421.html | 2026-12-16</p>
 <p>Các thẻ hãng đầu trang tuyến Hà Nội – Ninh Bình của Vexere (kiểm tra 16-12-2026) hiển thị các nhãn đặt vé: &quot;Xác nhận tức thì&quot; (thẻ X.E Việt Nam, Bình An Limousine, Zotadi, Duy Khang Travel, Tràng An Limousine), &quot;KHÔNG CẦN THANH TOÁN TRƯỚC&quot; (thẻ Bình An Limousine); banner đầu trang ghi chính sách &quot;Cam kết hoàn 150% nếu nhà xe không cung cấp dịch vụ vận chuyển (*)&quot; (điều kiện theo đúng nội dung (*) trên trang Vexere); thẻ Zotadi ghi dòng &quot;Limo Green&quot;, thời gian 2h, điểm đến &quot;Tràng An&quot;; thẻ Bình An Limousine ghi &quot;Limousine 29 Ghế VIP&quot; và &quot;Limousine 11&quot;, đón &quot;160 Trần Quang Khải&quot;, 2h20m, đến &quot;Bến thuyền Tràng An&quot;; thẻ Duy Khang Travel ghi 3.7/5 (49 đánh giá), &quot;Limousine 11 chỗ&quot;, 1h20m, đến &quot;Văn phòng Ninh Bình&quot;; thẻ Tràng An Limousine ghi &quot;Limousine 12 chỗ&quot;, đón &quot;Văn phòng Phố Vọng&quot;, 1h20m. | https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-ninh-binh-124t1421.html | 2026-12-16</p>
 <p>Hồ sơ hãng trong phần &quot;Tư vấn TOP&quot; của trang tuyến Hà Nội – Ninh Bình (kiểm tra 16-12-2026) cho các hãng giá rẻ: Thành Hưng (Ninh Bình) — giờ xuất phát 07:00, 07:45 (đến 9:00, 9:45), khoảng 2 giờ, đón &quot;Bến xe Yên Nghĩa&quot; và &quot;Xuân Mai&quot;, trả &quot;Bến xe Nho Quan&quot;, &quot;ghế ngồi 90000đ/vé&quot;, &quot;5.0/5 dựa trên 2 đánh giá&quot; (con số đánh giá rất nhỏ — phần hỏi đáp cùng trang xếp hãng này vào nhóm đánh giá tốt nhất); Hà Thành Limousine (Nam Định) — giờ xuất phát 06:00 – 15:00 (theo giờ), 2 giờ, đón &quot;CC N5 Đồng Tàu, Thịnh Liệt&quot;, trả &quot;Phố Cổ Hoa Lư&quot;, &quot;ghế ngồi 150000đ/vé&quot;, &quot;5.0/5 dựa trên 44 đánh giá&quot;; Nam Định Limousine — giờ xuất phát 05:35 – 12:35 cùng 15:35, 17:05, 2 giờ, đón &quot;Đối diện 247 Lê Duẩn&quot;, trả &quot;Ngã tư Chợ Lợn&quot;, &quot;ghế ngồi 150000đ/vé&quot; và &quot;limousine 150000đ/vé&quot;, &quot;4.9/5 dựa trên 181 đánh giá&quot;. | https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-ninh-binh-124t1421.html | 2026-12-16</p>
+</div>
+</section>
 </main>
 <footer>
 <div class="col">
@@ -550,5 +746,8 @@ footer li a { color: #9cc6ef; }
 <p class="credit">© 2026 VTM Booking</p>
 </div>
 </footer>
+<div class="sticky-bar" role="group" aria-label="Đặt vé nhanh">
+<a class="sb-main" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">Vexere - Đặt vé online trên Web</a>
+</div>
 </body>
 </html>

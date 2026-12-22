@@ -18,7 +18,7 @@
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://vtm-booking.com/ve-xe-sai-gon-vung-tau-gia-nha-xe/">
-<meta name="generated-at" content="2026-12-22T02:15:24.944Z">
+<meta name="generated-at" content="2026-12-22T05:12:34.681Z">
 <title>Vé xe Sài Gòn đi Vũng Tàu giá bao nhiêu? Bảng giá 15 nhà xe (Hoa Mai, Toàn Thắng, Phương Trang...) &amp; đặt ở đâu (cập nhật 20/12/2026)</title>
 <style>:root {
   color-scheme: light dark;
@@ -272,12 +272,109 @@ footer li a { color: #9cc6ef; }
   .head-home:hover { color: #ffffff; border-color: rgba(255, 255, 255, 0.75); }
   .card-link:hover { background: var(--accent-strong); }
   .cards .card > a:hover { color: var(--accent); }
+}
+/* --- route template (roadmap 3.1, D29 port of the canonical cut
+   prototypes/web-house-a-route.html): dated answer panel, fact tiles, fare
+   table card, callout, FAQ rows, CTA card + sticky mobile action. Adapted to
+   the site token block: every colour is a var(), the --c-* prototype tokens
+   map to --bg/--surface/--accent-soft/--fg/--muted/--border/--accent. The
+   prototype's per-cell fare labels (ft/fp/c-*) are not ported: page JSON
+   tables carry plain cells, so the fare table keeps its table shape at every
+   width and scrolls inside its card on phones instead of stacking unlabeled. */
+.answer-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; }
+.aeo-answer h1 { margin-bottom: 0; }
+.answer-panel { margin-top: 1.3rem; background: var(--accent-soft); border-top: 4px solid var(--fg); border-radius: var(--radius); padding: 1.2rem; }
+.answer-panel .lead { margin: 0; max-width: none; font-size: 1.12rem; line-height: 1.55; font-weight: 500; }
+main .doc-sec { padding-top: 2.1rem; margin-top: 0.6rem; border-top: 1px solid var(--border); }
+main .doc-sec:first-of-type { padding-top: 0.4rem; margin-top: 0.4rem; }
+main .doc-sec h2 { margin: 0 0 0.8rem; padding-top: 0; border-top: 0; }
+main .doc-sec h2::after { display: none; }
+.sec-head { margin: 0 0 0.9rem; }
+main .prose { display: grid; gap: 0.7rem; max-width: var(--measure); margin: 0.4rem 0 1.1rem; }
+main .prose p { margin: 0; }
+.facts-grid { list-style: none; margin: 0.5rem 0 1.2rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.8rem; }
+.fact {
+  display: grid; gap: 0.3rem; align-content: start;
+  padding: 0.85rem 1rem 0.8rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow-1);
+}
+.fact-value {
+  font-family: var(--font-display); font-weight: 700; font-size: 1.42rem;
+  line-height: 1.15; letter-spacing: -0.02em; color: var(--accent);
+  font-variant-numeric: tabular-nums; overflow-wrap: anywhere;
+}
+.fact-label { font-size: 0.84rem; color: var(--muted); line-height: 1.45; }
+.fare-table {
+  margin: 0.6rem 0 1.2rem; padding: 1rem 1.1rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow-1); overflow-x: auto;
+}
+.fare-table table { border-collapse: collapse; font-size: 0.95rem; }
+.fare-table .table-note { margin: 0.7rem 0 0; padding-top: 0.7rem; border-top: 1px dashed var(--border); }
+main .callout { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.9rem; align-items: start; }
+main .callout > svg { color: var(--accent); flex: none; margin-top: 0.25rem; }
+main .callout > div { min-width: 0; }
+main .callout .callout-title { margin: 0 0 0.3rem; }
+main .callout .callout-text { margin: 0; }
+.faq { display: grid; gap: 0.6rem; margin: 0.6rem 0 1.4rem; }
+main .faq details.faq-item { margin: 0; }
+main .faq details.faq-item summary::after { display: none; }
+main .faq details.faq-item summary svg { flex: none; color: var(--muted); transition: transform var(--dur, 0.15s) ease; }
+main .faq details.faq-item[open] summary svg { transform: rotate(180deg); }
+.sum-label { font-family: var(--font-display); font-weight: 600; font-size: 1rem; line-height: 1.35; }
+main .det-body { padding: 0 1rem 0.9rem; }
+main .det-body p { margin: 0; max-width: 65ch; }
+main .card-cta { display: grid; gap: 0.9rem; }
+.cta-card {
+  display: grid; gap: 0.65rem; align-content: start;
+  padding: 1.15rem 1.2rem 1.05rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow-1); color: var(--fg); text-decoration: none;
+}
+.cta-kicker {
+  justify-self: start; display: inline-flex; align-items: center;
+  padding: 0.18rem 0.7rem; border-radius: 999px;
+  background: var(--accent-soft); color: var(--accent);
+  font-size: 0.72rem; font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase;
+}
+.cta-btn {
+  justify-self: stretch; display: inline-flex; align-items: center; justify-content: center;
+  min-height: 2.75rem; padding: 0.5rem 1.2rem; border-radius: 999px;
+  border: 1px solid var(--fg); background: var(--surface); color: var(--fg);
+  font-family: var(--font-display); font-weight: 700; font-size: 1rem; text-align: center;
+}
+.cta-blurb { margin: 0; color: var(--muted); font-size: 0.95rem; }
+main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed var(--border); font-size: 0.82rem; color: var(--muted); }
+.sticky-bar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+  display: flex; align-items: center; gap: 0.75rem;
+  padding: 0.75rem 1.25rem calc(0.75rem + env(safe-area-inset-bottom, 0px));
+  background: var(--surface); border-top: 1px solid var(--border); box-shadow: var(--shadow-2);
+}
+.sb-main {
+  flex: 1; display: inline-flex; align-items: center; justify-content: center;
+  min-height: 2.75rem; padding: 0.5rem 1.2rem; border-radius: 999px;
+  background: var(--accent); color: var(--on-accent);
+  font-family: var(--font-display); font-weight: 700; font-size: 1rem; text-align: center; text-decoration: none;
+}
+.has-bar footer { padding-bottom: calc(4.75rem + env(safe-area-inset-bottom, 0px)); }
+@media (min-width: 640px) {
+  .cta-btn { justify-self: start; background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  .sticky-bar { display: none; }
+  .has-bar footer { padding-bottom: 3rem; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .cta-card { transition: box-shadow 0.15s ease; }
+  .cta-card:hover { box-shadow: var(--shadow-2); }
+  .fare-table tbody tr:hover { background: var(--bg); }
+  .cta-primary:hover .cta-btn, .sb-main:hover { background: var(--accent-strong); border-color: var(--accent-strong); }
 }</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Vé xe Sài Gòn đi Vũng Tàu giá bao nhiêu? Bảng giá 15 nhà xe (Hoa Mai, Toàn Thắng, Phương Trang...) \u0026 đặt ở đâu (cập nhật 20/12/2026)","datePublished":"2026-12-20","description":"Bảng giá 15 nhà xe Sài Gòn đi Vũng Tàu kiểm tra trực tiếp trên trang tuyến Vexere ngày 20/12/2026 (trang ghi \"Ngày cập nhật: 19/12/2026\"): dải giá ngày thường 160.000đ–800.000đ, ~1.157 chuyến/ngày, ~117 km, ~2,8 giờ. Hoa Mai 180.000đ (ghế ngồi 10 chỗ, BX Miền Đông), Toàn Thắng - Vũng Tàu 180.000đ (ghế ngồi 16 chỗ, Quận 1), Phương Trang 170.000đ (ghế ngồi 28 chỗ, BX Miền Tây), nhóm limousine 210.000đ–230.000đ; kèm phân biệt trang tuyến tỉnh Bà Rịa-Vũng Tàu và lưu ý giá Tết 2027.","inLanguage":"vi","mainEntityOfPage":"https://vtm-booking.com/ve-xe-sai-gon-vung-tau-gia-nha-xe/"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://vtm-booking.com/"},{"@type":"ListItem","position":2,"name":"Vé xe Sài Gòn đi Vũng Tàu giá bao nhiêu? Bảng giá 15 nhà xe (Hoa Mai, Toàn Thắng, Phương Trang...) \u0026 đặt ở đâu (cập nhật 20/12/2026)","item":"https://vtm-booking.com/ve-xe-sai-gon-vung-tau-gia-nha-xe/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Vé xe Sài Gòn đi Vũng Tàu giá bao nhiêu?","acceptedAnswer":{"@type":"Answer","text":"Theo kiểm tra trực tiếp trên trang tuyến Vexere ngày 20/12/2026 (giá ngày thường): rẻ nhất là 160.000đ (Hiếu Limo Travel xe 7 chỗ; Hồng Minh Travel xe điện Vinfast giảm từ 200.000đ còn 160.000đ — giá tham khảo, xác thực tại bước đặt); Phương Trang 170.000đ (ghế ngồi 28 chỗ từ BX Miền Tây); Toàn Thắng - Vũng Tàu và Hoa Mai 180.000đ (ghế ngồi 16/10 chỗ); nhóm limousine 9-11 chỗ 210.000đ–230.000đ; mức 800.000đ là xe riêng cỡ 4 chỗ của Hoàng Hưng. Dải giá toàn tuyến quan sát 160.000đ–800.000đ, không phải giá Tết."}},{"@type":"Question","name":"Nên đi xe nhà nào: Hoa Mai, Toàn Thắng hay Phương Trang?","acceptedAnswer":{"@type":"Answer","text":"Cả ba đều có mức giá 170.000đ–180.000đ tại ngày kiểm tra 20/12/2026 nhưng đón/trả khác nhau: Hoa Mai 180.000đ đón tại BX Miền Đông, trả tại VP Hoa Mai Vũng Tàu (4,6/5 trên 5.379 nhận xét, chuyến mẫu sớm 06:00); Toàn Thắng - Vũng Tàu 180.000đ đón tại Quận 1 (4,9/5 trên 908 nhận xét — điểm cao nhất nhóm dày đánh giá); Phương Trang 170.000đ từ BX Miền Tây về BX Vũng Tàu (4,8/5 trên 5.989 nhận xét — nền đánh giá lớn nhất tuyến, ~4 giờ do chạy vòng bến xe). Chọn theo điểm đón gần bạn và khung giờ bạn cần; giá và giờ cụ thể cho ngày đi của bạn hãy tra trên trang tuyến Vexere."}},{"@type":"Question","name":"Đặt vé xe Sài Gòn đi Vũng Tàu ở đâu?","acceptedAnswer":{"@type":"Answer","text":"Nhanh nhất là đặt trực tuyến: thẻ Vexere ở đầu bài (liên kết tiếp thị — VTM Booking có thể nhận hoa hồng, không làm tăng giá vé) hoặc các liên kết trang tuyến/hãng Vexere ở phần Nguồn cuối trang (kèm utm_source=growup-r8a để đo lường, là liên kết thường không phải thẻ tiếp thị). Kênh chính thức của từng nhà xe cũng đặt được: ví dụ Phương Trang qua tổng đài 1900 6067 / app FUTA / futabus.vn, Toàn Thắng qua hotline 19006968, Hoa Mai qua hotline 0909200200 / 0901200200 / 0963200200 (theo trang hãng trên Vexere, kiểm tra 20/12/2026)."}},{"@type":"Question","name":"Đi xe Sài Gòn – Vũng Tàu đón ở đâu cho tiện?","acceptedAnswer":{"@type":"Answer","text":"Theo điểm đón công bố trên trang tuyến Vexere (kiểm tra 20/12/2026): ở khu trung tâm Quận 1 — chọn Toàn Thắng hoặc Vie Limousine (VP Quận 1); ở khu Đông (gần BX Miền Đông) — Hoa Mai; ở khu Tây (gần BX Miền Tây) — Phương Trang hoặc Huy Hoàng; cần đón sân bay Tân Sơn Nhất — Thành Vinh (09:30) hoặc xe riêng 4 chỗ của Hoàng Hưng (05:00, 800.000đ); cần đón khu sân bay Nguyễn Văn Trỗi — Anh Quốc Limousine (18:00). Hạng xe và giờ đón chính xác cho ngày đi của bạn hiển thị tại bước chọn chuyến trên Vexere."}},{"@type":"Question","name":"Giá trong bài có phải giá vé Tết Đinh Mùi 2027 không?","acceptedAnswer":{"@type":"Answer","text":"Không — toàn bộ mức giá 160.000đ–800.000đ trong bài là giá ngày thường quan sát ngày 20/12/2026 trên các chuyến mẫu 24–25/12/2026 của trang tuyến Vexere. Tại ngày kiểm tra, các trang tuyến đã fetch không công bố bảng giá Tết 2027 tĩnh nào (giá Tết chỉ hiện khi chọn đúng ngày đi cụ thể trên Vexere). Vũng Tàu cũng là tuyến nghỉ dưỡng — giá cuối tuần/dịp lễ có thể khác ngày thường. Bạn có thể tra ngày đi Tết qua thẻ Vexere đầu bài (liên kết tiếp thị) hoặc liên kết vexetet cuối trang, và xác thực giá cuối tại bước đặt."}}]}</script>
 </head>
-<body>
+<body class="t-route has-bar">
 <a class="skip" href="#content">Tới nội dung</a>
 <header><div class="col head-row"><a href="../" rel="home" class="brand"><svg class="mark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
   stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -292,59 +389,62 @@ footer li a { color: #9cc6ef; }
 </nav>
 <main id="content" class="col">
 <section class="aeo-answer" data-answer-date="2026-12-20">
+<div class="answer-top">
 <p class="answer-eyebrow">HỎI – ĐÁP</p>
-<h1>Vé xe Sài Gòn đi Vũng Tàu giá bao nhiêu, nhà xe nào (Hoa Mai, Toàn Thắng...), đặt ở đâu?</h1>
 <p class="answer-date">Cập nhật: 20-12-2026</p>
-<p class="short-answer">Kiểm tra trực tiếp trang tuyến Sài Gòn – Vũng Tàu của Vexere ngày 20/12/2026 (trang ghi &#39;Ngày cập nhật: 19/12/2026&#39;): 15 nhà xe khai thác, ~1.157 chuyến/ngày chạy từ 00:00 đến 23:59, ~117 km, ~2,8 giờ, dải giá ngày thường quan sát 160.000đ–800.000đ. Ba nhà xe được hỏi nhiều nhất: Hoa Mai 180.000đ (ghế ngồi 10 chỗ, BX Miền Đông → VP Hoa Mai Vũng Tàu, 4,6/5), Toàn Thắng - Vũng Tàu 180.000đ (ghế ngồi 16 chỗ, Quận 1 → Vũng Tàu, 4,9/5), Phương Trang 170.000đ (ghế ngồi 28 chỗ, BX Miền Tây → BX Vũng Tàu, 4,8/5). Nhóm limousine 9-11 chỗ dao động 210.000đ–230.000đ (Bến Thành, Thành Vinh, Hải Vân, Huy Hoàng, Anh Quốc, Vie); xe điện Vinfast của Hồng Minh Travel giảm từ 200.000đ còn 160.000đ (giá tham khảo, xác thực tại bước đặt); mức 800.000đ là xe 4 chỗ của Hoàng Hưng với 0 đánh giá. Đặt vé qua thẻ Vexere đầu bài (liên kết tiếp thị) hoặc liên kết tuyến trực tiếp cuối trang; giá Tết Đinh Mùi 2027 chưa có bảng tĩnh công bố — chọn đúng ngày đi để xem giá thật.</p>
+</div>
+<h1>Vé xe Sài Gòn đi Vũng Tàu giá bao nhiêu, nhà xe nào (Hoa Mai, Toàn Thắng...), đặt ở đâu?</h1>
+<div class="answer-panel">
+<p class="lead">Kiểm tra trực tiếp trang tuyến Sài Gòn – Vũng Tàu của Vexere ngày 20/12/2026 (trang ghi &#39;Ngày cập nhật: 19/12/2026&#39;): 15 nhà xe khai thác, ~1.157 chuyến/ngày chạy từ 00:00 đến 23:59, ~117 km, ~2,8 giờ, dải giá ngày thường quan sát 160.000đ–800.000đ. Ba nhà xe được hỏi nhiều nhất: Hoa Mai 180.000đ (ghế ngồi 10 chỗ, BX Miền Đông → VP Hoa Mai Vũng Tàu, 4,6/5), Toàn Thắng - Vũng Tàu 180.000đ (ghế ngồi 16 chỗ, Quận 1 → Vũng Tàu, 4,9/5), Phương Trang 170.000đ (ghế ngồi 28 chỗ, BX Miền Tây → BX Vũng Tàu, 4,8/5). Nhóm limousine 9-11 chỗ dao động 210.000đ–230.000đ (Bến Thành, Thành Vinh, Hải Vân, Huy Hoàng, Anh Quốc, Vie); xe điện Vinfast của Hồng Minh Travel giảm từ 200.000đ còn 160.000đ (giá tham khảo, xác thực tại bước đặt); mức 800.000đ là xe 4 chỗ của Hoàng Hưng với 0 đánh giá. Đặt vé qua thẻ Vexere đầu bài (liên kết tiếp thị) hoặc liên kết tuyến trực tiếp cuối trang; giá Tết Đinh Mùi 2027 chưa có bảng tĩnh công bố — chọn đúng ngày đi để xem giá thật.</p>
+</div>
 </section>
-<aside class="card-cta">
-<p><a class="card-link" href="https://shorten.asia/ZUuStQ5C" rel="sponsored nofollow noopener" target="_blank">Vexere - Đặt vé online trên Web</a></p>
-<p class="card-blurb">Đặt vé xe Tết Đinh Mùi 2027 trên Vexere: hơn 3000 hãng xe, nhắc lịch mở bán sớm, kịp về quê đoàn viên.</p>
+<aside class="card-cta" aria-label="Đặt vé">
+<a class="cta-card cta-primary" href="https://shorten.asia/ZUuStQ5C" rel="sponsored nofollow noopener" target="_blank">
+<span class="cta-kicker">Đặt vé</span>
+<span class="cta-btn">Vexere - Đặt vé online trên Web</span>
+<span class="cta-blurb">Đặt vé xe Tết Đinh Mùi 2027 trên Vexere: hơn 3000 hãng xe, nhắc lịch mở bán sớm, kịp về quê đoàn viên.</span>
+</a>
 <p class="card-disclosure">📣 Quảng cáo — bài có chứa liên kết tiếp thị; chúng tôi có thể nhận hoa hồng khi bạn mua qua liên kết.</p>
 </aside>
 <p class="page-disclosure">Trang này có chứa liên kết tiếp thị (affiliate) tới Vexere (thẻ đặt vé phía trên); VTM Booking có thể nhận hoa hồng khi bạn đặt vé qua liên kết mà không phát sinh thêm chi phí cho bạn. Toàn bộ mức giá, giờ chạy và đánh giá dưới đây là quan sát trực tiếp ngày 20/12/2026 trên các trang công khai của vexere.com (mỗi ô giá ghi kèm nguồn và ngày kiểm tra; giá ưu đãi là giá tham khảo, xác thực tại bước đặt), không phải bảng giá Tết Đinh Mùi 2027. Số chuyến/ngày của từng nhà xe do Vexere tải bằng JavaScript nên bài chỉ ghi tổng tuyến và chuyến mẫu có ngày đi cụ thể; giá có thể thay đổi theo giờ và ngày đi — hãy xác thực lại tại bước đặt.</p>
-<nav class="toc" aria-label="Mục lục">
-<p class="toc-label">Trong bài này</p>
-<ol>
-<li><a href="#sec-1">Tổng quan tuyến Sài Gòn đi Vũng Tàu trên Vexere (kiểm tra 20/12/2026)</a></li>
-<li><a href="#sec-2">Bảng giá 14 nhà xe có chuyến mẫu Sài Gòn đi Vũng Tàu (quan sát ngày 20/12/2026)</a></li>
-<li><a href="#sec-3">Hoa Mai Sài Gòn – Vũng Tàu: giá vé, giờ chạy và điểm đón (kiểm tra 20/12/2026)</a></li>
-<li><a href="#sec-4">Toàn Thắng - Vũng Tàu: giá vé, giờ chạy và điểm đón (kiểm tra 20/12/2026)</a></li>
-<li><a href="#sec-5">Phương Trang Sài Gòn – Vũng Tàu: giá vé và đặt ở đâu (kiểm tra 20/12/2026)</a></li>
-<li><a href="#sec-6">Chọn dòng xe nào: ghế ngồi, limousine, xe điện hay giường nằm?</a></li>
-<li><a href="#sec-7">Bối cảnh về quê/du lịch Tết Đinh Mùi 2027 và lưu ý đặt vé an toàn</a></li>
-<li><a href="#sec-8">Câu hỏi thường gặp</a></li>
-<li><a href="#sec-9">Dữ kiện có nguồn (kiểm tra ngày 20-12-2026)</a></li>
-<li><a href="#sec-10">Bảng tổng hợp (kiểm tra 20-12-2026)</a></li>
-</ol>
-</nav>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-1">Tổng quan tuyến Sài Gòn đi Vũng Tàu trên Vexere (kiểm tra 20/12/2026)</h2>
-<p>Tuyến Sài Gòn – Vũng Tàu là tuyến nghỉ dưỡng đông nhất phía Nam: theo trang tuyến chính thức của Vexere kiểm tra trực tiếp ngày 20/12/2026 (trang hiển thị nhãn &quot;Ngày cập nhật: 19/12/2026&quot;), tuyến có 15 nhà xe đang mở bán trực tuyến với tổng trung bình khoảng 1.157 chuyến/ngày chạy suốt ngày đêm từ 00:00 đến 23:59, quãng đường khoảng 117 km và thời gian di chuyển trung bình khoảng 2,8 giờ. Dải giá vé ngày thường quan sát trên trang từ 160.000đ đến 800.000đ — mức 800.000đ là xe riêng cỡ 4 chỗ đón tại sân bay (không phải vé ghế chung), còn mức vé ghế chung phổ biến nằm ở khoảng 160.000đ–230.000đ.</p>
-<p>Mức xác thực của từng con số trong bài: mỗi ô giá trong bảng dưới đây là MỘT chuyến mẫu do chính trang tuyến Vexere server-render kèm ngày đi cụ thể (ngày mẫu 24–25/12/2026) — không phải số chuyến/ngày của từng hãng (danh sách chuyến của từng nhà xe tải bằng JavaScript nên không có trong tầng dữ liệu tĩnh; tổng 1.157 chuyến/ngày là số toàn tuyến do trang công bố). Nếu bạn đặt cho một ngày khác, giá có thể khác — chọn đúng ngày đi trên Vexere để xem giá thật.</p>
-<p>Một lưu ý đặt tên rất hay gây nhầm: trang &quot;Sài Gòn đi Vũng Tàu - Bà Rịa-Vũng Tàu&quot; (tuyến thành phố, 15 nhà xe, giá 160.000đ–800.000đ) KHÁC trang &quot;Sài Gòn đi Bà Rịa-Vũng Tàu&quot; (tuyến TỈNH, 22 nhà xe, ~3.631 chuyến/ngày, giá từ 70.000đ). Trang tỉnh bao gồm cả các điểm Bà Rịa, Long Hải, Ngãi Giao, Xuyên Mộc — mức 70.000đ rẻ nhất thuộc nhóm ghế ngồi (Phước Hiếu (Vũng Tàu) là hãng sàn nhóm) và không nhất thiết chạy vào trung tâm TP Vũng Tàu. Nếu đích của bạn là thành phố Vũng Tàu (Bãi Trước, Bãi Sau, Thủy Triều...), dùng đúng trang tuyến 129t2131 (liên kết cuối trang).</p>
-<ul class="fact-cards">
-<li>
+</div>
+<ul class="facts-grid">
+<li class="fact">
 <span class="fact-value">15 nhà xe</span>
 <span class="fact-label">Đang mở bán trực tuyến trên trang tuyến Sài Gòn đi Vũng Tàu (kiểm tra 20/12/2026)</span>
 </li>
-<li>
+<li class="fact">
 <span class="fact-value">160.000đ–800.000đ</span>
 <span class="fact-label">Dải giá ngày thường quan sát trên trang tuyến (kiểm tra 20/12/2026)</span>
 </li>
-<li>
+<li class="fact">
 <span class="fact-value">~1.157 chuyến/ngày</span>
 <span class="fact-label">Tổng tần suất toàn tuyến, chạy từ 00:00 đến 23:59</span>
 </li>
-<li>
+<li class="fact">
 <span class="fact-value">~117 km / ~2,8 giờ</span>
 <span class="fact-label">Quãng đường và thời gian di chuyển trung bình toàn tuyến</span>
 </li>
 </ul>
+<div class="prose">
+<p>Tuyến Sài Gòn – Vũng Tàu là tuyến nghỉ dưỡng đông nhất phía Nam: theo trang tuyến chính thức của Vexere kiểm tra trực tiếp ngày 20/12/2026 (trang hiển thị nhãn &quot;Ngày cập nhật: 19/12/2026&quot;), tuyến có 15 nhà xe đang mở bán trực tuyến với tổng trung bình khoảng 1.157 chuyến/ngày chạy suốt ngày đêm từ 00:00 đến 23:59, quãng đường khoảng 117 km và thời gian di chuyển trung bình khoảng 2,8 giờ. Dải giá vé ngày thường quan sát trên trang từ 160.000đ đến 800.000đ — mức 800.000đ là xe riêng cỡ 4 chỗ đón tại sân bay (không phải vé ghế chung), còn mức vé ghế chung phổ biến nằm ở khoảng 160.000đ–230.000đ.</p>
+<p>Mức xác thực của từng con số trong bài: mỗi ô giá trong bảng dưới đây là MỘT chuyến mẫu do chính trang tuyến Vexere server-render kèm ngày đi cụ thể (ngày mẫu 24–25/12/2026) — không phải số chuyến/ngày của từng hãng (danh sách chuyến của từng nhà xe tải bằng JavaScript nên không có trong tầng dữ liệu tĩnh; tổng 1.157 chuyến/ngày là số toàn tuyến do trang công bố). Nếu bạn đặt cho một ngày khác, giá có thể khác — chọn đúng ngày đi trên Vexere để xem giá thật.</p>
+<p>Một lưu ý đặt tên rất hay gây nhầm: trang &quot;Sài Gòn đi Vũng Tàu - Bà Rịa-Vũng Tàu&quot; (tuyến thành phố, 15 nhà xe, giá 160.000đ–800.000đ) KHÁC trang &quot;Sài Gòn đi Bà Rịa-Vũng Tàu&quot; (tuyến TỈNH, 22 nhà xe, ~3.631 chuyến/ngày, giá từ 70.000đ). Trang tỉnh bao gồm cả các điểm Bà Rịa, Long Hải, Ngãi Giao, Xuyên Mộc — mức 70.000đ rẻ nhất thuộc nhóm ghế ngồi (Phước Hiếu (Vũng Tàu) là hãng sàn nhóm) và không nhất thiết chạy vào trung tâm TP Vũng Tàu. Nếu đích của bạn là thành phố Vũng Tàu (Bãi Trước, Bãi Sau, Thủy Triều...), dùng đúng trang tuyến 129t2131 (liên kết cuối trang).</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-2">Bảng giá 14 nhà xe có chuyến mẫu Sài Gòn đi Vũng Tàu (quan sát ngày 20/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Bảng dưới tổng hợp 14/15 nhà xe đang có chuyến mẫu được trang tuyến Vexere hiển thị tại ngày kiểm tra 20/12/2026 (mỗi dòng = một chuyến mẫu có ngày đi cụ thể 24–25/12/2026, sắp xếp theo giá tăng dần). Mỗi ô giá ghi rõ nguồn và ngày kiểm tra; riêng mức giá ưu đãi của Hồng Minh Travel là giá tham khảo, xác thực tại bước đặt.</p>
-<div class="table-scroll">
+</div>
+<div class="fare-table">
 <table>
-<thead><tr><th>Nhà xe</th><th>Dòng xe</th><th>Giá vé ngày thường (nguồn &amp; ngày kiểm tra)</th><th>Chuyến mẫu &amp; khung giờ (ngày đi mẫu)</th><th>Điểm đón → trả chính</th><th>Đánh giá Vexere</th></tr></thead>
+<thead><tr><th scope="col">Nhà xe</th><th scope="col">Dòng xe</th><th scope="col">Giá vé ngày thường (nguồn &amp; ngày kiểm tra)</th><th scope="col">Chuyến mẫu &amp; khung giờ (ngày đi mẫu)</th><th scope="col">Điểm đón → trả chính</th><th scope="col">Đánh giá Vexere</th></tr></thead>
 <tbody><tr><td>Hiếu Limo Travel</td><td>Xe 7 chỗ</td><td>160.000đ/vé (Vexere, 20/12/2026) — rẻ nhất tuyến</td><td>Mẫu 25/12/2026 · 08:00 → 11:30 (~3,5 giờ)</td><td>Văn phòng Sài Gòn → Bến xe Vũng Tàu</td><td>5/5 (13 đánh giá — rất ít)</td></tr>
 <tr><td>Hồng Minh Travel</td><td>Xe điện Vinfast Limo Green 7 chỗ</td><td>Gốc 200.000đ, đang giảm còn 160.000đ — giá tham khảo, xác thực tại bước đặt (Vexere, 20/12/2026)</td><td>Mẫu 25/12/2026 · 20:00 → 23:00 (~3 giờ)</td><td>Trung Tâm TP HCM → Nội Thành Vũng Tàu</td><td>5/5 (45 đánh giá — ít)</td></tr>
 <tr><td>Phương Trang</td><td>Ghế ngồi 28 chỗ</td><td>170.000đ/vé (Vexere, 20/12/2026)</td><td>Mẫu 25/12/2026 · 08:00 → 12:00 (~4 giờ; mẫu còn 26/28 chỗ)</td><td>Bến xe Miền Tây → Bến xe Vũng Tàu</td><td>4,8/5 (5.989 đánh giá — nhiều nhất tuyến)</td></tr>
@@ -360,66 +460,117 @@ footer li a { color: #9cc6ef; }
 <tr><td>Tuấn Hiệp</td><td>Limousine 22 phòng đôi (giường nằm)</td><td>400.000đ/vé (Vexere, 20/12/2026) — tuyến Cà Mau – Vũng Tàu (VIP) qua An Sương, không phải thuần Sài Gòn → Vũng Tàu</td><td>Mẫu 24/12/2026 · 19:00 → 05:20 hôm sau (~3,2 giờ chạy)</td><td>Ngã 4 An Sương → Bến xe Vũng Tàu</td><td>4,4/5 (1.793 đánh giá)</td></tr>
 <tr><td>Hoàng Hưng (Vũng Tàu)</td><td>Xe 4 chỗ (xe riêng)</td><td>800.000đ (Vexere, 20/12/2026) — mức cao nhất tuyến, xe riêng không phải vé ghế chung</td><td>Mẫu 25/12/2026 · 05:00 → 07:30 (~2,5 giờ)</td><td>Sân bay Tân Sơn Nhất → Vũng Tàu</td><td>0/5 (0 đánh giá — chưa có phản hồi)</td></tr></tbody>
 </table>
-</div>
 <p class="table-note">Nguồn: trang tuyến tổng Sài Gòn đi Vũng Tàu trên vexere.com/vi-VN và 3 trang hãng riêng (Hoa Mai, Toàn Thắng - Vũng Tàu, Phương Trang), kiểm tra ngày 20/12/2026; raw captures trong research/fetch-gtm-r8a/. Toàn bộ là giá ngày thường tháng 12/2026, không phải bảng giá Tết Đinh Mùi 2027. Ba Đời có tên trong danh sách 15 nhà xe của trang nhưng KHÔNG có chuyến mẫu nào được hiển thị trong tầng dữ liệu tĩnh tại ngày kiểm tra — danh sách chuyến của từng hãng tải bằng JavaScript. Hồng Minh Travel đang hiển thị giá ưu đãi (giá tham khảo, xác thực tại bước đặt). Giá có thể thay đổi theo giờ/ngày đi — xác thực lại tại bước đặt.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-3">Hoa Mai Sài Gòn – Vũng Tàu: giá vé, giờ chạy và điểm đón (kiểm tra 20/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Hoa Mai (mã hãng 11186 trên Vexere, kiểm tra 20/12/2026) là nhà xe được hỏi nhiều nhất cho tuyến này trong dữ liệu tìm kiếm của site. Mức giá quan sát ngày 20/12/2026: 180.000đ/vé cho xe Ghế ngồi 10 chỗ (cỡ xe trung chuyển đưa đón), chuyến mẫu ngày 25/12/2026 xuất phát 06:00 sáng từ Văn phòng Miền Đông và đến dự kiến 08:05 tại Văn phòng Hoa Mai Vũng Tàu (quãng đường 115 km, ~2 giờ 05 phút), cho phép hoàn theo điều kiện Vexere. Điểm đánh giá của hãng trên trang tuyến: 4,6/5 từ 5.379 nhận xét — một trong những nền đánh giá dày nhất tuyến.</p>
 <p>Điểm đón/trả của Hoa Mai theo chuyến mẫu trên trang tuyến: đón tại Bến xe Miền Đông (Văn phòng Miền Đông) và trả tại Văn phòng Hoa Mai Vũng Tàu — phù hợp nếu bạn ở khu vực Quận 1/Bình Thạnh đi qua BX Miền Đông hoặc muốn xuống ngay văn phòng hãng ở Vũng Tàu. Trang hãng trên Vexere (kiểm tra 20/12/2026) ghi hotline 0909200200 / 0901200200 / 0963200200, email hoamai.limousine@gmail.com và địa chỉ văn phòng &quot;Số 47 Trưng Nhị, Phường Vũng Tàu&quot;.</p>
+</div>
 <aside class="callout">
-<p class="callout-title">Vé &quot;Sài Gòn đi Vũng Tàu Hoa Mai&quot; nên tra thế nào?</p>
-<p class="callout-text">Trên Vexere, tuyến của Hoa Mai nằm trong trang tuyến tổng Sài Gòn đi Vũng Tàu (15 nhà xe) — bạn lọc tên &quot;Hoa Mai&quot; trong danh sách nhà xe của trang đó, hoặc mở trực tiếp trang hãng qua liên kết cuối bài (kiểm tra 20/12/2026). Giá trong bài là giá chuyến mẫu ngày 25/12/2026 quan sát ngày 20/12/2026; giá ngày khác có thể khác — chọn đúng ngày đi trước khi so giá.</p>
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.6v.2"/></svg>
+<div><p class="callout-title">Vé &quot;Sài Gòn đi Vũng Tàu Hoa Mai&quot; nên tra thế nào?</p><p class="callout-text">Trên Vexere, tuyến của Hoa Mai nằm trong trang tuyến tổng Sài Gòn đi Vũng Tàu (15 nhà xe) — bạn lọc tên &quot;Hoa Mai&quot; trong danh sách nhà xe của trang đó, hoặc mở trực tiếp trang hãng qua liên kết cuối bài (kiểm tra 20/12/2026). Giá trong bài là giá chuyến mẫu ngày 25/12/2026 quan sát ngày 20/12/2026; giá ngày khác có thể khác — chọn đúng ngày đi trước khi so giá.</p></div>
 </aside>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-4">Toàn Thắng - Vũng Tàu: giá vé, giờ chạy và điểm đón (kiểm tra 20/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Toàn Thắng - Vũng Tàu (mã hãng 11785, kiểm tra 20/12/2026) chạy chặng Quận 1 - Vũng Tàu bằng xe Ghế ngồi 16 chỗ với mức giá quan sát 180.000đ/vé (chuyến mẫu ngày 25/12/2026 xuất phát 12:30, đến dự kiến 15:00, quãng đường 113 km, ~2,5 giờ), điểm đánh giá 4,9/5 từ 908 nhận xét — điểm đánh giá cao nhất trong nhóm có nền đánh giá dày của tuyến. Trang phân nhóm dòng xe của Vexere xếp Toàn Thắng vào nhóm limousine và ghi mức sàn giá nhóm này là 170.000đ của chính hãng.</p>
 <p>Trang hãng Toàn Thắng - Vũng Tàu trên Vexere (kiểm tra 20/12/2026) ghi hotline 19006968 và địa chỉ văn phòng &quot;439 Bình Giã, phường Nguyễn An Ninh&quot; (Vũng Tàu). Điểm đón theo chuyến mẫu: tại Quận 1 — tiện cho khách ở trung tâm Sài Gòn không muốn đi vòng qua bến xe; điểm trả tại Vũng Tàu.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-5">Phương Trang Sài Gòn – Vũng Tàu: giá vé và đặt ở đâu (kiểm tra 20/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Phương Trang (FUTA Bus Lines, mã hãng 11071 trên Vexere, kiểm tra 20/12/2026) chạy chặng Bến xe Miền Tây - Bến xe Vũng Tàu bằng xe Ghế ngồi 28 chỗ với mức giá quan sát 170.000đ/vé (chuyến mẫu ngày 25/12/2026 xuất phát 08:00, đến dự kiến 12:00, quãng đường 180 km — tuyến vòng qua bến xe nên dài hơn các hãng chạy thẳng, ~4 giờ; chuyến mẫu còn 26/28 chỗ). Điểm đánh giá: 4,8/5 từ 5.989 nhận xét — nền đánh giá lớn nhất trong các hãng được quan sát.</p>
 <p>Đặt vé Phương Trang ở đâu: (1) thẻ đặt vé Vexere ở đầu bài (liên kết tiếp thị) hoặc liên kết trang hãng Phương Trang cuối bài; (2) kênh chính thức của nhà xe — tổng đài 1900 6067, app FUTA và futabus.vn (trang hãng trên Vexere ghi đúng số 1900 6067, khớp với tổng đài mà futabus.vn công bố — đã kiểm tra riêng ngày 19/12/2026 trên trang /so-dien-thoai-nha-xe-phuong-trang/ của site). Điểm đón/trả theo chuyến mẫu: Bến xe Miền Tây ↔ Bến xe Vũng Tàu; nếu bạn ở khu Tây Sài Gòn (Chợ Lớn, District 5–8, Nhà Bè) thì điểm đón BX Miền Tây thường thuận hơn BX Miền Đông.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-6">Chọn dòng xe nào: ghế ngồi, limousine, xe điện hay giường nằm?</h2>
+</div>
+<div class="prose">
 <p>Theo phân nhóm của chính trang tuyến Vexere tại ngày kiểm tra 20/12/2026: nhóm ghế ngồi gồm 14 nhà xe (sàn giá nhóm 160.000đ — Hồng Minh Travel là hãng sàn nhóm, đánh giá trung bình nhóm 4,4/5); nhóm limousine gồm 9 nhà xe (sàn 170.000đ — Toàn Thắng - Vũng Tàu là hãng sàn nhóm, đánh giá trung bình 4,6/5); nhóm giường nằm chỉ có 1 nhà xe (Tuấn Hiệp, sàn 380.000đ). Tuyến ngắn ~117 km nên không thiếu xe — vấn đề là chọn đúng loại đón/trả cho đúng lịch của bạn.</p>
 <p>Cần rẻ nhất và giờ chạy sớm: Hiếu Limo Travel 160.000đ (xe 7 chỗ, mẫu 08:00) hoặc Hoa Mai 180.000đ (mẫu 06:00 từ BX Miền Đông — chuyến sớm nhất trong các mẫu quan sát). Cần giá ổn và nền đánh giá dày: Phương Trang 170.000đ (4,8/5 trên 5.989 nhận xét, chạy từ BX Miền Tây). Cần đón tại Quận 1: Toàn Thắng - Vũng Tàu 180.000đ (4,9/5). Cần chất lượng limousine 9 chỗ đón tận nơi: Vie Limousine 230.000đ (4,7/5 trên 5.604 nhận xét) hoặc Anh Quốc Limousine 220.000đ (4,9/5 trên 4.925 nhận xét, đón khu sân bay Nguyễn Văn Trỗi).</p>
 <p>Nhóm xe điện (Xe Nhà Mình 72 chạy BYD 180.000đ, Hồng Minh Travel chạy Vinfast Limo Green — gốc 200.000đ đang giảm 160.000đ, giá tham khảo) là lựa chọn mới trên tuyến: quãng đường mẫu 95–115 km, phù hợp chuyến ngắn trong ngày, ghế 6–7 chỗ. Lưu ý riêng: mức 800.000đ của Hoàng Hưng (Vũng Tàu) là xe riêng cỡ 4 chỗ đón tại sân bay Tân Sơn Nhất với 0 đánh giá — không phải vé ghế chung; còn mức 400.000đ của Tuấn Hiệp là chuyến Limousine 22 phòng đôi chạy tuyến Cà Mau – Vũng Tàu (VIP) đón tại Ngã 4 An Sương — chuyến đường dài, không phải thuần Sài Gòn → Vũng Tàu.</p>
-<div class="table-scroll">
+</div>
+<div class="fare-table">
 <table>
-<thead><tr><th>Tiêu chí</th><th>Ghế ngồi (14 hãng)</th><th>Limousine 9-11 chỗ (9 hãng)</th><th>Giường nằm (1 hãng)</th></tr></thead>
+<thead><tr><th scope="col">Tiêu chí</th><th scope="col">Ghế ngồi (14 hãng)</th><th scope="col">Limousine 9-11 chỗ (9 hãng)</th><th scope="col">Giường nằm (1 hãng)</th></tr></thead>
 <tbody><tr><td>Sàn giá nhóm quan sát (nguồn &amp; ngày)</td><td>160.000đ — Hồng Minh Travel (Vexere, 20/12/2026)</td><td>170.000đ — Toàn Thắng - Vũng Tàu (Vexere, 20/12/2026)</td><td>380.000đ — Tuấn Hiệp (Vexere, 20/12/2026)</td></tr>
 <tr><td>Dải giá hãng tiêu biểu</td><td>160.000đ–180.000đ (Hiếu Limo, Phương Trang, Toàn Thắng, Hoa Mai, Xe Nhà Mình 72)</td><td>210.000đ–230.000đ (Hải Vân, Bến Thành, Thành Vinh, Huy Hoàng, Anh Quốc, Vie)</td><td>400.000đ (chuyến mẫu; tuyến Cà Mau – Vũng Tàu)</td></tr>
 <tr><td>Đánh giá trung bình nhóm</td><td>4,4/5 (Vexere, 20/12/2026)</td><td>4,6/5 (Vexere, 20/12/2026)</td><td>4,3/5 (Vexere, 20/12/2026)</td></tr>
 <tr><td>Phù hợp khi nào</td><td>Đi trong ngày, cần giờ chạy sớm và giá thấp nhất</td><td>Muốn ghế rộng, đón/tận điểm trong nội thành hoặc sân bay</td><td>Chuyến đêm đường dài (thuần SG → VT có nhiều lựa chọn ghế/limo hơn)</td></tr></tbody>
 </table>
-</div>
 <p class="table-note">Nguồn: phân nhóm dòng xe do chính trang tuyến Vexere công bố (seoData), kiểm tra ngày 20/12/2026. Giá nhóm là mức sàn quan sát theo nhóm, không phải cam kết giá cho mọi ngày đi.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-7">Bối cảnh về quê/du lịch Tết Đinh Mùi 2027 và lưu ý đặt vé an toàn</h2>
+</div>
+<div class="prose">
 <p>Phần này cung cấp bối cảnh nghiên cứu cho dịp cao điểm Tết — KHÔNG phải dự báo hay bảng giá vé xe Tết 2027 cho tuyến Sài Gòn – Vũng Tàu.</p>
 <p>Lịch Tết: theo cẩm nang di chuyển Tết 2027 của EcotripAsia (kiểm tra 15/12/2026, bản capture trong repo), Tết 2027 rơi vào Thứ Bảy 06/02/2027 (Tet Eve Thứ Sáu 05/02/2027), cơ quan nhà nước nghỉ từ 04 đến 10/02/2027, giai đoạn Tết của Đường sắt Việt Nam là 23/01–25/02/2027 và khuyến nghị chung là đặt vé sớm nhất có thể — vé đường dài cho Tết 2027 đã mở bán. Vũng Tàu là tuyến nghỉ dưỡng dịp Tết (khác với các tuyến &quot;về quê&quot;): nhu cầu cuối tuần và dịp lễ cao, nhưng ngày 29–mùng 2 Tết thường vắng hơn các tuyến miền Bắc.</p>
 <p>Hành vi mua vé mùa Tết (nguồn nghiên cứu vn-buyer-model — VietnamNet 08/10/2026 dẫn số liệu Vexere, kiểm tra lại 11/12/2026): dịp Tết 2026, lượng vé tàu đặt qua Vexere tăng 33,6% so với cùng kỳ, 78% khách là người mua lần đầu trên nền tảng (51,1% chưa từng dùng Vexere trước đó), trung bình 2,2 vé/đơn (đặt theo nhóm/gia đình) và khoảng 20% giao dịch cần đổi hoặc trả vé; giá xe mùa Tết có thể gấp đôi/gấp ba ngày thường. Khuyến nghị áp dụng cho tuyến này: đặt sớm khi kế hoạch đã rõ, đọc điều kiện hoàn/hủy của từng nhà xe tại bước đặt và so sánh tổng số tiền thanh toán cuối cùng.</p>
 <p>Trạng thái vé Tết 2027 trên Vexere tại ngày kiểm tra 20/12/2026: các trang tuyến đã fetch KHÔNG công bố bảng giá Tết tĩnh nào — giá Tết chỉ hiện khi chọn đúng ngày đi (trang chuyên mục vé Tết của Vexere yêu cầu chọn nơi đi, nơi đến và ngày đi cụ thể). Trang này vì thế không suy đoán bất kỳ mức giá Tết 2027 nào; hãy tra ngày đi Tết trên Vexere (thẻ đặt vé đầu bài hoặc liên kết tuyến cuối trang) để xem giá thật.</p>
+</div>
 <aside class="callout">
-<p class="callout-title">Không suy đoán giá vé xe Tết Đinh Mùi 2027</p>
-<p class="callout-text">Các mức 160.000đ–800.000đ trong bài là giá ngày thường quan sát ngày 20/12/2026 trên chuyến mẫu 24–25/12/2026. Nếu bạn đặt cho tuần giáp Tết (quanh 04–10/02/2027), hãy chọn đúng ngày khởi hành trên Vexere và xác thực giá cuối + điều kiện đổi trả ngay tại bước đặt.</p>
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.6v.2"/></svg>
+<div><p class="callout-title">Không suy đoán giá vé xe Tết Đinh Mùi 2027</p><p class="callout-text">Các mức 160.000đ–800.000đ trong bài là giá ngày thường quan sát ngày 20/12/2026 trên chuyến mẫu 24–25/12/2026. Nếu bạn đặt cho tuần giáp Tết (quanh 04–10/02/2027), hãy chọn đúng ngày khởi hành trên Vexere và xác thực giá cuối + điều kiện đổi trả ngay tại bước đặt.</p></div>
 </aside>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-8">Câu hỏi thường gặp</h2>
+</div>
+<div class="faq">
 <details class="faq-item">
-<summary>Vé xe Sài Gòn đi Vũng Tàu giá bao nhiêu?</summary>
-<p class="faq-body">Theo kiểm tra trực tiếp trên trang tuyến Vexere ngày 20/12/2026 (giá ngày thường): rẻ nhất là 160.000đ (Hiếu Limo Travel xe 7 chỗ; Hồng Minh Travel xe điện Vinfast giảm từ 200.000đ còn 160.000đ — giá tham khảo, xác thực tại bước đặt); Phương Trang 170.000đ (ghế ngồi 28 chỗ từ BX Miền Tây); Toàn Thắng - Vũng Tàu và Hoa Mai 180.000đ (ghế ngồi 16/10 chỗ); nhóm limousine 9-11 chỗ 210.000đ–230.000đ; mức 800.000đ là xe riêng cỡ 4 chỗ của Hoàng Hưng. Dải giá toàn tuyến quan sát 160.000đ–800.000đ, không phải giá Tết.</p>
+<summary><span class="sum-label">Vé xe Sài Gòn đi Vũng Tàu giá bao nhiêu?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Theo kiểm tra trực tiếp trên trang tuyến Vexere ngày 20/12/2026 (giá ngày thường): rẻ nhất là 160.000đ (Hiếu Limo Travel xe 7 chỗ; Hồng Minh Travel xe điện Vinfast giảm từ 200.000đ còn 160.000đ — giá tham khảo, xác thực tại bước đặt); Phương Trang 170.000đ (ghế ngồi 28 chỗ từ BX Miền Tây); Toàn Thắng - Vũng Tàu và Hoa Mai 180.000đ (ghế ngồi 16/10 chỗ); nhóm limousine 9-11 chỗ 210.000đ–230.000đ; mức 800.000đ là xe riêng cỡ 4 chỗ của Hoàng Hưng. Dải giá toàn tuyến quan sát 160.000đ–800.000đ, không phải giá Tết.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Nên đi xe nhà nào: Hoa Mai, Toàn Thắng hay Phương Trang?</summary>
-<p class="faq-body">Cả ba đều có mức giá 170.000đ–180.000đ tại ngày kiểm tra 20/12/2026 nhưng đón/trả khác nhau: Hoa Mai 180.000đ đón tại BX Miền Đông, trả tại VP Hoa Mai Vũng Tàu (4,6/5 trên 5.379 nhận xét, chuyến mẫu sớm 06:00); Toàn Thắng - Vũng Tàu 180.000đ đón tại Quận 1 (4,9/5 trên 908 nhận xét — điểm cao nhất nhóm dày đánh giá); Phương Trang 170.000đ từ BX Miền Tây về BX Vũng Tàu (4,8/5 trên 5.989 nhận xét — nền đánh giá lớn nhất tuyến, ~4 giờ do chạy vòng bến xe). Chọn theo điểm đón gần bạn và khung giờ bạn cần; giá và giờ cụ thể cho ngày đi của bạn hãy tra trên trang tuyến Vexere.</p>
+<summary><span class="sum-label">Nên đi xe nhà nào: Hoa Mai, Toàn Thắng hay Phương Trang?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Cả ba đều có mức giá 170.000đ–180.000đ tại ngày kiểm tra 20/12/2026 nhưng đón/trả khác nhau: Hoa Mai 180.000đ đón tại BX Miền Đông, trả tại VP Hoa Mai Vũng Tàu (4,6/5 trên 5.379 nhận xét, chuyến mẫu sớm 06:00); Toàn Thắng - Vũng Tàu 180.000đ đón tại Quận 1 (4,9/5 trên 908 nhận xét — điểm cao nhất nhóm dày đánh giá); Phương Trang 170.000đ từ BX Miền Tây về BX Vũng Tàu (4,8/5 trên 5.989 nhận xét — nền đánh giá lớn nhất tuyến, ~4 giờ do chạy vòng bến xe). Chọn theo điểm đón gần bạn và khung giờ bạn cần; giá và giờ cụ thể cho ngày đi của bạn hãy tra trên trang tuyến Vexere.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Đặt vé xe Sài Gòn đi Vũng Tàu ở đâu?</summary>
-<p class="faq-body">Nhanh nhất là đặt trực tuyến: thẻ Vexere ở đầu bài (liên kết tiếp thị — VTM Booking có thể nhận hoa hồng, không làm tăng giá vé) hoặc các liên kết trang tuyến/hãng Vexere ở phần Nguồn cuối trang (kèm utm_source=growup-r8a để đo lường, là liên kết thường không phải thẻ tiếp thị). Kênh chính thức của từng nhà xe cũng đặt được: ví dụ Phương Trang qua tổng đài 1900 6067 / app FUTA / futabus.vn, Toàn Thắng qua hotline 19006968, Hoa Mai qua hotline 0909200200 / 0901200200 / 0963200200 (theo trang hãng trên Vexere, kiểm tra 20/12/2026).</p>
+<summary><span class="sum-label">Đặt vé xe Sài Gòn đi Vũng Tàu ở đâu?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Nhanh nhất là đặt trực tuyến: thẻ Vexere ở đầu bài (liên kết tiếp thị — VTM Booking có thể nhận hoa hồng, không làm tăng giá vé) hoặc các liên kết trang tuyến/hãng Vexere ở phần Nguồn cuối trang (kèm utm_source=growup-r8a để đo lường, là liên kết thường không phải thẻ tiếp thị). Kênh chính thức của từng nhà xe cũng đặt được: ví dụ Phương Trang qua tổng đài 1900 6067 / app FUTA / futabus.vn, Toàn Thắng qua hotline 19006968, Hoa Mai qua hotline 0909200200 / 0901200200 / 0963200200 (theo trang hãng trên Vexere, kiểm tra 20/12/2026).</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Đi xe Sài Gòn – Vũng Tàu đón ở đâu cho tiện?</summary>
-<p class="faq-body">Theo điểm đón công bố trên trang tuyến Vexere (kiểm tra 20/12/2026): ở khu trung tâm Quận 1 — chọn Toàn Thắng hoặc Vie Limousine (VP Quận 1); ở khu Đông (gần BX Miền Đông) — Hoa Mai; ở khu Tây (gần BX Miền Tây) — Phương Trang hoặc Huy Hoàng; cần đón sân bay Tân Sơn Nhất — Thành Vinh (09:30) hoặc xe riêng 4 chỗ của Hoàng Hưng (05:00, 800.000đ); cần đón khu sân bay Nguyễn Văn Trỗi — Anh Quốc Limousine (18:00). Hạng xe và giờ đón chính xác cho ngày đi của bạn hiển thị tại bước chọn chuyến trên Vexere.</p>
+<summary><span class="sum-label">Đi xe Sài Gòn – Vũng Tàu đón ở đâu cho tiện?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Theo điểm đón công bố trên trang tuyến Vexere (kiểm tra 20/12/2026): ở khu trung tâm Quận 1 — chọn Toàn Thắng hoặc Vie Limousine (VP Quận 1); ở khu Đông (gần BX Miền Đông) — Hoa Mai; ở khu Tây (gần BX Miền Tây) — Phương Trang hoặc Huy Hoàng; cần đón sân bay Tân Sơn Nhất — Thành Vinh (09:30) hoặc xe riêng 4 chỗ của Hoàng Hưng (05:00, 800.000đ); cần đón khu sân bay Nguyễn Văn Trỗi — Anh Quốc Limousine (18:00). Hạng xe và giờ đón chính xác cho ngày đi của bạn hiển thị tại bước chọn chuyến trên Vexere.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Giá trong bài có phải giá vé Tết Đinh Mùi 2027 không?</summary>
-<p class="faq-body">Không — toàn bộ mức giá 160.000đ–800.000đ trong bài là giá ngày thường quan sát ngày 20/12/2026 trên các chuyến mẫu 24–25/12/2026 của trang tuyến Vexere. Tại ngày kiểm tra, các trang tuyến đã fetch không công bố bảng giá Tết 2027 tĩnh nào (giá Tết chỉ hiện khi chọn đúng ngày đi cụ thể trên Vexere). Vũng Tàu cũng là tuyến nghỉ dưỡng — giá cuối tuần/dịp lễ có thể khác ngày thường. Bạn có thể tra ngày đi Tết qua thẻ Vexere đầu bài (liên kết tiếp thị) hoặc liên kết vexetet cuối trang, và xác thực giá cuối tại bước đặt.</p>
+<summary><span class="sum-label">Giá trong bài có phải giá vé Tết Đinh Mùi 2027 không?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Không — toàn bộ mức giá 160.000đ–800.000đ trong bài là giá ngày thường quan sát ngày 20/12/2026 trên các chuyến mẫu 24–25/12/2026 của trang tuyến Vexere. Tại ngày kiểm tra, các trang tuyến đã fetch không công bố bảng giá Tết 2027 tĩnh nào (giá Tết chỉ hiện khi chọn đúng ngày đi cụ thể trên Vexere). Vũng Tàu cũng là tuyến nghỉ dưỡng — giá cuối tuần/dịp lễ có thể khác ngày thường. Bạn có thể tra ngày đi Tết qua thẻ Vexere đầu bài (liên kết tiếp thị) hoặc liên kết vexetet cuối trang, và xác thực giá cuối tại bước đặt.</p>
+</div>
 </details>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-9">Dữ kiện có nguồn (kiểm tra ngày 20-12-2026)</h2>
+</div>
+<div class="prose">
 <p>1. Trên trang tuyến chính thức tiếng Việt của Vexere (kiểm tra ngày 20-12-2026, trang hiển thị nhãn &#39;Ngày cập nhật: 19/12/2026&#39;), tuyến Sài Gòn đi Vũng Tàu - Bà Rịa-Vũng Tàu có 15 nhà xe khai thác, trung bình khoảng 1.157 chuyến/ngày chạy từ 00:00 đến 23:59, quãng đường khoảng 117 km, thời gian di chuyển trung bình khoảng 2,8 giờ; dải giá vé quan sát trên trang từ 160.000đ đến 800.000đ (giá ngày thường tháng 12/2026). — nguồn: https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-vung-tau-ba-ria-vung-tau-129t2131.html (kiểm tra ngày 2026-12-20)</p>
 <p>2. Nhà xe Toàn Thắng - Vũng Tàu (mã hãng 11785, kiểm tra ngày 20-12-2026 trên trang tuyến Vexere) chạy chặng Quận 1 - Vũng Tàu bằng xe Ghế ngồi 16 chỗ với mức giá quan sát 180.000đ/vé (chuyến mẫu ngày 25/12/2026 xuất phát 12:30, đến dự kiến 15:00, quãng đường 113 km, ~2,5 giờ, cho phép hoàn theo điều kiện Vexere), điểm đánh giá 4,9/5 từ 908 nhận xét — nhóm limousine của Vexere xếp hãng này là mức sàn giá nhóm 170.000đ. — nguồn: https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-vung-tau-ba-ria-vung-tau-129t2131.html (kiểm tra ngày 2026-12-20)</p>
 <p>3. Nhà xe Hoa Mai (mã hãng 11186, kiểm tra ngày 20-12-2026 trên trang tuyến Vexere) chạy chặng Bến xe Miền Đông - Vũng Tàu (10 chỗ) bằng xe Ghế ngồi 10 chỗ với mức giá quan sát 180.000đ/vé (chuyến mẫu ngày 25/12/2026 xuất phát 06:00 từ Văn phòng Miền Đông, đến dự kiến 08:05 tại Văn phòng Hoa Mai Vũng Tàu, quãng đường 115 km, ~2 giờ 05 phút), điểm đánh giá 4,6/5 từ 5.379 nhận xét. — nguồn: https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-vung-tau-ba-ria-vung-tau-129t2131.html (kiểm tra ngày 2026-12-20)</p>
@@ -437,7 +588,13 @@ footer li a { color: #9cc6ef; }
 <p>15. Phân biệt hai trang tuyến dễ nhầm (kiểm tra ngày 20-12-2026): &#39;Sài Gòn đi Vũng Tàu - Bà Rịa-Vũng Tàu&#39; (129t2131) là trang tuyến thành phố với 15 nhà xe, ~1.157 chuyến/ngày, giá 160.000đ–800.000đ; trong khi &#39;Sài Gòn đi Bà Rịa-Vũng Tàu&#39; (129t121) là trang tuyến TỈNH rộng hơn với 22 nhà xe, ~3.631 chuyến/ngày, giá 70.000đ–800.000đ (sàn 70.000đ thuộc nhóm ghế ngồi với Phước Hiếu (Vũng Tàu) là hãng sàn nhóm) — các điểm đến tỉnh bao gồm Bà Rịa, Long Hải, Ngãi Giao, Xuyên Mộc, không nhất thiết vào trung tâm TP Vũng Tàu; breadcrumb của trang 129t2131 trỏ trang 129t121 làm mục cha. — nguồn: https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-ba-ria-vung-tau-129t121.html (kiểm tra ngày 2026-12-20)</p>
 <p>16. Bối cảnh Tết (CONTEXT, không phải bảng giá Tết): theo cẩm nang di chuyển Tết 2027 của EcotripAsia (kiểm tra 15-12-2026), Tết 2027 rơi vào Thứ Bảy 06/02/2027 (Tet Eve Thứ Sáu 05/02/2027), cơ quan nhà nước nghỉ từ 04 đến 10/02/2027, giai đoạn Tết của Đường sắt Việt Nam là 23/01–25/02/2027 và khuyến nghị là đặt vé sớm nhất có thể; vé đường dài cho Tết 2027 đã mở bán. — nguồn: https://ecotripasia.com/before-you-go/getting-around-vietnam-during-tet/ (kiểm tra ngày 2026-12-15)</p>
 <p>17. Bối cảnh hành vi mua vé Tết (CONTEXT): số liệu Vexere dẫn theo VietnamNet 08/10/2026 (nghiên cứu repo kiểm tra 11-12-2026): lượng vé tàu đặt qua Vexere dịp Tết 2026 (09–25/02/2026) tăng 33,6% so với cùng kỳ; 78% khách mua là người mua lần đầu trên nền tảng (51,1% chưa từng dùng Vexere trước đó); trung bình 2,2 vé/đơn; khoảng 20% giao dịch cần đổi hoặc trả vé; giá xe mùa Tết có thể gấp đôi/gấp ba ngày thường và vé có thể hết vài tuần trước ngày đi — khuyến nghị đặt ngay khi mở bán và so sánh tổng số tiền thanh toán cuối cùng. — nguồn: https://vietnamnet.vn/en/vexere-shares-5-checks-for-booking-vietnam-train-tickets-safely-2562978.html (kiểm tra ngày 2026-12-11)</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-10">Bảng tổng hợp (kiểm tra 20-12-2026)</h2>
+</div>
+<div class="prose">
 <p>Đọc theo cột: dữ kiện | nguồn | ngày kiểm tra.</p>
 <p>Trên trang tuyến chính thức tiếng Việt của Vexere (kiểm tra ngày 20-12-2026, trang hiển thị nhãn &#39;Ngày cập nhật: 19/12/2026&#39;), tuyến Sài Gòn đi Vũng Tàu - Bà Rịa-Vũng Tàu có 15 nhà xe khai thác, trung bình khoảng 1.157 chuyến/ngày chạy từ 00:00 đến 23:59, quãng đường khoảng 117 km, thời gian di chuyển trung bình khoảng 2,8 giờ; dải giá vé quan sát trên trang từ 160.000đ đến 800.000đ (giá ngày thường tháng 12/2026). | https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-vung-tau-ba-ria-vung-tau-129t2131.html | 2026-12-20</p>
 <p>Nhà xe Toàn Thắng - Vũng Tàu (mã hãng 11785, kiểm tra ngày 20-12-2026 trên trang tuyến Vexere) chạy chặng Quận 1 - Vũng Tàu bằng xe Ghế ngồi 16 chỗ với mức giá quan sát 180.000đ/vé (chuyến mẫu ngày 25/12/2026 xuất phát 12:30, đến dự kiến 15:00, quãng đường 113 km, ~2,5 giờ, cho phép hoàn theo điều kiện Vexere), điểm đánh giá 4,9/5 từ 908 nhận xét — nhóm limousine của Vexere xếp hãng này là mức sàn giá nhóm 170.000đ. | https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-vung-tau-ba-ria-vung-tau-129t2131.html | 2026-12-20</p>
@@ -456,6 +613,8 @@ footer li a { color: #9cc6ef; }
 <p>Phân biệt hai trang tuyến dễ nhầm (kiểm tra ngày 20-12-2026): &#39;Sài Gòn đi Vũng Tàu - Bà Rịa-Vũng Tàu&#39; (129t2131) là trang tuyến thành phố với 15 nhà xe, ~1.157 chuyến/ngày, giá 160.000đ–800.000đ; trong khi &#39;Sài Gòn đi Bà Rịa-Vũng Tàu&#39; (129t121) là trang tuyến TỈNH rộng hơn với 22 nhà xe, ~3.631 chuyến/ngày, giá 70.000đ–800.000đ (sàn 70.000đ thuộc nhóm ghế ngồi với Phước Hiếu (Vũng Tàu) là hãng sàn nhóm) — các điểm đến tỉnh bao gồm Bà Rịa, Long Hải, Ngãi Giao, Xuyên Mộc, không nhất thiết vào trung tâm TP Vũng Tàu; breadcrumb của trang 129t2131 trỏ trang 129t121 làm mục cha. | https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-ba-ria-vung-tau-129t121.html | 2026-12-20</p>
 <p>Bối cảnh Tết (CONTEXT, không phải bảng giá Tết): theo cẩm nang di chuyển Tết 2027 của EcotripAsia (kiểm tra 15-12-2026), Tết 2027 rơi vào Thứ Bảy 06/02/2027 (Tet Eve Thứ Sáu 05/02/2027), cơ quan nhà nước nghỉ từ 04 đến 10/02/2027, giai đoạn Tết của Đường sắt Việt Nam là 23/01–25/02/2027 và khuyến nghị là đặt vé sớm nhất có thể; vé đường dài cho Tết 2027 đã mở bán. | https://ecotripasia.com/before-you-go/getting-around-vietnam-during-tet/ | 2026-12-15</p>
 <p>Bối cảnh hành vi mua vé Tết (CONTEXT): số liệu Vexere dẫn theo VietnamNet 08/10/2026 (nghiên cứu repo kiểm tra 11-12-2026): lượng vé tàu đặt qua Vexere dịp Tết 2026 (09–25/02/2026) tăng 33,6% so với cùng kỳ; 78% khách mua là người mua lần đầu trên nền tảng (51,1% chưa từng dùng Vexere trước đó); trung bình 2,2 vé/đơn; khoảng 20% giao dịch cần đổi hoặc trả vé; giá xe mùa Tết có thể gấp đôi/gấp ba ngày thường và vé có thể hết vài tuần trước ngày đi — khuyến nghị đặt ngay khi mở bán và so sánh tổng số tiền thanh toán cuối cùng. | https://vietnamnet.vn/en/vexere-shares-5-checks-for-booking-vietnam-train-tickets-safely-2562978.html | 2026-12-11</p>
+</div>
+</section>
 </main>
 <footer>
 <div class="col">
@@ -494,5 +653,8 @@ footer li a { color: #9cc6ef; }
 <p class="credit">© 2026 VTM Booking</p>
 </div>
 </footer>
+<div class="sticky-bar" role="group" aria-label="Đặt vé nhanh">
+<a class="sb-main" href="https://shorten.asia/ZUuStQ5C" rel="sponsored nofollow noopener" target="_blank">Vexere - Đặt vé online trên Web</a>
+</div>
 </body>
 </html>

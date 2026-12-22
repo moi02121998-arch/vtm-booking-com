@@ -18,7 +18,7 @@
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://vtm-booking.com/ve-xe-ha-noi-di-quang-ninh/">
-<meta name="generated-at" content="2026-12-22T02:15:24.944Z">
+<meta name="generated-at" content="2026-12-22T05:12:34.681Z">
 <title>Vé xe Hà Nội đi Quảng Ninh (Hạ Long): giá, giờ chạy, limousine &amp; giường nằm (quan sát 15/12/2026)</title>
 <style>:root {
   color-scheme: light dark;
@@ -272,12 +272,109 @@ footer li a { color: #9cc6ef; }
   .head-home:hover { color: #ffffff; border-color: rgba(255, 255, 255, 0.75); }
   .card-link:hover { background: var(--accent-strong); }
   .cards .card > a:hover { color: var(--accent); }
+}
+/* --- route template (roadmap 3.1, D29 port of the canonical cut
+   prototypes/web-house-a-route.html): dated answer panel, fact tiles, fare
+   table card, callout, FAQ rows, CTA card + sticky mobile action. Adapted to
+   the site token block: every colour is a var(), the --c-* prototype tokens
+   map to --bg/--surface/--accent-soft/--fg/--muted/--border/--accent. The
+   prototype's per-cell fare labels (ft/fp/c-*) are not ported: page JSON
+   tables carry plain cells, so the fare table keeps its table shape at every
+   width and scrolls inside its card on phones instead of stacking unlabeled. */
+.answer-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; }
+.aeo-answer h1 { margin-bottom: 0; }
+.answer-panel { margin-top: 1.3rem; background: var(--accent-soft); border-top: 4px solid var(--fg); border-radius: var(--radius); padding: 1.2rem; }
+.answer-panel .lead { margin: 0; max-width: none; font-size: 1.12rem; line-height: 1.55; font-weight: 500; }
+main .doc-sec { padding-top: 2.1rem; margin-top: 0.6rem; border-top: 1px solid var(--border); }
+main .doc-sec:first-of-type { padding-top: 0.4rem; margin-top: 0.4rem; }
+main .doc-sec h2 { margin: 0 0 0.8rem; padding-top: 0; border-top: 0; }
+main .doc-sec h2::after { display: none; }
+.sec-head { margin: 0 0 0.9rem; }
+main .prose { display: grid; gap: 0.7rem; max-width: var(--measure); margin: 0.4rem 0 1.1rem; }
+main .prose p { margin: 0; }
+.facts-grid { list-style: none; margin: 0.5rem 0 1.2rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.8rem; }
+.fact {
+  display: grid; gap: 0.3rem; align-content: start;
+  padding: 0.85rem 1rem 0.8rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow-1);
+}
+.fact-value {
+  font-family: var(--font-display); font-weight: 700; font-size: 1.42rem;
+  line-height: 1.15; letter-spacing: -0.02em; color: var(--accent);
+  font-variant-numeric: tabular-nums; overflow-wrap: anywhere;
+}
+.fact-label { font-size: 0.84rem; color: var(--muted); line-height: 1.45; }
+.fare-table {
+  margin: 0.6rem 0 1.2rem; padding: 1rem 1.1rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow-1); overflow-x: auto;
+}
+.fare-table table { border-collapse: collapse; font-size: 0.95rem; }
+.fare-table .table-note { margin: 0.7rem 0 0; padding-top: 0.7rem; border-top: 1px dashed var(--border); }
+main .callout { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.9rem; align-items: start; }
+main .callout > svg { color: var(--accent); flex: none; margin-top: 0.25rem; }
+main .callout > div { min-width: 0; }
+main .callout .callout-title { margin: 0 0 0.3rem; }
+main .callout .callout-text { margin: 0; }
+.faq { display: grid; gap: 0.6rem; margin: 0.6rem 0 1.4rem; }
+main .faq details.faq-item { margin: 0; }
+main .faq details.faq-item summary::after { display: none; }
+main .faq details.faq-item summary svg { flex: none; color: var(--muted); transition: transform var(--dur, 0.15s) ease; }
+main .faq details.faq-item[open] summary svg { transform: rotate(180deg); }
+.sum-label { font-family: var(--font-display); font-weight: 600; font-size: 1rem; line-height: 1.35; }
+main .det-body { padding: 0 1rem 0.9rem; }
+main .det-body p { margin: 0; max-width: 65ch; }
+main .card-cta { display: grid; gap: 0.9rem; }
+.cta-card {
+  display: grid; gap: 0.65rem; align-content: start;
+  padding: 1.15rem 1.2rem 1.05rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow-1); color: var(--fg); text-decoration: none;
+}
+.cta-kicker {
+  justify-self: start; display: inline-flex; align-items: center;
+  padding: 0.18rem 0.7rem; border-radius: 999px;
+  background: var(--accent-soft); color: var(--accent);
+  font-size: 0.72rem; font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase;
+}
+.cta-btn {
+  justify-self: stretch; display: inline-flex; align-items: center; justify-content: center;
+  min-height: 2.75rem; padding: 0.5rem 1.2rem; border-radius: 999px;
+  border: 1px solid var(--fg); background: var(--surface); color: var(--fg);
+  font-family: var(--font-display); font-weight: 700; font-size: 1rem; text-align: center;
+}
+.cta-blurb { margin: 0; color: var(--muted); font-size: 0.95rem; }
+main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed var(--border); font-size: 0.82rem; color: var(--muted); }
+.sticky-bar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+  display: flex; align-items: center; gap: 0.75rem;
+  padding: 0.75rem 1.25rem calc(0.75rem + env(safe-area-inset-bottom, 0px));
+  background: var(--surface); border-top: 1px solid var(--border); box-shadow: var(--shadow-2);
+}
+.sb-main {
+  flex: 1; display: inline-flex; align-items: center; justify-content: center;
+  min-height: 2.75rem; padding: 0.5rem 1.2rem; border-radius: 999px;
+  background: var(--accent); color: var(--on-accent);
+  font-family: var(--font-display); font-weight: 700; font-size: 1rem; text-align: center; text-decoration: none;
+}
+.has-bar footer { padding-bottom: calc(4.75rem + env(safe-area-inset-bottom, 0px)); }
+@media (min-width: 640px) {
+  .cta-btn { justify-self: start; background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  .sticky-bar { display: none; }
+  .has-bar footer { padding-bottom: 3rem; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .cta-card { transition: box-shadow 0.15s ease; }
+  .cta-card:hover { box-shadow: var(--shadow-2); }
+  .fare-table tbody tr:hover { background: var(--bg); }
+  .cta-primary:hover .cta-btn, .sb-main:hover { background: var(--accent-strong); border-color: var(--accent-strong); }
 }</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Vé xe Hà Nội đi Quảng Ninh (Hạ Long): giá, giờ chạy, limousine \u0026 giường nằm (quan sát 15/12/2026)","datePublished":"2026-12-15","description":"Giá vé xe Hà Nội đi Quảng Ninh (Hạ Long) quan sát 15/12/2026 trên Vexere: 34 nhà xe, ~526 chuyến/ngày (3:00 – 23:00), ~149 km, ~3,1 giờ, dải giá 190.000đ – 500.000đ. Ghế ngồi từ 190.000đ (Đào Thành), limousine từ 220.000đ (Hạ Long Xanh), giường nằm chỉ 2 hãng Ka Long chạy đêm từ 290.000đ (cabin 24–34 giường); chưa có cabin đôi. Vé Tết Đinh Mùi 2027 tuyến này chưa công bố.","inLanguage":"vi","mainEntityOfPage":"https://vtm-booking.com/ve-xe-ha-noi-di-quang-ninh/"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://vtm-booking.com/"},{"@type":"ListItem","position":2,"name":"Vé xe Hà Nội đi Quảng Ninh (Hạ Long): giá, giờ chạy, limousine \u0026 giường nằm (quan sát 15/12/2026)","item":"https://vtm-booking.com/ve-xe-ha-noi-di-quang-ninh/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Vé xe Hà Nội đi Quảng Ninh/Hạ Long bao nhiêu tiền?","acceptedAnswer":{"@type":"Answer","text":"Tại ngày kiểm tra 15/12/2026, dải giá quan sát trên trang tuyến Vexere là 190.000đ – 500.000đ cho 34 nhà xe. Theo dòng xe: ghế ngồi từ 190.000đ (Đào Thành (Quảng Ninh) — rẻ nhất tuyến nhưng 1,8/5 từ 20 đánh giá) và 215.000đ (Hùng Đức), 220.000đ (Hạ Long Xanh); limousine từ 220.000đ (Hạ Long Xanh) theo khối dòng xe, phổ biến 270.000đ – 300.000đ (Hạ Long Star 270.000đ, Hà Lan 280.000đ, Hạ Long Travel Limousine 300.000đ); nhóm Ka Long chạy đêm 290.000đ – 500.000đ (giường nằm: Ka Long (Hoàng Kiên) 290.000đ, Ka Long Trung Thuần 500.000đ; limousine 22 cabin: Ka Long (Tiến Trình) 420.000đ). Giá ngày thường tháng 12/2026 — xác thực giá theo ngày đi của bạn tại bước đặt."}},{"@type":"Question","name":"Xe giường nằm Hà Nội đi Hạ Long có không? Có cabin đôi không?","acceptedAnswer":{"@type":"Answer","text":"Có giường nằm nhưng rất ít: trang lọc giường nằm của Vexere (15/12/2026) ghi khoảng 3 chuyến/ngày, danh sách tổng hợp nêu 2 hãng Ka Long — Ka Long (Hoàng Kiên) 290.000đ, chuyến 22:00 (cabin 34 giường, tới Kênh Liêm 01:20) và Ka Long Trung Thuần 500.000đ, chuyến 22:30/23:00 (cabin 24 giường, tới Bến xe Bãi Cháy 02:20; có điểm đón Trạm thu phí Nội Bài). Cabin đôi (giường nằm đôi) thì chưa có: mục hỏi đáp của trang tuyến ghi \"Hiện tại chưa có nhà xe nào có loại xe giường nằm đôi khai thác tuyến Hà Nội đi Hạ Long - Quảng Ninh\"."}},{"@type":"Question","name":"Xe Hà Nội đi Hạ Long mấy tiếng, một ngày mấy chuyến?","acceptedAnswer":{"@type":"Answer","text":"Trang tuyến Vexere (kiểm tra 15/12/2026) ghi khoảng 149 km, thời gian ~3,1 giờ \"nếu mật độ giao thông thuận lợi\", trung bình ~526 chuyến/ngày chạy từ 3:00 đến 23:00; trang lọc giường nằm hiển thị ~171 km/~3,5 giờ cho riêng dòng nằm. Chuyến sớm nhất trang ghi 3:00 (Cửa Ông Limousine); khung 04:00 – 08:30 có nhiều hãng chạy; đi đêm muộn nhất có nhóm cabin Ka Long 21:30 – 23:00 (tới Hạ Long khoảng 01:20 – 02:20) hoặc ghế ngồi/limousine 21:00 – 21:01."}},{"@type":"Question","name":"Nhà xe nào được đánh giá tốt? Có xuống được Vân Đồn, Bãi Cháy không?","acceptedAnswer":{"@type":"Answer","text":"Mục hỏi đáp của trang tuyến nêu nhóm đánh giá tốt nhất: Lê Phan Travel, Hà Thành Travel, Ka Long Trung Thuần (đều 5/5 nhưng ít đánh giá). Nhóm điểm cao với số đánh giá dày quan sát cùng ngày: Hà Lan 4,8/5 (1.681), Hạ Long Travel Limousine 4,9/5 (984), Phúc Xuyên 4,4/5 (984), Duy Khánh Limousine 4,1/5 (893), Trung Thành Limousine 4,5/5 (749), Hạ Long Star Limousine 4,9/5 (410). Bãi Cháy là điểm trả phổ biến (Bến xe Bãi Cháy 17 Đường 279 của nhiều hãng); Tuần Châu, Hòn Gai, Kênh Liêm, Cẩm Phả cũng có trong danh sách. Không có điểm đón/trả nào tại Vân Đồn trong danh sách đã kiểm tra ngày 15/12/2026 (tên \"Vân Đồn\" chỉ nằm trong dữ liệu trang ở tên tuyến của chuyến đi qua, không phải điểm trả) — nếu cần xuống Vân Đồn, tra lại điểm trả theo ngày đi cụ thể hoặc xuống Bãi Cháy/Hạ Long rồi đi tiếp."}},{"@type":"Question","name":"Hanoi to Ha Long (Quang Ninh) bus: price and schedule?","acceptedAnswer":{"@type":"Answer","text":"Checked Dec 15, 2026 on Vexere (vi-VN route page \"Ha Noi di Ha Long - Quang Ninh\"): 34 operators, ~526 trips/day running 03:00 – 23:00, ~149 km, ~3.1 hours, fares VND 190,000 – 500,000. Seater from VND 190,000 (Dao Thanh — cheapest but 1.8/5), limousine from VND 220,000 (Ha Long Xanh; 29 operators run this type); sleeper berths are night-only by the Ka Long group: Ka Long (Hoang Kien) VND 290,000 at 22:00 (34-berth cabin) and Ka Long Trung Thuan VND 500,000 at 22:30/23:00 (24-berth cabin, pickup at Noi Bai toll station, drop at Bai Chay bus station ~02:20). No double-cabin (couple sleeper) on this route per the route page FAQ. Tet 2027 (Feb 6, 2027) fares for this route were not yet published at the check date — always verify the final price for your travel date at booking."}}]}</script>
 </head>
-<body>
+<body class="t-route has-bar">
 <a class="skip" href="#content">Tới nội dung</a>
 <header><div class="col head-row"><a href="../" rel="home" class="brand"><svg class="mark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
   stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -292,85 +389,102 @@ footer li a { color: #9cc6ef; }
 </nav>
 <main id="content" class="col">
 <section class="aeo-answer" data-answer-date="2026-12-15">
+<div class="answer-top">
 <p class="answer-eyebrow">HỎI – ĐÁP</p>
-<h1>Vé xe Hà Nội đi Quảng Ninh/Hạ Long: nhà xe nào, giá bao nhiêu, giờ chạy thế nào?</h1>
 <p class="answer-date">Cập nhật: 15-12-2026</p>
-<p class="short-answer">Tại ngày kiểm tra 15/12/2026, tuyến Hà Nội đi Hạ Long - Quảng Ninh trên Vexere có 34 nhà xe khai thác, trung bình khoảng 526 chuyến/ngày chạy từ 3:00 đến 23:00, quãng đường khoảng 149 km, thời gian khoảng 3,1 giờ, dải giá quan sát 190.000đ – 500.000đ (rẻ nhất 190.000đ của Đào Thành (Quảng Ninh)). Dòng xe: ghế ngồi (32 hãng, từ 190.000đ), limousine (29 hãng, từ 220.000đ Hạ Long Xanh), giường nằm (chỉ 2 hãng Ka Long chạy đêm, từ 290.000đ, cabin 24–34 giường); chưa có xe giường nằm đôi (cabin đôi). Vé Tết Đinh Mùi 2027 cho tuyến này chưa được công bố — tra giá theo ngày cụ thể trên Vexere.</p>
+</div>
+<h1>Vé xe Hà Nội đi Quảng Ninh/Hạ Long: nhà xe nào, giá bao nhiêu, giờ chạy thế nào?</h1>
+<div class="answer-panel">
+<p class="lead">Tại ngày kiểm tra 15/12/2026, tuyến Hà Nội đi Hạ Long - Quảng Ninh trên Vexere có 34 nhà xe khai thác, trung bình khoảng 526 chuyến/ngày chạy từ 3:00 đến 23:00, quãng đường khoảng 149 km, thời gian khoảng 3,1 giờ, dải giá quan sát 190.000đ – 500.000đ (rẻ nhất 190.000đ của Đào Thành (Quảng Ninh)). Dòng xe: ghế ngồi (32 hãng, từ 190.000đ), limousine (29 hãng, từ 220.000đ Hạ Long Xanh), giường nằm (chỉ 2 hãng Ka Long chạy đêm, từ 290.000đ, cabin 24–34 giường); chưa có xe giường nằm đôi (cabin đôi). Vé Tết Đinh Mùi 2027 cho tuyến này chưa được công bố — tra giá theo ngày cụ thể trên Vexere.</p>
+</div>
 </section>
-<aside class="card-cta">
-<p><a class="card-link" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">Vexere - Đặt vé online trên Web</a></p>
-<p class="card-blurb">Đặt vé xe Tết Đinh Mùi 2027 trên Vexere: hơn 3000 hãng xe, nhắc lịch mở bán sớm, kịp về quê đoàn viên.</p>
+<aside class="card-cta" aria-label="Đặt vé">
+<a class="cta-card cta-primary" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">
+<span class="cta-kicker">Đặt vé</span>
+<span class="cta-btn">Vexere - Đặt vé online trên Web</span>
+<span class="cta-blurb">Đặt vé xe Tết Đinh Mùi 2027 trên Vexere: hơn 3000 hãng xe, nhắc lịch mở bán sớm, kịp về quê đoàn viên.</span>
+</a>
 <p class="card-disclosure">📣 Quảng cáo — bài có chứa liên kết tiếp thị; chúng tôi có thể nhận hoa hồng khi bạn mua qua liên kết.</p>
 </aside>
 <p class="page-disclosure">Trang này có chứa liên kết tiếp thị (affiliate) tới Vexere (thẻ đặt vé phía trên); VTM Booking có thể nhận hoa hồng khi bạn đặt vé qua liên kết mà không phát sinh thêm chi phí cho bạn. Toàn bộ giá vé dưới đây là giá ngày thường quan sát ngày 15/12/2026 (không phải bảng giá Tết Đinh Mùi 2027); mức giá trên banner hoặc các chương trình khuyến mãi là giá tham khảo, xác thực tại bước đặt.</p>
-<nav class="toc" aria-label="Mục lục">
-<p class="toc-label">Trong bài này</p>
-<ol>
-<li><a href="#sec-1">Tổng quan tuyến Hà Nội đi Quảng Ninh (Hạ Long) trên Vexere (kiểm tra 15/12/2026)</a></li>
-<li><a href="#sec-2">Dải giá theo dòng xe: ghế ngồi, limousine, giường nằm (quan sát 15/12/2026)</a></li>
-<li><a href="#sec-3">Xe giường nằm Hà Nội đi Hạ Long: chỉ nhóm Ka Long chạy đêm (quan sát 15/12/2026)</a></li>
-<li><a href="#sec-4">Bảng giá &amp; giờ chi tiết 34 nhà xe Hà Nội – Hạ Long/Quảng Ninh (quan sát ngày 15/12/2026)</a></li>
-<li><a href="#sec-5">Điểm đón – điểm trả: Bãi Cháy, Tuần Châu, Hòn Gai… còn Vân Đồn thì sao?</a></li>
-<li><a href="#sec-6">Giờ chạy &amp; nên đi khung nào: sáng sớm, khung ngày hay đi đêm?</a></li>
-<li><a href="#sec-7">Cách đặt vé xe Hà Nội đi Quảng Ninh trên Vexere (5 bước theo hướng dẫn của trang tuyến)</a></li>
-<li><a href="#sec-8">Vé xe Tết Đinh Mùi 2027 tuyến Hà Nội – Quảng Ninh: trạng thái mở bán (kiểm tra 15/12/2026)</a></li>
-<li><a href="#sec-9">Câu hỏi thường gặp</a></li>
-<li><a href="#sec-10">English summary: Hanoi to Quang Ninh / Ha Long bus (checked Dec 15, 2026)</a></li>
-<li><a href="#sec-11">Dữ kiện có nguồn (kiểm tra ngày 15-12-2026)</a></li>
-<li><a href="#sec-12">Bảng tổng hợp (kiểm tra 15-12-2026)</a></li>
-</ol>
-</nav>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-1">Tổng quan tuyến Hà Nội đi Quảng Ninh (Hạ Long) trên Vexere (kiểm tra 15/12/2026)</h2>
-<p>Nói thẳng để bạn đỡ phải mở nhiều tab: tại ngày kiểm tra 15/12/2026, trang tuyến &quot;Hà Nội đi Hạ Long - Quảng Ninh&quot; trên Vexere ghi 34 nhà xe khai thác (tiêu đề trang: 34 hãng xe; mục hỏi đáp: &quot;Hiện tại có 34 nhà xe khai thác tuyến đường&quot;), trung bình khoảng 526 chuyến/ngày chạy từ 3:00 đến 23:00, quãng đường khoảng 149 km, thời gian di chuyển khoảng 3,1 giờ &quot;nếu mật độ giao thông thuận lợi&quot;. Dải giá quan sát toàn tuyến 190.000đ – 500.000đ; mục hỏi đáp ghi &quot;Vé xe rẻ nhất có mức giá là 190.000 đồng của nhà xe Đào Thành (Quảng Ninh)&quot;.</p>
-<p>Đây là tuyến ngắn ngày (chưa full 4 tiếng) nên cấu trúc xe khác hẳn tuyến Hà Nội – Sa Pa: chủ lực là ghế ngồi và limousine chạy sáng–tối, giường nằm chỉ còn một nhóm nhỏ chạy đêm, và tuyến chưa có cabin đôi. Khối nội dung của trang tuyến ghi &quot;Ngày cập nhật: 14/12/2026&quot; — tức số liệu trang được Vexere cập nhật sát ngày chúng tôi kiểm tra.</p>
-<p>Tất cả các mức giá niêm yết dưới đây đều được kiểm tra trực tiếp trên trang tuyến và hai trang lọc của Vexere ngày 15/12/2026 — là giá ngày thường tháng 12/2026, không phải bảng giá cao điểm Tết Đinh Mùi 2027 (vé Tết cho tuyến này vẫn chưa được công bố tại ngày kiểm tra).</p>
-<ul class="fact-cards">
-<li>
+</div>
+<ul class="facts-grid">
+<li class="fact">
 <span class="fact-value">34 nhà xe</span>
 <span class="fact-label">Khai thác tuyến, theo tiêu đề và mục hỏi đáp của trang tuyến</span>
 </li>
-<li>
+<li class="fact">
 <span class="fact-value">190.000đ – 500.000đ</span>
 <span class="fact-label">Dải giá quan sát 15/12/2026; rẻ nhất: Đào Thành (Quảng Ninh)</span>
 </li>
-<li>
+<li class="fact">
 <span class="fact-value">~526 chuyến/ngày</span>
 <span class="fact-label">Chạy từ 3:00 đến 23:00</span>
 </li>
-<li>
+<li class="fact">
 <span class="fact-value">~149 km, ~3,1 giờ</span>
 <span class="fact-label">Quãng đường và thời gian trang tuyến ghi (khi giao thông thuận lợi)</span>
 </li>
 </ul>
+<div class="prose">
+<p>Nói thẳng để bạn đỡ phải mở nhiều tab: tại ngày kiểm tra 15/12/2026, trang tuyến &quot;Hà Nội đi Hạ Long - Quảng Ninh&quot; trên Vexere ghi 34 nhà xe khai thác (tiêu đề trang: 34 hãng xe; mục hỏi đáp: &quot;Hiện tại có 34 nhà xe khai thác tuyến đường&quot;), trung bình khoảng 526 chuyến/ngày chạy từ 3:00 đến 23:00, quãng đường khoảng 149 km, thời gian di chuyển khoảng 3,1 giờ &quot;nếu mật độ giao thông thuận lợi&quot;. Dải giá quan sát toàn tuyến 190.000đ – 500.000đ; mục hỏi đáp ghi &quot;Vé xe rẻ nhất có mức giá là 190.000 đồng của nhà xe Đào Thành (Quảng Ninh)&quot;.</p>
+<p>Đây là tuyến ngắn ngày (chưa full 4 tiếng) nên cấu trúc xe khác hẳn tuyến Hà Nội – Sa Pa: chủ lực là ghế ngồi và limousine chạy sáng–tối, giường nằm chỉ còn một nhóm nhỏ chạy đêm, và tuyến chưa có cabin đôi. Khối nội dung của trang tuyến ghi &quot;Ngày cập nhật: 14/12/2026&quot; — tức số liệu trang được Vexere cập nhật sát ngày chúng tôi kiểm tra.</p>
+<p>Tất cả các mức giá niêm yết dưới đây đều được kiểm tra trực tiếp trên trang tuyến và hai trang lọc của Vexere ngày 15/12/2026 — là giá ngày thường tháng 12/2026, không phải bảng giá cao điểm Tết Đinh Mùi 2027 (vé Tết cho tuyến này vẫn chưa được công bố tại ngày kiểm tra).</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-2">Dải giá theo dòng xe: ghế ngồi, limousine, giường nằm (quan sát 15/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Bảng dưới đối chiếu từ khối dòng xe của trang tuyến và hai trang lọc tương ứng của Vexere ngày 15/12/2026. Mức &quot;từ …&quot; là giá thấp nhất hiển thị trong khối dòng xe — không phải cam kết giá khi bạn đặt vào ngày khác; giá cuối cùng xác thực tại bước đặt theo ngày đi bạn chọn.</p>
-<div class="table-scroll">
+</div>
+<div class="fare-table">
 <table>
-<thead><tr><th>Dòng xe</th><th>Dải giá quan sát 15/12/2026 (nguồn)</th><th>Số chuyến/ngày (trang lọc)</th><th>Đánh giá trung bình (khối dòng xe trang tuyến)</th><th>Ghi chú</th></tr></thead>
+<thead><tr><th scope="col">Dòng xe</th><th scope="col">Dải giá quan sát 15/12/2026 (nguồn)</th><th scope="col">Số chuyến/ngày (trang lọc)</th><th scope="col">Đánh giá trung bình (khối dòng xe trang tuyến)</th><th scope="col">Ghi chú</th></tr></thead>
 <tbody><tr><td>Ghế ngồi</td><td>190.000đ – 500.000đ (trang lọc ghế ngồi; rẻ nhất: Đào Thành (Quảng Ninh) 190.000đ)</td><td>~526 chuyến (trang lọc ghi 526 chuyến mỗi ngày)</td><td>4/5 (11.895 phản hồi)</td><td>32 hãng khai thác theo khối dòng xe; trang lọc ghi 35 nhà xe</td></tr>
 <tr><td>Limousine</td><td>Từ 220.000đ theo khối dòng xe (rẻ nhất: Hạ Long Xanh 220.000đ)</td><td>— (không tách riêng trên các trang đã kiểm tra)</td><td>4,1/5 (10.841 phản hồi)</td><td>29 hãng khai thác theo khối dòng xe của trang tuyến</td></tr>
 <tr><td>Giường nằm</td><td>290.000đ – 500.000đ (trang lọc giường nằm; rẻ nhất: Ka Long (Hoàng Kiên) 290.000đ)</td><td>~3 chuyến/ngày (trang lọc)</td><td>4,9/5 (93 phản hồi)</td><td>Chỉ 2 hãng: Ka Long Trung Thuần và Ka Long (Hoàng Kiên) — trang lọc ghi 5 nhà xe ở tiêu đề nhưng danh sách tổng hợp nêu TOP 2 hãng này</td></tr>
 <tr><td>Giường nằm đôi (cabin đôi)</td><td>Chưa có — mục hỏi đáp trang tuyến ghi chưa có nhà xe nào khai thác loại xe này trên tuyến</td><td>—</td><td>—</td><td>Muốn nằm suốt chặng, nhóm Ka Long đêm là lựa chọn duy nhất quan sát được</td></tr></tbody>
 </table>
-</div>
 <p class="table-note">Nguồn: trang tuyến tổng, trang lọc giường nằm và trang lọc ghế ngồi trên vexere.com/vi-VN, kiểm tra ngày 15/12/2026. Toàn bộ là giá ngày thường tháng 12/2026, không phải bảng giá Tết Đinh Mùi 2027; xác thực giá cuối cùng tại bước đặt.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-3">Xe giường nằm Hà Nội đi Hạ Long: chỉ nhóm Ka Long chạy đêm (quan sát 15/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Nếu bạn cần &quot;lên xe là ngủ tới Hạ Long&quot; — thường chọn để đi đêm, sáng ra đã ở Bãi Cháy — thì tại ngày kiểm tra 15/12/2026 dòng giường nằm của tuyến này chỉ có nhóm Ka Long mở bán trên trang lọc của Vexere: tiêu đề trang lọc ghi 5 nhà xe, nhưng danh sách tổng hợp cuối trang (&quot;Tổng hợp TOP 2 xe Giường nằm đi Hạ Long từ Hà Nội&quot;) nêu đúng 2 hãng: Ka Long Trung Thuần và Ka Long (Hoàng Kiên). Trang lọc ghi khoảng 3 chuyến/ngày, dải giá 290.000đ – 500.000đ, quãng đường giường nằm hiển thị khoảng 171 km, thời gian khoảng 3,5 giờ.</p>
 <p>Thẻ chuyến trên trang lọc hiển thị dạng cabin nhiều giường: &quot;Cabin 24 phòng&quot; (Ka Long Trung Thuần, 23:00 Trạm thu phí Nội Bài → 02:20 Bến xe Bãi Cháy, ~3h20m) và &quot;Cabin 34 phòng&quot; (Ka Long (Hoàng Kiên), 22:00 Bến xe Mỹ Đình → 01:20 KFC Kênh Liêm, ~3h20m). Cần lưu ý: mức 290.000đ rẻ nhất (Ka Long (Hoàng Kiên)) có số điểm đánh giá dày hơn (4,8/5, 90 đánh giá) so với mức 500.000đ của Ka Long Trung Thuần (5/5 nhưng chỉ 3 đánh giá) — giá cao không đồng nghĩa nhiều người đã trải nghiệm.</p>
-<div class="table-scroll">
+</div>
+<div class="fare-table">
 <table>
-<thead><tr><th>Hãng (xe chạy đêm sau 21:01)</th><th>Giá quan sát 15/12/2026</th><th>Giờ chạy</th><th>Điểm đón HN → điểm trả</th><th>Đánh giá Vexere</th></tr></thead>
+<thead><tr><th scope="col">Hãng (xe chạy đêm sau 21:01)</th><th scope="col">Giá quan sát 15/12/2026</th><th scope="col">Giờ chạy</th><th scope="col">Điểm đón HN → điểm trả</th><th scope="col">Đánh giá Vexere</th></tr></thead>
 <tbody><tr><td>Ka Long (Hoàng Kiên) — giường nằm cabin 34 phòng</td><td>290.000đ (Vexere, 15/12/2026)</td><td>22:00</td><td>20 Phạm Hùng → ngã ba cứu hỏa đường Kênh Liêm (cabin 34 giường, 22:00 → 01:20)</td><td>4,8/5 (90 đánh giá)</td></tr>
 <tr><td>Ka Long (Tiến Trình) — limousine 22 cabin (Vexere xếp dòng ghế ngồi/limousine, không phải giường nằm)</td><td>420.000đ (Vexere, 15/12/2026)</td><td>21:30</td><td>Bến xe Mỹ Đình (Ô 16) → Số 17 Đường 279</td><td>1,4/5 (38 đánh giá)</td></tr>
 <tr><td>Ka Long Trung Thuần — giường nằm cabin 24 phòng</td><td>500.000đ (Vexere, 15/12/2026)</td><td>22:30 và 23:00</td><td>Bến xe Mỹ Đình (Ô 16) + Trạm thu phí Nội Bài → Bến xe Bãi Cháy, 17 Đường 279 (cabin 24 giường, 23:00 Nội Bài → 02:20)</td><td>5/5 (3 đánh giá)</td></tr></tbody>
 </table>
-</div>
 <p class="table-note">Nguồn: trang lọc giường nằm + bảng tổng hợp nhà xe và thẻ chuyến trên trang tuyến Hà Nội đi Hạ Long - Quảng Ninh, Vexere (kiểm tra 15/12/2026). Dòng giường nằm của tuyến chỉ có 2 hãng Ka Long (Hoàng Kiên) và Ka Long Trung Thuần; Ka Long (Tiến Trình) 21:30 đưa vào bảng vì là chuyến đêm muộn quan sát được, thuộc dòng ghế ngồi/limousine theo cách phân loại của Vexere. Giá có thể đổi theo ngày đi — xác thực tại bước đặt.</p>
+</div>
+<aside class="callout">
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.6v.2"/></svg>
+<div><p class="callout-title">Tuyến này không có &quot;ngủ nằm cả ngày&quot; như tuyến Sa Pa</p><p class="callout-text">Khác với Hà Nội – Sa Pa (giường nằm là dòng chủ lực), tuyến Hà Nội – Hạ Long chủ yếu chạy ban ngày bằng ghế ngồi và limousine vì chỉ ~3,1 giờ. Nếu chuyến bạn muốn đã kín, lựa chọn thực tế là chuyển khung giờ ngày (05:00 – 08:30 có nhiều hãng) hoặc đi đêm bằng ghế ngồi/limousine muộn nhất 21:00 – 21:01 (Hà Lan, Phúc Xuyên, Hạ Long Travel Limousine) thay vì giường nằm.</p></div>
+</aside>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-4">Bảng giá &amp; giờ chi tiết 34 nhà xe Hà Nội – Hạ Long/Quảng Ninh (quan sát ngày 15/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Bảng dưới gom đủ 34 hãng xuất hiện trên bảng tổng hợp thông tin nhà xe của trang tuyến Vexere ngày 15/12/2026, xếp theo giá quan sát tăng dần. Cột giá là mức niêm yết hiển thị cho hãng trên bảng tổng hợp trang tuyến (mức thấp nhất của hãng; một số hãng niêm yết dải theo vị trí/ngày); dòng xe khai thác theo từng hãng đối chiếu ở bảng dải giá theo dòng xe phía trên; ô &quot;—&quot; nghĩa là thông tin không hiện trong các danh sách đã kiểm tra.</p>
-<div class="table-scroll">
+</div>
+<div class="fare-table">
 <table>
-<thead><tr><th>Nhà xe</th><th>Giá quan sát 15/12/2026</th><th>Giờ chạy (trang tuyến)</th><th>Điểm đón → điểm trả (trang tuyến)</th><th>Đánh giá Vexere</th></tr></thead>
+<thead><tr><th scope="col">Nhà xe</th><th scope="col">Giá quan sát 15/12/2026</th><th scope="col">Giờ chạy (trang tuyến)</th><th scope="col">Điểm đón → điểm trả (trang tuyến)</th><th scope="col">Đánh giá Vexere</th></tr></thead>
 <tbody><tr><td>Đào Thành (Quảng Ninh)</td><td>190.000đ</td><td>06:30, 07:30</td><td>Số 20 đường Phạm Hùng → Quốc Lộ 279</td><td>1,8/5 (20)</td></tr>
 <tr><td>Hùng Đức (Quảng Ninh)</td><td>215.000đ</td><td>12:00 – 14:30</td><td>Bến xe Mỹ Đình (Ô 16) → Lô 01 KĐT Nam Ga</td><td>3,5/5 (61)</td></tr>
 <tr><td>Hạ Long Xanh</td><td>220.000đ</td><td>04:00 – 19:00</td><td>252 Nguyễn Trãi → 680 Nguyễn Bỉnh Khiêm</td><td>3,6/5 (159)</td></tr>
@@ -406,58 +520,109 @@ footer li a { color: #9cc6ef; }
 <tr><td>Vận Tải An Bình</td><td>500.000đ</td><td>05:00 – 19:00 (mỗi 2 tiếng)</td><td>235 Đ. Nguyễn Trãi → Số 17 Đường 279</td><td>4,4/5 (6)</td></tr>
 <tr><td>Ka Long Trung Thuần</td><td>500.000đ (giường nằm/cabin)</td><td>22:30, 23:00</td><td>Bến xe Mỹ Đình (Ô 16); Trạm thu phí Nội Bài → Bến xe Bãi Cháy, 17 Đường 279</td><td>5/5 (3)</td></tr></tbody>
 </table>
-</div>
 <p class="table-note">Nguồn: bảng tổng hợp thông tin nhà xe trên trang tuyến Hà Nội đi Hạ Long - Quảng Ninh và trang lọc giường nằm, Vexere (kiểm tra ngày 15/12/2026). Cột &quot;Giờ chạy&quot; lấy từ bảng tổng hợp/trang lọc; các ô ghi &quot;(danh sách chuyến)&quot; là khoảng sớm nhất–muộn nhất trong danh sách giờ xuất phát của hãng. Giá có thể đổi theo ngày đi và khuyến mãi — xác thực tại bước đặt.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-5">Điểm đón – điểm trả: Bãi Cháy, Tuần Châu, Hòn Gai… còn Vân Đồn thì sao?</h2>
+</div>
+<div class="prose">
 <p>Điểm đón quan sát trong bảng tổng hợp nhà xe của trang tuyến (kiểm tra 15/12/2026) tập trung ở trung tâm Hà Nội và các cửa ngõ: khu Tràng Tiền/Nhà hát Lớn (Số 1 Tràng Tiền), 41 Nguyễn Hữu Huân, 226 Minh Khai, 6 P. Tông Đản, 01 Lê Lai, 160 và 162A Trần Quang Khải, 20 Phạm Hùng, 235 và 252 Nguyễn Trãi, 105 Đường Cổ Linh/Thạch Bàn, 87 Cổ Linh, 55 Dương Đình Nghệ, 154 Trung Kính, 15 Hoa Động, 147 Xuân Đỗ - Cự Khối, 8 Khuất Duy Tiến, Gầm Cầu Thanh Trì, Số 1 Nguyễn Hoàng, Số 1 Thiên Hiền, 10 Hàng Phèn, Bến xe Mỹ Đình (Ô 16), Trạm thu phí Nội Bài và Sân bay Nội Bài — nên phần lớn hành khách không cần ra bến xe: xe đón gần chỗ ở Hoàn Kiếm, Ba Đình, Cầu Giấy, Thanh Xuân hoặc ngay Nội Bài nếu bạn bay vào.</p>
 <p>Điểm trả quan sát thuộc khu vực thành phố Hạ Long và lân cận: Bến xe Bãi Cháy (17 Đường 279), Cảng tàu khách Quốc tế Tuần Châu và các điểm khu cảng tàu Tuần Châu, 315 Lê Chân, 505/473/239/145 Nguyễn Văn Cừ, Trường THPT Hòn Gai (251 Nguyễn Văn Cừ), khu Kênh Liêm, Bưu Điện Hạ Long (Cột Đồng Hồ), Quốc Lộ 279, khu Cẩm Phả; một thẻ chuyến của Anh Tùng Limousine ghi điểm trả &quot;ĐCT Hạ Long - Nội Bài&quot; (nhãn đường cao tốc trên trang).</p>
 <p>Quan sát phủ định đúng ngày kiểm tra: trong danh sách điểm đón/trả của 34 nhà xe trên trang tuyến và hai trang lọc đã xem không có điểm nào tại Vân Đồn. Tên &quot;Vân Đồn&quot; không hiện ở phần nội dung hiển thị của các trang này; nó chỉ nằm trong dữ liệu trang ở tên tuyến của chuyến đi qua (Trung Thành Limousine 08:00 thuộc tuyến &quot;Hà Nội - Vân Đồn&quot;, Cửa Ông Limousine 13:00 thuộc tuyến &quot;Hà Nội - Vân Đồn (Limo)&quot;), với điểm trả ghi trên trang lần lượt là Cổng chào Tuần Châu và Trường THPT Hòn Gai. Vì vậy nếu bạn cần xuống đúng huyện Vân Đồn (khu cảng tàu quốc tế, sân bay Vân Đồn), hãy lọc điểm trả trên Vexere theo ngày đi cụ thể hoặc chọn xe xuống Bãi Cháy/Hạ Long rồi đi tiếp. Tương tự, tên &quot;Kumho&quot; (từ gợi ý tìm kiếm &quot;giá vé xe kumho hà nội quảng ninh&quot;) và &quot;Hà Sơn Hải Vân&quot; không có trong danh sách 34 hãng đã kiểm tra.</p>
+</div>
 <aside class="callout">
-<p class="callout-title">Điểm đón/trả do từng hãng quy định — kiểm tra lại khi chọn giờ</p>
-<p class="callout-text">Danh sách trên là các điểm xuất hiện trong bảng tổng hợp nhà xe ngày 15/12/2026. Khi đặt, bước 4 của Vexere bắt bạn chọn đúng điểm đón và điểm trả theo từng chuyến — hãy mở thẻ chuyến để xem điểm cụ thể của giờ bạn chọn trước khi thanh toán.</p>
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.6v.2"/></svg>
+<div><p class="callout-title">Điểm đón/trả do từng hãng quy định — kiểm tra lại khi chọn giờ</p><p class="callout-text">Danh sách trên là các điểm xuất hiện trong bảng tổng hợp nhà xe ngày 15/12/2026. Khi đặt, bước 4 của Vexere bắt bạn chọn đúng điểm đón và điểm trả theo từng chuyến — hãy mở thẻ chuyến để xem điểm cụ thể của giờ bạn chọn trước khi thanh toán.</p></div>
 </aside>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-6">Giờ chạy &amp; nên đi khung nào: sáng sớm, khung ngày hay đi đêm?</h2>
+</div>
+<div class="prose">
 <p>Trang tuyến ghi trung bình khoảng 526 chuyến/ngày trải từ 3:00 đến 23:00 — mật độ dày đặc trưng của tuyến ngắn ngày. Chuyến sớm nhất trang ghi 3:00 thuộc Cửa Ông Limousine (giờ chạy khai báo 03:00 – 20:00); khung 04:00 – 08:30 là khung dày — phần lớn trong 34 hãng có giờ xuất phát trong khung này, nhiều hãng chạy liên tục (Hạ Long Xanh 04:00 – 19:00, Anh Huy 92 và Duy Khánh từ 04:00/04:20, Hoàng Phú 04:00 – 20:00, Bắc Ninh 05:05, Hà Lan và Phúc Xuyên và Hạ Long Travel Limousine 05:00, Hoàng Công 03:30 – 20:00).</p>
 <p>Mẫu &quot;đi ngày, sáng đi sáng đến&quot;: với ~3,1 giờ di chuyển, xuất phát 06:00 – 08:00 là tới Hạ Long ngay buổi sáng, hợp lịch du vịnh trong ngày hoặc về Quảng Ninh công việc; nhóm limousine đánh giá dày (Hà Lan 1.681 đánh giá, Phúc Xuyên/Hạ Long Travel Limousine 984, Duy Khánh 893, Trung Thành 749) đều có chuyến trong khung này.</p>
 <p>Mẫu &quot;đi đêm&quot;: các chuyến 21:00 – 23:00 quan sát gồm Hà Lan/Phúc Xuyên/Hạ Long Travel Limousine muộn nhất 21:00 – 21:01 (ghế ngồi/limousine), Ka Long (Tiến Trình) 21:30 và nhóm cabin giường nằm Ka Long (Hoàng Kiên) 22:00, Ka Long Trung Thuần 22:30/23:00 — đi đêm là tới Bãi Cháy/Kênh Liêm khoảng 01:20 – 02:20 hôm sau. Nếu chọn Nội Bài làm điểm đón, nhóm cabin Ka Long Trung Thuần đón ngay Trạm thu phí Nội Bài; Bắc Ninh Limousine và Anh Tùng Limousine đón tại sân bay Nội Bài theo bảng hãng.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-7">Cách đặt vé xe Hà Nội đi Quảng Ninh trên Vexere (5 bước theo hướng dẫn của trang tuyến)</h2>
+</div>
+<div class="prose">
 <p>Hướng dẫn đặt vé hiển thị trên chính trang tuyến Vexere (kiểm tra 15/12/2026) gồm 5 bước: (1) truy cập website Vexere hoặc mở app trên CH Play / App Store; (2) chọn điểm đi, điểm đến, ngày đi rồi bấm &quot;TÌM VÉ XE&quot;; (3) chọn hãng xe và giờ khởi hành phù hợp; (4) chọn vị trí/giường ghế, điểm đón, điểm trả và nhập thông tin hành khách; (5) chọn hình thức thanh toán và tiến hành thanh toán.</p>
 <p>Trang ghi hỗ trợ 06 hình thức thanh toán, nêu tên: tiền mặt tại cửa hàng tiện lợi và siêu thị gần nhà; thẻ thanh toán quốc tế (Visa, Master Card, JCB); thẻ ATM đã đăng ký thanh toán trực tuyến (Internet Banking); chuyển khoản ngân hàng; ví MoMo, ZaloPay, AirPay, VNPay. Sau khi thanh toán thành công, Vexere gửi tin nhắn/email xác nhận; trang nhắc có mặt tại điểm đón trước 30 phút giờ khởi hành.</p>
 <p>Danh sách chuyến trên các trang đã kiểm tra hiển thị nhãn &quot;Xác nhận tức thì&quot; và &quot;KHÔNG CẦN THANH TOÁN TRƯỚC&quot; trên nhiều nhà xe; băng trang ghi chính sách &quot;Cam kết hoàn 150% nếu nhà xe không cung cấp dịch vụ vận chuyển (*)&quot; (điều kiện theo đúng nội dung (*) trên trang Vexere). Bạn có thể bắt đầu từ thẻ đặt vé Vexere ở đầu bài (liên kết tiếp thị) hoặc các đường dẫn tuyến trực tiếp ở phần Nguồn cuối trang.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-8">Vé xe Tết Đinh Mùi 2027 tuyến Hà Nội – Quảng Ninh: trạng thái mở bán (kiểm tra 15/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Phần này là bối cảnh cho đợt cao điểm Tết — KHÔNG phải dự báo hay bảng giá vé Tết 2027 cho tuyến Hà Nội – Hạ Long/Quảng Ninh.</p>
 <p>Trạng thái trên trang tuyến Vexere ngày 15/12/2026: mục &quot;Đặt vé xe Tết 2027 từ Hà Nội đi Hạ Long&quot; ghi rõ &quot;Vé xe tết 2027 từ Hà Nội đi Hạ Long vẫn chưa được công bố&quot; và hẹn cập nhật giá vé, lịch trình, ngày giờ bán vé của các hãng đi tuyến Hà Nội – Hạ Long và Hạ Long – Hà Nội khi có thông tin. Vì vậy mọi mức giá trong bài (190.000đ – 500.000đ) là giá ngày thường tháng 12/2026.</p>
 <p>Bối cảnh thời điểm: theo trang &quot;Travel During Tet in Vietnam 2027: Trains, Buses &amp; Flights&quot; của Eco Trip Asia (ghi cập nhật 27/11/2026, kiểm tra 15/12/2026), Tết 2027 rơi vào Thứ Bảy 06/02/2027, Tet Eve là 05/02/2027; kỳ Tết đường sắt 23/01 – 25/02/2027 và cao điểm hàng không 22/01 – 20/02/2027; tàu, xe khách và máy bay lấp đầy trước hết vào những ngày sát trước Tet Eve và khi người dân trở lại thành phố cuối kỳ (chuyến về và các chuyến xuân bắt đầu từ 09–11/02/2027 — mùng 4 đến mùng 6 — còn 20–25/02/2027 là mốc kết thúc kỳ Tết đường sắt/hàng không, theo trang này). Với tuyến ngắn Hà Nội – Hạ Long, đặc thù Tết là nhu cầu về Quảng Ninh và ngược lại dày trong vài ngày sát Tết — hãy tra đúng ngày đi trên Vexere để thấy giá thật khi hãng công bố.</p>
+</div>
 <aside class="callout">
-<p class="callout-title">Không suy đoán giá vé xe Tết 2027</p>
-<p class="callout-text">Các mức 190.000đ – 500.000đ trong bài là giá ngày thường quan sát ngày 15/12/2026. Nếu bạn đặt cho tuần giáp Tết Đinh Mùi 2027 (quanh 04 – 10/02/2027), hãy chọn đúng ngày khởi hành trên Vexere và xác thực giá cuối + điều kiện đổi trả ngay tại bước đặt.</p>
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.6v.2"/></svg>
+<div><p class="callout-title">Không suy đoán giá vé xe Tết 2027</p><p class="callout-text">Các mức 190.000đ – 500.000đ trong bài là giá ngày thường quan sát ngày 15/12/2026. Nếu bạn đặt cho tuần giáp Tết Đinh Mùi 2027 (quanh 04 – 10/02/2027), hãy chọn đúng ngày khởi hành trên Vexere và xác thực giá cuối + điều kiện đổi trả ngay tại bước đặt.</p></div>
 </aside>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-9">Câu hỏi thường gặp</h2>
+</div>
+<div class="faq">
 <details class="faq-item">
-<summary>Vé xe Hà Nội đi Quảng Ninh/Hạ Long bao nhiêu tiền?</summary>
-<p class="faq-body">Tại ngày kiểm tra 15/12/2026, dải giá quan sát trên trang tuyến Vexere là 190.000đ – 500.000đ cho 34 nhà xe. Theo dòng xe: ghế ngồi từ 190.000đ (Đào Thành (Quảng Ninh) — rẻ nhất tuyến nhưng 1,8/5 từ 20 đánh giá) và 215.000đ (Hùng Đức), 220.000đ (Hạ Long Xanh); limousine từ 220.000đ (Hạ Long Xanh) theo khối dòng xe, phổ biến 270.000đ – 300.000đ (Hạ Long Star 270.000đ, Hà Lan 280.000đ, Hạ Long Travel Limousine 300.000đ); nhóm Ka Long chạy đêm 290.000đ – 500.000đ (giường nằm: Ka Long (Hoàng Kiên) 290.000đ, Ka Long Trung Thuần 500.000đ; limousine 22 cabin: Ka Long (Tiến Trình) 420.000đ). Giá ngày thường tháng 12/2026 — xác thực giá theo ngày đi của bạn tại bước đặt.</p>
+<summary><span class="sum-label">Vé xe Hà Nội đi Quảng Ninh/Hạ Long bao nhiêu tiền?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Tại ngày kiểm tra 15/12/2026, dải giá quan sát trên trang tuyến Vexere là 190.000đ – 500.000đ cho 34 nhà xe. Theo dòng xe: ghế ngồi từ 190.000đ (Đào Thành (Quảng Ninh) — rẻ nhất tuyến nhưng 1,8/5 từ 20 đánh giá) và 215.000đ (Hùng Đức), 220.000đ (Hạ Long Xanh); limousine từ 220.000đ (Hạ Long Xanh) theo khối dòng xe, phổ biến 270.000đ – 300.000đ (Hạ Long Star 270.000đ, Hà Lan 280.000đ, Hạ Long Travel Limousine 300.000đ); nhóm Ka Long chạy đêm 290.000đ – 500.000đ (giường nằm: Ka Long (Hoàng Kiên) 290.000đ, Ka Long Trung Thuần 500.000đ; limousine 22 cabin: Ka Long (Tiến Trình) 420.000đ). Giá ngày thường tháng 12/2026 — xác thực giá theo ngày đi của bạn tại bước đặt.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Xe giường nằm Hà Nội đi Hạ Long có không? Có cabin đôi không?</summary>
-<p class="faq-body">Có giường nằm nhưng rất ít: trang lọc giường nằm của Vexere (15/12/2026) ghi khoảng 3 chuyến/ngày, danh sách tổng hợp nêu 2 hãng Ka Long — Ka Long (Hoàng Kiên) 290.000đ, chuyến 22:00 (cabin 34 giường, tới Kênh Liêm 01:20) và Ka Long Trung Thuần 500.000đ, chuyến 22:30/23:00 (cabin 24 giường, tới Bến xe Bãi Cháy 02:20; có điểm đón Trạm thu phí Nội Bài). Cabin đôi (giường nằm đôi) thì chưa có: mục hỏi đáp của trang tuyến ghi &quot;Hiện tại chưa có nhà xe nào có loại xe giường nằm đôi khai thác tuyến Hà Nội đi Hạ Long - Quảng Ninh&quot;.</p>
+<summary><span class="sum-label">Xe giường nằm Hà Nội đi Hạ Long có không? Có cabin đôi không?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Có giường nằm nhưng rất ít: trang lọc giường nằm của Vexere (15/12/2026) ghi khoảng 3 chuyến/ngày, danh sách tổng hợp nêu 2 hãng Ka Long — Ka Long (Hoàng Kiên) 290.000đ, chuyến 22:00 (cabin 34 giường, tới Kênh Liêm 01:20) và Ka Long Trung Thuần 500.000đ, chuyến 22:30/23:00 (cabin 24 giường, tới Bến xe Bãi Cháy 02:20; có điểm đón Trạm thu phí Nội Bài). Cabin đôi (giường nằm đôi) thì chưa có: mục hỏi đáp của trang tuyến ghi &quot;Hiện tại chưa có nhà xe nào có loại xe giường nằm đôi khai thác tuyến Hà Nội đi Hạ Long - Quảng Ninh&quot;.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Xe Hà Nội đi Hạ Long mấy tiếng, một ngày mấy chuyến?</summary>
-<p class="faq-body">Trang tuyến Vexere (kiểm tra 15/12/2026) ghi khoảng 149 km, thời gian ~3,1 giờ &quot;nếu mật độ giao thông thuận lợi&quot;, trung bình ~526 chuyến/ngày chạy từ 3:00 đến 23:00; trang lọc giường nằm hiển thị ~171 km/~3,5 giờ cho riêng dòng nằm. Chuyến sớm nhất trang ghi 3:00 (Cửa Ông Limousine); khung 04:00 – 08:30 có nhiều hãng chạy; đi đêm muộn nhất có nhóm cabin Ka Long 21:30 – 23:00 (tới Hạ Long khoảng 01:20 – 02:20) hoặc ghế ngồi/limousine 21:00 – 21:01.</p>
+<summary><span class="sum-label">Xe Hà Nội đi Hạ Long mấy tiếng, một ngày mấy chuyến?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Trang tuyến Vexere (kiểm tra 15/12/2026) ghi khoảng 149 km, thời gian ~3,1 giờ &quot;nếu mật độ giao thông thuận lợi&quot;, trung bình ~526 chuyến/ngày chạy từ 3:00 đến 23:00; trang lọc giường nằm hiển thị ~171 km/~3,5 giờ cho riêng dòng nằm. Chuyến sớm nhất trang ghi 3:00 (Cửa Ông Limousine); khung 04:00 – 08:30 có nhiều hãng chạy; đi đêm muộn nhất có nhóm cabin Ka Long 21:30 – 23:00 (tới Hạ Long khoảng 01:20 – 02:20) hoặc ghế ngồi/limousine 21:00 – 21:01.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Nhà xe nào được đánh giá tốt? Có xuống được Vân Đồn, Bãi Cháy không?</summary>
-<p class="faq-body">Mục hỏi đáp của trang tuyến nêu nhóm đánh giá tốt nhất: Lê Phan Travel, Hà Thành Travel, Ka Long Trung Thuần (đều 5/5 nhưng ít đánh giá). Nhóm điểm cao với số đánh giá dày quan sát cùng ngày: Hà Lan 4,8/5 (1.681), Hạ Long Travel Limousine 4,9/5 (984), Phúc Xuyên 4,4/5 (984), Duy Khánh Limousine 4,1/5 (893), Trung Thành Limousine 4,5/5 (749), Hạ Long Star Limousine 4,9/5 (410). Bãi Cháy là điểm trả phổ biến (Bến xe Bãi Cháy 17 Đường 279 của nhiều hãng); Tuần Châu, Hòn Gai, Kênh Liêm, Cẩm Phả cũng có trong danh sách. Không có điểm đón/trả nào tại Vân Đồn trong danh sách đã kiểm tra ngày 15/12/2026 (tên &quot;Vân Đồn&quot; chỉ nằm trong dữ liệu trang ở tên tuyến của chuyến đi qua, không phải điểm trả) — nếu cần xuống Vân Đồn, tra lại điểm trả theo ngày đi cụ thể hoặc xuống Bãi Cháy/Hạ Long rồi đi tiếp.</p>
+<summary><span class="sum-label">Nhà xe nào được đánh giá tốt? Có xuống được Vân Đồn, Bãi Cháy không?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Mục hỏi đáp của trang tuyến nêu nhóm đánh giá tốt nhất: Lê Phan Travel, Hà Thành Travel, Ka Long Trung Thuần (đều 5/5 nhưng ít đánh giá). Nhóm điểm cao với số đánh giá dày quan sát cùng ngày: Hà Lan 4,8/5 (1.681), Hạ Long Travel Limousine 4,9/5 (984), Phúc Xuyên 4,4/5 (984), Duy Khánh Limousine 4,1/5 (893), Trung Thành Limousine 4,5/5 (749), Hạ Long Star Limousine 4,9/5 (410). Bãi Cháy là điểm trả phổ biến (Bến xe Bãi Cháy 17 Đường 279 của nhiều hãng); Tuần Châu, Hòn Gai, Kênh Liêm, Cẩm Phả cũng có trong danh sách. Không có điểm đón/trả nào tại Vân Đồn trong danh sách đã kiểm tra ngày 15/12/2026 (tên &quot;Vân Đồn&quot; chỉ nằm trong dữ liệu trang ở tên tuyến của chuyến đi qua, không phải điểm trả) — nếu cần xuống Vân Đồn, tra lại điểm trả theo ngày đi cụ thể hoặc xuống Bãi Cháy/Hạ Long rồi đi tiếp.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Hanoi to Ha Long (Quang Ninh) bus: price and schedule?</summary>
-<p class="faq-body">Checked Dec 15, 2026 on Vexere (vi-VN route page &quot;Ha Noi di Ha Long - Quang Ninh&quot;): 34 operators, ~526 trips/day running 03:00 – 23:00, ~149 km, ~3.1 hours, fares VND 190,000 – 500,000. Seater from VND 190,000 (Dao Thanh — cheapest but 1.8/5), limousine from VND 220,000 (Ha Long Xanh; 29 operators run this type); sleeper berths are night-only by the Ka Long group: Ka Long (Hoang Kien) VND 290,000 at 22:00 (34-berth cabin) and Ka Long Trung Thuan VND 500,000 at 22:30/23:00 (24-berth cabin, pickup at Noi Bai toll station, drop at Bai Chay bus station ~02:20). No double-cabin (couple sleeper) on this route per the route page FAQ. Tet 2027 (Feb 6, 2027) fares for this route were not yet published at the check date — always verify the final price for your travel date at booking.</p>
+<summary><span class="sum-label">Hanoi to Ha Long (Quang Ninh) bus: price and schedule?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Checked Dec 15, 2026 on Vexere (vi-VN route page &quot;Ha Noi di Ha Long - Quang Ninh&quot;): 34 operators, ~526 trips/day running 03:00 – 23:00, ~149 km, ~3.1 hours, fares VND 190,000 – 500,000. Seater from VND 190,000 (Dao Thanh — cheapest but 1.8/5), limousine from VND 220,000 (Ha Long Xanh; 29 operators run this type); sleeper berths are night-only by the Ka Long group: Ka Long (Hoang Kien) VND 290,000 at 22:00 (34-berth cabin) and Ka Long Trung Thuan VND 500,000 at 22:30/23:00 (24-berth cabin, pickup at Noi Bai toll station, drop at Bai Chay bus station ~02:20). No double-cabin (couple sleeper) on this route per the route page FAQ. Tet 2027 (Feb 6, 2027) fares for this route were not yet published at the check date — always verify the final price for your travel date at booking.</p>
+</div>
 </details>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-10">English summary: Hanoi to Quang Ninh / Ha Long bus (checked Dec 15, 2026)</h2>
+</div>
+<div class="prose">
 <p>Route facts verified on Vexere on Dec 15, 2026 (route page &quot;ve-xe-khach-tu-ha-noi-di-ha-long-quang-ninh-124t25541&quot;, vi-VN): Hanoi to Ha Long - Quang Ninh, 34 operators, ~526 trips/day from 03:00 to 23:00, ~149 km, ~3.1 hours, price range VND 190,000 – 500,000; cheapest fare VND 190,000 (Dao Thanh (Quang Ninh)). Page content stamp reads &quot;updated 14/12/2026&quot;.</p>
 <p>Seat types: seater (32 operators, from VND 190,000, 4/5 from 11,895 reviews), limousine (29 operators, from VND 220,000 — Ha Long Xanh, 4.1/5 from 10,841 reviews), sleeper berth (only 2 Ka Long-branded night operators, from VND 290,000 — Ka Long (Hoang Kien), 4.9/5 from 93 reviews; filter page shows ~3 trips/day, VND 290,000 – 500,000, ~171 km, ~3.5 h, 24-berth and 34-berth night cabins). No double cabin (couple sleeper) per the route FAQ.</p>
 <p>Pickups cluster in central Hanoi (Trang Tien, Hoan Kiem, My Dinh bus station gate 16, Noi Bai airport and toll station); dropoffs cover Bai Chay bus station (17 Duong 279), Tuan Chau international passenger port, Hon Gai, Kenh Liem, Cam Pha. No pickup or dropoff point in Van Don appeared in the operator lists on the checked pages — the name shows up only in the pages&#39; embedded data as the through-route name of passing trips (e.g. Trung Thanh Limousine 08:00 on the &quot;Ha Noi - Van Don&quot; route, listed dropoff at the Tuan Chau gate) — nor did &quot;Kumho&quot; among the 34 operator names; negative observation dated Dec 15, 2026. Tet 2027 (Sat Feb 6, 2027; Eve Feb 5) fares for this route were not yet published at the check date (rail Tet window Jan 23 – Feb 25, aviation peak Jan 22 – Feb 20 per Eco Trip Asia, updated Nov 27, 2026) — verify the final price for your date at booking via the tagged Vexere card (affiliate link).</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-11">Dữ kiện có nguồn (kiểm tra ngày 15-12-2026)</h2>
+</div>
+<div class="prose">
 <p>1. Trên trang tuyến chính thức &#39;Hà Nội đi Hạ Long - Quảng Ninh&#39; của Vexere (kiểm tra ngày 15-12-2026), tiêu đề trang ghi 34 hãng xe và mục hỏi đáp ghi &#39;Hiện tại có 34 nhà xe khai thác tuyến đường&#39;; trang ghi trung bình khoảng 526 chuyến/ngày chạy từ 3:00 đến 23:00, quãng đường khoảng 149 km, thời gian di chuyển khoảng 3,1 giờ (&#39;nếu mật độ giao thông thuận lợi&#39;); dải giá quan sát 190.000đ – 500.000đ, trong đó mục hỏi đáp ghi &#39;Vé xe rẻ nhất có mức giá là 190.000 đồng của nhà xe Đào Thành (Quảng Ninh)&#39;. Khối nội dung trang ghi &#39;Ngày cập nhật: 14/12/2026&#39; (Vexere Team). — nguồn: https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-ha-long-quang-ninh-124t25541.html (kiểm tra ngày 2026-12-15)</p>
 <p>2. Khối dòng xe trên cùng trang tuyến Hà Nội đi Hạ Long - Quảng Ninh của Vexere (kiểm tra ngày 15-12-2026): dòng ghế ngồi có 32 hãng khai thác, giá từ 190.000đ (Đào Thành (Quảng Ninh)), đánh giá trung bình 4/5 (11.895 phản hồi); dòng limousine có 29 hãng, giá từ 220.000đ (Hạ Long Xanh), đánh giá trung bình 4,1/5 (10.841 phản hồi); dòng giường nằm chỉ có 2 hãng (Ka Long (Hoàng Kiên), Ka Long Trung Thuần), giá từ 290.000đ (Ka Long (Hoàng Kiên)), đánh giá trung bình 4,9/5 (93 phản hồi). Mục hỏi đáp của trang xác nhận: &#39;Hiện tại chưa có nhà xe nào có loại xe giường nằm đôi khai thác tuyến Hà Nội đi Hạ Long - Quảng Ninh&#39; — tức tuyến này chưa có cabin đôi. — nguồn: https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-ha-long-quang-ninh-124t25541.html (kiểm tra ngày 2026-12-15)</p>
 <p>3. Trang lọc xe giường nằm Hà Nội đi Hạ Long - Quảng Ninh trên Vexere (kiểm tra ngày 15-12-2026): tiêu đề hiển thị &#39;Vé xe Giường nằm của 5 nhà xe từ Hà Nội đi Hạ Long - Quảng Ninh&#39; với &#39;3 chuyến mỗi ngày&#39; (trang ghi &#39;Ngày cập nhật: 14/12/2026&#39;); phần hỏi đáp ghi giá vé giường nằm dao động 290.000đ – 500.000đ và &#39;nhà xe Ka Long (Hoàng Kiên) có giá vé rẻ nhất, chỉ 290000 đồng&#39;; khoảng cách di chuyển bằng xe giường nằm hiển thị khoảng 171 km, thời gian khoảng 3,5 giờ; danh sách tổng hợp cuối trang (&#39;Tổng hợp TOP 2 xe Giường nằm đi Hạ Long từ Hà Nội&#39;) nêu đúng 2 hãng: Ka Long Trung Thuần và Ka Long (Hoàng Kiên); thẻ chuyến hiển thị &#39;Cabin 24 phòng&#39; (Ka Long Trung Thuần 23:00 Trạm thu phí Nội Bài → 02:20 Bến xe Bãi Cháy) và &#39;Cabin 34 phòng&#39; (Ka Long (Hoàng Kiên) 22:00 Bến xe Mỹ Đình → 01:20 KFC Kênh Liêm). — nguồn: https://vexere.com/vi-VN/ve-xe-giuong-nam-tu-ha-noi-di-ha-long-quang-ninh-124t25541.html (kiểm tra ngày 2026-12-15)</p>
@@ -470,7 +635,13 @@ footer li a { color: #9cc6ef; }
 <p>10. Mục &#39;Đặt vé xe Tết 2027 từ Hà Nội đi Hạ Long&#39; trên trang tuyến Vexere (kiểm tra ngày 15-12-2026) ghi &#39;Vé xe tết 2027 từ Hà Nội đi Hạ Long vẫn chưa được công bố&#39; và hẹn sẽ thông báo thông tin vé xe Tết 2027 bao gồm giá vé, lịch trình, ngày giờ bán vé của các hãng xe khách đi tuyến Hà Nội – Hạ Long và Hạ Long – Hà Nội ngay khi có thông tin từ các hãng — tại ngày kiểm tra chưa có bảng giá Tết cho riêng tuyến này. — nguồn: https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-ha-long-quang-ninh-124t25541.html (kiểm tra ngày 2026-12-15)</p>
 <p>11. Bối cảnh cao điểm Tết (không phải bảng giá vé Tết): theo trang &#39;Travel During Tet in Vietnam 2027: Trains, Buses &amp; Flights&#39; của Eco Trip Asia (ghi &#39;Updated 27 Nov 2026&#39;, kiểm tra ngày 15-12-2026), Tết 2027 rơi vào Thứ Bảy 06/02/2027 và Tet Eve là 05/02/2027; kỳ Tết đường sắt là 23/01 – 25/02/2027 và cao điểm hàng không là 22/01 – 20/02/2027; tàu, xe khách và máy bay lấp đầy trước hết vào những ngày sát trước Tet Eve (05/02) và khi người dân trở lại thành phố cuối kỳ (trang ghi chuyến về và các chuyến xuân bắt đầu từ 09–11/02/2027, tức mùng 4–6; mốc 20–25/02/2027 là khi kỳ Tết đường sắt/hàng không kết thúc); trang khuyến nghị đặt vé đi xa sớm và ghi vé Tết 2027 đi xa &#39;đã mở bán&#39;. — nguồn: https://ecotripasia.com/before-you-go/getting-around-vietnam-during-tet (kiểm tra ngày 2026-12-15)</p>
 <p>12. Quan sát phủ định (đúng ngày kiểm tra 15-12-2026): tên &#39;Kumho&#39; không xuất hiện trong danh sách 34 nhà xe của trang tuyến Hà Nội đi Hạ Long - Quảng Ninh trên Vexere (gợi ý tìm kiếm &#39;giá vé xe kumho hà nội quảng ninh&#39; quan sát trên Google suggest cùng ngày); tên &#39;Hà Sơn Hải Vân&#39; và &#39;Interbus Line&#39; cũng không có trong danh sách 34 hãng này; trang tuyến và hai trang lọc (giường nằm, ghế ngồi) không hiển thị điểm đón/trả tại huyện Vân Đồn trong các danh sách đã xem. Danh sách 34 hãng quan sát: Lê Phan Travel, Hà Thành Travel, Ka Long Trung Thuần, Thành An Travel (Quảng Ninh), Anh Huy VIP, Thăng Long Hà Nội Limousine, VietNam Explore, Hạ Long Star Limousine, Hạ Long Travel Limousine, Đức Dương Bus, Ka Long (Hoàng Kiên), Hà Lan, G8 SAPA OPEN TOUR, Cường Phát Limousine, Hoàng Công, Anh Huy 92 Limousine, Trung Thành Limousine, Vận Tải An Bình, Cửa Ông Limousine, Phúc Xuyên, Ninh Bình Excursion Transport, Duy Khánh Limousine, Cửa Ông Bus, Tuấn Anh Travel (Quảng Ninh), Bắc Ninh Limousine, Golden Eagle Travel, Hạ Long Xanh, Hùng Đức (Quảng Ninh), Hoàng Phú Limousine, Tùng Tuấn Limousine, Anh Tùng Limousine, Đào Thành (Quảng Ninh), Green Bus (Quảng Ninh), Ka Long (Tiến Trình). — nguồn: https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-ha-long-quang-ninh-124t25541.html (kiểm tra ngày 2026-12-15)</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-12">Bảng tổng hợp (kiểm tra 15-12-2026)</h2>
+</div>
+<div class="prose">
 <p>Đọc theo cột: dữ kiện | nguồn | ngày kiểm tra.</p>
 <p>Trên trang tuyến chính thức &#39;Hà Nội đi Hạ Long - Quảng Ninh&#39; của Vexere (kiểm tra ngày 15-12-2026), tiêu đề trang ghi 34 hãng xe và mục hỏi đáp ghi &#39;Hiện tại có 34 nhà xe khai thác tuyến đường&#39;; trang ghi trung bình khoảng 526 chuyến/ngày chạy từ 3:00 đến 23:00, quãng đường khoảng 149 km, thời gian di chuyển khoảng 3,1 giờ (&#39;nếu mật độ giao thông thuận lợi&#39;); dải giá quan sát 190.000đ – 500.000đ, trong đó mục hỏi đáp ghi &#39;Vé xe rẻ nhất có mức giá là 190.000 đồng của nhà xe Đào Thành (Quảng Ninh)&#39;. Khối nội dung trang ghi &#39;Ngày cập nhật: 14/12/2026&#39; (Vexere Team). | https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-ha-long-quang-ninh-124t25541.html | 2026-12-15</p>
 <p>Khối dòng xe trên cùng trang tuyến Hà Nội đi Hạ Long - Quảng Ninh của Vexere (kiểm tra ngày 15-12-2026): dòng ghế ngồi có 32 hãng khai thác, giá từ 190.000đ (Đào Thành (Quảng Ninh)), đánh giá trung bình 4/5 (11.895 phản hồi); dòng limousine có 29 hãng, giá từ 220.000đ (Hạ Long Xanh), đánh giá trung bình 4,1/5 (10.841 phản hồi); dòng giường nằm chỉ có 2 hãng (Ka Long (Hoàng Kiên), Ka Long Trung Thuần), giá từ 290.000đ (Ka Long (Hoàng Kiên)), đánh giá trung bình 4,9/5 (93 phản hồi). Mục hỏi đáp của trang xác nhận: &#39;Hiện tại chưa có nhà xe nào có loại xe giường nằm đôi khai thác tuyến Hà Nội đi Hạ Long - Quảng Ninh&#39; — tức tuyến này chưa có cabin đôi. | https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-ha-long-quang-ninh-124t25541.html | 2026-12-15</p>
@@ -484,6 +655,8 @@ footer li a { color: #9cc6ef; }
 <p>Mục &#39;Đặt vé xe Tết 2027 từ Hà Nội đi Hạ Long&#39; trên trang tuyến Vexere (kiểm tra ngày 15-12-2026) ghi &#39;Vé xe tết 2027 từ Hà Nội đi Hạ Long vẫn chưa được công bố&#39; và hẹn sẽ thông báo thông tin vé xe Tết 2027 bao gồm giá vé, lịch trình, ngày giờ bán vé của các hãng xe khách đi tuyến Hà Nội – Hạ Long và Hạ Long – Hà Nội ngay khi có thông tin từ các hãng — tại ngày kiểm tra chưa có bảng giá Tết cho riêng tuyến này. | https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-ha-long-quang-ninh-124t25541.html | 2026-12-15</p>
 <p>Bối cảnh cao điểm Tết (không phải bảng giá vé Tết): theo trang &#39;Travel During Tet in Vietnam 2027: Trains, Buses &amp; Flights&#39; của Eco Trip Asia (ghi &#39;Updated 27 Nov 2026&#39;, kiểm tra ngày 15-12-2026), Tết 2027 rơi vào Thứ Bảy 06/02/2027 và Tet Eve là 05/02/2027; kỳ Tết đường sắt là 23/01 – 25/02/2027 và cao điểm hàng không là 22/01 – 20/02/2027; tàu, xe khách và máy bay lấp đầy trước hết vào những ngày sát trước Tet Eve (05/02) và khi người dân trở lại thành phố cuối kỳ (trang ghi chuyến về và các chuyến xuân bắt đầu từ 09–11/02/2027, tức mùng 4–6; mốc 20–25/02/2027 là khi kỳ Tết đường sắt/hàng không kết thúc); trang khuyến nghị đặt vé đi xa sớm và ghi vé Tết 2027 đi xa &#39;đã mở bán&#39;. | https://ecotripasia.com/before-you-go/getting-around-vietnam-during-tet | 2026-12-15</p>
 <p>Quan sát phủ định (đúng ngày kiểm tra 15-12-2026): tên &#39;Kumho&#39; không xuất hiện trong danh sách 34 nhà xe của trang tuyến Hà Nội đi Hạ Long - Quảng Ninh trên Vexere (gợi ý tìm kiếm &#39;giá vé xe kumho hà nội quảng ninh&#39; quan sát trên Google suggest cùng ngày); tên &#39;Hà Sơn Hải Vân&#39; và &#39;Interbus Line&#39; cũng không có trong danh sách 34 hãng này; trang tuyến và hai trang lọc (giường nằm, ghế ngồi) không hiển thị điểm đón/trả tại huyện Vân Đồn trong các danh sách đã xem. Danh sách 34 hãng quan sát: Lê Phan Travel, Hà Thành Travel, Ka Long Trung Thuần, Thành An Travel (Quảng Ninh), Anh Huy VIP, Thăng Long Hà Nội Limousine, VietNam Explore, Hạ Long Star Limousine, Hạ Long Travel Limousine, Đức Dương Bus, Ka Long (Hoàng Kiên), Hà Lan, G8 SAPA OPEN TOUR, Cường Phát Limousine, Hoàng Công, Anh Huy 92 Limousine, Trung Thành Limousine, Vận Tải An Bình, Cửa Ông Limousine, Phúc Xuyên, Ninh Bình Excursion Transport, Duy Khánh Limousine, Cửa Ông Bus, Tuấn Anh Travel (Quảng Ninh), Bắc Ninh Limousine, Golden Eagle Travel, Hạ Long Xanh, Hùng Đức (Quảng Ninh), Hoàng Phú Limousine, Tùng Tuấn Limousine, Anh Tùng Limousine, Đào Thành (Quảng Ninh), Green Bus (Quảng Ninh), Ka Long (Tiến Trình). | https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-ha-long-quang-ninh-124t25541.html | 2026-12-15</p>
+</div>
+</section>
 </main>
 <footer>
 <div class="col">
@@ -513,5 +686,8 @@ footer li a { color: #9cc6ef; }
 <p class="credit">© 2026 VTM Booking</p>
 </div>
 </footer>
+<div class="sticky-bar" role="group" aria-label="Đặt vé nhanh">
+<a class="sb-main" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">Vexere - Đặt vé online trên Web</a>
+</div>
 </body>
 </html>

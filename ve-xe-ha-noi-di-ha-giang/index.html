@@ -18,7 +18,7 @@
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://vtm-booking.com/ve-xe-ha-noi-di-ha-giang/">
-<meta name="generated-at" content="2026-12-22T02:15:24.944Z">
+<meta name="generated-at" content="2026-12-22T05:12:34.681Z">
 <title>Vé xe Hà Nội đi Hà Giang: giá, giờ, giường nằm &amp; limousine (quan sát 15/12/2026)</title>
 <style>:root {
   color-scheme: light dark;
@@ -272,12 +272,109 @@ footer li a { color: #9cc6ef; }
   .head-home:hover { color: #ffffff; border-color: rgba(255, 255, 255, 0.75); }
   .card-link:hover { background: var(--accent-strong); }
   .cards .card > a:hover { color: var(--accent); }
+}
+/* --- route template (roadmap 3.1, D29 port of the canonical cut
+   prototypes/web-house-a-route.html): dated answer panel, fact tiles, fare
+   table card, callout, FAQ rows, CTA card + sticky mobile action. Adapted to
+   the site token block: every colour is a var(), the --c-* prototype tokens
+   map to --bg/--surface/--accent-soft/--fg/--muted/--border/--accent. The
+   prototype's per-cell fare labels (ft/fp/c-*) are not ported: page JSON
+   tables carry plain cells, so the fare table keeps its table shape at every
+   width and scrolls inside its card on phones instead of stacking unlabeled. */
+.answer-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; }
+.aeo-answer h1 { margin-bottom: 0; }
+.answer-panel { margin-top: 1.3rem; background: var(--accent-soft); border-top: 4px solid var(--fg); border-radius: var(--radius); padding: 1.2rem; }
+.answer-panel .lead { margin: 0; max-width: none; font-size: 1.12rem; line-height: 1.55; font-weight: 500; }
+main .doc-sec { padding-top: 2.1rem; margin-top: 0.6rem; border-top: 1px solid var(--border); }
+main .doc-sec:first-of-type { padding-top: 0.4rem; margin-top: 0.4rem; }
+main .doc-sec h2 { margin: 0 0 0.8rem; padding-top: 0; border-top: 0; }
+main .doc-sec h2::after { display: none; }
+.sec-head { margin: 0 0 0.9rem; }
+main .prose { display: grid; gap: 0.7rem; max-width: var(--measure); margin: 0.4rem 0 1.1rem; }
+main .prose p { margin: 0; }
+.facts-grid { list-style: none; margin: 0.5rem 0 1.2rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.8rem; }
+.fact {
+  display: grid; gap: 0.3rem; align-content: start;
+  padding: 0.85rem 1rem 0.8rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow-1);
+}
+.fact-value {
+  font-family: var(--font-display); font-weight: 700; font-size: 1.42rem;
+  line-height: 1.15; letter-spacing: -0.02em; color: var(--accent);
+  font-variant-numeric: tabular-nums; overflow-wrap: anywhere;
+}
+.fact-label { font-size: 0.84rem; color: var(--muted); line-height: 1.45; }
+.fare-table {
+  margin: 0.6rem 0 1.2rem; padding: 1rem 1.1rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow-1); overflow-x: auto;
+}
+.fare-table table { border-collapse: collapse; font-size: 0.95rem; }
+.fare-table .table-note { margin: 0.7rem 0 0; padding-top: 0.7rem; border-top: 1px dashed var(--border); }
+main .callout { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.9rem; align-items: start; }
+main .callout > svg { color: var(--accent); flex: none; margin-top: 0.25rem; }
+main .callout > div { min-width: 0; }
+main .callout .callout-title { margin: 0 0 0.3rem; }
+main .callout .callout-text { margin: 0; }
+.faq { display: grid; gap: 0.6rem; margin: 0.6rem 0 1.4rem; }
+main .faq details.faq-item { margin: 0; }
+main .faq details.faq-item summary::after { display: none; }
+main .faq details.faq-item summary svg { flex: none; color: var(--muted); transition: transform var(--dur, 0.15s) ease; }
+main .faq details.faq-item[open] summary svg { transform: rotate(180deg); }
+.sum-label { font-family: var(--font-display); font-weight: 600; font-size: 1rem; line-height: 1.35; }
+main .det-body { padding: 0 1rem 0.9rem; }
+main .det-body p { margin: 0; max-width: 65ch; }
+main .card-cta { display: grid; gap: 0.9rem; }
+.cta-card {
+  display: grid; gap: 0.65rem; align-content: start;
+  padding: 1.15rem 1.2rem 1.05rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow-1); color: var(--fg); text-decoration: none;
+}
+.cta-kicker {
+  justify-self: start; display: inline-flex; align-items: center;
+  padding: 0.18rem 0.7rem; border-radius: 999px;
+  background: var(--accent-soft); color: var(--accent);
+  font-size: 0.72rem; font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase;
+}
+.cta-btn {
+  justify-self: stretch; display: inline-flex; align-items: center; justify-content: center;
+  min-height: 2.75rem; padding: 0.5rem 1.2rem; border-radius: 999px;
+  border: 1px solid var(--fg); background: var(--surface); color: var(--fg);
+  font-family: var(--font-display); font-weight: 700; font-size: 1rem; text-align: center;
+}
+.cta-blurb { margin: 0; color: var(--muted); font-size: 0.95rem; }
+main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed var(--border); font-size: 0.82rem; color: var(--muted); }
+.sticky-bar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+  display: flex; align-items: center; gap: 0.75rem;
+  padding: 0.75rem 1.25rem calc(0.75rem + env(safe-area-inset-bottom, 0px));
+  background: var(--surface); border-top: 1px solid var(--border); box-shadow: var(--shadow-2);
+}
+.sb-main {
+  flex: 1; display: inline-flex; align-items: center; justify-content: center;
+  min-height: 2.75rem; padding: 0.5rem 1.2rem; border-radius: 999px;
+  background: var(--accent); color: var(--on-accent);
+  font-family: var(--font-display); font-weight: 700; font-size: 1rem; text-align: center; text-decoration: none;
+}
+.has-bar footer { padding-bottom: calc(4.75rem + env(safe-area-inset-bottom, 0px)); }
+@media (min-width: 640px) {
+  .cta-btn { justify-self: start; background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  .sticky-bar { display: none; }
+  .has-bar footer { padding-bottom: 3rem; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .cta-card { transition: box-shadow 0.15s ease; }
+  .cta-card:hover { box-shadow: var(--shadow-2); }
+  .fare-table tbody tr:hover { background: var(--bg); }
+  .cta-primary:hover .cta-btn, .sb-main:hover { background: var(--accent-strong); border-color: var(--accent-strong); }
 }</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Vé xe Hà Nội đi Hà Giang: giá, giờ, giường nằm \u0026 limousine (quan sát 15/12/2026)","datePublished":"2026-12-15","description":"Giá vé xe Hà Nội đi Hà Giang quan sát 15/12/2026 trên Vexere: 23 nhà xe, ~147 chuyến/ngày (5:00 – 23:50), ~262 km, ~6,2 giờ, dải giá 200.000đ – 550.000đ. Ghế ngồi từ 235.000đ, limousine 16 hãng từ 235.000đ (trang lọc ghi 285.000đ), giường nằm 12 hãng từ 200.000đ (Hải Thuỷ), cabin đôi (giường nằm đôi) từ 330.000đ (Ngọc Cường); còn có chặng Sapa – Hà Giang 6 hãng từ 285.000đ. Vé Tết Đinh Mùi 2027 tuyến này chưa công bố.","inLanguage":"vi","mainEntityOfPage":"https://vtm-booking.com/ve-xe-ha-noi-di-ha-giang/"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://vtm-booking.com/"},{"@type":"ListItem","position":2,"name":"Vé xe Hà Nội đi Hà Giang: giá, giờ, giường nằm \u0026 limousine (quan sát 15/12/2026)","item":"https://vtm-booking.com/ve-xe-ha-noi-di-ha-giang/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Vé xe Hà Nội đi Hà Giang bao nhiêu tiền?","acceptedAnswer":{"@type":"Answer","text":"Tại ngày kiểm tra 15/12/2026, dải giá quan sát trên trang tuyến Vexere là 200.000đ – 550.000đ (giá vé trung bình 375.000đ) cho 23 nhà xe. Rẻ nhất là 200.000đ của Hải Thuỷ (chuyến 05:00/05:40, chưa có đánh giá) và Toán Oanh (21:40/22:15, 2,5/5 từ 2 đánh giá). Theo dòng xe: giường nằm từ 200.000đ (12 hãng); cabin đôi (giường nằm đôi) 330.000đ – 370.000đ theo trang lọc (4 hãng nêu trên trang tuyến, từ Ngọc Cường 330.000đ); limousine từ 235.000đ theo khối dòng xe trang tuyến, dải 285.000đ – 550.000đ theo trang lọc (16 hãng); ghế ngồi từ 235.000đ (Bằng Phấn). Giá ngày thường tháng 12/2026 — xác thực giá theo ngày đi của bạn tại bước đặt."}},{"@type":"Question","name":"Xe Hà Nội đi Hà Giang mấy tiếng, một ngày mấy chuyến?","acceptedAnswer":{"@type":"Answer","text":"Trang tuyến Vexere (kiểm tra 15/12/2026) ghi khoảng 262 km, thời gian di chuyển ~6,2 giờ \"nếu mật độ giao thông thuận lợi\", trung bình ~147 chuyến/ngày trải từ 5:00 đến 23:50. Chuyến sớm nhất 5:00 (Hải Thuỷ); chuyến muộn nhất quan sát 23:50 (G8 SAPA OPEN TOUR). Khung 19:00 – 23:00 dày chuyến đêm (tới Hà Giang nửa đêm, hợp loop sáng hôm sau); khung 06:30 – 08:00 dày chuyến sáng. Trang lọc giường nằm hiển thị riêng 256 km/~6,4 giờ cho dòng nằm."}},{"@type":"Question","name":"Xe giường nằm, cabin đôi Hà Nội đi Hà Giang có hãng nào?","acceptedAnswer":{"@type":"Answer","text":"Giường nằm: mục hỏi đáp trang tuyến nêu 12 hãng — Hải Thuỷ, Toán Oanh, Bằng Phấn, Dũng Thịnh Travel, Cầu Mè, Vũ Hán Group, Đăng Quang (Hà Giang), Mạnh Quân, Ngọc Cường Bus, Quang Nghị, Vĩnh Thiện, G8 SAPA OPEN TOUR; trang lọc ghi ~123 chuyến/ngày, 4,1/5 (12.844 phản hồi). Cabin đôi (giường nằm đôi): trang tuyến nêu 4 hãng đặt online — Ngọc Cường (330.000đ, rẻ nhất), Quang Tuyến (Hà Giang), Sao Việt, Quang Giang (Hà Giang); trang lọc ghi dải 330.000đ – 370.000đ, ~33 chuyến/ngày, 06:30 – 23:00 (dữ liệu trang lọc nêu thêm Cầu Mè — điểm Vexere chưa nhất quán giữa các trang, hãy lọc theo ngày đi để xem danh sách thật)."}},{"@type":"Question","name":"Vé xe Sapa đi Hà Giang có không, giá bao nhiêu?","acceptedAnswer":{"@type":"Answer","text":"Có trang tuyến riêng trên Vexere: kiểm tra ngày 15/12/2026, chặng Sa Pa (Lào Cai) → Hà Giang ghi 6 hãng (Bằng Phấn, Sao Việt, Quang Tuyến (Hà Giang), Quang Nghị, Quang Giang (Hà Giang), Kết Đoàn Travel), ~23 chuyến/ngày từ 7:30 đến 23:00, ~288 km, ~6,4 giờ, dải giá 285.000đ – 400.000đ (trung bình 342.500đ). Giường nằm chỉ 3 hãng từ 285.000đ; cabin đôi 2 hãng (Sao Việt — đón đối diện chợ đêm Sapa, Quang Giang (Hà Giang)) từ 350.000đ. Chiều Hà Giang → Sa Pa tra riêng theo ngày đi trên Vexere."}},{"@type":"Question","name":"Vé xe Hà Giang về Hà Nội khác gì chiều đi?","acceptedAnswer":{"@type":"Answer","text":"Kiểm tra 15/12/2026 trên trang tuyến ngược: 23 nhà xe, ~147 chuyến/ngày từ 5:30 đến 23:59, ~220 km, ~6,3 giờ, dải giá 200.000đ – 530.000đ (rẻ nhất Hải Thuỷ 200.000đ, chuyến 05:30 sớm nhất). Chuyến muộn nhất 23:59 thuộc Sao Việt theo bảng tổng hợp của trang. Dòng cabin đôi chiều ngược có 5 hãng từ 280.000đ — thấp hơn chiều đi (330.000đ – 370.000đ); một số chuyến trả ngay sân bay Nội Bài (Mạnh Quân sảnh T1, Vũ Hán Group trạm thu phí km6)."}},{"@type":"Question","name":"Hanoi to Ha Giang bus: price and schedule?","acceptedAnswer":{"@type":"Answer","text":"Checked Dec 15, 2026 on Vexere (EN page of the same route): \"23 bus operators\", prices VND 200,000 – 550,000, bus schedule 05:00 – 23:50, ~147 trips/day, ~262 km, average ~6.2 hours; seat types seater, limousine, sleeper, limousine sleeper (double cabin). Cheapest fare VND 200,000 (Hai Thuy, 05:00/05:40 trips); sleeper from VND 200,000 (12 operators); double cabin from VND 330,000 (Ngoc Cuong, Quang Tuyen, Sao Viet, Quang Giang); limousine from VND 235,000 per the route-page seat-type block (the limousine filter page shows VND 285,000 – 550,000). E-tickets on phone/tablet are accepted. These are December 2026 normal-day prices; Tet 2027 fares for this route were not yet published at the check date — always verify the final price for your travel date at booking."}}]}</script>
 </head>
-<body>
+<body class="t-route has-bar">
 <a class="skip" href="#content">Tới nội dung</a>
 <header><div class="col head-row"><a href="../" rel="home" class="brand"><svg class="mark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
   stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -292,96 +389,117 @@ footer li a { color: #9cc6ef; }
 </nav>
 <main id="content" class="col">
 <section class="aeo-answer" data-answer-date="2026-12-15">
+<div class="answer-top">
 <p class="answer-eyebrow">HỎI – ĐÁP</p>
-<h1>Vé xe Hà Nội đi Hà Giang: giá bao nhiêu, mấy giờ, xe giường nằm / cabin đôi / limousine hãng nào (quan sát 15/12/2026)?</h1>
 <p class="answer-date">Cập nhật: 15-12-2026</p>
-<p class="short-answer">Tại ngày kiểm tra 15/12/2026, tuyến Hà Nội đi Hà Giang trên Vexere có 23 nhà xe khai thác, trung bình khoảng 147 chuyến/ngày chạy từ 5:00 đến 23:50, quãng đường khoảng 262 km, thời gian khoảng 6,2 giờ, dải giá quan sát 200.000đ – 550.000đ (rẻ nhất 200.000đ của Hải Thuỷ). Đủ 4 dòng xe: ghế ngồi (10 hãng, từ 235.000đ), limousine (16 hãng, từ 235.000đ), giường nằm (12 hãng, từ 200.000đ) và giường nằm đôi / cabin đôi (trang tuyến ghi 4 hãng: Ngọc Cường, Quang Tuyến (Hà Giang), Sao Việt, Quang Giang (Hà Giang) — từ 330.000đ). Vé Tết Đinh Mùi 2027 cho tuyến này chưa được công bố — tra giá theo ngày cụ thể trên Vexere.</p>
+</div>
+<h1>Vé xe Hà Nội đi Hà Giang: giá bao nhiêu, mấy giờ, xe giường nằm / cabin đôi / limousine hãng nào (quan sát 15/12/2026)?</h1>
+<div class="answer-panel">
+<p class="lead">Tại ngày kiểm tra 15/12/2026, tuyến Hà Nội đi Hà Giang trên Vexere có 23 nhà xe khai thác, trung bình khoảng 147 chuyến/ngày chạy từ 5:00 đến 23:50, quãng đường khoảng 262 km, thời gian khoảng 6,2 giờ, dải giá quan sát 200.000đ – 550.000đ (rẻ nhất 200.000đ của Hải Thuỷ). Đủ 4 dòng xe: ghế ngồi (10 hãng, từ 235.000đ), limousine (16 hãng, từ 235.000đ), giường nằm (12 hãng, từ 200.000đ) và giường nằm đôi / cabin đôi (trang tuyến ghi 4 hãng: Ngọc Cường, Quang Tuyến (Hà Giang), Sao Việt, Quang Giang (Hà Giang) — từ 330.000đ). Vé Tết Đinh Mùi 2027 cho tuyến này chưa được công bố — tra giá theo ngày cụ thể trên Vexere.</p>
+</div>
 </section>
-<aside class="card-cta">
-<p><a class="card-link" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">Vexere - Đặt vé online trên Web</a></p>
-<p class="card-blurb">Đặt vé xe Tết Đinh Mùi 2027 trên Vexere: hơn 3000 hãng xe, nhắc lịch mở bán sớm, kịp về quê đoàn viên.</p>
+<aside class="card-cta" aria-label="Đặt vé">
+<a class="cta-card cta-primary" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">
+<span class="cta-kicker">Đặt vé</span>
+<span class="cta-btn">Vexere - Đặt vé online trên Web</span>
+<span class="cta-blurb">Đặt vé xe Tết Đinh Mùi 2027 trên Vexere: hơn 3000 hãng xe, nhắc lịch mở bán sớm, kịp về quê đoàn viên.</span>
+</a>
 <p class="card-disclosure">📣 Quảng cáo — bài có chứa liên kết tiếp thị; chúng tôi có thể nhận hoa hồng khi bạn mua qua liên kết.</p>
 </aside>
 <p class="page-disclosure">Trang này có chứa liên kết tiếp thị (affiliate) tới Vexere (thẻ đặt vé phía trên); VTM Booking có thể nhận hoa hồng khi bạn đặt vé qua liên kết mà không phát sinh thêm chi phí cho bạn. Toàn bộ giá vé dưới đây là giá ngày thường quan sát ngày 15/12/2026 (không phải bảng giá Tết Đinh Mùi 2027); mức giá trên banner hoặc các chương trình khuyến mãi là giá tham khảo, xác thực tại bước đặt.</p>
-<nav class="toc" aria-label="Mục lục">
-<p class="toc-label">Trong bài này</p>
-<ol>
-<li><a href="#sec-1">Tổng quan tuyến Hà Nội đi Hà Giang trên Vexere (kiểm tra 15/12/2026)</a></li>
-<li><a href="#sec-2">Dải giá theo dòng xe: giường nằm, cabin đôi, limousine, ghế ngồi (quan sát 15/12/2026)</a></li>
-<li><a href="#sec-3">Xe giường nằm Hà Nội đi Hà Giang: 12 hãng, từ 200.000đ (quan sát 15/12/2026)</a></li>
-<li><a href="#sec-4">Xe đi Hà Giang cabin đôi (giường nằm đôi): hãng nào, giá bao nhiêu? (quan sát 15/12/2026)</a></li>
-<li><a href="#sec-5">Xe limousine Hà Nội đi Hà Giang: 16 hãng, từ 235.000đ (quan sát 15/12/2026)</a></li>
-<li><a href="#sec-6">Bảng giá &amp; giờ chi tiết 23 nhà xe Hà Nội – Hà Giang (quan sát ngày 15/12/2026)</a></li>
-<li><a href="#sec-7">Điểm đón – điểm trả: Mỹ Đình, phố cổ, Nội Bài → Cầu Mè, Phú, Đại Lộ Hữu Nghị…</a></li>
-<li><a href="#sec-8">Giờ chạy &amp; nên đi khung nào: chiều tối hay đi đêm?</a></li>
-<li><a href="#sec-9">Cách đặt vé xe Hà Nội đi Hà Giang trên Vexere (5 bước theo hướng dẫn của trang tuyến)</a></li>
-<li><a href="#sec-10">Vé xe Tết Đinh Mùi 2027 tuyến Hà Nội – Hà Giang: trạng thái mở bán (kiểm tra 15/12/2026)</a></li>
-<li><a href="#sec-11">Chặng Sapa – Hà Giang: 6 hãng, 23 chuyến/ngày từ 285.000đ (quan sát 15/12/2026)</a></li>
-<li><a href="#sec-12">Chiều ngược Hà Giang → Hà Nội: 23 hãng, từ 200.000đ (quan sát 15/12/2026)</a></li>
-<li><a href="#sec-13">Câu hỏi thường gặp</a></li>
-<li><a href="#sec-14">English summary: Hanoi to Ha Giang bus (checked Dec 15, 2026)</a></li>
-<li><a href="#sec-15">Dữ kiện có nguồn (kiểm tra ngày 15-12-2026)</a></li>
-<li><a href="#sec-16">Bảng tổng hợp (kiểm tra 15-12-2026)</a></li>
-</ol>
-</nav>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-1">Tổng quan tuyến Hà Nội đi Hà Giang trên Vexere (kiểm tra 15/12/2026)</h2>
-<p>Nói thẳng để bạn đỡ phải mở nhiều tab: tại ngày kiểm tra 15/12/2026, trang tuyến &quot;Hà Nội đi Hà Giang - Hà Giang&quot; trên Vexere ghi 23 nhà xe khai thác (tiêu đề trang: 23 hãng xe; mục hỏi đáp: &quot;Hiện tại có 23 nhà xe khai thác tuyến đường&quot;), trung bình khoảng 147 chuyến/ngày chạy từ 5:00 đến 23:50, quãng đường khoảng 262 km, thời gian di chuyển khoảng 6,2 giờ &quot;nếu mật độ giao thông thuận lợi&quot;. Giá vé trung bình trang ghi 375.000đ; dải giá quan sát toàn tuyến 200.000đ – 550.000đ, và mục hỏi đáp ghi &quot;Vé xe rẻ nhất có mức giá là 200.000 đồng của nhà xe Hải Thuỷ&quot;.</p>
-<p>Đây là tuyến &quot;ăn ngủ trên xe&quot;: thời gian chạy ~6,2 giờ nên giường nằm là dòng đáng cân nhắc (12 hãng, từ 200.000đ), nhưng tuyến vẫn đủ cả 4 dòng xe — gồm cả giường nằm đôi (cabin đôi) mà Vexere nêu 4 hãng đặt vé trực tuyến từ 330.000đ. Khối nội dung của trang tuyến ghi &quot;Ngày cập nhật: 14/12/2026&quot; — số liệu trang được Vexere cập nhật sát ngày chúng tôi kiểm tra.</p>
-<p>Tất cả các mức giá niêm yết dưới đây đều được kiểm tra trực tiếp trên trang tuyến và các trang lọc của Vexere ngày 15/12/2026 — là giá ngày thường tháng 12/2026, không phải bảng giá cao điểm Tết Đinh Mùi 2027 (vé Tết cho tuyến này vẫn chưa được công bố tại ngày kiểm tra).</p>
-<ul class="fact-cards">
-<li>
+</div>
+<ul class="facts-grid">
+<li class="fact">
 <span class="fact-value">23 nhà xe</span>
 <span class="fact-label">Khai thác tuyến, theo tiêu đề và mục hỏi đáp của trang tuyến</span>
 </li>
-<li>
+<li class="fact">
 <span class="fact-value">200.000đ – 550.000đ</span>
 <span class="fact-label">Dải giá quan sát 15/12/2026; rẻ nhất: Hải Thuỷ 200.000đ</span>
 </li>
-<li>
+<li class="fact">
 <span class="fact-value">~147 chuyến/ngày</span>
 <span class="fact-label">Chạy từ 5:00 đến 23:50</span>
 </li>
-<li>
+<li class="fact">
 <span class="fact-value">~262 km, ~6,2 giờ</span>
 <span class="fact-label">Quãng đường và thời gian trang tuyến ghi (khi giao thông thuận lợi)</span>
 </li>
 </ul>
+<div class="prose">
+<p>Nói thẳng để bạn đỡ phải mở nhiều tab: tại ngày kiểm tra 15/12/2026, trang tuyến &quot;Hà Nội đi Hà Giang - Hà Giang&quot; trên Vexere ghi 23 nhà xe khai thác (tiêu đề trang: 23 hãng xe; mục hỏi đáp: &quot;Hiện tại có 23 nhà xe khai thác tuyến đường&quot;), trung bình khoảng 147 chuyến/ngày chạy từ 5:00 đến 23:50, quãng đường khoảng 262 km, thời gian di chuyển khoảng 6,2 giờ &quot;nếu mật độ giao thông thuận lợi&quot;. Giá vé trung bình trang ghi 375.000đ; dải giá quan sát toàn tuyến 200.000đ – 550.000đ, và mục hỏi đáp ghi &quot;Vé xe rẻ nhất có mức giá là 200.000 đồng của nhà xe Hải Thuỷ&quot;.</p>
+<p>Đây là tuyến &quot;ăn ngủ trên xe&quot;: thời gian chạy ~6,2 giờ nên giường nằm là dòng đáng cân nhắc (12 hãng, từ 200.000đ), nhưng tuyến vẫn đủ cả 4 dòng xe — gồm cả giường nằm đôi (cabin đôi) mà Vexere nêu 4 hãng đặt vé trực tuyến từ 330.000đ. Khối nội dung của trang tuyến ghi &quot;Ngày cập nhật: 14/12/2026&quot; — số liệu trang được Vexere cập nhật sát ngày chúng tôi kiểm tra.</p>
+<p>Tất cả các mức giá niêm yết dưới đây đều được kiểm tra trực tiếp trên trang tuyến và các trang lọc của Vexere ngày 15/12/2026 — là giá ngày thường tháng 12/2026, không phải bảng giá cao điểm Tết Đinh Mùi 2027 (vé Tết cho tuyến này vẫn chưa được công bố tại ngày kiểm tra).</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-2">Dải giá theo dòng xe: giường nằm, cabin đôi, limousine, ghế ngồi (quan sát 15/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Bảng dưới đối chiếu từ khối dòng xe của trang tuyến và các trang lọc tương ứng của Vexere ngày 15/12/2026. Mức &quot;từ …&quot; là giá thấp nhất hiển thị trong khối dòng xe hoặc trang lọc — không phải cam kết giá khi bạn đặt vào ngày khác; giá cuối cùng xác thực tại bước đặt theo ngày đi bạn chọn.</p>
-<div class="table-scroll">
+</div>
+<div class="fare-table">
 <table>
-<thead><tr><th>Dòng xe</th><th>Dải giá quan sát 15/12/2026 (nguồn)</th><th>Số chuyến/ngày (trang lọc)</th><th>Đánh giá trung bình (khối dòng xe trang tuyến)</th><th>Ghi chú</th></tr></thead>
+<thead><tr><th scope="col">Dòng xe</th><th scope="col">Dải giá quan sát 15/12/2026 (nguồn)</th><th scope="col">Số chuyến/ngày (trang lọc)</th><th scope="col">Đánh giá trung bình (khối dòng xe trang tuyến)</th><th scope="col">Ghi chú</th></tr></thead>
 <tbody><tr><td>Giường nằm</td><td>200.000đ – 550.000đ (trang lọc giường nằm; rẻ nhất: Hải Thuỷ 200.000đ)</td><td>~123 chuyến (05:00 – 23:50, theo dữ liệu trang lọc)</td><td>3,6/5 (8.311 phản hồi)</td><td>12 hãng khai thác theo khối dòng xe và mục hỏi đáp trang tuyến; trang lọc ghi tiêu đề &quot;19 nhà xe&quot; và 14 hãng đặt online trong dữ liệu</td></tr>
 <tr><td>Cabin đôi (giường nằm đôi)</td><td>330.000đ – 370.000đ, trung bình 350.000đ (trang lọc giường nằm đôi; rẻ nhất: Ngọc Cường 330.000đ)</td><td>~33 chuyến (06:30 – 23:00, theo dữ liệu trang lọc)</td><td>4/5 (4.559 phản hồi)</td><td>Trang tuyến nêu 4 hãng đặt online: Ngọc Cường, Quang Tuyến (Hà Giang), Sao Việt, Quang Giang (Hà Giang); dữ liệu trang lọc nêu 5 hãng (thêm Cầu Mè)</td></tr>
 <tr><td>Limousine</td><td>Từ 235.000đ theo khối dòng xe trang tuyến (Bằng Phấn); trang lọc limousine ghi dải 285.000đ – 550.000đ (rẻ nhất Bằng Phấn 285.000đ)</td><td>~119 chuyến (06:30 – 23:50, theo dữ liệu trang lọc)</td><td>4/5 (12.720 phản hồi)</td><td>16 hãng khai thác theo khối dòng xe và mục hỏi đáp của trang tuyến</td></tr>
 <tr><td>Ghế ngồi</td><td>Từ 235.000đ theo khối dòng xe trang tuyến (Bằng Phấn)</td><td>— (không tách riêng trên các trang đã kiểm tra)</td><td>4,2/5 (3.794 phản hồi)</td><td>10 hãng khai thác theo khối dòng xe của trang tuyến</td></tr></tbody>
 </table>
-</div>
 <p class="table-note">Nguồn: trang tuyến tổng, trang lọc giường nằm, trang lọc giường nằm đôi và trang lọc limousine trên vexere.com/vi-VN, kiểm tra ngày 15/12/2026. Toàn bộ là giá ngày thường tháng 12/2026, không phải bảng giá Tết Đinh Mùi 2027; xác thực giá cuối cùng tại bước đặt.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-3">Xe giường nằm Hà Nội đi Hà Giang: 12 hãng, từ 200.000đ (quan sát 15/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Nếu bạn đi Hà Giang để ăn sáng ở Quản Bạ hoặc kịp chuyến loop sáng hôm sau thì giường nằm là một lựa chọn đáng cân nhắc: ~6,2 giờ di chuyển, lên xe tối ở Hà Nội là tới Hà Giang nửa đêm. Tại ngày kiểm tra 15/12/2026, khối dòng xe và mục hỏi đáp của trang tuyến Vexere nêu 12 hãng khai thác dòng giường nằm: Hải Thuỷ, Toán Oanh, Bằng Phấn, Dũng Thịnh Travel, Cầu Mè, Vũ Hán Group, Đăng Quang (Hà Giang), Mạnh Quân, Ngọc Cường Bus, Quang Nghị, Vĩnh Thiện, G8 SAPA OPEN TOUR.</p>
 <p>Trang lọc giường nằm ghi khung giờ 05:00 – 23:50 với ~123 chuyến/ngày, chiều dài tuyến hiển thị 256 km (~6,4 giờ), giá vé trung bình 375.000đ, đánh giá 4,1/5 (12.844 phản hồi); mục &quot;Nhà xe khuyến mãi&quot; trên trang lọc nêu 7 hãng: Bằng Phấn, Cầu Mè, Ngọc Cường, Mạnh Quân, Dũng Thịnh Travel, Đăng Quang (Hà Giang), Quang Giang (Hà Giang) (ưu đãi theo chương trình — xác thực tại bước đặt). Mức rẻ nhất quan sát toàn tuyến 200.000đ của Hải Thuỷ có chuyến 05:00 và 05:40 nhưng chưa có đánh giá nào (0/5 từ 0 đánh giá); nhóm chạy đêm muộn quan sát gồm Quang Nghị (21:00 – 22:00), Quang Tuyến (21:00 – 23:00), Quang Đạo (22:00), Toán Oanh (21:40 – 22:15) và G8 SAPA OPEN TOUR (23:50).</p>
 <p>Cần lưu ý một điểm dữ liệu Vexere tự không nhất quán: mục hỏi đáp của trang tuyến ghi chuyến muộn nhất 23:50 &quot;là của nhà xe Hải Thuỷ&quot;, nhưng bảng tổng hợp của chính trang cho thấy Hải Thuỷ chỉ có 05:00 và 05:40 còn chuyến 23:50 thuộc G8 SAPA OPEN TOUR (4,6/5, 3.676 đánh giá) — trong bài này mốc 23:50 được nêu kèm đúng tên hãng theo bảng tổng hợp. Cùng mục hỏi đáp còn một điểm không nhất quán nữa, liên quan trực tiếp tới hãng rẻ nhất tuyến: câu trả lời cho nhóm &quot;chất lượng tốt, xuất sắc, cao cấp nhất&quot; ghi tên &quot;nhà xe Hải Thuỷ&quot; kèm &quot;điểm chất lượng là 5/5 dựa trên 20 đánh giá&quot;, trong khi bảng tổng hợp của chính trang ghi Hải Thuỷ 0/5 từ 0 đánh giá và phần giới thiệu chất lượng ghi hãng tốt nhất tuyến là &quot;5.0/5 bởi 20 hành khách là nhà xe Quang Đạo&quot; — phần gọi là chưa có đánh giá trong bài này lấy theo bảng tổng hợp.</p>
+</div>
 <aside class="callout">
-<p class="callout-title">Giá rẻ nhất tuyến chưa có đánh giá — cân nhắc khi chọn</p>
-<p class="callout-text">Hai mức 200.000đ rẻ nhất tuyến quan sát ngày 15/12/2026 đều giá thấp nhưng điểm đánh giá mỏng: Hải Thuỷ (chuyến 05:00/05:40) chưa có đánh giá nào, Toán Oanh (21:40/22:15) 2,5/5 từ 2 đánh giá. Nhóm giá 280.000đ – 335.000đ có lịch đánh giá dày hơn (Cầu Mè 4,6/5 từ 154, Bằng Phấn 4,6/5 từ 2.644, Vũ Hán Group 4,8/5 từ 64) — giá cao hơn một chút nhưng nhiều người đã trải nghiệm.</p>
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.6v.2"/></svg>
+<div><p class="callout-title">Giá rẻ nhất tuyến chưa có đánh giá — cân nhắc khi chọn</p><p class="callout-text">Hai mức 200.000đ rẻ nhất tuyến quan sát ngày 15/12/2026 đều giá thấp nhưng điểm đánh giá mỏng: Hải Thuỷ (chuyến 05:00/05:40) chưa có đánh giá nào, Toán Oanh (21:40/22:15) 2,5/5 từ 2 đánh giá. Nhóm giá 280.000đ – 335.000đ có lịch đánh giá dày hơn (Cầu Mè 4,6/5 từ 154, Bằng Phấn 4,6/5 từ 2.644, Vũ Hán Group 4,8/5 từ 64) — giá cao hơn một chút nhưng nhiều người đã trải nghiệm.</p></div>
 </aside>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-4">Xe đi Hà Giang cabin đôi (giường nằm đôi): hãng nào, giá bao nhiêu? (quan sát 15/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Đây là nhóm trả lời trọn câu hỏi &quot;xe đi Hà Giang cabin đôi&quot; — dòng giường nằm đôi mà Vexere mô tả là mỗi giường thiết kế như một phòng ngủ riêng cho cặp đôi. Tại ngày kiểm tra 15/12/2026, mục hỏi đáp và khối dòng xe của trang tuyến Hà Nội đi Hà Giang nêu 4 hãng khai thác dòng này, đặt vé trực tuyến: Ngọc Cường (330.000đ — rẻ nhất nhóm), Quang Tuyến (Hà Giang), Sao Việt và Quang Giang (Hà Giang); đánh giá trung bình dòng 4/5 (4.559 phản hồi).</p>
 <p>Trang lọc giường nằm đôi ghi thêm số liệu riêng của nhóm: tiêu đề &quot;Vé xe Giường nằm đôi của 8 nhà xe&quot;, khoảng 33 chuyến/ngày (06:30 – 23:00), dải giá 330.000đ – 370.000đ (trung bình 350.000đ), chiều dài tuyến hiển thị 206 km (~6,3 giờ), đánh giá 4,1/5 (4.702 phản hồi); danh sách &quot;Tổng hợp TOP 5&quot; của trang lọc nêu Cầu Mè, Sao Việt, Ngọc Cường, Quang Tuyến (Hà Giang), Quang Giang (Hà Giang) — tức dữ liệu trang lọc thêm Cầu Mè vào nhóm so với 4 hãng của trang tuyến. Các trang của Vexere cũng ghi tiêu đề &quot;8 nhà xe&quot; trong khi danh sách hãng chỉ đếm được 4 – 5 tên: đây là điểm Vexere chưa tự nhất quán, nên khi đặt hãy lọc đúng dòng &quot;Giường nằm đôi&quot; theo ngày đi để xem danh sách hãng thật của ngày đó.</p>
+</div>
 <aside class="callout">
-<p class="callout-title">Cabin đôi trên tuyến này rẻ hơn Sa Pa</p>
-<p class="callout-text">Dải cabin đôi Hà Nội – Hà Giang quan sát 15/12/2026 là 330.000đ – 370.000đ, thấp hơn dải cabin đôi Hà Nội – Sa Pa kiểm tra 14/12/2026 (380.000đ – 530.000đ). Nếu muốn nằm riêng tư mà ngân sách hẹp, mức cabin đôi thấp nhất quan sát trên tuyến này là 330.000đ của Ngọc Cường (hãng trang lọc ghi là rẻ nhất nhóm), thấp hơn cả mức cabin đôi rẻ nhất của tuyến Hà Nội – Sa Pa (380.000đ).</p>
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.6v.2"/></svg>
+<div><p class="callout-title">Cabin đôi trên tuyến này rẻ hơn Sa Pa</p><p class="callout-text">Dải cabin đôi Hà Nội – Hà Giang quan sát 15/12/2026 là 330.000đ – 370.000đ, thấp hơn dải cabin đôi Hà Nội – Sa Pa kiểm tra 14/12/2026 (380.000đ – 530.000đ). Nếu muốn nằm riêng tư mà ngân sách hẹp, mức cabin đôi thấp nhất quan sát trên tuyến này là 330.000đ của Ngọc Cường (hãng trang lọc ghi là rẻ nhất nhóm), thấp hơn cả mức cabin đôi rẻ nhất của tuyến Hà Nội – Sa Pa (380.000đ).</p></div>
 </aside>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-5">Xe limousine Hà Nội đi Hà Giang: 16 hãng, từ 235.000đ (quan sát 15/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Mục hỏi đáp của trang tuyến nêu 16 hãng khai thác dòng limousine Hà Nội đi Hà Giang: Bằng Phấn, Đăng Quang (Hà Giang), Mạnh Quân, Royal Limousine, Bus Vip Limousine Ha Giang, Ngọc Cường, Ngọc Sơn (Hà Giang), Hà Giang Epic, Ngọc Cường Bus, Quang Nghị, Quang Tuyến (Hà Giang), Vĩnh Thiện, Sao Việt, Quang Giang (Hà Giang), Ngọc Cường VIP, G8 SAPA OPEN TOUR.</p>
 <p>Về giá, hai trang của Vexere ghi hai mức thấp nhất khác nhau cho cùng dòng này: khối dòng xe của trang tuyến ghi &quot;từ 235.000đ (Bằng Phấn)&quot; — trùng với mức ghế ngồi của hãng này trong bảng tổng hợp; còn trang lọc limousine ghi dải 285.000đ – 550.000đ, &quot;rẻ nhất Bằng Phấn 285.000đ&quot;, giá vé trung bình 417.500đ, khoảng 119 chuyến/ngày (06:30 – 23:50), đánh giá 4,0/5 (12.713 phản hồi). Khi đặt, hãy mở từng chuyến để xem đúng loại xe và giá của khung giờ bạn chọn.</p>
 <p>Danh sách &quot;Tổng hợp TOP 16 xe limousine đi Hà Giang từ Hà Nội&quot; của trang lọc mở đầu bằng Bus Vip Limousine Ha Giang, G8 SAPA OPEN TOUR, Ngọc Sơn (Hà Giang), Bằng Phấn, Sao Việt; mục &quot;Nhà xe khuyến mãi&quot; của trang lọc nêu 8 hãng: Bus Vip Limousine Ha Giang, Ngọc Sơn (Hà Giang), Bằng Phấn, Ngọc Cường VIP, Ngọc Cường, Mạnh Quân, Đăng Quang (Hà Giang), Quang Giang (Hà Giang). Trong bảng tổng hợp trang tuyến, mức limousine quan sát rõ nhất là Bus Vip Limousine Ha Giang 321.030đ/chuyến 06:30 (4,8/5, 31 đánh giá) và G8 SAPA OPEN TOUR 400.000đ (chuyến 10:50, 13:22, 23:50 — 4,6/5, 3.676 đánh giá).</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-6">Bảng giá &amp; giờ chi tiết 23 nhà xe Hà Nội – Hà Giang (quan sát ngày 15/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Bảng dưới gom đủ 23 hãng xuất hiện trên bảng tổng hợp thông tin nhà xe của trang tuyến Vexere ngày 15/12/2026, xếp theo giá quan sát tăng dần. Cột giá là mức niêm yết hiển thị cho hãng trên bảng tổng hợp trang tuyến (mức thấp nhất của hãng; một số hãng niêm yết dải theo vị trí/ngày); dòng xe khai thác theo từng hãng đối chiếu ở bảng dải giá theo dòng xe phía trên.</p>
-<div class="table-scroll">
+</div>
+<div class="fare-table">
 <table>
-<thead><tr><th>Nhà xe</th><th>Giá quan sát 15/12/2026</th><th>Giờ chạy (trang tuyến)</th><th>Điểm đón → điểm trả (trang tuyến)</th><th>Đánh giá Vexere</th></tr></thead>
+<thead><tr><th scope="col">Nhà xe</th><th scope="col">Giá quan sát 15/12/2026</th><th scope="col">Giờ chạy (trang tuyến)</th><th scope="col">Điểm đón → điểm trả (trang tuyến)</th><th scope="col">Đánh giá Vexere</th></tr></thead>
 <tbody><tr><td>Hải Thuỷ</td><td>200.000đ</td><td>05:00, 05:40 (chuyến sớm nhất tuyến)</td><td>Số 20 Phạm Hùng; Số 2A QL2A Thạch Lỗi → Phường Phương Thiện</td><td>chưa có đánh giá (0)</td></tr>
 <tr><td>Toán Oanh</td><td>200.000đ</td><td>21:40, 22:15</td><td>Đường Phạm Văn Đồng / Xã Thanh Xuân → Bến xe Hà Giang</td><td>2,5/5 (2)</td></tr>
 <tr><td>Bằng Phấn</td><td>235.000đ – 335.000đ</td><td>07:00 – 22:31 (các chuyến 07:00, 09:00, 09:30, 11:01, 12:01, 13:30, 16:00 – 16:30)</td><td>156 Trần Quang Khải; Số 2A QL2A Thạch Lỗi → Hà Giang 1 (mã trên trang RX2H+W82)</td><td>4,6/5 (2.644)</td></tr>
@@ -406,70 +524,135 @@ footer li a { color: #9cc6ef; }
 <tr><td>Ngọc Cường VIP</td><td>380.000đ</td><td>07:00, 16:00</td><td>Số 01 Nguyễn Hoàng → Thôn Cầu Mè (đối diện bến xe trung tâm)</td><td>4,3/5 (81)</td></tr>
 <tr><td>G8 SAPA OPEN TOUR</td><td>400.000đ</td><td>10:50, 13:22, 23:50</td><td>Số 105 Hoàng Quốc Việt; Sân bay Nội Bài → 223A Nguyễn Trãi</td><td>4,6/5 (3.676)</td></tr></tbody>
 </table>
-</div>
 <p class="table-note">Nguồn: bảng tổng hợp thông tin nhà xe trên trang tuyến Hà Nội đi Hà Giang, Vexere (kiểm tra ngày 15/12/2026). Cột &quot;Giờ chạy&quot; lấy từ bảng tổng hợp/trang lọc; các ô ghi &quot;(danh sách chuyến)&quot; là các giờ xuất phát hiển thị của hãng. Một số hãng có thêm dòng cabin đôi với giá riêng (Ngọc Cường, Sao Việt, Quang Giang (Hà Giang), Quang Tuyến (Hà Giang)). Giá có thể đổi theo ngày đi và khuyến mãi — xác thực tại bước đặt.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-7">Điểm đón – điểm trả: Mỹ Đình, phố cổ, Nội Bài → Cầu Mè, Phú, Đại Lộ Hữu Nghị…</h2>
+</div>
+<div class="prose">
 <p>Điểm đón quan sát trong bảng tổng hợp nhà xe của trang tuyến (kiểm tra 15/12/2026) chia ba cụm: cửa ngõ Mỹ Đình/Phạm Hùng (Bến xe Mỹ Đình Ô 43 và Ô 46, số 20 Phạm Hùng, 125A Mỹ Đình, số 1 Nguyễn Hoàng), phố cổ – Hai Bà Trùng (156/160/162 Trần Quang Khải, 11 Hàng Rươi, 321 Bạch Đằng, 78 Trần Nhật Duật, Số 01 Tràng Tiền) và sân bay Nội Bài (G8 SAPA OPEN TOUR đón tại sân bay; Royal Limousine đón sảnh E cửa E1.5; Vũ Hán Group đón Cao Tốc 1 trạm thu phí km6 Km54 IC8 thuộc Sóc Sơn) — người đi loop Hà Giang có thể đón thẳng từ Nội Bài mà không phải vào trung tâm.</p>
 <p>Điểm trả quan sát tập trung quanh trung tâm thành phố Hà Giang và cửa ngõ loop: khu Thôn Cầu Mè – Phường Phương Thiện (Quang Đạo, Cầu Mè, Mạnh Quân, Ngọc Cường/VIP/Bus, Đăng Quang, Hải Thuỷ), Bến xe Hà Giang (Vĩnh Thiện, Royal Limousine, Toán Oanh), 165 Lý Tự Trọng (Đông Bắc Travel), Số 09 Đường Hữu Nghị (Sao Việt), số 5 Đại Lộ Hữu Nghị (Bus Vip Limousine Ha Giang), Số 100 Trần Phú (Hà Giang Epic), 148 Nguyễn Trãi Tổ 17 (Quang Tuyến), 08 Hai Bà Trưng (Quang Giang), Bến xe Hà Giang (Quang Nghị) và 223A Nguyễn Trãi (G8 SAPA OPEN TOUR). Riêng Vũ Hán Group trả dọc tuyến núi — Cầu Cán Tỷ (Yên Minh), Cổng trời Quản Bạ, Đỉnh đèo Bắc Sum, Bắc Quang, TT Vị Xuyên — hợp với người đi loop muốn xuống đúng điểm dừng cao nguyên đá.</p>
 <p>Lưu ý đặt điểm đón/trả: danh sách trên là các điểm hiển thị trong bảng tổng hợp ngày 15/12/2026; bước 4 của Vexere bắt chọn đúng điểm đón/trả theo từng chuyến — mở thẻ chuyến để xem điểm cụ thể của giờ bạn chọn trước khi thanh toán.</p>
+</div>
 <aside class="callout">
-<p class="callout-title">Điểm &quot;Cầu Mè&quot; trên trang là tên địa danh và tên nhà xe</p>
-<p class="callout-text">Nhiều hãng trả tại &quot;Tổ 1 Thôn Cầu Mè&quot; (Phường Phương Thiện, thành phố Hà Giang) — trùng với tên hãng &quot;Cầu Mè&quot; trong bảng tổng hợp. Đừng nhầm: đặt hãng Cầu Mè không đồng nghĩa xe của hãng khác không trả tại khu Cầu Mè; kiểm tra cột điểm trả của đúng chuyến bạn chọn.</p>
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.6v.2"/></svg>
+<div><p class="callout-title">Điểm &quot;Cầu Mè&quot; trên trang là tên địa danh và tên nhà xe</p><p class="callout-text">Nhiều hãng trả tại &quot;Tổ 1 Thôn Cầu Mè&quot; (Phường Phương Thiện, thành phố Hà Giang) — trùng với tên hãng &quot;Cầu Mè&quot; trong bảng tổng hợp. Đừng nhầm: đặt hãng Cầu Mè không đồng nghĩa xe của hãng khác không trả tại khu Cầu Mè; kiểm tra cột điểm trả của đúng chuyến bạn chọn.</p></div>
 </aside>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-8">Giờ chạy &amp; nên đi khung nào: chiều tối hay đi đêm?</h2>
+</div>
+<div class="prose">
 <p>Trang tuyến ghi trung bình khoảng 147 chuyến/ngày trải từ 5:00 đến 23:50 — tuyến chạy cả ngày lẫn đêm. Chuyến sớm nhất trang ghi 5:00 thuộc Hải Thuỷ (05:00, 05:40); khung 06:30 – 08:00 dày chuyến sáng (Sao Việt và Bus Vip Limousine Ha Giang 06:30, Dũng Thịnh 06:45, Đông Bắc Travel, Bằng Phấn, Hà Giang Epic 07:00, Royal Limousine 07:20, Ngọc Cường VIP 07:00); khung 19:00 – 23:00 dày chuyến đêm (Vũ Hán Group 19:00 – 19:15, Quang Tuyến 21:00 – 23:00, Quang Nghị 21:00 – 22:00, Quang Đạo 22:00, Toán Oanh 21:40 – 22:15, G8 SAPA OPEN TOUR 23:50).</p>
 <p>Mẫu &quot;đi tối – sáng ra ở Hà Giang&quot;: với ~6,2 giờ di chuyển, các chuyến 19:00 – 22:00 là tới thành phố Hà Giang khoảng nửa đêm – 4:30 sáng, hợp lịch loop 2 – 4 ngày xuất phát sáng hôm sau. Mẫu &quot;đi ngày&quot;: chuyến 07:00 – 11:30 tới Hà Giang chiều, hợp người đã đặt phòng trước.</p>
 <p>Chuyến muộn nhất quan sát là 23:50 của G8 SAPA OPEN TOUR (4,6/5, 3.676 đánh giá, đón 105 Hoàng Quốc Việt hoặc Sân bay Nội Bài, trả 223A Nguyễn Trãi). Mục hỏi đáp của trang tuyến ghi nhầm tên hãng cho mốc 23:50 — phần này nêu theo bảng tổng hợp của chính trang; khi đặt, hãy tra lại trang tuyến theo ngày đi để xem danh sách chuyến thật.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-9">Cách đặt vé xe Hà Nội đi Hà Giang trên Vexere (5 bước theo hướng dẫn của trang tuyến)</h2>
+</div>
+<div class="prose">
 <p>Hướng dẫn đặt vé hiển thị trên chính trang tuyến Vexere (kiểm tra 15/12/2026) gồm 5 bước: (1) truy cập website Vexere hoặc mở app trên CH Play / App Store; (2) chọn điểm đi, điểm đến, ngày đi rồi bấm &quot;TÌM VÉ XE&quot;; (3) chọn hãng xe và giờ khởi hành phù hợp; (4) chọn vị trí/giường ghế, điểm đón, điểm trả và nhập thông tin hành khách; (5) chọn hình thức thanh toán và tiến hành thanh toán.</p>
 <p>Trang ghi hỗ trợ 06 hình thức thanh toán: tiền mặt tại cửa hàng tiện lợi và siêu thị gần nhà; thẻ quốc tế (Visa, Master Card, JCB); thẻ ATM đã đăng ký thanh toán trực tuyến (Internet Banking); chuyển khoản ngân hàng; ví MoMo, ZaloPay, AirPay, VNPay. Sau khi đặt vé online, vé điện tử nhận qua email được chấp nhận khi lên xe (theo phần hỏi đáp tiếng Anh của trang).</p>
 <p>Trang tuyến cũng nêu chính sách &quot;Cam kết hoàn 150% nếu nhà xe không cung cấp dịch vụ vận chuyển (*)&quot; (điều kiện theo đúng nội dung (*) trên trang Vexere). Bạn có thể bắt đầu từ thẻ đặt vé Vexere ở đầu bài (liên kết tiếp thị) hoặc các đường dẫn tuyến trực tiếp ở phần Nguồn cuối trang; mục hỏi đáp tiếng Anh của trang cũng ghi rõ việc so sánh giá và đánh giá giữa các hãng trước khi đặt.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-10">Vé xe Tết Đinh Mùi 2027 tuyến Hà Nội – Hà Giang: trạng thái mở bán (kiểm tra 15/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Phần này là bối cảnh cho đợt cao điểm Tết — KHÔNG phải dự báo hay bảng giá vé Tết 2027 cho tuyến Hà Nội – Hà Giang.</p>
 <p>Trạng thái trên trang tuyến Vexere ngày 15/12/2026: mục &quot;Đặt vé xe Tết 2027 từ Hà Nội đi Hà Giang&quot; ghi rõ &quot;Vé xe tết 2027 từ Hà Nội đi Hà Giang vẫn chưa được công bố&quot; và hẹn thông báo giá vé, lịch trình, ngày giờ bán vé của các hãng đi tuyến Hà Nội - Hà Giang và Hà Giang - Hà Nội ngay khi có thông tin. Vì vậy mọi mức giá trong bài (200.000đ – 550.000đ) là giá ngày thường tháng 12/2026.</p>
 <p>Bối cảnh thời điểm: theo trang &quot;Travel During Tet in Vietnam 2027: Trains, Buses &amp; Flights&quot; của Eco Trip Asia (ghi cập nhật 27/11/2026, kiểm tra 15/12/2026), Tết 2027 rơi vào Thứ Bảy 06/02/2027, Tet Eve là 05/02/2027; kỳ Tết đường sắt 23/01 – 25/02/2027 và cao điểm hàng không 22/01 – 20/02/2027; tàu, xe khách và máy bay lấp đầy trước hết vào những ngày sát trước Tet Eve và khi người dân trở lại thành phố cuối kỳ. Với tuyến Hà Nội – Hà Giang, đặc thù là khách du lịch loop đi trước Tết và người Hà Giang về quê sát Tết — hãy tra đúng ngày đi trên Vexere để thấy giá thật khi hãng công bố.</p>
+</div>
 <aside class="callout">
-<p class="callout-title">Không suy đoán giá vé xe Tết 2027</p>
-<p class="callout-text">Các mức 200.000đ – 550.000đ trong bài là giá ngày thường quan sát ngày 15/12/2026. Nếu bạn đặt cho tuần giáp Tết Đinh Mùi 2027 (quanh 04 – 10/02/2027), hãy chọn đúng ngày khởi hành trên Vexere và xác thực giá cuối + điều kiện đổi trả ngay tại bước đặt.</p>
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.6v.2"/></svg>
+<div><p class="callout-title">Không suy đoán giá vé xe Tết 2027</p><p class="callout-text">Các mức 200.000đ – 550.000đ trong bài là giá ngày thường quan sát ngày 15/12/2026. Nếu bạn đặt cho tuần giáp Tết Đinh Mùi 2027 (quanh 04 – 10/02/2027), hãy chọn đúng ngày khởi hành trên Vexere và xác thực giá cuối + điều kiện đổi trả ngay tại bước đặt.</p></div>
 </aside>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-11">Chặng Sapa – Hà Giang: 6 hãng, 23 chuyến/ngày từ 285.000đ (quan sát 15/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Cụm tìm kiếm &quot;vé xe sapa đi hà giang&quot; / &quot;vé xe hà giang sapa&quot; (chặng loop hai chiều giữa Sa Pa và Hà Giang) có trang tuyến riêng trên Vexere: tại ngày kiểm tra 15/12/2026, trang &quot;từ Sa Pa - Lào Cai đi Hà Giang - Hà Giang&quot; ghi 6 hãng xe — Bằng Phấn, Sao Việt, Quang Tuyến (Hà Giang), Quang Nghị, Quang Giang (Hà Giang), Kết Đoàn Travel — với khoảng 23 chuyến/ngày chạy từ 7:30 đến 23:00, quãng đường khoảng 288 km, thời gian khoảng 6,4 giờ, giá vé trung bình 342.500đ, dải giá 285.000đ – 400.000đ.</p>
 <p>Theo dòng xe trên chặng này: giường nằm chỉ 3 hãng (Bằng Phấn, Kết Đoàn Travel, Quang Nghị) từ 285.000đ; giường nằm đôi (cabin đôi) 2 hãng — Sao Việt (đón Số 3 Nguyễn Đăng Khuê, N2 đối diện chợ đêm Sapa) và Quang Giang (Hà Giang) — từ 350.000đ; limousine cả 6 hãng từ 285.000đ. Kết Đoàn Travel chạy dày nhất với 7 chuyến quan sát từ 08:00 đến 23:00 (340.000đ – 390.000đ, đón 599 Điện Biên Phủ, trả 08 Hai Bà Trưng).</p>
 <p>Năm hãng cùng xuất hiện trên cả hai chặng Hà Nội – Hà Giang và Sa Pa – Hà Giang quan sát cùng ngày: Bằng Phấn, Sao Việt, Quang Tuyến (Hà Giang), Quang Nghị, Quang Giang (Hà Giang); điểm đánh giá của cùng một hãng hai trang ghi lệch nhau (Bằng Phấn 2.644 – 2.642, Sao Việt 3.997 – 3.996 đánh giá tùy trang). Trong đó Sao Việt có mặt trên cả trang Hà Nội – Sa Pa, nên muốn ghép loop Hà Nội → Sa Pa → Hà Giang bằng một nhà xe thì tra Sao Việt theo từng chặng và ngày đi. Chiều Hà Giang → Sa Pa hãy tra riêng trên Vexere theo ngày đi.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-12">Chiều ngược Hà Giang → Hà Nội: 23 hãng, từ 200.000đ (quan sát 15/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Trả lời cụm &quot;vé xe hà giang hà nội&quot;: trang tuyến &quot;từ Hà Giang - Hà Giang đi Hà Nội&quot; của Vexere (kiểm tra 15/12/2026) ghi 23 nhà xe khai thác, trung bình khoảng 147 chuyến/ngày chạy từ 5:30 đến 23:59, quãng đường khoảng 220 km, thời gian khoảng 6,3 giờ, giá vé trung bình 365.000đ, dải giá 200.000đ – 530.000đ (rẻ nhất 200.000đ của Hải Thuỷ — cũng là chuyến sớm nhất 5:30).</p>
 <p>Vài điểm khác biệt so với chiều đi quan sát cùng ngày: chuyến muộn nhất 23:59 thuộc Sao Việt theo dữ liệu có cấu trúc và bảng tổng hợp (mục hỏi đáp của trang ghi nhầm tên Hải Thuỷ — bài nêu theo bảng tổng hợp); dòng giường nằm đôi có 5 hãng (Cầu Mè, Ngọc Cường, Quang Tuyến (Hà Giang), Sao Việt, Quang Giang (Hà Giang)) giá từ 280.000đ — thấp hơn dải 330.000đ – 370.000đ của chiều đi; Mạnh Quân trả ngay sảnh Nội địa T1 sân bay Nội Bài và Vũ Hán Group trả Cao Tốc 1 trạm thu phí km6 — hợp người ra sân bay luôn.</p>
 <p>Điểm đón phía Hà Giang của chiều ngược là các điểm trả của chiều đi (khu Thôn Cầu Mè – Phương Thiện, 165 Lý Tự Trọng, Số 09 Đường Hữu Nghị, số 5 Đại Lộ Hữu Nghị, 148 Nguyễn Trãi, 100 Trần Phú, 08 Hai Bà Trưng, 223A Nguyễn Trãi) — nên lịch đi loop xuôi Hà Nội → Hà Giang rồi ngược về thường dùng cùng một nhà xe cho tiện đỡ di chuyển nội thành.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-13">Câu hỏi thường gặp</h2>
+</div>
+<div class="faq">
 <details class="faq-item">
-<summary>Vé xe Hà Nội đi Hà Giang bao nhiêu tiền?</summary>
-<p class="faq-body">Tại ngày kiểm tra 15/12/2026, dải giá quan sát trên trang tuyến Vexere là 200.000đ – 550.000đ (giá vé trung bình 375.000đ) cho 23 nhà xe. Rẻ nhất là 200.000đ của Hải Thuỷ (chuyến 05:00/05:40, chưa có đánh giá) và Toán Oanh (21:40/22:15, 2,5/5 từ 2 đánh giá). Theo dòng xe: giường nằm từ 200.000đ (12 hãng); cabin đôi (giường nằm đôi) 330.000đ – 370.000đ theo trang lọc (4 hãng nêu trên trang tuyến, từ Ngọc Cường 330.000đ); limousine từ 235.000đ theo khối dòng xe trang tuyến, dải 285.000đ – 550.000đ theo trang lọc (16 hãng); ghế ngồi từ 235.000đ (Bằng Phấn). Giá ngày thường tháng 12/2026 — xác thực giá theo ngày đi của bạn tại bước đặt.</p>
+<summary><span class="sum-label">Vé xe Hà Nội đi Hà Giang bao nhiêu tiền?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Tại ngày kiểm tra 15/12/2026, dải giá quan sát trên trang tuyến Vexere là 200.000đ – 550.000đ (giá vé trung bình 375.000đ) cho 23 nhà xe. Rẻ nhất là 200.000đ của Hải Thuỷ (chuyến 05:00/05:40, chưa có đánh giá) và Toán Oanh (21:40/22:15, 2,5/5 từ 2 đánh giá). Theo dòng xe: giường nằm từ 200.000đ (12 hãng); cabin đôi (giường nằm đôi) 330.000đ – 370.000đ theo trang lọc (4 hãng nêu trên trang tuyến, từ Ngọc Cường 330.000đ); limousine từ 235.000đ theo khối dòng xe trang tuyến, dải 285.000đ – 550.000đ theo trang lọc (16 hãng); ghế ngồi từ 235.000đ (Bằng Phấn). Giá ngày thường tháng 12/2026 — xác thực giá theo ngày đi của bạn tại bước đặt.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Xe Hà Nội đi Hà Giang mấy tiếng, một ngày mấy chuyến?</summary>
-<p class="faq-body">Trang tuyến Vexere (kiểm tra 15/12/2026) ghi khoảng 262 km, thời gian di chuyển ~6,2 giờ &quot;nếu mật độ giao thông thuận lợi&quot;, trung bình ~147 chuyến/ngày trải từ 5:00 đến 23:50. Chuyến sớm nhất 5:00 (Hải Thuỷ); chuyến muộn nhất quan sát 23:50 (G8 SAPA OPEN TOUR). Khung 19:00 – 23:00 dày chuyến đêm (tới Hà Giang nửa đêm, hợp loop sáng hôm sau); khung 06:30 – 08:00 dày chuyến sáng. Trang lọc giường nằm hiển thị riêng 256 km/~6,4 giờ cho dòng nằm.</p>
+<summary><span class="sum-label">Xe Hà Nội đi Hà Giang mấy tiếng, một ngày mấy chuyến?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Trang tuyến Vexere (kiểm tra 15/12/2026) ghi khoảng 262 km, thời gian di chuyển ~6,2 giờ &quot;nếu mật độ giao thông thuận lợi&quot;, trung bình ~147 chuyến/ngày trải từ 5:00 đến 23:50. Chuyến sớm nhất 5:00 (Hải Thuỷ); chuyến muộn nhất quan sát 23:50 (G8 SAPA OPEN TOUR). Khung 19:00 – 23:00 dày chuyến đêm (tới Hà Giang nửa đêm, hợp loop sáng hôm sau); khung 06:30 – 08:00 dày chuyến sáng. Trang lọc giường nằm hiển thị riêng 256 km/~6,4 giờ cho dòng nằm.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Xe giường nằm, cabin đôi Hà Nội đi Hà Giang có hãng nào?</summary>
-<p class="faq-body">Giường nằm: mục hỏi đáp trang tuyến nêu 12 hãng — Hải Thuỷ, Toán Oanh, Bằng Phấn, Dũng Thịnh Travel, Cầu Mè, Vũ Hán Group, Đăng Quang (Hà Giang), Mạnh Quân, Ngọc Cường Bus, Quang Nghị, Vĩnh Thiện, G8 SAPA OPEN TOUR; trang lọc ghi ~123 chuyến/ngày, 4,1/5 (12.844 phản hồi). Cabin đôi (giường nằm đôi): trang tuyến nêu 4 hãng đặt online — Ngọc Cường (330.000đ, rẻ nhất), Quang Tuyến (Hà Giang), Sao Việt, Quang Giang (Hà Giang); trang lọc ghi dải 330.000đ – 370.000đ, ~33 chuyến/ngày, 06:30 – 23:00 (dữ liệu trang lọc nêu thêm Cầu Mè — điểm Vexere chưa nhất quán giữa các trang, hãy lọc theo ngày đi để xem danh sách thật).</p>
+<summary><span class="sum-label">Xe giường nằm, cabin đôi Hà Nội đi Hà Giang có hãng nào?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Giường nằm: mục hỏi đáp trang tuyến nêu 12 hãng — Hải Thuỷ, Toán Oanh, Bằng Phấn, Dũng Thịnh Travel, Cầu Mè, Vũ Hán Group, Đăng Quang (Hà Giang), Mạnh Quân, Ngọc Cường Bus, Quang Nghị, Vĩnh Thiện, G8 SAPA OPEN TOUR; trang lọc ghi ~123 chuyến/ngày, 4,1/5 (12.844 phản hồi). Cabin đôi (giường nằm đôi): trang tuyến nêu 4 hãng đặt online — Ngọc Cường (330.000đ, rẻ nhất), Quang Tuyến (Hà Giang), Sao Việt, Quang Giang (Hà Giang); trang lọc ghi dải 330.000đ – 370.000đ, ~33 chuyến/ngày, 06:30 – 23:00 (dữ liệu trang lọc nêu thêm Cầu Mè — điểm Vexere chưa nhất quán giữa các trang, hãy lọc theo ngày đi để xem danh sách thật).</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Vé xe Sapa đi Hà Giang có không, giá bao nhiêu?</summary>
-<p class="faq-body">Có trang tuyến riêng trên Vexere: kiểm tra ngày 15/12/2026, chặng Sa Pa (Lào Cai) → Hà Giang ghi 6 hãng (Bằng Phấn, Sao Việt, Quang Tuyến (Hà Giang), Quang Nghị, Quang Giang (Hà Giang), Kết Đoàn Travel), ~23 chuyến/ngày từ 7:30 đến 23:00, ~288 km, ~6,4 giờ, dải giá 285.000đ – 400.000đ (trung bình 342.500đ). Giường nằm chỉ 3 hãng từ 285.000đ; cabin đôi 2 hãng (Sao Việt — đón đối diện chợ đêm Sapa, Quang Giang (Hà Giang)) từ 350.000đ. Chiều Hà Giang → Sa Pa tra riêng theo ngày đi trên Vexere.</p>
+<summary><span class="sum-label">Vé xe Sapa đi Hà Giang có không, giá bao nhiêu?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Có trang tuyến riêng trên Vexere: kiểm tra ngày 15/12/2026, chặng Sa Pa (Lào Cai) → Hà Giang ghi 6 hãng (Bằng Phấn, Sao Việt, Quang Tuyến (Hà Giang), Quang Nghị, Quang Giang (Hà Giang), Kết Đoàn Travel), ~23 chuyến/ngày từ 7:30 đến 23:00, ~288 km, ~6,4 giờ, dải giá 285.000đ – 400.000đ (trung bình 342.500đ). Giường nằm chỉ 3 hãng từ 285.000đ; cabin đôi 2 hãng (Sao Việt — đón đối diện chợ đêm Sapa, Quang Giang (Hà Giang)) từ 350.000đ. Chiều Hà Giang → Sa Pa tra riêng theo ngày đi trên Vexere.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Vé xe Hà Giang về Hà Nội khác gì chiều đi?</summary>
-<p class="faq-body">Kiểm tra 15/12/2026 trên trang tuyến ngược: 23 nhà xe, ~147 chuyến/ngày từ 5:30 đến 23:59, ~220 km, ~6,3 giờ, dải giá 200.000đ – 530.000đ (rẻ nhất Hải Thuỷ 200.000đ, chuyến 05:30 sớm nhất). Chuyến muộn nhất 23:59 thuộc Sao Việt theo bảng tổng hợp của trang. Dòng cabin đôi chiều ngược có 5 hãng từ 280.000đ — thấp hơn chiều đi (330.000đ – 370.000đ); một số chuyến trả ngay sân bay Nội Bài (Mạnh Quân sảnh T1, Vũ Hán Group trạm thu phí km6).</p>
+<summary><span class="sum-label">Vé xe Hà Giang về Hà Nội khác gì chiều đi?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Kiểm tra 15/12/2026 trên trang tuyến ngược: 23 nhà xe, ~147 chuyến/ngày từ 5:30 đến 23:59, ~220 km, ~6,3 giờ, dải giá 200.000đ – 530.000đ (rẻ nhất Hải Thuỷ 200.000đ, chuyến 05:30 sớm nhất). Chuyến muộn nhất 23:59 thuộc Sao Việt theo bảng tổng hợp của trang. Dòng cabin đôi chiều ngược có 5 hãng từ 280.000đ — thấp hơn chiều đi (330.000đ – 370.000đ); một số chuyến trả ngay sân bay Nội Bài (Mạnh Quân sảnh T1, Vũ Hán Group trạm thu phí km6).</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Hanoi to Ha Giang bus: price and schedule?</summary>
-<p class="faq-body">Checked Dec 15, 2026 on Vexere (EN page of the same route): &quot;23 bus operators&quot;, prices VND 200,000 – 550,000, bus schedule 05:00 – 23:50, ~147 trips/day, ~262 km, average ~6.2 hours; seat types seater, limousine, sleeper, limousine sleeper (double cabin). Cheapest fare VND 200,000 (Hai Thuy, 05:00/05:40 trips); sleeper from VND 200,000 (12 operators); double cabin from VND 330,000 (Ngoc Cuong, Quang Tuyen, Sao Viet, Quang Giang); limousine from VND 235,000 per the route-page seat-type block (the limousine filter page shows VND 285,000 – 550,000). E-tickets on phone/tablet are accepted. These are December 2026 normal-day prices; Tet 2027 fares for this route were not yet published at the check date — always verify the final price for your travel date at booking.</p>
+<summary><span class="sum-label">Hanoi to Ha Giang bus: price and schedule?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Checked Dec 15, 2026 on Vexere (EN page of the same route): &quot;23 bus operators&quot;, prices VND 200,000 – 550,000, bus schedule 05:00 – 23:50, ~147 trips/day, ~262 km, average ~6.2 hours; seat types seater, limousine, sleeper, limousine sleeper (double cabin). Cheapest fare VND 200,000 (Hai Thuy, 05:00/05:40 trips); sleeper from VND 200,000 (12 operators); double cabin from VND 330,000 (Ngoc Cuong, Quang Tuyen, Sao Viet, Quang Giang); limousine from VND 235,000 per the route-page seat-type block (the limousine filter page shows VND 285,000 – 550,000). E-tickets on phone/tablet are accepted. These are December 2026 normal-day prices; Tet 2027 fares for this route were not yet published at the check date — always verify the final price for your travel date at booking.</p>
+</div>
 </details>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-14">English summary: Hanoi to Ha Giang bus (checked Dec 15, 2026)</h2>
+</div>
+<div class="prose">
 <p>Route facts verified on Vexere on Dec 15, 2026 (vi-VN route page &quot;ve-xe-khach-tu-ha-noi-di-ha-giang-ha-giang-124t22171&quot; and its en-US twin): Hanoi to Ha Giang, 23 operators, ~147 trips/day from 05:00 to 23:50, ~262 km, ~6.2 hours, price range VND 200,000 – 550,000 (average VND 375,000), overall rating 4.0/5 from 13,132 passengers per the route page content block; cheapest fare VND 200,000 (Hai Thuy). Page content stamp reads &quot;updated 14/12/2026&quot;.</p>
 <p>Seat types: seater (10 operators, from VND 235,000, 4.2/5 from 3,794 reviews), limousine (16 operators, from VND 235,000 per the route-page block — the limousine filter page shows VND 285,000 – 550,000 with average VND 417,500, ~119 trips/day, 4.0/5 from 12,713 reviews), sleeper (12 operators, from VND 200,000 — Hai Thuy, 3.6/5 from 8,311 reviews; filter page shows ~123 trips/day, 256 km, ~6.4 h, 4.1/5 from 12,844 reviews) and double cabin / limousine sleeper (4 bookable operators per the route page: Ngoc Cuong from VND 330,000, Quang Tuyen (Ha Giang), Sao Viet, Quang Giang (Ha Giang); the double-sleeper filter page shows VND 330,000 – 370,000, average VND 350,000, ~33 trips/day, 06:30 – 23:00). Note: Vexere pages disagree internally on the double-cabin operator count (4 on the route page vs 5 including Cau Me in the filter-page data vs &quot;8 companies&quot; in the filter title) — each number above is attributed to its own page.</p>
 <p>Loop legs verified the same day: SaPa → Ha Giang has its own route page with 6 operators (Bang Phan, Sao Viet, Quang Tuyen, Quang Nghi, Quang Giang, Ket Doan Travel), ~23 trips/day 07:30 – 23:00, ~288 km, ~6.4 h, VND 285,000 – 400,000 (average VND 342,500); the reverse Ha Giang → Hanoi page shows 23 operators, ~147 trips/day 05:30 – 23:59, ~220 km, ~6.3 h, VND 200,000 – 530,000, with double cabins from VND 280,000. Pickups cluster at My Dinh bus station (gates 43/46), 20 Pham Hung, the Old Quarter (Trang Tien, Tran Quang Khai, Hang Ruoi, Bach Dang) and Noi Bai airport (G8, Royal Limousine, Vu Han Group toll-station pickup); dropoffs sit in the Cau Me / Phuong Thien area, Ly Tu Trong, Duong Huu Nghi, Dai Lo Huu Nghi, Tran Phu, plus mountain stops on the Quan Ba – Yen Minh stretch (Vu Han Group). The EN page FAQ names Quang Dao, Dong Bac Travel and Bus Vip Limousine Ha Giang as the popular VIP/luxury operators. Tet 2027 (Sat Feb 6, 2027; Eve Feb 5; rail window Jan 23 – Feb 25, aviation peak Jan 22 – Feb 20 per Eco Trip Asia, updated Nov 27, 2026) fares for this route were not yet published at the check date — book via the tagged Vexere card (affiliate link) and verify the final price for your date.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-15">Dữ kiện có nguồn (kiểm tra ngày 15-12-2026)</h2>
+</div>
+<div class="prose">
 <p>1. Trên trang tuyến chính thức &#39;Hà Nội đi Hà Giang - Hà Giang&#39; của Vexere (kiểm tra ngày 15-12-2026): tiêu đề trang ghi 23 hãng xe và mục hỏi đáp ghi &#39;Hiện tại có 23 nhà xe khai thác tuyến đường&#39;; trang ghi giá vé trung bình 375.000đ, trung bình khoảng 147 chuyến/ngày chạy từ 5:00 đến 23:50, quãng đường khoảng 262 km, thời gian di chuyển khoảng 6,2 giờ (&#39;nếu mật độ giao thông thuận lợi&#39;); dải giá quan sát 200.000đ – 550.000đ, trong đó mục hỏi đáp ghi &#39;Vé xe rẻ nhất có mức giá là 200.000 đồng của nhà xe Hải Thuỷ&#39;; phần giới thiệu chất lượng ghi tuyến được đánh giá chung 4,0/5 bởi 13.132 hành khách. Khối nội dung trang ghi &#39;Ngày cập nhật: 14/12/2026&#39; (Vexere Team). — nguồn: https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-ha-giang-ha-giang-124t22171.html (kiểm tra ngày 2026-12-15)</p>
 <p>2. Khối dòng xe trên cùng trang tuyến Hà Nội đi Hà Giang của Vexere (kiểm tra ngày 15-12-2026), tuyến có đủ 4 dòng xe: ghế ngồi 10 hãng khai thác, giá từ 235.000đ (Bằng Phấn), đánh giá trung bình 4,2/5 (3.794 phản hồi); limousine 16 hãng, giá từ 235.000đ (Bằng Phấn), đánh giá trung bình 4/5 (12.720 phản hồi); giường nằm 12 hãng, giá từ 200.000đ (Hải Thuỷ), đánh giá trung bình 3,6/5 (8.311 phản hồi); giường nằm đôi (cabin đôi) trang tuyến nêu 4 hãng đặt vé trực tuyến (Ngọc Cường, Quang Tuyến (Hà Giang), Sao Việt, Quang Giang (Hà Giang)), giá từ 330.000đ (Ngọc Cường), đánh giá trung bình 4/5 (4.559 phản hồi). Mục hỏi đáp của trang tuyến xác nhận đúng các danh sách này: &#39;Hiện tại có 4 hãng xe khai thác dòng xe Limousine giường đôi&#39; (Ngọc Cường, Quang Tuyến (Hà Giang), Sao Việt, Quang Giang (Hà Giang)), &#39;16 hãng xe khai thác dòng xe Limousine&#39; và &#39;12 hãng xe khai thác dòng xe giường nằm&#39;. — nguồn: https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-ha-giang-ha-giang-124t22171.html (kiểm tra ngày 2026-12-15)</p>
 <p>3. Trang lọc xe giường nằm Hà Nội đi Hà Giang trên Vexere (kiểm tra ngày 15-12-2026): tiêu đề hiển thị &#39;Vé xe Giường nằm của 19 nhà xe từ Hà Nội đi Hà Giang - Hà Giang : 123 chuyến mỗi ngày&#39;; phần hỏi đáp ghi giá vé giường nằm dao động 200.000đ – 550.000đ và &#39;nhà xe Hải Thuỷ có giá vé rẻ nhất, chỉ 200000 đồng&#39;; dữ liệu có cấu trúc của trang ghi khung giờ 05:00 – 23:50, chiều dài tuyến 256 km, thời gian di chuyển ~6,4 giờ, giá vé trung bình 375.000đ, đánh giá 4,1/5 (12.844 phản hồi), 14 hãng hỗ trợ đặt vé online (Vũ Hán Group, G8 SAPA OPEN TOUR, Bằng Phấn, Cầu Mè, Sao Việt, Ngọc Cường, Vĩnh Thiện, Mạnh Quân, Quang Nghị, Quang Tuyến (Hà Giang), Dũng Thịnh Travel, Ngọc Cường Bus, Đăng Quang (Hà Giang), Quang Giang (Hà Giang)); danh sách &#39;Tổng hợp TOP 16 xe Giường nằm đi Hà Giang từ Hà Nội&#39; mở đầu bằng Vũ Hán Group, G8 SAPA OPEN TOUR, Bằng Phấn, Cầu Mè, Sao Việt; mục &#39;Nhà xe khuyến mãi&#39; gồm 7 hãng: Bằng Phấn, Cầu Mè, Ngọc Cường, Mạnh Quân, Dũng Thịnh Travel, Đăng Quang (Hà Giang), Quang Giang (Hà Giang). — nguồn: https://vexere.com/vi-VN/ve-xe-giuong-nam-tu-ha-noi-di-ha-giang-ha-giang-124t22171.html (kiểm tra ngày 2026-12-15)</p>
@@ -484,7 +667,13 @@ footer li a { color: #9cc6ef; }
 <p>12. Chặng loop Sapa → Hà Giang trên Vexere (trang tuyến &#39;từ Sa Pa - Lào Cai đi Hà Giang - Hà Giang&#39;, kiểm tra ngày 15-12-2026, trả lời cụm tìm kiếm &#39;vé xe sapa đi hà giang&#39; / &#39;vé xe hà giang sapa&#39;): tiêu đề ghi 6 hãng xe — Bằng Phấn, Sao Việt, Quang Tuyến (Hà Giang), Quang Nghị, Quang Giang (Hà Giang), Kết Đoàn Travel; trang ghi 23 chuyến/ngày chạy từ 7:30 đến 23:00, quãng đường khoảng 288 km, thời gian khoảng 6,4 giờ, giá vé trung bình 342.500đ, dải giá 285.000đ – 400.000đ (rẻ nhất 285.000đ của Bằng Phấn, các chuyến 11:00 và 17:00, đón 599 Điện Biên Phủ Sa Pa); dòng giường nằm chỉ 3 hãng (Bằng Phấn, Kết Đoàn Travel, Quang Nghị) từ 285.000đ; dòng giường nằm đôi 2 hãng (Sao Việt — đón Số 3 Nguyễn Đăng Khuê N2 đối diện chợ đêm Sapa, Quang Giang (Hà Giang)) từ 350.000đ; Kết Đoàn Travel chạy dày nhất với 7 chuyến 08:00 – 23:00 (340.000đ – 390.000đ). Năm trong số sáu hãng này (Bằng Phấn, Sao Việt, Quang Tuyến (Hà Giang), Quang Nghị, Quang Giang (Hà Giang)) cũng có trên trang tuyến Hà Nội đi Hà Giang. — nguồn: https://vexere.com/vi-VN/ve-xe-khach-tu-sa-pa-lao-cai-di-ha-giang-ha-giang-2424t22171.html (kiểm tra ngày 2026-12-15)</p>
 <p>13. Tuyến ngược Hà Giang → Hà Nội trên Vexere (trang tuyến &#39;từ Hà Giang - Hà Giang đi Hà Nội&#39;, kiểm tra ngày 15-12-2026, trả lời cụm tìm kiếm &#39;vé xe hà giang hà nội&#39;): tiêu đề ghi 23 hãng xe và mục hỏi đáp ghi 23 nhà xe khai thác; trung bình khoảng 147 chuyến/ngày chạy từ 5:30 đến 23:59, quãng đường khoảng 220 km, thời gian khoảng 6,3 giờ, giá vé trung bình 365.000đ, dải giá 200.000đ – 530.000đ (rẻ nhất 200.000đ của Hải Thuỷ — chuyến 05:30 sớm nhất); chuyến muộn nhất 23:59 thuộc Sao Việt theo dữ liệu có cấu trúc và bảng tổng hợp của trang (mục hỏi đáp ghi nhầm tên &#39;Hải Thuỷ&#39; cho chuyến này — bài nêu tên theo bảng tổng hợp); dòng giường nằm đôi 5 hãng (Cầu Mè, Ngọc Cường, Quang Tuyến (Hà Giang), Sao Việt, Quang Giang (Hà Giang)) giá từ 280.000đ — thấp hơn chiều đi; các điểm trả phía Hà Nội gồm 20 Phạm Hùng (Mỹ Đình), 156/160/162 Trần Quang Khải, 78 Trần Nhật Duật, 01 Tràng Tiền, Sân bay Nội Bài (G8 SAPA OPEN TOUR, Mạnh Quân trả sảnh Nội địa T1) và Cao Tốc 1 trạm thu phí km6 (Vũ Hán Group). — nguồn: https://vexere.com/vi-VN/ve-xe-khach-tu-ha-giang-ha-giang-di-ha-noi-2217t1241.html (kiểm tra ngày 2026-12-15)</p>
 <p>14. Trang tiếng Anh của cùng tuyến Hà Nội – Hà Giang trên Vexere (en-US, kiểm tra ngày 15-12-2026): tiêu đề &#39;Book bus from Hanoi to Ha Giang - Ha Giang 23 bus operators with the best price&#39;; phần mô tả ghi &#39;prices VND 200000 - 550000, bus schedule 05:00 - 23:50 of 23 best bus companies with seater bus, limousine bus, sleeper bus, limousine sleeper bus&#39;; mục hỏi đáp tiếng Anh xác nhận: 23 brands of bus companies, travel distance about 262 km, journey takes on average 6.2 hours, cheapest fare 200.000 VND from Hải Thuỷ bus; mục VIP/luxury nêu Quang Dao, Dong Bac Travel, Bus Vip Limousine Ha Giang; có mục &#39;Book bus tickets Tet 2027 from Hanoi to Ha Giang&#39; và trả lời rằng vé điện tử trên điện thoại/máy tính bảng được chấp nhận khi đặt trên Vexere. — nguồn: https://vexere.com/en-US/bus-ticket-booking-from-ha-noi-to-ha-giang-ha-giang-124t22171.html (kiểm tra ngày 2026-12-15)</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-16">Bảng tổng hợp (kiểm tra 15-12-2026)</h2>
+</div>
+<div class="prose">
 <p>Đọc theo cột: dữ kiện | nguồn | ngày kiểm tra.</p>
 <p>Trên trang tuyến chính thức &#39;Hà Nội đi Hà Giang - Hà Giang&#39; của Vexere (kiểm tra ngày 15-12-2026): tiêu đề trang ghi 23 hãng xe và mục hỏi đáp ghi &#39;Hiện tại có 23 nhà xe khai thác tuyến đường&#39;; trang ghi giá vé trung bình 375.000đ, trung bình khoảng 147 chuyến/ngày chạy từ 5:00 đến 23:50, quãng đường khoảng 262 km, thời gian di chuyển khoảng 6,2 giờ (&#39;nếu mật độ giao thông thuận lợi&#39;); dải giá quan sát 200.000đ – 550.000đ, trong đó mục hỏi đáp ghi &#39;Vé xe rẻ nhất có mức giá là 200.000 đồng của nhà xe Hải Thuỷ&#39;; phần giới thiệu chất lượng ghi tuyến được đánh giá chung 4,0/5 bởi 13.132 hành khách. Khối nội dung trang ghi &#39;Ngày cập nhật: 14/12/2026&#39; (Vexere Team). | https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-ha-giang-ha-giang-124t22171.html | 2026-12-15</p>
 <p>Khối dòng xe trên cùng trang tuyến Hà Nội đi Hà Giang của Vexere (kiểm tra ngày 15-12-2026), tuyến có đủ 4 dòng xe: ghế ngồi 10 hãng khai thác, giá từ 235.000đ (Bằng Phấn), đánh giá trung bình 4,2/5 (3.794 phản hồi); limousine 16 hãng, giá từ 235.000đ (Bằng Phấn), đánh giá trung bình 4/5 (12.720 phản hồi); giường nằm 12 hãng, giá từ 200.000đ (Hải Thuỷ), đánh giá trung bình 3,6/5 (8.311 phản hồi); giường nằm đôi (cabin đôi) trang tuyến nêu 4 hãng đặt vé trực tuyến (Ngọc Cường, Quang Tuyến (Hà Giang), Sao Việt, Quang Giang (Hà Giang)), giá từ 330.000đ (Ngọc Cường), đánh giá trung bình 4/5 (4.559 phản hồi). Mục hỏi đáp của trang tuyến xác nhận đúng các danh sách này: &#39;Hiện tại có 4 hãng xe khai thác dòng xe Limousine giường đôi&#39; (Ngọc Cường, Quang Tuyến (Hà Giang), Sao Việt, Quang Giang (Hà Giang)), &#39;16 hãng xe khai thác dòng xe Limousine&#39; và &#39;12 hãng xe khai thác dòng xe giường nằm&#39;. | https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-ha-giang-ha-giang-124t22171.html | 2026-12-15</p>
@@ -500,6 +689,8 @@ footer li a { color: #9cc6ef; }
 <p>Chặng loop Sapa → Hà Giang trên Vexere (trang tuyến &#39;từ Sa Pa - Lào Cai đi Hà Giang - Hà Giang&#39;, kiểm tra ngày 15-12-2026, trả lời cụm tìm kiếm &#39;vé xe sapa đi hà giang&#39; / &#39;vé xe hà giang sapa&#39;): tiêu đề ghi 6 hãng xe — Bằng Phấn, Sao Việt, Quang Tuyến (Hà Giang), Quang Nghị, Quang Giang (Hà Giang), Kết Đoàn Travel; trang ghi 23 chuyến/ngày chạy từ 7:30 đến 23:00, quãng đường khoảng 288 km, thời gian khoảng 6,4 giờ, giá vé trung bình 342.500đ, dải giá 285.000đ – 400.000đ (rẻ nhất 285.000đ của Bằng Phấn, các chuyến 11:00 và 17:00, đón 599 Điện Biên Phủ Sa Pa); dòng giường nằm chỉ 3 hãng (Bằng Phấn, Kết Đoàn Travel, Quang Nghị) từ 285.000đ; dòng giường nằm đôi 2 hãng (Sao Việt — đón Số 3 Nguyễn Đăng Khuê N2 đối diện chợ đêm Sapa, Quang Giang (Hà Giang)) từ 350.000đ; Kết Đoàn Travel chạy dày nhất với 7 chuyến 08:00 – 23:00 (340.000đ – 390.000đ). Năm trong số sáu hãng này (Bằng Phấn, Sao Việt, Quang Tuyến (Hà Giang), Quang Nghị, Quang Giang (Hà Giang)) cũng có trên trang tuyến Hà Nội đi Hà Giang. | https://vexere.com/vi-VN/ve-xe-khach-tu-sa-pa-lao-cai-di-ha-giang-ha-giang-2424t22171.html | 2026-12-15</p>
 <p>Tuyến ngược Hà Giang → Hà Nội trên Vexere (trang tuyến &#39;từ Hà Giang - Hà Giang đi Hà Nội&#39;, kiểm tra ngày 15-12-2026, trả lời cụm tìm kiếm &#39;vé xe hà giang hà nội&#39;): tiêu đề ghi 23 hãng xe và mục hỏi đáp ghi 23 nhà xe khai thác; trung bình khoảng 147 chuyến/ngày chạy từ 5:30 đến 23:59, quãng đường khoảng 220 km, thời gian khoảng 6,3 giờ, giá vé trung bình 365.000đ, dải giá 200.000đ – 530.000đ (rẻ nhất 200.000đ của Hải Thuỷ — chuyến 05:30 sớm nhất); chuyến muộn nhất 23:59 thuộc Sao Việt theo dữ liệu có cấu trúc và bảng tổng hợp của trang (mục hỏi đáp ghi nhầm tên &#39;Hải Thuỷ&#39; cho chuyến này — bài nêu tên theo bảng tổng hợp); dòng giường nằm đôi 5 hãng (Cầu Mè, Ngọc Cường, Quang Tuyến (Hà Giang), Sao Việt, Quang Giang (Hà Giang)) giá từ 280.000đ — thấp hơn chiều đi; các điểm trả phía Hà Nội gồm 20 Phạm Hùng (Mỹ Đình), 156/160/162 Trần Quang Khải, 78 Trần Nhật Duật, 01 Tràng Tiền, Sân bay Nội Bài (G8 SAPA OPEN TOUR, Mạnh Quân trả sảnh Nội địa T1) và Cao Tốc 1 trạm thu phí km6 (Vũ Hán Group). | https://vexere.com/vi-VN/ve-xe-khach-tu-ha-giang-ha-giang-di-ha-noi-2217t1241.html | 2026-12-15</p>
 <p>Trang tiếng Anh của cùng tuyến Hà Nội – Hà Giang trên Vexere (en-US, kiểm tra ngày 15-12-2026): tiêu đề &#39;Book bus from Hanoi to Ha Giang - Ha Giang 23 bus operators with the best price&#39;; phần mô tả ghi &#39;prices VND 200000 - 550000, bus schedule 05:00 - 23:50 of 23 best bus companies with seater bus, limousine bus, sleeper bus, limousine sleeper bus&#39;; mục hỏi đáp tiếng Anh xác nhận: 23 brands of bus companies, travel distance about 262 km, journey takes on average 6.2 hours, cheapest fare 200.000 VND from Hải Thuỷ bus; mục VIP/luxury nêu Quang Dao, Dong Bac Travel, Bus Vip Limousine Ha Giang; có mục &#39;Book bus tickets Tet 2027 from Hanoi to Ha Giang&#39; và trả lời rằng vé điện tử trên điện thoại/máy tính bảng được chấp nhận khi đặt trên Vexere. | https://vexere.com/en-US/bus-ticket-booking-from-ha-noi-to-ha-giang-ha-giang-124t22171.html | 2026-12-15</p>
+</div>
+</section>
 </main>
 <footer>
 <div class="col">
@@ -535,5 +726,8 @@ footer li a { color: #9cc6ef; }
 <p class="credit">© 2026 VTM Booking</p>
 </div>
 </footer>
+<div class="sticky-bar" role="group" aria-label="Đặt vé nhanh">
+<a class="sb-main" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">Vexere - Đặt vé online trên Web</a>
+</div>
 </body>
 </html>

@@ -18,7 +18,7 @@
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://vtm-booking.com/ve-xe-sai-gon-phan-thiet-gia-nha-xe/">
-<meta name="generated-at" content="2026-12-22T02:15:24.944Z">
+<meta name="generated-at" content="2026-12-22T05:12:34.681Z">
 <title>Vé xe Sài Gòn đi Phan Thiết: giá, giờ, giường đôi &amp; nhà xe (quan sát 20/12/2026)</title>
 <style>:root {
   color-scheme: light dark;
@@ -272,12 +272,109 @@ footer li a { color: #9cc6ef; }
   .head-home:hover { color: #ffffff; border-color: rgba(255, 255, 255, 0.75); }
   .card-link:hover { background: var(--accent-strong); }
   .cards .card > a:hover { color: var(--accent); }
+}
+/* --- route template (roadmap 3.1, D29 port of the canonical cut
+   prototypes/web-house-a-route.html): dated answer panel, fact tiles, fare
+   table card, callout, FAQ rows, CTA card + sticky mobile action. Adapted to
+   the site token block: every colour is a var(), the --c-* prototype tokens
+   map to --bg/--surface/--accent-soft/--fg/--muted/--border/--accent. The
+   prototype's per-cell fare labels (ft/fp/c-*) are not ported: page JSON
+   tables carry plain cells, so the fare table keeps its table shape at every
+   width and scrolls inside its card on phones instead of stacking unlabeled. */
+.answer-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; }
+.aeo-answer h1 { margin-bottom: 0; }
+.answer-panel { margin-top: 1.3rem; background: var(--accent-soft); border-top: 4px solid var(--fg); border-radius: var(--radius); padding: 1.2rem; }
+.answer-panel .lead { margin: 0; max-width: none; font-size: 1.12rem; line-height: 1.55; font-weight: 500; }
+main .doc-sec { padding-top: 2.1rem; margin-top: 0.6rem; border-top: 1px solid var(--border); }
+main .doc-sec:first-of-type { padding-top: 0.4rem; margin-top: 0.4rem; }
+main .doc-sec h2 { margin: 0 0 0.8rem; padding-top: 0; border-top: 0; }
+main .doc-sec h2::after { display: none; }
+.sec-head { margin: 0 0 0.9rem; }
+main .prose { display: grid; gap: 0.7rem; max-width: var(--measure); margin: 0.4rem 0 1.1rem; }
+main .prose p { margin: 0; }
+.facts-grid { list-style: none; margin: 0.5rem 0 1.2rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.8rem; }
+.fact {
+  display: grid; gap: 0.3rem; align-content: start;
+  padding: 0.85rem 1rem 0.8rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow-1);
+}
+.fact-value {
+  font-family: var(--font-display); font-weight: 700; font-size: 1.42rem;
+  line-height: 1.15; letter-spacing: -0.02em; color: var(--accent);
+  font-variant-numeric: tabular-nums; overflow-wrap: anywhere;
+}
+.fact-label { font-size: 0.84rem; color: var(--muted); line-height: 1.45; }
+.fare-table {
+  margin: 0.6rem 0 1.2rem; padding: 1rem 1.1rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow-1); overflow-x: auto;
+}
+.fare-table table { border-collapse: collapse; font-size: 0.95rem; }
+.fare-table .table-note { margin: 0.7rem 0 0; padding-top: 0.7rem; border-top: 1px dashed var(--border); }
+main .callout { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.9rem; align-items: start; }
+main .callout > svg { color: var(--accent); flex: none; margin-top: 0.25rem; }
+main .callout > div { min-width: 0; }
+main .callout .callout-title { margin: 0 0 0.3rem; }
+main .callout .callout-text { margin: 0; }
+.faq { display: grid; gap: 0.6rem; margin: 0.6rem 0 1.4rem; }
+main .faq details.faq-item { margin: 0; }
+main .faq details.faq-item summary::after { display: none; }
+main .faq details.faq-item summary svg { flex: none; color: var(--muted); transition: transform var(--dur, 0.15s) ease; }
+main .faq details.faq-item[open] summary svg { transform: rotate(180deg); }
+.sum-label { font-family: var(--font-display); font-weight: 600; font-size: 1rem; line-height: 1.35; }
+main .det-body { padding: 0 1rem 0.9rem; }
+main .det-body p { margin: 0; max-width: 65ch; }
+main .card-cta { display: grid; gap: 0.9rem; }
+.cta-card {
+  display: grid; gap: 0.65rem; align-content: start;
+  padding: 1.15rem 1.2rem 1.05rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow-1); color: var(--fg); text-decoration: none;
+}
+.cta-kicker {
+  justify-self: start; display: inline-flex; align-items: center;
+  padding: 0.18rem 0.7rem; border-radius: 999px;
+  background: var(--accent-soft); color: var(--accent);
+  font-size: 0.72rem; font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase;
+}
+.cta-btn {
+  justify-self: stretch; display: inline-flex; align-items: center; justify-content: center;
+  min-height: 2.75rem; padding: 0.5rem 1.2rem; border-radius: 999px;
+  border: 1px solid var(--fg); background: var(--surface); color: var(--fg);
+  font-family: var(--font-display); font-weight: 700; font-size: 1rem; text-align: center;
+}
+.cta-blurb { margin: 0; color: var(--muted); font-size: 0.95rem; }
+main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed var(--border); font-size: 0.82rem; color: var(--muted); }
+.sticky-bar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+  display: flex; align-items: center; gap: 0.75rem;
+  padding: 0.75rem 1.25rem calc(0.75rem + env(safe-area-inset-bottom, 0px));
+  background: var(--surface); border-top: 1px solid var(--border); box-shadow: var(--shadow-2);
+}
+.sb-main {
+  flex: 1; display: inline-flex; align-items: center; justify-content: center;
+  min-height: 2.75rem; padding: 0.5rem 1.2rem; border-radius: 999px;
+  background: var(--accent); color: var(--on-accent);
+  font-family: var(--font-display); font-weight: 700; font-size: 1rem; text-align: center; text-decoration: none;
+}
+.has-bar footer { padding-bottom: calc(4.75rem + env(safe-area-inset-bottom, 0px)); }
+@media (min-width: 640px) {
+  .cta-btn { justify-self: start; background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  .sticky-bar { display: none; }
+  .has-bar footer { padding-bottom: 3rem; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .cta-card { transition: box-shadow 0.15s ease; }
+  .cta-card:hover { box-shadow: var(--shadow-2); }
+  .fare-table tbody tr:hover { background: var(--bg); }
+  .cta-primary:hover .cta-btn, .sb-main:hover { background: var(--accent-strong); border-color: var(--accent-strong); }
 }</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Vé xe Sài Gòn đi Phan Thiết: giá, giờ, giường đôi \u0026 nhà xe (quan sát 20/12/2026)","datePublished":"2026-12-20","description":"Bảng giá 40 nhà xe Sài Gòn đi Phan Thiết kiểm tra trực tiếp trên Vexere ngày 20/12/2026 (dải 140.000đ – 1.200.000đ, ~729 chuyến/ngày, 180 km, ~4,2 giờ; sàn 140.000đ Cao Lâm; giường nằm đôi 200.000đ – 920.000đ), giờ chạy và giá Tâm Hạnh 160.000đ, Hạnh Cafe 150.000đ, Phương Trang (FUTA Bus Lines) 245.000đ, và trạng thái vé Tết 2027 \"vẫn chưa được công bố\".","inLanguage":"vi","mainEntityOfPage":"https://vtm-booking.com/ve-xe-sai-gon-phan-thiet-gia-nha-xe/"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://vtm-booking.com/"},{"@type":"ListItem","position":2,"name":"Vé xe Sài Gòn đi Phan Thiết: giá, giờ, giường đôi \u0026 nhà xe (quan sát 20/12/2026)","item":"https://vtm-booking.com/ve-xe-sai-gon-phan-thiet-gia-nha-xe/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Vé xe Sài Gòn đi Phan Thiết giá bao nhiêu tiền?","acceptedAnswer":{"@type":"Answer","text":"Kiểm tra trực tiếp trang tuyến tiếng Việt của Vexere ngày 20/12/2026: dải giá niêm yết 140.000đ – 1.200.000đ cho 4 dòng xe, giá trung bình toàn tuyến 670.000đ. Sàn toàn tuyến 140.000đ (Cao Lâm Limousine — giường nằm 140.000đ, limousine 140.000đ theo dữ liệu cấu trúc; ô ghế ngồi của hãng trong bảng giá là 200.000đ), Hạnh Cafe - Hà Phương Limousine 150.000đ, Tâm Hạnh 160.000đ, Phương Trang 245.000đ; ô cao nhất bảng 1.200.000đ (Evo Go, xe 4 chỗ). Mức giảm là giá khuyến mãi — giá tham khảo, xác thực tại bước đặt."}},{"@type":"Question","name":"Giường nằm đôi (phòng đôi riêng tư) Sài Gòn đi Phan Thiết giá bao nhiêu, hãng nào có?","acceptedAnswer":{"@type":"Answer","text":"Ngày 20/12/2026 có 12 hãng khai thác dòng giường nằm đôi với ~48 chuyến/ngày (8:00 – 23:50), sàn dòng 200.000đ: HM Happycar 200.000đ, Lâm Cường 220.000đ, Trọng Thủy Limousine 430.000đ, Mai Quyên 450.000đ, Mười Phương Express và Tân Phước Thành 500.000đ, Bốn Luyện Express 522.500đ, Trung Thành 550.000đ, Bình Tâm 554.600đ, Trung Nga (Nghệ An) 800.000đ, Mạnh Hùng 850.000đ, Thảo Mạnh Hùng 920.000đ (dải 200.000đ – 920.000đ; giá trung bình trang lọc ghi 615.000đ). Giờ chuyến đôi từng hãng xem bảng ở mục giường nằm đôi; giá tham khảo, xác thực tại bước đặt."}},{"@type":"Question","name":"Đi xe hãng nào tốt: Tâm Hạnh, Hạnh Cafe có còn chạy không, FUTA (Phương Trang) giá bao nhiêu?","acceptedAnswer":{"@type":"Answer","text":"Ngày 20/12/2026 cả hai hãng đều CÓ mặt trên trang tuyến: Tâm Hạnh giường nằm/limousine 160.000đ, 10 chuyến/ngày 07:30 – 22:30, 4,8/5 (135 đánh giá); Hạnh Cafe - Hà Phương Limousine giường nằm 150.000đ (ghế ngồi 160.000đ, limousine 150.000đ), nhiều chuyến qua Mũi Né, 4,7/5 (10.162 đánh giá). Truy vấn \"futa\": không có hãng tên FUTA trên trang tuyến — tên trong danh sách là Phương Trang (giường nằm/ghế ngồi/limousine 245.000đ, 4,8/5 trên 5.979 đánh giá); trang liên hệ futabus.vn (kiểm tra 19/12/2026) xác nhận danh tính \"Phương Trang - FUTA Bus Lines\", tổng đài 1900 6067. Hãng có nhiều đánh giá nhất trong bảng 40 nhà xe là Liên Hưng (4,4/5 trên 15.174 đánh giá, giường nằm/limousine 250.000đ)."}},{"@type":"Question","name":"Xe Sài Gòn Phan Thiết đi mấy giờ một chuyến, mất bao lâu?","acceptedAnswer":{"@type":"Answer","text":"Kiểm tra ngày 20/12/2026: khoảng 729 chuyến/ngày rải từ 00:00 đến 23:59 (FAQ trang: sớm nhất 0:00 của Evo Go; muộn nhất 23:59 — FAQ ghi Evo Go, dữ liệu cấu trúc ghi Phương Trang: hai cách tổng hợp cùng nguồn). Quãng đường ~180 km, thời gian chạy trung bình ~4,2 giờ theo trang; các chuyến mẫu trực tiếp Sài Gòn → Phan Thiết trong danh sách 25/12 chạy khoảng 2,5 – 4,5 giờ (Cao Lâm 03:30 và Hạnh Cafe 21:00 đều 2,5 giờ). Tính theo từng hãng: Tâm Hạnh 10 giờ/ngày, Hạnh Cafe dải 02:00 – 23:30, Phương Trang trải 06:00 – 23:59 — chọn ban đêm để kịp bãi biển sáng sớm."}},{"@type":"Question","name":"Đặt vé xe Sài Gòn đi Phan Thiết ở đâu, có đặt online được không?","acceptedAnswer":{"@type":"Answer","text":"Đặt online trực tiếp trên trang tuyến Sài Gòn → Phan Thiết của Vexere (liên kết đặt ở cuối trang này, gắn utm_source=growup-w6 để lane đo lường) — chọn nhà xe, chuyến và điểm đón rồi thanh toán online; Vexere hỗ trợ \"Thêm ngày về\" nếu muốn khóa cả hai chiều. Trang nêu hotline đặt vé 1900 888684; riêng hãng Phương Trang/FUTA có tổng đài riêng 1900 6067 (futabus.vn, kiểm tra 19/12/2026). Giá hiển thị là giá niêm yết lúc kiểm tra 20/12/2026; mức khuyến mãi biến động theo chuyến/giờ — xác thực lại tại bước đặt. Muốn so giá với tuyến khác, xem bảng so sánh tại vtm-booking.com/ve-xe-re-so-sanh-gia-nha-xe/."}},{"@type":"Question","name":"Giá vé xe Tết 2027 Sài Gòn đi Phan Thiết đã có chưa? Xe đi Phan Thiết Đà Lạt tra ở đâu?","acceptedAnswer":{"@type":"Answer","text":"Chưa có bảng giá Tết 2027 công khai cho tuyến này (nguyên văn trang tuyến ngày 20/12/2026: \"Vé xe tết 2027 từ Sài Gòn đi Phan Thiết vẫn chưa được công bố\"); riêng Phương Trang/FUTA đã mở đăng ký giữ chỗ Tết từ 17/12/2026 (chưa công bố giá tạm ứng/phí giữ chỗ; giá chính thức chờ cơ quan có thẩm quyền — nguồn futabus.vn 16/12/2026), lịch sử cho thấy giá dịp Tết có thể gấp 2–3 lần ngày thường. Còn cặp tuyến \"Phan Thiết – Đà Lạt\" (truy vấn \"xe đi phan thiết đà lạt\") là tuyến khác với trang này và chưa có bài riêng trên VTM Booking tại ngày viết — tra giá trực tiếp bằng công cụ đặt vé theo đúng cặp điểm đi – đến; tham khảo thêm hướng dẫn Sài Gòn – Đà Lạt tại vtm-booking.com/ve-xe-sai-gon-da-lat-gia-nha-xe/."}}]}</script>
 </head>
-<body>
+<body class="t-route has-bar">
 <a class="skip" href="#content">Tới nội dung</a>
 <header><div class="col head-row"><a href="../" rel="home" class="brand"><svg class="mark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
   stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -292,61 +389,63 @@ footer li a { color: #9cc6ef; }
 </nav>
 <main id="content" class="col">
 <section class="aeo-answer" data-answer-date="2026-12-20">
+<div class="answer-top">
 <p class="answer-eyebrow">HỎI – ĐÁP</p>
-<h1>Vé xe Sài Gòn đi Phan Thiết giá bao nhiêu, giờ nào, hãng nào (Tâm Hạnh, Hạnh Cafe, FUTA...) và giường nằm đôi giá bao nhiêu?</h1>
 <p class="answer-date">Cập nhật: 20-12-2026</p>
-<p class="short-answer">Kiểm tra trực tiếp trang tuyến Sài Gòn – Phan Thiết của Vexere ngày 2026-12-20 (dấu cập nhật nguồn 19/12/2026): 39 hãng xe theo dữ liệu cấu trúc (bảng giá dưới gồm 40 nhà xe thực tế có ô giá), ~729 chuyến/ngày 00:00–23:59, 180 km, ~4,2 giờ, dải giá 140.000đ – 1.200.000đ; sàn toàn tuyến 140.000đ (Cao Lâm Limousine), sàn giường nằm đôi 200.000đ (HM Happycar), dải giường nằm đôi 200.000đ – 920.000đ; Tâm Hạnh 160.000đ với 10 chuyến/ngày, Hạnh Cafe - Hà Phương Limousine 150.000đ, Phương Trang (FUTA Bus Lines theo futabus.vn) 245.000đ; vé Tết 2027 tuyến này &quot;vẫn chưa được công bố&quot; (nguyên văn trang); mọi giá là giá tham khảo — xác thực tại bước đặt.</p>
+</div>
+<h1>Vé xe Sài Gòn đi Phan Thiết giá bao nhiêu, giờ nào, hãng nào (Tâm Hạnh, Hạnh Cafe, FUTA...) và giường nằm đôi giá bao nhiêu?</h1>
+<div class="answer-panel">
+<p class="lead">Kiểm tra trực tiếp trang tuyến Sài Gòn – Phan Thiết của Vexere ngày 2026-12-20 (dấu cập nhật nguồn 19/12/2026): 39 hãng xe theo dữ liệu cấu trúc (bảng giá dưới gồm 40 nhà xe thực tế có ô giá), ~729 chuyến/ngày 00:00–23:59, 180 km, ~4,2 giờ, dải giá 140.000đ – 1.200.000đ; sàn toàn tuyến 140.000đ (Cao Lâm Limousine), sàn giường nằm đôi 200.000đ (HM Happycar), dải giường nằm đôi 200.000đ – 920.000đ; Tâm Hạnh 160.000đ với 10 chuyến/ngày, Hạnh Cafe - Hà Phương Limousine 150.000đ, Phương Trang (FUTA Bus Lines theo futabus.vn) 245.000đ; vé Tết 2027 tuyến này &quot;vẫn chưa được công bố&quot; (nguyên văn trang); mọi giá là giá tham khảo — xác thực tại bước đặt.</p>
+</div>
 </section>
-<aside class="card-cta">
-<p><a class="card-link" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">Vexere - Đặt vé online trên Web</a></p>
-<p class="card-blurb">Đặt vé xe Tết Đinh Mùi 2027 trên Vexere: hơn 3000 hãng xe, nhắc lịch mở bán sớm, kịp về quê đoàn viên.</p>
+<aside class="card-cta" aria-label="Đặt vé">
+<a class="cta-card cta-primary" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">
+<span class="cta-kicker">Đặt vé</span>
+<span class="cta-btn">Vexere - Đặt vé online trên Web</span>
+<span class="cta-blurb">Đặt vé xe Tết Đinh Mùi 2027 trên Vexere: hơn 3000 hãng xe, nhắc lịch mở bán sớm, kịp về quê đoàn viên.</span>
+</a>
 <p class="card-disclosure">📣 Quảng cáo — bài có chứa liên kết tiếp thị; chúng tôi có thể nhận hoa hồng khi bạn mua qua liên kết.</p>
 </aside>
 <p class="page-disclosure">Trang này có chứa liên kết tiếp thị (affiliate); VTM Booking có thể nhận hoa hồng khi bạn đặt vé qua liên kết mà không làm tăng giá vé. Mọi mức giá, số chuyến và đánh giá đều được kiểm tra trực tiếp ngày 20/12/2026 trên nguồn công khai (nguồn tự ghi &quot;Ngày cập nhật: 19/12/2026&quot;; xem mục nguồn cuối trang); giá khuyến mãi có thể thay đổi theo giờ và ngày đi — hãy xác thực lại tại bước đặt.</p>
-<nav class="toc" aria-label="Mục lục">
-<p class="toc-label">Trong bài này</p>
-<ol>
-<li><a href="#sec-1">Tổng quan tuyến Sài Gòn – Phan Thiết (kiểm tra ngày 20/12/2026)</a></li>
-<li><a href="#sec-2">Bảng giá 40 nhà xe Sài Gòn đi Phan Thiết (Vexere, kiểm tra 20/12/2026)</a></li>
-<li><a href="#sec-3">Tâm Hạnh Sài Gòn đi Phan Thiết: giá, giờ chạy (kiểm tra 20/12/2026)</a></li>
-<li><a href="#sec-4">Hạnh Cafe Sài Gòn đi Phan Thiết: giá, giờ chạy (kiểm tra 20/12/2026)</a></li>
-<li><a href="#sec-5">FUTA trên tuyến Sài Gòn – Phan Thiết: Phương Trang giá bao nhiêu (kiểm tra 20/12/2026)</a></li>
-<li><a href="#sec-6">Giường nằm đôi Sài Gòn đi Phan Thiết: 200.000đ – 920.000đ (kiểm tra 20/12/2026)</a></li>
-<li><a href="#sec-7">Giá vé Tết 2027 Sài Gòn – Phan Thiết: vẫn chưa được công bố (bối cảnh tham khảo)</a></li>
-<li><a href="#sec-8">Câu hỏi thường gặp khi mua vé xe Sài Gòn – Phan Thiết</a></li>
-<li><a href="#sec-9">English summary: Saigon – Phan Thiet bus tickets (checked Dec 20, 2026)</a></li>
-<li><a href="#sec-10">Dữ kiện có nguồn (kiểm tra ngày 20-12-2026)</a></li>
-<li><a href="#sec-11">Bảng tổng hợp (kiểm tra 20-12-2026)</a></li>
-</ol>
-</nav>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-1">Tổng quan tuyến Sài Gòn – Phan Thiết (kiểm tra ngày 20/12/2026)</h2>
-<p>Theo dữ liệu niêm yết trên trang tuyến chính thức tiếng Việt của Vexere ngày 20/12/2026 (trang tự ghi &quot;Ngày cập nhật: 19/12/2026&quot;), hành trình Sài Gòn đi Phan Thiết - Bình Thuận dài khoảng 180 km, mất trung bình khoảng 4,2 giờ, với khoảng 729 chuyến mỗi ngày rải từ 00:00 đến 23:59. Dải giá niêm yết trang nêu là 140.000đ – 1.200.000đ, với 4 dòng xe chính: ghế ngồi, limousine, giường nằm và giường nằm đôi (cabin/limousine phòng đôi).</p>
-<p>Giá sàn theo dòng xe ngay trong lần kiểm tra này (dữ liệu cấu trúc + FAQ của chính trang): sàn toàn tuyến 140.000đ — trang ghi nguyên văn &quot;Vé xe rẻ nhất có mức giá là 140.000 đồng của nhà xe Cao Lâm Limousine&quot;; sàn giường nằm 140.000đ và sàn limousine 140.000đ (đều ghi thuộc Cao Lâm Limousine), sàn ghế ngồi 140.000đ, sàn giường nằm đôi 200.000đ (HM Happycar). Hai điểm minh bạch về chính nguồn: (1) dữ liệu cấu trúc của trang ghi sàn ghế ngồi 140.000đ của Cao Lâm, trong khi bảng giá khối &quot;f.&quot; của cùng trang ghi ô ghế ngồi của Cao Lâm là 200.000đ — hai chỗ của cùng nguồn được giữ nguyên trạng, không trộn; (2) đánh giá trung bình dòng limousine là 4,2/5 trên 75.204 phản hồi theo dữ liệu cấu trúc (khối giới thiệu trang lọc limousine ghi 4,6/5 trên 74.592) và dòng giường nằm đôi là 3,5/5 trên 5.804 phản hồi theo dữ liệu cấu trúc (khối giới thiệu trang lọc đôi ghi 4,1/5 trên 5.804) — mỗi mức gắn đúng chỗ của nó trên nguồn. Các mức giảm khuyến mãi là giá tham khảo biến động theo chuyến và giờ — luôn xác thực lại tại bước đặt.</p>
-<p>Minh bạch về số hãng: dữ liệu cấu trúc của trang tuyến ghi 39 hãng xe khai thác và câu FAQ của trang ghi &quot;Hiện tại có 39 nhà xe khai thác tuyến đường&quot;, trong khi phần mở đầu của cùng trang hiển thị &quot;Đặt mua vé xe 42 nhà xe đi Phan Thiết - Bình Thuận từ Sài Gòn&quot; — bảng giá dưới ghép đủ 40 nhà xe thực tế xuất hiện với ô giá ở các trang đã kiểm tra (39 hãng có ô giá ngay trên trang tuyến, 1 hãng — An Hoà Hiệp — chỉ có ô giá ở trang lọc limousine của cùng tuyến).</p>
-<ul class="fact-cards">
-<li>
+</div>
+<ul class="facts-grid">
+<li class="fact">
 <span class="fact-value">140K–1,2 triệu</span>
 <span class="fact-label">Dải giá niêm yết trang tuyến ghi (kiểm tra 20/12/2026)</span>
 </li>
-<li>
+<li class="fact">
 <span class="fact-value">39 hãng xe</span>
 <span class="fact-label">Theo dữ liệu cấu trúc của trang (mở đầu trang ghi &quot;42 nhà xe&quot;; bảng giá dưới gồm 40 nhà xe thực tế có ô giá)</span>
 </li>
-<li>
+<li class="fact">
 <span class="fact-value">~729 chuyến</span>
 <span class="fact-label">Mỗi ngày, chạy từ 00:00 đến 23:59</span>
 </li>
-<li>
+<li class="fact">
 <span class="fact-value">180 km / ~4,2 giờ</span>
 <span class="fact-label">Quãng đường và thời gian chạy trung bình</span>
 </li>
 </ul>
+<div class="prose">
+<p>Theo dữ liệu niêm yết trên trang tuyến chính thức tiếng Việt của Vexere ngày 20/12/2026 (trang tự ghi &quot;Ngày cập nhật: 19/12/2026&quot;), hành trình Sài Gòn đi Phan Thiết - Bình Thuận dài khoảng 180 km, mất trung bình khoảng 4,2 giờ, với khoảng 729 chuyến mỗi ngày rải từ 00:00 đến 23:59. Dải giá niêm yết trang nêu là 140.000đ – 1.200.000đ, với 4 dòng xe chính: ghế ngồi, limousine, giường nằm và giường nằm đôi (cabin/limousine phòng đôi).</p>
+<p>Giá sàn theo dòng xe ngay trong lần kiểm tra này (dữ liệu cấu trúc + FAQ của chính trang): sàn toàn tuyến 140.000đ — trang ghi nguyên văn &quot;Vé xe rẻ nhất có mức giá là 140.000 đồng của nhà xe Cao Lâm Limousine&quot;; sàn giường nằm 140.000đ và sàn limousine 140.000đ (đều ghi thuộc Cao Lâm Limousine), sàn ghế ngồi 140.000đ, sàn giường nằm đôi 200.000đ (HM Happycar). Hai điểm minh bạch về chính nguồn: (1) dữ liệu cấu trúc của trang ghi sàn ghế ngồi 140.000đ của Cao Lâm, trong khi bảng giá khối &quot;f.&quot; của cùng trang ghi ô ghế ngồi của Cao Lâm là 200.000đ — hai chỗ của cùng nguồn được giữ nguyên trạng, không trộn; (2) đánh giá trung bình dòng limousine là 4,2/5 trên 75.204 phản hồi theo dữ liệu cấu trúc (khối giới thiệu trang lọc limousine ghi 4,6/5 trên 74.592) và dòng giường nằm đôi là 3,5/5 trên 5.804 phản hồi theo dữ liệu cấu trúc (khối giới thiệu trang lọc đôi ghi 4,1/5 trên 5.804) — mỗi mức gắn đúng chỗ của nó trên nguồn. Các mức giảm khuyến mãi là giá tham khảo biến động theo chuyến và giờ — luôn xác thực lại tại bước đặt.</p>
+<p>Minh bạch về số hãng: dữ liệu cấu trúc của trang tuyến ghi 39 hãng xe khai thác và câu FAQ của trang ghi &quot;Hiện tại có 39 nhà xe khai thác tuyến đường&quot;, trong khi phần mở đầu của cùng trang hiển thị &quot;Đặt mua vé xe 42 nhà xe đi Phan Thiết - Bình Thuận từ Sài Gòn&quot; — bảng giá dưới ghép đủ 40 nhà xe thực tế xuất hiện với ô giá ở các trang đã kiểm tra (39 hãng có ô giá ngay trên trang tuyến, 1 hãng — An Hoà Hiệp — chỉ có ô giá ở trang lọc limousine của cùng tuyến).</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-2">Bảng giá 40 nhà xe Sài Gòn đi Phan Thiết (Vexere, kiểm tra 20/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Toàn bộ 40 nhà xe có ô giá trên trang tuyến Sài Gòn → Phan Thiết của Vexere ngày 20/12/2026 (39 hãng + An Hoà Hiệp từ trang lọc limousine), sắp theo giá niêm yết thấp nhất từ thấp đến cao. Cột chuyến mẫu ghi lịch hiển thị mặc định của trang cho ngày đi 25/12/2026 (riêng 3 hãng tuyến nối Cà Mau hiển thị 24/12) cùng thời lượng chạy từng chuyến mẫu; vì tuyến nằm trên quốc lộ 1A, chuyến mẫu của nhiều hãng là tuyến nối dài (Quy Nhơn, Nha Trang, Đà Nẵng, Cà Mau...) với điểm trả dọc QL1A/Mũi Né — chuyến mẫu KHÔNG phải giá vé Tết.</p>
 <p>Đọc nhanh: muốn rẻ nhất chọn nhóm 140.000đ – 166.000đ (Cao Lâm, Hạnh Cafe - Hà Phương Limousine, Nam Hải Limousine, Tâm Hạnh, Tân Hoàng Anh); nhóm 200.000đ – 250.000đ có HM Happycar, Lâm Cường, Trung Nga, Phương Anh (Phan Thiết), Phương Trang, Hưng Hoà Hiệp, Liên Hưng, Minh Nghĩa, Thúy Điệp; limousine phòng đơn phổ biến dải 300.000đ – 465.000đ (MexBus, G5Car, ADT, Vie Limousine, Hà Linh...); giường nằm đôi riêng tư dải 200.000đ – 920.000đ (mục riêng bên dưới); ô cao nhất bảng 1.200.000đ là Evo Go (xe 4 chỗ).</p>
-<div class="table-scroll">
+</div>
+<div class="fare-table">
 <table>
-<thead><tr><th>Nhà xe</th><th>Giá niêm yết theo dòng xe (Vexere, 20/12/2026)</th><th>Loại xe chuyến mẫu &amp; đánh giá</th><th>Chuyến mẫu 25/12 &amp; thời lượng</th><th>Hoàn/hủy &amp; ghi chú giá</th></tr></thead>
+<thead><tr><th scope="col">Nhà xe</th><th scope="col">Giá niêm yết theo dòng xe (Vexere, 20/12/2026)</th><th scope="col">Loại xe chuyến mẫu &amp; đánh giá</th><th scope="col">Chuyến mẫu 25/12 &amp; thời lượng</th><th scope="col">Hoàn/hủy &amp; ghi chú giá</th></tr></thead>
 <tbody><tr><td>Cao Lâm Limousine</td><td>Ghế ngồi 200.000đ · Giường nằm 140.000đ · Limousine 150.000đ; mẫu 25/12: 140.000đ (gốc 160.000đ)</td><td>Giường nằm 41 chỗ — 4,6/5 (5.877 đánh giá)</td><td>Sài Gòn - Phan Thiết  - Mũi Né (CT Km14) · 03:30 · 2,5 giờ</td><td>chuyến mẫu cho hoàn; khuyến mãi — giá tham khảo, xác thực tại bước đặt</td></tr>
 <tr><td>Hạnh Cafe - Hà Phương Limousine</td><td>Giường nằm 150.000đ · Ghế ngồi 160.000đ · Limousine 150.000đ; mẫu 25/12: 180.000đ (gốc 240.000đ)</td><td>Limousine 19 ghế VIP — 4,7/5 (10.172 đánh giá)</td><td>Sài Gòn - Mũi Né (Quận 1) · 21:00 · 2,5 giờ</td><td>chuyến mẫu cho hoàn; khuyến mãi — giá tham khảo, xác thực tại bước đặt</td></tr>
 <tr><td>Nam Hải Limousine</td><td>Ghế ngồi 170.000đ · Giường nằm 150.000đ · Limousine 150.000đ; mẫu 25/12: 170.000đ (gốc 200.000đ)</td><td>Limousine 34 giường — 4,8/5 (6.347 đánh giá)</td><td>Sài Gòn - Mũi Né - Nha Trang · 05:30 · 2,8 giờ</td><td>chuyến mẫu cho hoàn; khuyến mãi — giá tham khảo, xác thực tại bước đặt</td></tr>
@@ -388,15 +487,21 @@ footer li a { color: #9cc6ef; }
 <tr><td>Trung Nga (Nghệ An)</td><td>Giường nằm đôi 800.000đ · Limousine 800.000đ; chuyến mẫu: —</td><td>— — chưa có đánh giá</td><td>—</td><td>chuyến mẫu: không rõ cờ hoàn; giá niêm yết lúc kiểm tra, xác thực lại tại bước đặt</td></tr>
 <tr><td>Evo Go</td><td>Ghế ngồi 1.200.000đ; mẫu 25/12: 1.200.000đ</td><td>Xe 4 chỗ — 0/5 (0 đánh giá)</td><td>Hồ Chí Minh - Phan Thiết · 13:00 · 2,3 giờ</td><td>chuyến mẫu cho hoàn; giá niêm yết lúc kiểm tra, xác thực lại tại bước đặt</td></tr></tbody>
 </table>
-</div>
 <p class="table-note">Nguồn: trang tuyến Sài Gòn → Phan Thiết - Bình Thuận tiếng Việt trên Vexere (vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-phan-thiet-binh-thuan-129t2961.html), kiểm tra trực tiếp ngày 20/12/2026 (nguồn tự ghi &quot;Ngày cập nhật: 19/12/2026&quot;). Ô giá của 1 hãng chỉ có ở trang lọc limousine của cùng tuyến (An Hoà Hiệp) lấy từ vexere.com/vi-VN/ve-xe-limousine-tu-sai-gon-di-phan-thiet-binh-thuan-129t2961.html, cùng đợt kiểm tra. &quot;Chuyến mẫu&quot; là 1 chuyến hiển thị mặc định của trang cho ngày đi 25/12/2026 (riêng 3 hãng tuyến nối Cà Mau hiển thị 24/12) — chuyến mẫu có thể là tuyến nối dài qua Phan Thiết (dừng dọc quốc lộ 1A/Mũi Né), KHÔNG phải bảng giá dịp Tết 2027; mức giảm là giá khuyến mãi biến động theo chuyến và giờ: giá tham khảo, xác thực tại bước đặt. Ô &quot;giường nằm đôi&quot; của 12 hãng giống nhau trên bảng giá của trang tuyến và trang lọc giường nằm đôi (hai nguồn đã kiểm tra, cùng giá trị).</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-3">Tâm Hạnh Sài Gòn đi Phan Thiết: giá, giờ chạy (kiểm tra 20/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Hãng bạn đang tìm theo truy vấn &quot;vé xe sài gòn phan thiết tâm hạnh&quot; có tên đầy đủ trên Vexere là Tâm Hạnh, và nó CÓ mặt trực tiếp trong danh sách 39 hãng của trang tuyến ngày 20/12/2026 (không phải hãng đã rút tuyến). Bảng giá của chính trang tuyến: giường nằm 160.000đ/vé và limousine 160.000đ/vé — thuộc nhóm giá thấp nhất của bảng tổng hợp.</p>
 <p>Vận hành: khối thông tin của trang liệt kê 10 giờ xuất phát mỗi ngày từ 07:30 đến 22:30 (07:30, 08:45, 10:30, 12:00, 13:30, 15:00, 16:30, 18:15, 20:30, 22:30), thời gian chạy khoảng 4,2 giờ; đón tại Văn phòng Sài Gòn (161 Nguyễn Cư Trinh) và trả tại Văn phòng Phan Thiết (133 Tôn Đức Thắng). Chuyến mẫu 25/12/2026 trên trang là tuyến &quot;Sài Gòn - Phan Thiết - Mũi Né&quot; lúc 16:30, xe Limousine 34 phòng, giá 160.000đ (gốc niêm yết 180.000đ), gắn cờ cho phép hoàn.</p>
 <p>Đánh giá: 4,8/5 dựa trên 135 phản hồi hành khách theo khối đánh giá của trang (danh sách chuyến ghi 137 — hai chỗ của cùng trang, chênh 2 do thời điểm tổng hợp). Đặt vé: nút đặt trên trang tuyến Vexere (liên kết đặt ở cuối trang) hoặc hotline đặt vé của Vexere 1900 888684 được trang nêu kèm mục hãng.</p>
-<div class="table-scroll">
+</div>
+<div class="fare-table">
 <table>
-<thead><tr><th>Tâm Hạnh</th><th>Trang tuyến ghi (kiểm tra 20/12/2026)</th></tr></thead>
+<thead><tr><th scope="col">Tâm Hạnh</th><th scope="col">Trang tuyến ghi (kiểm tra 20/12/2026)</th></tr></thead>
 <tbody><tr><td>Giá vé</td><td>Giường nằm 160.000đ/vé · Limousine 160.000đ/vé</td></tr>
 <tr><td>Giờ xuất phát ở Sài Gòn</td><td>07:30, 08:45, 10:30, 12:00, 13:30, 15:00, 16:30, 18:15, 20:30, 22:30</td></tr>
 <tr><td>Giờ đến nơi ở Phan Thiết - Bình Thuận</td><td>11:42, 12:57, 14:42, 16:12, 17:42, 19:12, 20:42, 22:27, 00:42, 02:42</td></tr>
@@ -406,15 +511,21 @@ footer li a { color: #9cc6ef; }
 <tr><td>Chuyến mẫu 25/12</td><td>Sài Gòn - Phan Thiết - Mũi Né, 16:30, Limousine 34 phòng, 3,5 giờ, 160.000đ (gốc 180.000đ), cho phép hoàn</td></tr>
 <tr><td>Hồ sơ hãng</td><td>vexere.com/vi-VN/xe-tam-hanh</td></tr></tbody>
 </table>
-</div>
 <p class="table-note">Nguồn: khối thông tin &quot;a–h&quot; riêng cho hãng Tâm Hạnh ngay trên trang tuyến Sài Gòn → Phan Thiết - Bình Thuận của Vexere, kiểm tra ngày 20/12/2026.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-4">Hạnh Cafe Sài Gòn đi Phan Thiết: giá, giờ chạy (kiểm tra 20/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Hãng bạn đang tìm theo truy vấn &quot;xe đi phan thiết hạnh cafe&quot; có tên đầy đủ trên Vexere là Hạnh Cafe - Hà Phương Limousine, và nó CÓ mặt trực tiếp trong danh sách 39 hãng của trang tuyến ngày 20/12/2026. Bảng giá của chính trang tuyến thuộc nhóm thấp nhất của bảng tổng hợp: giường nằm 150.000đ/vé, ghế ngồi 160.000đ/vé và limousine 150.000đ/vé; khối giới thiệu của trang cũng nêu hãng chạy nhiều chuyến qua Mũi Né.</p>
 <p>Vận hành: khối thông tin của trang liệt kê 10 giờ xuất phát đầu ngày (02:00 đến 09:30; dải giờ hãng theo dữ liệu kèm khối trải đến 23:30) với thời gian chạy khoảng 4,2 giờ; đón tại Văn phòng Quận 1 (273 Phạm Ngũ Lão) và trả tại Văn phòng Phan Thiết (129 Tôn Đức Thắng). Chuyến mẫu 25/12/2026 trên trang là tuyến &quot;Sài Gòn - Mũi Né (Quận 1)&quot; lúc 21:00, xe Limousine 19 ghế VIP, giá 180.000đ (gốc niêm yết 240.000đ), gắn cờ cho phép hoàn.</p>
 <p>Đánh giá: 4,7/5 dựa trên 10.162 phản hồi hành khách theo khối đánh giá của trang (danh sách chuyến ghi 10.172) — thuộc nhóm nhiều đánh giá tốt của tuyến, cùng mức với tuyến Sài Gòn – Nha Trang của hãng. Đặt vé: nút đặt trên trang tuyến Vexere hoặc hotline 1900 888684.</p>
-<div class="table-scroll">
+</div>
+<div class="fare-table">
 <table>
-<thead><tr><th>Hạnh Cafe - Hà Phương Limousine</th><th>Trang tuyến ghi (kiểm tra 20/12/2026)</th></tr></thead>
+<thead><tr><th scope="col">Hạnh Cafe - Hà Phương Limousine</th><th scope="col">Trang tuyến ghi (kiểm tra 20/12/2026)</th></tr></thead>
 <tbody><tr><td>Giá vé</td><td>Giường nằm 150.000đ/vé · Ghế ngồi 160.000đ/vé · Limousine 150.000đ/vé</td></tr>
 <tr><td>Giờ xuất phát ở Sài Gòn (10 giờ đầu trang liệt kê)</td><td>02:00, 05:00, 05:30, 06:00, 07:00, 07:30, 07:45, 08:30, 09:00, 09:30 (dải giờ hãng theo dữ liệu kèm khối: 02:00 – 23:30)</td></tr>
 <tr><td>Giờ đến nơi ở Phan Thiết - Bình Thuận (tương ứng 10 giờ đầu)</td><td>6:12, 9:12, 9:42, 10:12, 11:12, 11:42, 11:57, 12:42, 13:12, 13:42</td></tr>
@@ -424,14 +535,20 @@ footer li a { color: #9cc6ef; }
 <tr><td>Chuyến mẫu 25/12</td><td>Sài Gòn - Mũi Né (Quận 1), 21:00, Limousine 19 ghế VIP, 2,5 giờ, 180.000đ (gốc 240.000đ), cho phép hoàn</td></tr>
 <tr><td>Hồ sơ hãng</td><td>vexere.com/vi-VN/xe-hanh-cafe</td></tr></tbody>
 </table>
-</div>
 <p class="table-note">Nguồn: khối thông tin &quot;a–h&quot; riêng cho hãng Hạnh Cafe - Hà Phương Limousine ngay trên trang tuyến Sài Gòn → Phan Thiết - Bình Thuận của Vexere, kiểm tra ngày 20/12/2026.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-5">FUTA trên tuyến Sài Gòn – Phan Thiết: Phương Trang giá bao nhiêu (kiểm tra 20/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Truy vấn &quot;vé xe sài gòn phan thiết futa&quot;: trên trang tuyến Vexere ngày 20/12/2026 KHÔNG có hãng nào tên &quot;FUTA&quot; — tên hiện diện trong danh sách 39 hãng là Phương Trang. Bảng giá của trang tuyến: giường nằm 245.000đ/vé, ghế ngồi 245.000đ/vé, limousine 245.000đ/vé, dải giá hãng đến 590.000đ; đánh giá 4,8/5 trên 5.979 đánh giá; giờ chạy hãng trải 06:00 – 23:59 theo dữ liệu của trang. Chuyến mẫu 25/12 &quot;Mien Dong moi - Mui Ne&quot; 16:00, Limousine giường nằm 34 chỗ, 245.000đ, cho phép hoàn. Lưu ý minh bạch: khác với đa số hãng, khối giới thiệu của Phương Trang trên trang tuyến không liệt kê điểm đón/trả và ô giờ cụ thể — không tự suy ra, xem tại bước đặt.</p>
 <p>Căn danh tính (nguồn riêng, kiểm tra gốc 19/12/2026): trang liên hệ chính thức futabus.vn/lien-he xác thực kênh tick xanh &quot;Phương Trang - FUTA Bus Lines&quot; với tổng đài đặt vé &amp; CSKH 1900 6067, app FUTA và website futabus.vn — tức thương hiệu &quot;FUTA&quot; gắn với nhà xe Phương Trang theo nguồn chính thức của hãng, không phải của trang tuyến Vexere. Số điện thoại và hướng dẫn chi tiết: vtm-booking.com/so-dien-thoai-nha-xe-phuong-trang/ (bản ghi giữ chỗ Tết của hãng: vtm-booking.com/futa-giu-cho-ve-tet-2027/).</p>
-<div class="table-scroll">
+</div>
+<div class="fare-table">
 <table>
-<thead><tr><th>Phương Trang</th><th>Trang tuyến ghi (kiểm tra 20/12/2026)</th></tr></thead>
+<thead><tr><th scope="col">Phương Trang</th><th scope="col">Trang tuyến ghi (kiểm tra 20/12/2026)</th></tr></thead>
 <tbody><tr><td>Giá vé (khối bảng giá của trang)</td><td>Giường nằm 245.000đ/vé · Ghế ngồi 245.000đ/vé · Limousine 245.000đ/vé (dải giá hãng đến 590.000đ theo dữ liệu của trang)</td></tr>
 <tr><td>Giờ chạy (dữ liệu của trang)</td><td>Trải từ 06:00 đến 23:59</td></tr>
 <tr><td>Đánh giá</td><td>4,8/5 dựa trên 5.979 đánh giá (danh sách chuyến ghi 5.989)</td></tr>
@@ -439,14 +556,20 @@ footer li a { color: #9cc6ef; }
 <tr><td>Chuyến mẫu 25/12</td><td>Mien Dong moi - Mui Ne, 16:00, Limousine giường nằm 34 chỗ, 4,5 giờ, 245.000đ, cho phép hoàn</td></tr>
 <tr><td>Hồ sơ FUTA (nguồn riêng)</td><td>futabus.vn/lien-he — kênh tick xanh &quot;Phương Trang - FUTA Bus Lines&quot;, tổng đài 1900 6067 (kiểm tra 19/12/2026); hướng dẫn số điện thoại: vtm-booking.com/so-dien-thoai-nha-xe-phuong-trang/</td></tr></tbody>
 </table>
-</div>
 <p class="table-note">Nguồn: bảng giá và dữ liệu hãng Phương Trang trên trang tuyến Sài Gòn → Phan Thiết của Vexere, kiểm tra ngày 20/12/2026; riêng hàng &quot;Hồ sơ FUTA&quot; là nguồn futabus.vn đã kiểm tra ngày 19/12/2026 (không phải của trang tuyến).</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-6">Giường nằm đôi Sài Gòn đi Phan Thiết: 200.000đ – 920.000đ (kiểm tra 20/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Giường nằm đôi (cabin/limousine phòng riêng cho 2 người) là dòng anchor PREMIUM của tuyến: trang lọc giường nằm đôi cùng tuyến ngày 20/12/2026 ghi tiêu đề &quot;Vé xe Giường nằm đôi của 15 nhà xe ... 48 chuyến mỗi ngày&quot; (FAQ trang lọc và dữ liệu cấu trúc cùng ghi 12 hãng khai thác dòng đôi — các số cùng nguồn được ghi nguyên trạng), chuyến đôi chạy từ 8:00 đến 23:50, giá trung bình trang ghi 615.000 VNĐ, sàn dòng 200.000đ (HM Happycar).</p>
 <p>Cả 12 ô giá đôi giống nhau trên hai nguồn đã kiểm tra (bảng giá của trang tuyến và trang lọc): HM Happycar 200.000đ, Lâm Cường 220.000đ, Trọng Thủy Limousine 430.000đ, Mai Quyên 450.000đ, Mười Phương Express 500.000đ, Tân Phước Thành 500.000đ, Bốn Luyện Express 522.500đ, Trung Thành 550.000đ, Bình Tâm 554.600đ, Trung Nga (Nghệ An) 800.000đ, Mạnh Hùng 850.000đ, Thảo Mạnh Hùng 920.000đ. Đánh giá trung bình dòng đôi có hai cách tổng hợp trên cùng nguồn: 3,5/5 trên 5.804 phản hồi theo dữ liệu cấu trúc (khối giới thiệu trang lọc ghi 4,1/5 trên 5.804) — chọn theo đánh giá từng hãng trong bảng dưới an toàn hơn theo điểm dòng.</p>
-<div class="table-scroll">
+</div>
+<div class="fare-table">
 <table>
-<thead><tr><th>Nhà xe (giường nằm đôi)</th><th>Ô giá đôi (bảng giá trang tuyến = trang lọc, 20/12/2026)</th><th>Giờ chuyến đôi (trang lọc ghi)</th><th>Đánh giá hãng</th><th>Ghi chú</th></tr></thead>
+<thead><tr><th scope="col">Nhà xe (giường nằm đôi)</th><th scope="col">Ô giá đôi (bảng giá trang tuyến = trang lọc, 20/12/2026)</th><th scope="col">Giờ chuyến đôi (trang lọc ghi)</th><th scope="col">Đánh giá hãng</th><th scope="col">Ghi chú</th></tr></thead>
 <tbody><tr><td>HM Happycar</td><td>200.000đ — sàn dòng đôi</td><td>19:00, 19:20</td><td>4,4/5 (1.297 đánh giá)</td><td>chuyến mẫu 25/12 &quot;Sài Gòn - Đà Nẵng&quot; 19:00 — cho hoàn</td></tr>
 <tr><td>Lâm Cường</td><td>220.000đ</td><td>08:00, 18:01</td><td>4,8/5 (187 đánh giá)</td><td>chuyến mẫu 25/12 &quot;Sài Gòn - Phan Thiết&quot; 14:00 — cho hoàn</td></tr>
 <tr><td>Trọng Thủy Limousine</td><td>430.000đ</td><td>18:45, 17:30, 18:20, 18:30, 19:45, 20:00, 20:15</td><td>4,9/5 (1.906 đánh giá)</td><td>chuyến mẫu 25/12 tuyến VIP 16:00 — cho hoàn</td></tr>
@@ -455,45 +578,80 @@ footer li a { color: #9cc6ef; }
 <tr><td>Mạnh Hùng</td><td>850.000đ</td><td>19:01, 19:11, 19:21, 19:26, 19:36</td><td>4,1/5 (425 đánh giá)</td><td>chuyến mẫu 25/12 &quot;Sài Gòn - Quy Nhơn&quot; 18:30 — cho hoàn</td></tr>
 <tr><td>Thảo Mạnh Hùng</td><td>920.000đ — cao nhất bảng đôi</td><td>16:32, 17:32, 18:02, 20:02</td><td>3,2/5 (387 đánh giá)</td><td>ô đôi chỉ có trong bảng giá; chuyến mẫu 25/12 tuyến nối Quy Nhơn</td></tr></tbody>
 </table>
-</div>
 <p class="table-note">Nguồn: ô giá &quot;giường nằm đôi&quot; trên bảng giá khối f của trang tuyến (giống hệt trên trang lọc giường nằm đôi, hai nguồn đã kiểm tra cùng giá trị) + giờ chuyến đôi của trang lọc giường nằm đôi (vexere.com/vi-VN/ve-xe-giuong-nam-doi-tu-sai-gon-di-phan-thiet-binh-thuan-129t2961.html), kiểm tra ngày 20/12/2026; đánh giá hãng theo dữ liệu của trang tuyến. Giá là giá niêm yết lúc kiểm tra — xác thực lại tại bước đặt.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-7">Giá vé Tết 2027 Sài Gòn – Phan Thiết: vẫn chưa được công bố (bối cảnh tham khảo)</h2>
+</div>
+<div class="prose">
 <p>Mọi con số trong trang này là giá ngày thường kiểm tra ngày 20/12/2026, KHÔNG phải giá vé Tết Đinh Mùi 2027. Khối &quot;Đặt vé xe Tết 2027 từ Sài Gòn đi Phan Thiết&quot; trên chính trang tuyến viết nguyên văn: &quot;Vé xe tết 2027 từ Sài Gòn đi Phan Thiết vẫn chưa được công bố. Vexere.com sẽ sớm thông báo cho các bạn thông tin vé xe Tết 2027 bao gồm giá vé, lịch trình, ngày giờ bán vé của các hãng xe khách đi tuyến đường Sài Gòn - Phan Thiết và Phan Thiết - Sài Gòn ngay khi có thông tin từ các hãng xe.&quot; — tức chưa có bảng giá Tết 2027 công khai cho tuyến tại ngày kiểm tra.</p>
 <p>Bối cảnh để dự trù ngân sách (từ kho nghiên cứu của lane, KHÔNG phải bảng giá Tết): theo ghi nhận kiểm tra gốc 14/12/2026, trang vexere.com/vexetet yêu cầu nhập nơi xuất phát, nơi đến và ngày đi để xem kế hoạch bán vé Tết, trong khi trang chủ Vexere treo banner &quot;Đặt vé Tết sớm - Giảm liền đến 25%&quot;; theo bài hướng dẫn trên Vietnam Tourism (kiểm tra gốc 11/12/2026), giá vé xe khách dịp Tết và lễ lớn có thể gấp 2–3 lần ngày thường và thường hết chỗ trước nhiều tuần. Riêng hãng Phương Trang/FUTA đã mở đăng ký giữ chỗ Tết từ 17/12/2026 cho các tuyến khu vực (nguồn futabus.vn, kiểm tra gốc 16/12/2026 — giá vé chính thức công bố sau khi có chấp thuận của cơ quan có thẩm quyền; chi tiết tại vtm-booking.com/futa-giu-cho-ve-tet-2027/). Muốn biết đúng giá ngày đi Tết, hãy nhập đúng ngày khởi hành trong công cụ đặt vé và đọc điều kiện hoàn/hủy ngay trên chuyến đó.</p>
+</div>
 <aside class="callout">
-<p class="callout-title">Tóm gọn: đặt thế nào cho tuyến Sài Gòn – Phan Thiết</p>
-<p class="callout-text">Ngày thường: giá sàn 140.000đ (giường nằm/limousine 140.000đ Cao Lâm, Hạnh Cafe 150.000đ, Tâm Hạnh 160.000đ; giường nằm đôi từ 200.000đ HM Happycar) — tuyến ngắn ~4,2 giờ nên đặt sớm 1–2 ngày là đủ cho khung giờ đẹp, nhớ đối chiếu cờ hoàn/hủy của đúng chuyến. Cuối tuần cao điểm và dịp Tết 2027 (tuyến này &quot;vẫn chưa được công bố&quot; theo nguyên văn trang): đặt sớm để giữ chỗ khung đẹp, vì giá dịp lễ có thể gấp 2–3 lần ngày thường theo dữ kiện lịch sử; luôn xác thực giá cuối cùng tại bước đặt.</p>
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.6v.2"/></svg>
+<div><p class="callout-title">Tóm gọn: đặt thế nào cho tuyến Sài Gòn – Phan Thiết</p><p class="callout-text">Ngày thường: giá sàn 140.000đ (giường nằm/limousine 140.000đ Cao Lâm, Hạnh Cafe 150.000đ, Tâm Hạnh 160.000đ; giường nằm đôi từ 200.000đ HM Happycar) — tuyến ngắn ~4,2 giờ nên đặt sớm 1–2 ngày là đủ cho khung giờ đẹp, nhớ đối chiếu cờ hoàn/hủy của đúng chuyến. Cuối tuần cao điểm và dịp Tết 2027 (tuyến này &quot;vẫn chưa được công bố&quot; theo nguyên văn trang): đặt sớm để giữ chỗ khung đẹp, vì giá dịp lễ có thể gấp 2–3 lần ngày thường theo dữ kiện lịch sử; luôn xác thực giá cuối cùng tại bước đặt.</p></div>
 </aside>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-8">Câu hỏi thường gặp khi mua vé xe Sài Gòn – Phan Thiết</h2>
+</div>
+<div class="faq">
 <details class="faq-item">
-<summary>Vé xe Sài Gòn đi Phan Thiết giá bao nhiêu tiền?</summary>
-<p class="faq-body">Kiểm tra trực tiếp trang tuyến tiếng Việt của Vexere ngày 20/12/2026: dải giá niêm yết 140.000đ – 1.200.000đ cho 4 dòng xe, giá trung bình toàn tuyến 670.000đ. Sàn toàn tuyến 140.000đ (Cao Lâm Limousine — giường nằm 140.000đ, limousine 140.000đ theo dữ liệu cấu trúc; ô ghế ngồi của hãng trong bảng giá là 200.000đ), Hạnh Cafe - Hà Phương Limousine 150.000đ, Tâm Hạnh 160.000đ, Phương Trang 245.000đ; ô cao nhất bảng 1.200.000đ (Evo Go, xe 4 chỗ). Mức giảm là giá khuyến mãi — giá tham khảo, xác thực tại bước đặt.</p>
+<summary><span class="sum-label">Vé xe Sài Gòn đi Phan Thiết giá bao nhiêu tiền?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Kiểm tra trực tiếp trang tuyến tiếng Việt của Vexere ngày 20/12/2026: dải giá niêm yết 140.000đ – 1.200.000đ cho 4 dòng xe, giá trung bình toàn tuyến 670.000đ. Sàn toàn tuyến 140.000đ (Cao Lâm Limousine — giường nằm 140.000đ, limousine 140.000đ theo dữ liệu cấu trúc; ô ghế ngồi của hãng trong bảng giá là 200.000đ), Hạnh Cafe - Hà Phương Limousine 150.000đ, Tâm Hạnh 160.000đ, Phương Trang 245.000đ; ô cao nhất bảng 1.200.000đ (Evo Go, xe 4 chỗ). Mức giảm là giá khuyến mãi — giá tham khảo, xác thực tại bước đặt.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Giường nằm đôi (phòng đôi riêng tư) Sài Gòn đi Phan Thiết giá bao nhiêu, hãng nào có?</summary>
-<p class="faq-body">Ngày 20/12/2026 có 12 hãng khai thác dòng giường nằm đôi với ~48 chuyến/ngày (8:00 – 23:50), sàn dòng 200.000đ: HM Happycar 200.000đ, Lâm Cường 220.000đ, Trọng Thủy Limousine 430.000đ, Mai Quyên 450.000đ, Mười Phương Express và Tân Phước Thành 500.000đ, Bốn Luyện Express 522.500đ, Trung Thành 550.000đ, Bình Tâm 554.600đ, Trung Nga (Nghệ An) 800.000đ, Mạnh Hùng 850.000đ, Thảo Mạnh Hùng 920.000đ (dải 200.000đ – 920.000đ; giá trung bình trang lọc ghi 615.000đ). Giờ chuyến đôi từng hãng xem bảng ở mục giường nằm đôi; giá tham khảo, xác thực tại bước đặt.</p>
+<summary><span class="sum-label">Giường nằm đôi (phòng đôi riêng tư) Sài Gòn đi Phan Thiết giá bao nhiêu, hãng nào có?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Ngày 20/12/2026 có 12 hãng khai thác dòng giường nằm đôi với ~48 chuyến/ngày (8:00 – 23:50), sàn dòng 200.000đ: HM Happycar 200.000đ, Lâm Cường 220.000đ, Trọng Thủy Limousine 430.000đ, Mai Quyên 450.000đ, Mười Phương Express và Tân Phước Thành 500.000đ, Bốn Luyện Express 522.500đ, Trung Thành 550.000đ, Bình Tâm 554.600đ, Trung Nga (Nghệ An) 800.000đ, Mạnh Hùng 850.000đ, Thảo Mạnh Hùng 920.000đ (dải 200.000đ – 920.000đ; giá trung bình trang lọc ghi 615.000đ). Giờ chuyến đôi từng hãng xem bảng ở mục giường nằm đôi; giá tham khảo, xác thực tại bước đặt.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Đi xe hãng nào tốt: Tâm Hạnh, Hạnh Cafe có còn chạy không, FUTA (Phương Trang) giá bao nhiêu?</summary>
-<p class="faq-body">Ngày 20/12/2026 cả hai hãng đều CÓ mặt trên trang tuyến: Tâm Hạnh giường nằm/limousine 160.000đ, 10 chuyến/ngày 07:30 – 22:30, 4,8/5 (135 đánh giá); Hạnh Cafe - Hà Phương Limousine giường nằm 150.000đ (ghế ngồi 160.000đ, limousine 150.000đ), nhiều chuyến qua Mũi Né, 4,7/5 (10.162 đánh giá). Truy vấn &quot;futa&quot;: không có hãng tên FUTA trên trang tuyến — tên trong danh sách là Phương Trang (giường nằm/ghế ngồi/limousine 245.000đ, 4,8/5 trên 5.979 đánh giá); trang liên hệ futabus.vn (kiểm tra 19/12/2026) xác nhận danh tính &quot;Phương Trang - FUTA Bus Lines&quot;, tổng đài 1900 6067. Hãng có nhiều đánh giá nhất trong bảng 40 nhà xe là Liên Hưng (4,4/5 trên 15.174 đánh giá, giường nằm/limousine 250.000đ).</p>
+<summary><span class="sum-label">Đi xe hãng nào tốt: Tâm Hạnh, Hạnh Cafe có còn chạy không, FUTA (Phương Trang) giá bao nhiêu?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Ngày 20/12/2026 cả hai hãng đều CÓ mặt trên trang tuyến: Tâm Hạnh giường nằm/limousine 160.000đ, 10 chuyến/ngày 07:30 – 22:30, 4,8/5 (135 đánh giá); Hạnh Cafe - Hà Phương Limousine giường nằm 150.000đ (ghế ngồi 160.000đ, limousine 150.000đ), nhiều chuyến qua Mũi Né, 4,7/5 (10.162 đánh giá). Truy vấn &quot;futa&quot;: không có hãng tên FUTA trên trang tuyến — tên trong danh sách là Phương Trang (giường nằm/ghế ngồi/limousine 245.000đ, 4,8/5 trên 5.979 đánh giá); trang liên hệ futabus.vn (kiểm tra 19/12/2026) xác nhận danh tính &quot;Phương Trang - FUTA Bus Lines&quot;, tổng đài 1900 6067. Hãng có nhiều đánh giá nhất trong bảng 40 nhà xe là Liên Hưng (4,4/5 trên 15.174 đánh giá, giường nằm/limousine 250.000đ).</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Xe Sài Gòn Phan Thiết đi mấy giờ một chuyến, mất bao lâu?</summary>
-<p class="faq-body">Kiểm tra ngày 20/12/2026: khoảng 729 chuyến/ngày rải từ 00:00 đến 23:59 (FAQ trang: sớm nhất 0:00 của Evo Go; muộn nhất 23:59 — FAQ ghi Evo Go, dữ liệu cấu trúc ghi Phương Trang: hai cách tổng hợp cùng nguồn). Quãng đường ~180 km, thời gian chạy trung bình ~4,2 giờ theo trang; các chuyến mẫu trực tiếp Sài Gòn → Phan Thiết trong danh sách 25/12 chạy khoảng 2,5 – 4,5 giờ (Cao Lâm 03:30 và Hạnh Cafe 21:00 đều 2,5 giờ). Tính theo từng hãng: Tâm Hạnh 10 giờ/ngày, Hạnh Cafe dải 02:00 – 23:30, Phương Trang trải 06:00 – 23:59 — chọn ban đêm để kịp bãi biển sáng sớm.</p>
+<summary><span class="sum-label">Xe Sài Gòn Phan Thiết đi mấy giờ một chuyến, mất bao lâu?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Kiểm tra ngày 20/12/2026: khoảng 729 chuyến/ngày rải từ 00:00 đến 23:59 (FAQ trang: sớm nhất 0:00 của Evo Go; muộn nhất 23:59 — FAQ ghi Evo Go, dữ liệu cấu trúc ghi Phương Trang: hai cách tổng hợp cùng nguồn). Quãng đường ~180 km, thời gian chạy trung bình ~4,2 giờ theo trang; các chuyến mẫu trực tiếp Sài Gòn → Phan Thiết trong danh sách 25/12 chạy khoảng 2,5 – 4,5 giờ (Cao Lâm 03:30 và Hạnh Cafe 21:00 đều 2,5 giờ). Tính theo từng hãng: Tâm Hạnh 10 giờ/ngày, Hạnh Cafe dải 02:00 – 23:30, Phương Trang trải 06:00 – 23:59 — chọn ban đêm để kịp bãi biển sáng sớm.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Đặt vé xe Sài Gòn đi Phan Thiết ở đâu, có đặt online được không?</summary>
-<p class="faq-body">Đặt online trực tiếp trên trang tuyến Sài Gòn → Phan Thiết của Vexere (liên kết đặt ở cuối trang này, gắn utm_source=growup-w6 để lane đo lường) — chọn nhà xe, chuyến và điểm đón rồi thanh toán online; Vexere hỗ trợ &quot;Thêm ngày về&quot; nếu muốn khóa cả hai chiều. Trang nêu hotline đặt vé 1900 888684; riêng hãng Phương Trang/FUTA có tổng đài riêng 1900 6067 (futabus.vn, kiểm tra 19/12/2026). Giá hiển thị là giá niêm yết lúc kiểm tra 20/12/2026; mức khuyến mãi biến động theo chuyến/giờ — xác thực lại tại bước đặt. Muốn so giá với tuyến khác, xem bảng so sánh tại vtm-booking.com/ve-xe-re-so-sanh-gia-nha-xe/.</p>
+<summary><span class="sum-label">Đặt vé xe Sài Gòn đi Phan Thiết ở đâu, có đặt online được không?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Đặt online trực tiếp trên trang tuyến Sài Gòn → Phan Thiết của Vexere (liên kết đặt ở cuối trang này, gắn utm_source=growup-w6 để lane đo lường) — chọn nhà xe, chuyến và điểm đón rồi thanh toán online; Vexere hỗ trợ &quot;Thêm ngày về&quot; nếu muốn khóa cả hai chiều. Trang nêu hotline đặt vé 1900 888684; riêng hãng Phương Trang/FUTA có tổng đài riêng 1900 6067 (futabus.vn, kiểm tra 19/12/2026). Giá hiển thị là giá niêm yết lúc kiểm tra 20/12/2026; mức khuyến mãi biến động theo chuyến/giờ — xác thực lại tại bước đặt. Muốn so giá với tuyến khác, xem bảng so sánh tại vtm-booking.com/ve-xe-re-so-sanh-gia-nha-xe/.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Giá vé xe Tết 2027 Sài Gòn đi Phan Thiết đã có chưa? Xe đi Phan Thiết Đà Lạt tra ở đâu?</summary>
-<p class="faq-body">Chưa có bảng giá Tết 2027 công khai cho tuyến này (nguyên văn trang tuyến ngày 20/12/2026: &quot;Vé xe tết 2027 từ Sài Gòn đi Phan Thiết vẫn chưa được công bố&quot;); riêng Phương Trang/FUTA đã mở đăng ký giữ chỗ Tết từ 17/12/2026 (chưa công bố giá tạm ứng/phí giữ chỗ; giá chính thức chờ cơ quan có thẩm quyền — nguồn futabus.vn 16/12/2026), lịch sử cho thấy giá dịp Tết có thể gấp 2–3 lần ngày thường. Còn cặp tuyến &quot;Phan Thiết – Đà Lạt&quot; (truy vấn &quot;xe đi phan thiết đà lạt&quot;) là tuyến khác với trang này và chưa có bài riêng trên VTM Booking tại ngày viết — tra giá trực tiếp bằng công cụ đặt vé theo đúng cặp điểm đi – đến; tham khảo thêm hướng dẫn Sài Gòn – Đà Lạt tại vtm-booking.com/ve-xe-sai-gon-da-lat-gia-nha-xe/.</p>
+<summary><span class="sum-label">Giá vé xe Tết 2027 Sài Gòn đi Phan Thiết đã có chưa? Xe đi Phan Thiết Đà Lạt tra ở đâu?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Chưa có bảng giá Tết 2027 công khai cho tuyến này (nguyên văn trang tuyến ngày 20/12/2026: &quot;Vé xe tết 2027 từ Sài Gòn đi Phan Thiết vẫn chưa được công bố&quot;); riêng Phương Trang/FUTA đã mở đăng ký giữ chỗ Tết từ 17/12/2026 (chưa công bố giá tạm ứng/phí giữ chỗ; giá chính thức chờ cơ quan có thẩm quyền — nguồn futabus.vn 16/12/2026), lịch sử cho thấy giá dịp Tết có thể gấp 2–3 lần ngày thường. Còn cặp tuyến &quot;Phan Thiết – Đà Lạt&quot; (truy vấn &quot;xe đi phan thiết đà lạt&quot;) là tuyến khác với trang này và chưa có bài riêng trên VTM Booking tại ngày viết — tra giá trực tiếp bằng công cụ đặt vé theo đúng cặp điểm đi – đến; tham khảo thêm hướng dẫn Sài Gòn – Đà Lạt tại vtm-booking.com/ve-xe-sai-gon-da-lat-gia-nha-xe/.</p>
+</div>
 </details>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-9">English summary: Saigon – Phan Thiet bus tickets (checked Dec 20, 2026)</h2>
+</div>
+<div class="prose">
 <p>Route facts checked Dec 20, 2026 on Vexere&#39;s Vietnamese route page (source&#39;s own stamp: Dec 19, 2026): Saigon (Ho Chi Minh City) to Phan Thiet - Binh Thuan is about 180 km, roughly 4.2 hours, ~729 trips daily from 00:00 to 23:59, listed fare range VND 140,000 – 1,200,000 across 39 operators in the structured data (the page intro says &quot;42 nha xe&quot;; the price table below covers all 40 operators that actually show a fare cell — 39 on the route page plus An Hoa Hiep from the limousine filter page). The Vietnamese and English route pages carry identical structured numbers (39 operators, 140000-1200000 VND, 729 trips, 180 km).</p>
 <p>Cheapest seats observed: Cao Lam Limousine from VND 140,000 (sleeper and limousine floors per the structured data; its seater cell in the fare table shows 200,000 - the page itself labels these two spots differently), Hanh Cafe - Ha Phuong Limousine 150,000, Tam Hanh 160,000 with 10 departures/day, Phuong Trang (FUTA Bus Lines per futabus.vn, checked Dec 19, 2026) 245,000. Private double-sleeper cabins (&quot;giường nằm đôi&quot;) run VND 200,000 – 920,000 across 12 operators (~48 trips/day, 8:00-23:50, page average 615,000). Highest listed fare on the table: 1,200,000 (Evo Go, 4-seat car).</p>
 <p>Tet 2027 note (quoted from the route page on Dec 20, 2026): &quot;Ve xe tet 2027 tu Sai Gon di Phan Thiet van chua duoc cong bo&quot; - no public Tet 2027 fare table exists for this route yet; historical context says holiday fares can run 2-3x everyday levels and sell out weeks ahead (Vietnam Tourism, checked Dec 11, 2026). All fares above are reference prices verified at the check date - always re-verify the final fare at booking. This page is the third guide in VTM Booking&#39;s southern beach corridor, next to vtm-booking.com/ve-xe-sai-gon-vung-tau-gia-nha-xe/ and vtm-booking.com/ve-xe-sai-gon-nha-trang-gia-nha-xe/.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-10">Dữ kiện có nguồn (kiểm tra ngày 20-12-2026)</h2>
+</div>
+<div class="prose">
 <p>1. Trang tuyến tiếng Việt của Vexere cho tuyến Sài Gòn đi Phan Thiết - Bình Thuận (tên trang hiển thị dấu &quot;Ngày cập nhật: 19/12/2026&quot;) cho khai thác 39 hãng xe theo dữ liệu cấu trúc của chính trang, khoảng 729 chuyến mỗi ngày chạy từ 00:00 đến 23:59 (FAQ của trang: chuyến sớm nhất 0:00 của Evo Go; chuyến muộn nhất 23:59 — câu FAQ trang ghi Evo Go, còn trường dữ liệu cấu trúc cùng trang ghi Phương Trang: hai cách tổng hợp khác nhau trên cùng một nguồn, được ghi nhãn riêng và không trộn), quãng đường 180 km, thời gian chạy trung bình 4,2 giờ; dải giá niêm yết trang nêu là 140.000đ – 1.200.000đ (câu nguyên văn trên trang: &quot;Xe đi Phan Thiết - Bình Thuận từ Sài Gòn giá vé 140000 -&gt; 1200000 VND, từ 00:00 -&gt; 23:59 của 39 hãng xe&quot;). Minh bạch về số hãng: phần mở đầu của cùng trang hiển thị &quot;Đặt mua vé xe 42 nhà xe đi Phan Thiết - Bình Thuận từ Sài Gòn&quot; và câu FAQ của trang ghi &quot;Hiện tại có 39 nhà xe khai thác tuyến đường&quot; — bảng giá bên dưới của trang này gồm đủ 40 nhà xe thực tế xuất hiện với ô giá ở các trang đã kiểm tra (39 hãng có ô giá ngay trên trang tuyến + An Hoà Hiệp chỉ có ô giá ở trang lọc limousine của cùng tuyến); các con số khác nhau cùng xuất hiện trên đúng một nguồn (trang tuyến), được ghi nhãn riêng và không trộn lẫn. — nguồn: https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-phan-thiet-binh-thuan-129t2961.html (kiểm tra ngày 2026-12-20)</p>
 <p>2. Sàn giá theo dòng xe ngay trên trang tuyến ngày 2026-12-20 (dữ liệu cấu trúc + câu trả lời FAQ của chính trang): sàn toàn tuyến 140.000đ — FAQ trang ghi nguyên văn &quot;Vé xe rẻ nhất có mức giá là 140.000 đồng của nhà xe Cao Lâm Limousine&quot;; sàn ghế ngồi 140.000đ (Cao Lâm Limousine, 17 hãng theo danh sách FAQ của trang, đánh giá trung bình dòng 4,4/5 trên 44.548 phản hồi); sàn limousine 140.000đ (Cao Lâm Limousine, 36 hãng, đánh giá trung bình dòng 4,2/5 trên 75.204 phản hồi — riêng khối giới thiệu cuối trang lọc limousine của cùng tuyến lại ghi 4,6/5 trên 74.592 phản hồi: hai cách tổng hợp khác nhau trên cùng nguồn, không trộn); sàn giường nằm 140.000đ (Cao Lâm Limousine, 24 hãng, dòng 4,3/5 trên 62.628 phản hồi); sàn giường nằm đôi 200.000đ (HM Happycar, 12 hãng, dòng 3,5/5 trên 5.804 phản hồi theo dữ liệu cấu trúc — riêng khối giới thiệu cuối trang lọc giường nằm đôi lại ghi 4,1/5 trên 5.804 phản hồi: hai cách tổng hợp khác nhau trên cùng nguồn, không trộn). Ô giá cao nhất toàn tuyến 1.200.000đ thuộc Evo Go (dòng ghế ngồi, xe 4 chỗ). Giá vé trung bình toàn tuyến trang ghi 670.000 VNĐ; riêng trang lọc limousine ghi trung bình 590.000 VNĐ và trang lọc giường nằm đôi ghi trung bình 615.000 VNĐ (mỗi mức gắn đúng nguồn trang của nó). — nguồn: https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-phan-thiet-binh-thuan-129t2961.html (kiểm tra ngày 2026-12-20)</p>
 <p>3. Nhóm giá thấp nhất của bảng giá (từ 140.000đ đến 200.000đ) (kiểm tra 2026-12-20, ô giá theo bảng giá của trang tuyến sắp từ thấp đến cao): Cao Lâm Limousine (Ghế ngồi 200.000đ · Giường nằm 140.000đ · Limousine 150.000đ); chuyến mẫu 25/12 &quot;Sài Gòn - Phan Thiết  - Mũi Né (CT Km14)&quot; 03:30, Giường nằm 41 chỗ, 2,5 giờ, 140.000đ (gốc 160.000đ), cho hoàn; Hạnh Cafe - Hà Phương Limousine (Giường nằm 150.000đ · Ghế ngồi 160.000đ · Limousine 150.000đ); chuyến mẫu 25/12 &quot;Sài Gòn - Mũi Né (Quận 1)&quot; 21:00, Limousine 19 ghế VIP, 2,5 giờ, 180.000đ (gốc 240.000đ), cho hoàn; Nam Hải Limousine (Ghế ngồi 170.000đ · Giường nằm 150.000đ · Limousine 150.000đ); chuyến mẫu 25/12 &quot;Sài Gòn - Mũi Né - Nha Trang&quot; 05:30, Limousine 34 giường, 2,8 giờ, 170.000đ (gốc 200.000đ), cho hoàn; Tâm Hạnh (Giường nằm 160.000đ · Limousine 160.000đ); chuyến mẫu 25/12 &quot;Sài Gòn - Phan Thiết - Mũi Né&quot; 16:30, Limousine 34 phòng, 3,5 giờ, 160.000đ (gốc 180.000đ), cho hoàn; Tân Hoàng Anh (Giường nằm 175.500đ · Ghế ngồi 166.500đ · Limousine 166.500đ); chuyến mẫu 25/12 &quot;Quận 5 - Phan Thiết&quot; 18:00, Solati Limousine 12 Ghế, 3 giờ, 180.000đ (gốc 200.000đ), không hoàn; HM Happycar (Giường nằm đôi 200.000đ · Limousine 200.000đ); chuyến mẫu 25/12 &quot;Sài Gòn - Đà Nẵng&quot; 19:00, Limousine 22 phòng VIP (WC), 5,5 giờ, 200.000đ, cho hoàn; Lâm Cường (Ghế ngồi 220.000đ · Giường nằm 200.000đ · Giường nằm đôi 220.000đ · Limousine 200.000đ); chuyến mẫu 25/12 &quot;Sài Gòn - Phan Thiết&quot; 14:00, Ghế ngã Limousine 28 chỗ VIP, 4 giờ, 220.000đ, cho hoàn; Trung Nga (Ghế ngồi 250.000đ · Giường nằm 200.000đ · Limousine 220.000đ); chuyến mẫu 25/12 &quot;Hồ Chí Minh - Phan Thiết&quot; 16:15, Giường Nằm 40 Chỗ, 2,8 giờ, 200.000đ, cho hoàn. — nguồn: https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-phan-thiet-binh-thuan-129t2961.html (kiểm tra ngày 2026-12-20)</p>
@@ -509,7 +667,13 @@ footer li a { color: #9cc6ef; }
 <p>13. Dòng giường nằm đôi (cabin/limousine phòng đôi — anchor PREMIUM &quot;vé xe sài gòn phan thiết giường đôi&quot;) trên trang lọc giường nằm đôi cùng tuyến ngày 2026-12-20 (&quot;Vé xe Giường nằm đôi của 15 nhà xe từ Sài Gòn đi Phan Thiết - Bình Thuận ... 48 chuyến mỗi ngày&quot;, dấu cập nhật 19/12/2026): FAQ của trang ghi trung bình mỗi ngày khoảng 48 chuyến từ 8:00 đến 23:50 của 12 nhà xe; giá trung bình trang ghi 615.000 VNĐ; sàn dòng 200.000đ (HM Happycar, dữ liệu cấu trúc trang tuyến). Cả 12 ô giá &quot;giường nằm đôi&quot; giống nhau trên hai nguồn đã kiểm tra (bảng giá khối f của trang tuyến VÀ khối giá của trang lọc giường nằm đôi): HM Happycar 200.000đ, Lâm Cường 220.000đ, Trọng Thủy Limousine 430.000đ, Mai Quyên 450.000đ, Mười Phương Express 500.000đ, Tân Phước Thành 500.000đ, Bốn Luyện Express 522.500đ, Trung Thành 550.000đ, Bình Tâm 554.600đ, Trung Nga (Nghệ An) 800.000đ, Mạnh Hùng 850.000đ, Thảo Mạnh Hùng 920.000đ — dải giường nằm đôi của bảng tổng hợp: 200.000đ – 920.000đ. (Tiêu đề trang lọc ghi 15 nhà xe, FAQ trang lọc và dữ liệu cấu trúc cùng ghi 12 hãng khai thác dòng đôi — các số cùng nguồn được ghi nguyên trạng.) — nguồn: https://vexere.com/vi-VN/ve-xe-giuong-nam-doi-tu-sai-gon-di-phan-thiet-binh-thuan-129t2961.html (kiểm tra ngày 2026-12-20)</p>
 <p>14. Trạng thái vé Tết Đinh Mùi 2027 cho tuyến này (nguyên văn khối &quot;Đặt vé xe Tết 2027 từ Sài Gòn đi Phan Thiết&quot; trên trang tuyến, kiểm tra 2026-12-20): &quot;Vé xe tết 2027 từ Sài Gòn đi Phan Thiết vẫn chưa được công bố. Vexere.com sẽ sớm thông báo cho các bạn thông tin vé xe Tết 2027 bao gồm giá vé, lịch trình, ngày giờ bán vé của các hãng xe khách đi tuyến đường Sài Gòn - Phan Thiết và Phan Thiết - Sài Gòn ngay khi có thông tin từ các hãng xe.&quot; — tức KHÔNG có bảng giá Tết 2027 công khai cho tuyến tại ngày kiểm tra. Bối cảnh từ kho nghiên cứu (KHÔNG phải bảng giá Tết): trang vexere.com/vexetet yêu cầu nhập nơi xuất phát, nơi đến và ngày đi để xem kế hoạch bán vé Tết (kiểm tra gốc 2026-12-14); bài hướng dẫn trên Vietnam Tourism ghi giá vé xe khách dịp Tết/lễ có thể gấp 2–3 lần ngày thường và thường hết chỗ trước nhiều tuần (kiểm tra gốc 2026-12-11). — nguồn: https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-phan-thiet-binh-thuan-129t2961.html (kiểm tra ngày 2026-12-20)</p>
 <p>15. Đối chiếu liên ngôn ngữ (bản tiếng Anh cùng tuyến, cùng đợt kiểm tra 2026-12-20): trang en-US của Vexere cho Sai Gon City → Phan Thiet - Binh Thuan ghi cùng bộ số với trang tiếng Việt trong dữ liệu cấu trúc — 39 bus operators, giá VND 140000 – 1200000, ~729 trips/ngày 00:00–23:59, 180 km, ~4,2 giờ, hãng rẻ nhất Cao Lâm Limousine — nhất quán với trang vi; trang EN nêu hotline 1900 888684 và câu nguyên văn &quot;cheapest bus ticket price, only 140000 VND&quot;; trang EN không hiển thị dấu &quot;Ngày cập nhật&quot; riêng (bản ghi nguồn cập nhật để trống trong sổ capture). — nguồn: https://vexere.com/en-US/bus-ticket-booking-from-sai-gon-to-phan-thiet-binh-thuan-129t2961.html (kiểm tra ngày 2026-12-20)</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-11">Bảng tổng hợp (kiểm tra 20-12-2026)</h2>
+</div>
+<div class="prose">
 <p>Đọc theo cột: dữ kiện | nguồn | ngày kiểm tra.</p>
 <p>Trang tuyến tiếng Việt của Vexere cho tuyến Sài Gòn đi Phan Thiết - Bình Thuận (tên trang hiển thị dấu &quot;Ngày cập nhật: 19/12/2026&quot;) cho khai thác 39 hãng xe theo dữ liệu cấu trúc của chính trang, khoảng 729 chuyến mỗi ngày chạy từ 00:00 đến 23:59 (FAQ của trang: chuyến sớm nhất 0:00 của Evo Go; chuyến muộn nhất 23:59 — câu FAQ trang ghi Evo Go, còn trường dữ liệu cấu trúc cùng trang ghi Phương Trang: hai cách tổng hợp khác nhau trên cùng một nguồn, được ghi nhãn riêng và không trộn), quãng đường 180 km, thời gian chạy trung bình 4,2 giờ; dải giá niêm yết trang nêu là 140.000đ – 1.200.000đ (câu nguyên văn trên trang: &quot;Xe đi Phan Thiết - Bình Thuận từ Sài Gòn giá vé 140000 -&gt; 1200000 VND, từ 00:00 -&gt; 23:59 của 39 hãng xe&quot;). Minh bạch về số hãng: phần mở đầu của cùng trang hiển thị &quot;Đặt mua vé xe 42 nhà xe đi Phan Thiết - Bình Thuận từ Sài Gòn&quot; và câu FAQ của trang ghi &quot;Hiện tại có 39 nhà xe khai thác tuyến đường&quot; — bảng giá bên dưới của trang này gồm đủ 40 nhà xe thực tế xuất hiện với ô giá ở các trang đã kiểm tra (39 hãng có ô giá ngay trên trang tuyến + An Hoà Hiệp chỉ có ô giá ở trang lọc limousine của cùng tuyến); các con số khác nhau cùng xuất hiện trên đúng một nguồn (trang tuyến), được ghi nhãn riêng và không trộn lẫn. | https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-phan-thiet-binh-thuan-129t2961.html | 2026-12-20</p>
 <p>Sàn giá theo dòng xe ngay trên trang tuyến ngày 2026-12-20 (dữ liệu cấu trúc + câu trả lời FAQ của chính trang): sàn toàn tuyến 140.000đ — FAQ trang ghi nguyên văn &quot;Vé xe rẻ nhất có mức giá là 140.000 đồng của nhà xe Cao Lâm Limousine&quot;; sàn ghế ngồi 140.000đ (Cao Lâm Limousine, 17 hãng theo danh sách FAQ của trang, đánh giá trung bình dòng 4,4/5 trên 44.548 phản hồi); sàn limousine 140.000đ (Cao Lâm Limousine, 36 hãng, đánh giá trung bình dòng 4,2/5 trên 75.204 phản hồi — riêng khối giới thiệu cuối trang lọc limousine của cùng tuyến lại ghi 4,6/5 trên 74.592 phản hồi: hai cách tổng hợp khác nhau trên cùng nguồn, không trộn); sàn giường nằm 140.000đ (Cao Lâm Limousine, 24 hãng, dòng 4,3/5 trên 62.628 phản hồi); sàn giường nằm đôi 200.000đ (HM Happycar, 12 hãng, dòng 3,5/5 trên 5.804 phản hồi theo dữ liệu cấu trúc — riêng khối giới thiệu cuối trang lọc giường nằm đôi lại ghi 4,1/5 trên 5.804 phản hồi: hai cách tổng hợp khác nhau trên cùng nguồn, không trộn). Ô giá cao nhất toàn tuyến 1.200.000đ thuộc Evo Go (dòng ghế ngồi, xe 4 chỗ). Giá vé trung bình toàn tuyến trang ghi 670.000 VNĐ; riêng trang lọc limousine ghi trung bình 590.000 VNĐ và trang lọc giường nằm đôi ghi trung bình 615.000 VNĐ (mỗi mức gắn đúng nguồn trang của nó). | https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-phan-thiet-binh-thuan-129t2961.html | 2026-12-20</p>
@@ -526,6 +690,8 @@ footer li a { color: #9cc6ef; }
 <p>Dòng giường nằm đôi (cabin/limousine phòng đôi — anchor PREMIUM &quot;vé xe sài gòn phan thiết giường đôi&quot;) trên trang lọc giường nằm đôi cùng tuyến ngày 2026-12-20 (&quot;Vé xe Giường nằm đôi của 15 nhà xe từ Sài Gòn đi Phan Thiết - Bình Thuận ... 48 chuyến mỗi ngày&quot;, dấu cập nhật 19/12/2026): FAQ của trang ghi trung bình mỗi ngày khoảng 48 chuyến từ 8:00 đến 23:50 của 12 nhà xe; giá trung bình trang ghi 615.000 VNĐ; sàn dòng 200.000đ (HM Happycar, dữ liệu cấu trúc trang tuyến). Cả 12 ô giá &quot;giường nằm đôi&quot; giống nhau trên hai nguồn đã kiểm tra (bảng giá khối f của trang tuyến VÀ khối giá của trang lọc giường nằm đôi): HM Happycar 200.000đ, Lâm Cường 220.000đ, Trọng Thủy Limousine 430.000đ, Mai Quyên 450.000đ, Mười Phương Express 500.000đ, Tân Phước Thành 500.000đ, Bốn Luyện Express 522.500đ, Trung Thành 550.000đ, Bình Tâm 554.600đ, Trung Nga (Nghệ An) 800.000đ, Mạnh Hùng 850.000đ, Thảo Mạnh Hùng 920.000đ — dải giường nằm đôi của bảng tổng hợp: 200.000đ – 920.000đ. (Tiêu đề trang lọc ghi 15 nhà xe, FAQ trang lọc và dữ liệu cấu trúc cùng ghi 12 hãng khai thác dòng đôi — các số cùng nguồn được ghi nguyên trạng.) | https://vexere.com/vi-VN/ve-xe-giuong-nam-doi-tu-sai-gon-di-phan-thiet-binh-thuan-129t2961.html | 2026-12-20</p>
 <p>Trạng thái vé Tết Đinh Mùi 2027 cho tuyến này (nguyên văn khối &quot;Đặt vé xe Tết 2027 từ Sài Gòn đi Phan Thiết&quot; trên trang tuyến, kiểm tra 2026-12-20): &quot;Vé xe tết 2027 từ Sài Gòn đi Phan Thiết vẫn chưa được công bố. Vexere.com sẽ sớm thông báo cho các bạn thông tin vé xe Tết 2027 bao gồm giá vé, lịch trình, ngày giờ bán vé của các hãng xe khách đi tuyến đường Sài Gòn - Phan Thiết và Phan Thiết - Sài Gòn ngay khi có thông tin từ các hãng xe.&quot; — tức KHÔNG có bảng giá Tết 2027 công khai cho tuyến tại ngày kiểm tra. Bối cảnh từ kho nghiên cứu (KHÔNG phải bảng giá Tết): trang vexere.com/vexetet yêu cầu nhập nơi xuất phát, nơi đến và ngày đi để xem kế hoạch bán vé Tết (kiểm tra gốc 2026-12-14); bài hướng dẫn trên Vietnam Tourism ghi giá vé xe khách dịp Tết/lễ có thể gấp 2–3 lần ngày thường và thường hết chỗ trước nhiều tuần (kiểm tra gốc 2026-12-11). | https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-phan-thiet-binh-thuan-129t2961.html | 2026-12-20</p>
 <p>Đối chiếu liên ngôn ngữ (bản tiếng Anh cùng tuyến, cùng đợt kiểm tra 2026-12-20): trang en-US của Vexere cho Sai Gon City → Phan Thiet - Binh Thuan ghi cùng bộ số với trang tiếng Việt trong dữ liệu cấu trúc — 39 bus operators, giá VND 140000 – 1200000, ~729 trips/ngày 00:00–23:59, 180 km, ~4,2 giờ, hãng rẻ nhất Cao Lâm Limousine — nhất quán với trang vi; trang EN nêu hotline 1900 888684 và câu nguyên văn &quot;cheapest bus ticket price, only 140000 VND&quot;; trang EN không hiển thị dấu &quot;Ngày cập nhật&quot; riêng (bản ghi nguồn cập nhật để trống trong sổ capture). | https://vexere.com/en-US/bus-ticket-booking-from-sai-gon-to-phan-thiet-binh-thuan-129t2961.html | 2026-12-20</p>
+</div>
+</section>
 </main>
 <footer>
 <div class="col">
@@ -565,5 +731,8 @@ footer li a { color: #9cc6ef; }
 <p class="credit">© 2026 VTM Booking</p>
 </div>
 </footer>
+<div class="sticky-bar" role="group" aria-label="Đặt vé nhanh">
+<a class="sb-main" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">Vexere - Đặt vé online trên Web</a>
+</div>
 </body>
 </html>

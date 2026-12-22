@@ -18,7 +18,7 @@
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://vtm-booking.com/ve-xe-sai-gon-nha-trang-gia-nha-xe/">
-<meta name="generated-at" content="2026-12-22T02:15:24.944Z">
+<meta name="generated-at" content="2026-12-22T05:12:34.681Z">
 <title>Vé xe Sài Gòn đi Nha Trang giá bao nhiêu? Bảng giá 55 nhà xe: Hạnh Cafe, Khanh Phong, Phương Trang (cập nhật 20/12/2026)</title>
 <style>:root {
   color-scheme: light dark;
@@ -272,12 +272,109 @@ footer li a { color: #9cc6ef; }
   .head-home:hover { color: #ffffff; border-color: rgba(255, 255, 255, 0.75); }
   .card-link:hover { background: var(--accent-strong); }
   .cards .card > a:hover { color: var(--accent); }
+}
+/* --- route template (roadmap 3.1, D29 port of the canonical cut
+   prototypes/web-house-a-route.html): dated answer panel, fact tiles, fare
+   table card, callout, FAQ rows, CTA card + sticky mobile action. Adapted to
+   the site token block: every colour is a var(), the --c-* prototype tokens
+   map to --bg/--surface/--accent-soft/--fg/--muted/--border/--accent. The
+   prototype's per-cell fare labels (ft/fp/c-*) are not ported: page JSON
+   tables carry plain cells, so the fare table keeps its table shape at every
+   width and scrolls inside its card on phones instead of stacking unlabeled. */
+.answer-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; }
+.aeo-answer h1 { margin-bottom: 0; }
+.answer-panel { margin-top: 1.3rem; background: var(--accent-soft); border-top: 4px solid var(--fg); border-radius: var(--radius); padding: 1.2rem; }
+.answer-panel .lead { margin: 0; max-width: none; font-size: 1.12rem; line-height: 1.55; font-weight: 500; }
+main .doc-sec { padding-top: 2.1rem; margin-top: 0.6rem; border-top: 1px solid var(--border); }
+main .doc-sec:first-of-type { padding-top: 0.4rem; margin-top: 0.4rem; }
+main .doc-sec h2 { margin: 0 0 0.8rem; padding-top: 0; border-top: 0; }
+main .doc-sec h2::after { display: none; }
+.sec-head { margin: 0 0 0.9rem; }
+main .prose { display: grid; gap: 0.7rem; max-width: var(--measure); margin: 0.4rem 0 1.1rem; }
+main .prose p { margin: 0; }
+.facts-grid { list-style: none; margin: 0.5rem 0 1.2rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.8rem; }
+.fact {
+  display: grid; gap: 0.3rem; align-content: start;
+  padding: 0.85rem 1rem 0.8rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow-1);
+}
+.fact-value {
+  font-family: var(--font-display); font-weight: 700; font-size: 1.42rem;
+  line-height: 1.15; letter-spacing: -0.02em; color: var(--accent);
+  font-variant-numeric: tabular-nums; overflow-wrap: anywhere;
+}
+.fact-label { font-size: 0.84rem; color: var(--muted); line-height: 1.45; }
+.fare-table {
+  margin: 0.6rem 0 1.2rem; padding: 1rem 1.1rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow-1); overflow-x: auto;
+}
+.fare-table table { border-collapse: collapse; font-size: 0.95rem; }
+.fare-table .table-note { margin: 0.7rem 0 0; padding-top: 0.7rem; border-top: 1px dashed var(--border); }
+main .callout { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.9rem; align-items: start; }
+main .callout > svg { color: var(--accent); flex: none; margin-top: 0.25rem; }
+main .callout > div { min-width: 0; }
+main .callout .callout-title { margin: 0 0 0.3rem; }
+main .callout .callout-text { margin: 0; }
+.faq { display: grid; gap: 0.6rem; margin: 0.6rem 0 1.4rem; }
+main .faq details.faq-item { margin: 0; }
+main .faq details.faq-item summary::after { display: none; }
+main .faq details.faq-item summary svg { flex: none; color: var(--muted); transition: transform var(--dur, 0.15s) ease; }
+main .faq details.faq-item[open] summary svg { transform: rotate(180deg); }
+.sum-label { font-family: var(--font-display); font-weight: 600; font-size: 1rem; line-height: 1.35; }
+main .det-body { padding: 0 1rem 0.9rem; }
+main .det-body p { margin: 0; max-width: 65ch; }
+main .card-cta { display: grid; gap: 0.9rem; }
+.cta-card {
+  display: grid; gap: 0.65rem; align-content: start;
+  padding: 1.15rem 1.2rem 1.05rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow-1); color: var(--fg); text-decoration: none;
+}
+.cta-kicker {
+  justify-self: start; display: inline-flex; align-items: center;
+  padding: 0.18rem 0.7rem; border-radius: 999px;
+  background: var(--accent-soft); color: var(--accent);
+  font-size: 0.72rem; font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase;
+}
+.cta-btn {
+  justify-self: stretch; display: inline-flex; align-items: center; justify-content: center;
+  min-height: 2.75rem; padding: 0.5rem 1.2rem; border-radius: 999px;
+  border: 1px solid var(--fg); background: var(--surface); color: var(--fg);
+  font-family: var(--font-display); font-weight: 700; font-size: 1rem; text-align: center;
+}
+.cta-blurb { margin: 0; color: var(--muted); font-size: 0.95rem; }
+main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed var(--border); font-size: 0.82rem; color: var(--muted); }
+.sticky-bar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+  display: flex; align-items: center; gap: 0.75rem;
+  padding: 0.75rem 1.25rem calc(0.75rem + env(safe-area-inset-bottom, 0px));
+  background: var(--surface); border-top: 1px solid var(--border); box-shadow: var(--shadow-2);
+}
+.sb-main {
+  flex: 1; display: inline-flex; align-items: center; justify-content: center;
+  min-height: 2.75rem; padding: 0.5rem 1.2rem; border-radius: 999px;
+  background: var(--accent); color: var(--on-accent);
+  font-family: var(--font-display); font-weight: 700; font-size: 1rem; text-align: center; text-decoration: none;
+}
+.has-bar footer { padding-bottom: calc(4.75rem + env(safe-area-inset-bottom, 0px)); }
+@media (min-width: 640px) {
+  .cta-btn { justify-self: start; background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  .sticky-bar { display: none; }
+  .has-bar footer { padding-bottom: 3rem; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .cta-card { transition: box-shadow 0.15s ease; }
+  .cta-card:hover { box-shadow: var(--shadow-2); }
+  .fare-table tbody tr:hover { background: var(--bg); }
+  .cta-primary:hover .cta-btn, .sb-main:hover { background: var(--accent-strong); border-color: var(--accent-strong); }
 }</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Vé xe Sài Gòn đi Nha Trang giá bao nhiêu? Bảng giá 55 nhà xe: Hạnh Cafe, Khanh Phong, Phương Trang (cập nhật 20/12/2026)","datePublished":"2026-12-20","description":"Bảng giá 55 nhà xe Sài Gòn đi Nha Trang kiểm tra trực tiếp trên Vexere ngày 20/12/2026 (dải 250.000đ – 1.100.000đ, sàn limousine 250.000đ, ô thấp nhất 219.000đ TheSinhTourist), giờ chạy và giá Hạnh Cafe - Hà Phương Limousine 270.000đ, Khanh Phong 4,8/5, giường nằm đôi, và bối cảnh Tết 2027.","inLanguage":"vi","mainEntityOfPage":"https://vtm-booking.com/ve-xe-sai-gon-nha-trang-gia-nha-xe/"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://vtm-booking.com/"},{"@type":"ListItem","position":2,"name":"Vé xe Sài Gòn đi Nha Trang giá bao nhiêu? Bảng giá 55 nhà xe: Hạnh Cafe, Khanh Phong, Phương Trang (cập nhật 20/12/2026)","item":"https://vtm-booking.com/ve-xe-sai-gon-nha-trang-gia-nha-xe/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Vé xe Sài Gòn đi Nha Trang giá bao nhiêu?","acceptedAnswer":{"@type":"Answer","text":"Kiểm tra trực tiếp trang tuyến tiếng Việt của Vexere ngày 20/12/2026: dải giá niêm yết 250.000đ – 1.100.000đ cho 4 dòng xe. Sàn dòng limousine 250.000đ (Bình Minh Tải), sàn giường nằm 250.000đ (Hiếu Vinh), ô giá thấp nhất của bảng 55 nhà xe là TheSinhTourist (Sinh Cafe) 219.000đ ở bảng lọc giường nằm. Nhóm giường phòng (limousine giường) phổ biến dải 270.000đ – 365.000đ; giường nằm đôi riêng tư 400.000đ – 920.000đ. Mức giảm là giá khuyến mãi — giá tham khảo, xác thực tại bước đặt."}},{"@type":"Question","name":"Đi xe hãng nào tốt: Hạnh Cafe có còn chạy, hãng nào nhiều đánh giá nhất?","acceptedAnswer":{"@type":"Answer","text":"Hãng \"Hạnh Cafe\" trên tuyến này có tên đầy đủ Hạnh Cafe - Hà Phương Limousine và vẫn khai thác Sài Gòn – Nha Trang: ngày 20/12/2026 trang tuyến ghi giá 270.000đ/vé, 6 chuyến/ngày, đón Quận 1 (273 Phạm Ngũ Lão), đánh giá 4,7/5 trên ~10.155 phản hồi. Hãng nhiều đánh giá nhất tuyến là Khanh Phong (4,8/5 trên 23.042 đánh giá, limousine 330.000đ/vé, chuyến VIP 20 giường phòng). Các tên lớn khác: Phương Trang 365.000đ/vé (4,8/5 trên 5.979), Vie Limousine 8 chỗ 550.000đ/vé (4,6/5 trên 5.604), An Anh 370.000đ/vé (4,9/5 trên 10.935)."}},{"@type":"Question","name":"Đặt vé ở đâu, có đặt online được không?","acceptedAnswer":{"@type":"Answer","text":"Đặt online trực tiếp trên trang tuyến Sài Gòn → Nha Trang của Vexere (liên kết đặt ở cuối trang này, gắn utm_source=growup-r8b để lane đo lường) — chọn nhà xe, chuyến và điểm đón rồi thanh toán online; Vexere hỗ trợ \"Thêm ngày về\" nếu muốn khóa cả hai chiều. Trang cũng nêu hotline đặt vé tuyến Sài Gòn – Nha Trang 1900 888684. Giá hiển thị trên trang tuyến là giá niêm yết lúc kiểm tra 20/12/2026; mức khuyến mãi biến động theo chuyến/giờ — xác thực lại tại bước đặt."}},{"@type":"Question","name":"Giá vé xe Tết 2027 Sài Gòn đi Nha Trang đã có chưa? Đi mất bao lâu?","acceptedAnswer":{"@type":"Answer","text":"Chưa có bảng giá Tết 2027 công khai cho tuyến này (lần kiểm tra 20/12/2026): trang tuyến không hiển thị bảng giá Tết tĩnh, trang vexere.com/vexetet chỉ mở kế hoạch bán khi nhập đúng tuyến + ngày đi, và dữ kiện lịch sử cho thấy giá dịp Tết có thể gấp 2–3 lần ngày thường với chỗ hết sớm nhiều tuần. Về hành trình: quãng đường ~406 km, thời gian chạy trung bình ~8 giờ (chuyến nhanh nhất mẫu 5,5 giờ), ~609 chuyến/ngày từ 00:00 đến 23:59 nên có nhiều lựa chọn đêm 22:00–23:59."}}]}</script>
 </head>
-<body>
+<body class="t-route has-bar">
 <a class="skip" href="#content">Tới nội dung</a>
 <header><div class="col head-row"><a href="../" rel="home" class="brand"><svg class="mark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
   stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -292,58 +389,63 @@ footer li a { color: #9cc6ef; }
 </nav>
 <main id="content" class="col">
 <section class="aeo-answer" data-answer-date="2026-12-20">
+<div class="answer-top">
 <p class="answer-eyebrow">HỎI – ĐÁP</p>
-<h1>Vé xe Sài Gòn đi Nha Trang giá bao nhiêu, hãng nào (Hạnh Cafe...), đặt ở đâu?</h1>
 <p class="answer-date">Cập nhật: 20-12-2026</p>
-<p class="short-answer">Kiểm tra trực tiếp trang tuyến Sài Gòn – Nha Trang của Vexere ngày 20/12/2026 (dấu cập nhật nguồn 19/12/2026): 52 hãng xe theo dữ liệu cấu trúc (55 nhà xe trong danh sách), ~609 chuyến/ngày, 406 km, ~8 giờ, dải giá 250.000đ – 1.100.000đ; sàn limousine 250.000đ (Bình Minh Tải), sàn giường nằm 250.000đ (Hiếu Vinh), ô thấp nhất bảng giường nằm 219.000đ (TheSinhTourist); Hạnh Cafe - Hà Phương Limousine 270.000đ với 6 chuyến/ngày; Khanh Phong 4,8/5 trên 23.042 đánh giá; mọi giá là giá tham khảo — xác thực tại bước đặt; chưa có bảng giá Tết 2027.</p>
+</div>
+<h1>Vé xe Sài Gòn đi Nha Trang giá bao nhiêu, hãng nào (Hạnh Cafe...), đặt ở đâu?</h1>
+<div class="answer-panel">
+<p class="lead">Kiểm tra trực tiếp trang tuyến Sài Gòn – Nha Trang của Vexere ngày 20/12/2026 (dấu cập nhật nguồn 19/12/2026): 52 hãng xe theo dữ liệu cấu trúc (55 nhà xe trong danh sách), ~609 chuyến/ngày, 406 km, ~8 giờ, dải giá 250.000đ – 1.100.000đ; sàn limousine 250.000đ (Bình Minh Tải), sàn giường nằm 250.000đ (Hiếu Vinh), ô thấp nhất bảng giường nằm 219.000đ (TheSinhTourist); Hạnh Cafe - Hà Phương Limousine 270.000đ với 6 chuyến/ngày; Khanh Phong 4,8/5 trên 23.042 đánh giá; mọi giá là giá tham khảo — xác thực tại bước đặt; chưa có bảng giá Tết 2027.</p>
+</div>
 </section>
-<aside class="card-cta">
-<p><a class="card-link" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">Vexere - Đặt vé online trên Web</a></p>
-<p class="card-blurb">Đặt vé xe Tết Đinh Mùi 2027 trên Vexere: hơn 3000 hãng xe, nhắc lịch mở bán sớm, kịp về quê đoàn viên.</p>
+<aside class="card-cta" aria-label="Đặt vé">
+<a class="cta-card cta-primary" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">
+<span class="cta-kicker">Đặt vé</span>
+<span class="cta-btn">Vexere - Đặt vé online trên Web</span>
+<span class="cta-blurb">Đặt vé xe Tết Đinh Mùi 2027 trên Vexere: hơn 3000 hãng xe, nhắc lịch mở bán sớm, kịp về quê đoàn viên.</span>
+</a>
 <p class="card-disclosure">📣 Quảng cáo — bài có chứa liên kết tiếp thị; chúng tôi có thể nhận hoa hồng khi bạn mua qua liên kết.</p>
 </aside>
 <p class="page-disclosure">Trang này có chứa liên kết tiếp thị (affiliate); VTM Booking có thể nhận hoa hồng khi bạn đặt vé qua liên kết mà không làm tăng giá vé. Mọi mức giá, số chuyến và đánh giá đều được kiểm tra trực tiếp ngày 20/12/2026 trên nguồn công khai (nguồn tự ghi &quot;Ngày cập nhật: 19/12/2026&quot;; xem mục nguồn cuối trang); giá khuyến mãi có thể thay đổi theo giờ và ngày đi — hãy xác thực lại tại bước đặt.</p>
-<nav class="toc" aria-label="Mục lục">
-<p class="toc-label">Trong bài này</p>
-<ol>
-<li><a href="#sec-1">Tổng quan tuyến Sài Gòn – Nha Trang (kiểm tra ngày 20/12/2026)</a></li>
-<li><a href="#sec-2">Bảng giá 55 nhà xe Sài Gòn đi Nha Trang (Vexere, kiểm tra 20/12/2026)</a></li>
-<li><a href="#sec-3">Hạnh Cafe - Hà Phương Limousine Sài Gòn đi Nha Trang: giá, giờ chạy (kiểm tra 20/12/2026)</a></li>
-<li><a href="#sec-4">Dòng xe cao cấp: Khanh Phong, limousine và giường nằm đôi (kiểm tra 20/12/2026)</a></li>
-<li><a href="#sec-5">Giá vé Tết 2027 Sài Gòn – Nha Trang: chưa có bảng giá (bối cảnh tham khảo)</a></li>
-<li><a href="#sec-6">Câu hỏi thường gặp khi mua vé xe Sài Gòn – Nha Trang</a></li>
-<li><a href="#sec-7">Dữ kiện có nguồn (kiểm tra ngày 20-12-2026)</a></li>
-<li><a href="#sec-8">Bảng tổng hợp (kiểm tra 20-12-2026)</a></li>
-</ol>
-</nav>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-1">Tổng quan tuyến Sài Gòn – Nha Trang (kiểm tra ngày 20/12/2026)</h2>
-<p>Theo dữ liệu niêm yết trên trang tuyến chính thức tiếng Việt của Vexere ngày 20/12/2026 (trang tự ghi &quot;Ngày cập nhật: 19/12/2026&quot;), hành trình Sài Gòn đi Nha Trang - Khánh Hòa dài khoảng 406 km, mất trung bình khoảng 8 giờ, với khoảng 609 chuyến mỗi ngày rải từ 00:00 đến 23:59. Dải giá niêm yết trang nêu là 250.000đ – 1.100.000đ, với 4 dòng xe chính: ghế ngồi, limousine, giường nằm và giường nằm đôi (cabin riêng tư).</p>
-<p>Giá sàn theo dòng xe ngay trong lần kiểm tra này: dòng limousine rẻ nhất 250.000đ (Bình Minh Tải, đánh giá trung bình dòng 4,2/5 trên 154.274 phản hồi), dòng giường nằm rẻ nhất 250.000đ (Hiếu Vinh, dòng giường nằm trung bình 4,4/5 trên 128.889 phản hồi). Bảng giá đầy đủ của 55 nhà xe nằm ở mục sau; các mức giảm khuyến mãi là giá tham khảo biến động theo chuyến và giờ — luôn xác thực lại tại bước đặt.</p>
-<p>Minh bạch về số hãng: dữ liệu cấu trúc của trang tuyến ghi 52 hãng xe khai thác, tiêu đề danh sách hiển thị &quot;55 nhà xe&quot; — bảng giá dưới ghép đủ 55 nhà xe thực tế xuất hiện trên trang (3 hãng chỉ có ô giá ở trang lọc giường nằm của cùng tuyến: TheSinhTourist (Sinh Cafe), Trung Hòa, An Hoà Hiệp). Mức 250.000đ sàn trang tuyến ghi thuộc Hiếu Vinh; ô giá thấp nhất của cả bảng là TheSinhTourist 219.000đ ở bảng lọc giường nằm.</p>
-<ul class="fact-cards">
-<li>
+</div>
+<ul class="facts-grid">
+<li class="fact">
 <span class="fact-value">250K–1,1 triệu</span>
 <span class="fact-label">Dải giá niêm yết trang tuyến ghi (kiểm tra 20/12/2026)</span>
 </li>
-<li>
+<li class="fact">
 <span class="fact-value">52 hãng xe</span>
 <span class="fact-label">Theo dữ liệu cấu trúc của trang (danh sách hiển thị 55 nhà xe — bảng giá dưới gồm đủ 55)</span>
 </li>
-<li>
+<li class="fact">
 <span class="fact-value">~609 chuyến</span>
 <span class="fact-label">Mỗi ngày, chạy từ 00:00 đến 23:59</span>
 </li>
-<li>
+<li class="fact">
 <span class="fact-value">406 km / ~8 giờ</span>
 <span class="fact-label">Quãng đường và thời gian chạy trung bình</span>
 </li>
 </ul>
+<div class="prose">
+<p>Theo dữ liệu niêm yết trên trang tuyến chính thức tiếng Việt của Vexere ngày 20/12/2026 (trang tự ghi &quot;Ngày cập nhật: 19/12/2026&quot;), hành trình Sài Gòn đi Nha Trang - Khánh Hòa dài khoảng 406 km, mất trung bình khoảng 8 giờ, với khoảng 609 chuyến mỗi ngày rải từ 00:00 đến 23:59. Dải giá niêm yết trang nêu là 250.000đ – 1.100.000đ, với 4 dòng xe chính: ghế ngồi, limousine, giường nằm và giường nằm đôi (cabin riêng tư).</p>
+<p>Giá sàn theo dòng xe ngay trong lần kiểm tra này: dòng limousine rẻ nhất 250.000đ (Bình Minh Tải, đánh giá trung bình dòng 4,2/5 trên 154.274 phản hồi), dòng giường nằm rẻ nhất 250.000đ (Hiếu Vinh, dòng giường nằm trung bình 4,4/5 trên 128.889 phản hồi). Bảng giá đầy đủ của 55 nhà xe nằm ở mục sau; các mức giảm khuyến mãi là giá tham khảo biến động theo chuyến và giờ — luôn xác thực lại tại bước đặt.</p>
+<p>Minh bạch về số hãng: dữ liệu cấu trúc của trang tuyến ghi 52 hãng xe khai thác, tiêu đề danh sách hiển thị &quot;55 nhà xe&quot; — bảng giá dưới ghép đủ 55 nhà xe thực tế xuất hiện trên trang (3 hãng chỉ có ô giá ở trang lọc giường nằm của cùng tuyến: TheSinhTourist (Sinh Cafe), Trung Hòa, An Hoà Hiệp). Mức 250.000đ sàn trang tuyến ghi thuộc Hiếu Vinh; ô giá thấp nhất của cả bảng là TheSinhTourist 219.000đ ở bảng lọc giường nằm.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-2">Bảng giá 55 nhà xe Sài Gòn đi Nha Trang (Vexere, kiểm tra 20/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Toàn bộ 55 nhà xe có mặt trên trang tuyến Sài Gòn → Nha Trang của Vexere ngày 20/12/2026, sắp theo giá niêm yết thấp nhất từ thấp đến cao. Cột chuyến mẫu ghi lịch hiển thị mặc định của trang cho ngày đi 25/12/2026 (riêng các hãng tuyến nối Cà Mau hiển thị 24/12) cùng thời lượng chạy từng chuyến mẫu.</p>
 <p>Đọc nhanh: muốn rẻ nhất chọn nhóm giường nằm 219.000đ – 260.000đ (TheSinhTourist, Bình Minh Tải, Hiếu Vinh, Năm Rùm, Xe Nhà, Tâm Hạnh...); muốn giường nằm phòng riêng (limousine giường) phổ biến nhất dải 270.000đ – 365.000đ (Hạnh Cafe - Hà Phương Limousine, Liên Hưng, Nam Hải, Trà Lan Viên, Phương Trang); nhóm phòng đôi riêng tư và limousine 8 chỗ nằm ở dải 400.000đ – 920.000đ.</p>
-<div class="table-scroll">
+</div>
+<div class="fare-table">
 <table>
-<thead><tr><th>Nhà xe</th><th>Giá niêm yết theo dòng xe (Vexere, 20/12/2026)</th><th>Loại xe chuyến mẫu &amp; đánh giá</th><th>Chuyến mẫu 25/12 &amp; thời lượng</th><th>Hoàn/hủy &amp; ghi chú giá</th></tr></thead>
+<thead><tr><th scope="col">Nhà xe</th><th scope="col">Giá niêm yết theo dòng xe (Vexere, 20/12/2026)</th><th scope="col">Loại xe chuyến mẫu &amp; đánh giá</th><th scope="col">Chuyến mẫu 25/12 &amp; thời lượng</th><th scope="col">Hoàn/hủy &amp; ghi chú giá</th></tr></thead>
 <tbody><tr><td>TheSinhTourist (Sinh Cafe)</td><td>Giường nằm 219.000đ; mẫu 25/12: 219.000đ (gốc 269.000đ)</td><td>Giường nằm 41 chỗ — 4,3/5 (1.333 đánh giá)</td><td>Hồ Chí Minh - Nha Trang (Tối) · 22:30 · 6,5 giờ</td><td>chuyến mẫu cho hoàn; khuyến mãi — giá tham khảo, xác thực tại bước đặt; ô giá từ bảng lọc giường nằm</td></tr>
 <tr><td>Bình Minh Tải</td><td>Giường nằm 250.000đ · Giường nằm đôi 289.000đ · Limousine 250.000đ; mẫu 25/12: 300.000đ (gốc 400.000đ)</td><td>Limousine 22 Phòng Đôi VIP (WC) — 4,7/5 (7.423 đánh giá)</td><td>Quận 1 - Nha Trang · 23:00 · 6,8 giờ</td><td>chuyến mẫu cho hoàn; khuyến mãi — giá tham khảo, xác thực tại bước đặt</td></tr>
 <tr><td>Hiếu Vinh</td><td>Giường nằm 250.000đ; mẫu 25/12: 250.000đ</td><td>Giường nằm 40 chỗ — 3,9/5 (140 đánh giá)</td><td>BX Miền Tây - BX Sông Hinh · 16:00 · 11 giờ</td><td>chuyến mẫu cho hoàn; giá niêm yết lúc kiểm tra, xác thực lại tại bước đặt</td></tr>
@@ -400,15 +502,21 @@ footer li a { color: #9cc6ef; }
 <tr><td>Thanh Thuỷ - Quảng Ngãi</td><td>Giường nằm 700.000đ · Limousine 700.000đ; mẫu 25/12: 700.000đ</td><td>Limousine 24 Phòng  — 4,7/5 (1.115 đánh giá)</td><td>Tây Ninh - Bình Dương - Quảng Ngãi  · 18:00 · 8,6 giờ</td><td>chuyến mẫu cho hoàn; giá niêm yết lúc kiểm tra, xác thực lại tại bước đặt</td></tr>
 <tr><td>Trung Nga (Nghệ An)</td><td>Giường nằm đôi 800.000đ · Limousine 800.000đ; chuyến mẫu: —</td><td>— — chưa có đánh giá</td><td>—</td><td>chuyến mẫu: không rõ cờ hoàn; giá niêm yết lúc kiểm tra, xác thực lại tại bước đặt</td></tr></tbody>
 </table>
-</div>
 <p class="table-note">Nguồn: trang tuyến Sài Gòn → Nha Trang - Khánh Hòa tiếng Việt trên Vexere (vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-nha-trang-khanh-hoa-129t23591.html), kiểm tra trực tiếp ngày 20/12/2026 (nguồn tự ghi &quot;Ngày cập nhật: 19/12/2026&quot;). Ô giá của 3 hãng chỉ có ở trang lọc giường nằm của cùng tuyến (TheSinhTourist, Trung Hòa, An Hoà Hiệp) lấy từ vexere.com/vi-VN/ve-xe-giuong-nam-tu-sai-gon-di-nha-trang-khanh-hoa-129t23591.html, cùng đợt kiểm tra. &quot;Chuyến mẫu&quot; là 1 chuyến hiển thị mặc định của trang cho ngày đi 25/12/2026 (riêng tuyến nối Cà Mau hiển thị 24/12) — KHÔNG phải bảng giá dịp Tết 2027; mức giảm là giá khuyến mãi biến động theo chuyến và giờ: giá tham khảo, xác thực tại bước đặt.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-3">Hạnh Cafe - Hà Phương Limousine Sài Gòn đi Nha Trang: giá, giờ chạy (kiểm tra 20/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Hãng bạn đang tìm theo truy vấn &quot;vé xe sài gòn nha trang hạnh cafe&quot; có tên đầy đủ trên Vexere là Hạnh Cafe - Hà Phương Limousine, và nó CÓ mặt trực tiếp trong danh sách 55 nhà xe của trang tuyến ngày 20/12/2026 (không phải hãng đã rút tuyến). Bảng giá của chính trang tuyến: giường nằm 270.000đ/vé và limousine 270.000đ/vé; trang cũng nêu &quot;Giá vé xe ổn định, không tăng giảm đột xuất trong các dịp Lễ, Tết cao điểm&quot; — đây là lời của nguồn, bạn vẫn nên xác thực lại giá tại bước đặt.</p>
 <p>Vận hành: 6 chuyến mỗi ngày từ Sài Gòn (05:30, 07:45, 11:00, 19:30, 22:15, 23:00) với thời gian chạy khoảng 8 giờ; đón tại Văn phòng Quận 1 (273 Phạm Ngũ Lão) và trả tại Văn phòng 106 Phong Châu ở Nha Trang. Chuyến mẫu 25/12/2026 trên trang là tuyến &quot;Sài Gòn - Mũi Né - Nha Trang&quot; lúc 23:00, xe Limousine 34 Giường, giá 270.000đ (gốc niêm yết 350.000đ), gắn cờ cho phép hoàn.</p>
 <p>Đánh giá: 4,7/5 dựa trên 10.155–10.162 phản hồi hành khách (hai chỗ khác nhau trên cùng trang, chênh 7 đánh giá do thời điểm tổng hợp) — thuộc nhóm nhiều đánh giá tốt của tuyến. Đặt vé: nút đặt trên trang tuyến Vexere (liên kết đặt ở cuối trang) hoặc hotline đặt vé của Vexere 1900 888684 được trang nêu kèm mục hãng.</p>
-<div class="table-scroll">
+</div>
+<div class="fare-table">
 <table>
-<thead><tr><th>Hạnh Cafe - Hà Phương Limousine</th><th>Trang tuyến ghi (kiểm tra 20/12/2026)</th></tr></thead>
+<thead><tr><th scope="col">Hạnh Cafe - Hà Phương Limousine</th><th scope="col">Trang tuyến ghi (kiểm tra 20/12/2026)</th></tr></thead>
 <tbody><tr><td>Giá vé</td><td>Giường nằm 270.000đ/vé · Limousine 270.000đ/vé</td></tr>
 <tr><td>Giờ xuất phát ở Sài Gòn</td><td>05:30, 07:45, 11:00, 19:30, 22:15, 23:00</td></tr>
 <tr><td>Giờ đến nơi ở Nha Trang</td><td>13:30, 15:45, 19:00, 03:30, 06:15, 07:00</td></tr>
@@ -419,47 +527,78 @@ footer li a { color: #9cc6ef; }
 <tr><td>Chuyến mẫu 25/12</td><td>Sài Gòn - Mũi Né - Nha Trang, 23:00, Limousine 34 Giường, 7,5 giờ, 270.000đ (gốc 350.000đ), cho phép hoàn</td></tr>
 <tr><td>Hồ sơ hãng</td><td>vexere.com/vi-VN/xe-hanh-cafe</td></tr></tbody>
 </table>
-</div>
 <p class="table-note">Nguồn: các mục &quot;a–h&quot; riêng cho hãng Hạnh Cafe - Hà Phương Limousine ngay trên trang tuyến Sài Gòn → Nha Trang của Vexere, kiểm tra ngày 20/12/2026.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-4">Dòng xe cao cấp: Khanh Phong, limousine và giường nằm đôi (kiểm tra 20/12/2026)</h2>
+</div>
+<div class="prose">
 <p>Khanh Phong là nhóm xe cao cấp có nhiều phản hồi nhất tuyến: 4,8/5 trên 23.042 đánh giá. Bảng giá trang tuyến ngày 20/12/2026: giường nằm 330.000đ/vé, limousine 330.000đ/vé; giờ xuất phát 05:15, 09:00, 10:00, 10:50, 11:05, 11:50, 13:05, 13:10, 14:10, 14:25 (chuyến VIP mẫu đêm 23:10); đón tại Văn phòng Phạm Ngũ Lão - Quận 1, trả tại Co.opmart Nha Trang (Tố Hữu) và Văn phòng Nha Trang (Khách sạn Mường Thanh); thời gian chạy khoảng 8 giờ. Chuyến VIP mẫu 25/12 &quot;Sài Gòn - Nha Trang (VIP)&quot; là Limousine 20 giường phòng (WC) giá 400.000đ (gốc 575.000đ), gắn cờ KHÔNG hoàn — khác với phần lớn chuyến mẫu của tuyến, cân nhắc trước khi khóa.</p>
 <p>Giường nằm đôi (cabin riêng tư cho 2 người) là dòng đắt nhất của tuyến: các ô giá thuộc nhóm này tại lần kiểm tra gồm An Anh 450.000đ, Đà Lạt ơi 450.000đ, Tín Phát Limousine 595.000đ, Bốn Luyện Express 617.500đ, Mai Quyên 650.000đ, Dũng Lệ 700.000đ, Ngàn Hà 500.000đ, Tân Quang Dũng 792.000đ, Mạnh Hùng 850.000đ, Thảo Mạnh Hùng 920.000đ. Limousine 8 chỗ cao cấp nhất về giá: Vie Limousine 550.000đ (ghế ngồi và limousine), chuyến mẫu 700.000đ lúc 09:00 đi thẳng 5,5 giờ.</p>
-<div class="table-scroll">
+</div>
+<div class="fare-table">
 <table>
-<thead><tr><th>Chuyến cao cấp (mẫu 25/12/2026)</th><th>Loại xe</th><th>Giờ / thời lượng</th><th>Giá mẫu &amp; hoàn/hủy</th><th>Đánh giá</th></tr></thead>
+<thead><tr><th scope="col">Chuyến cao cấp (mẫu 25/12/2026)</th><th scope="col">Loại xe</th><th scope="col">Giờ / thời lượng</th><th scope="col">Giá mẫu &amp; hoàn/hủy</th><th scope="col">Đánh giá</th></tr></thead>
 <tbody><tr><td>Khanh Phong — &quot;Sài Gòn - Nha Trang (VIP)&quot;</td><td>Limousine 20 giường phòng (WC)</td><td>23:10 · 6,2 giờ</td><td>400.000đ (gốc 575.000đ) — không hoàn</td><td>4,8/5 (23.042)</td></tr>
 <tr><td>Vie Limousine — Hồ Chí Minh - Nha Trang</td><td>Limousine 8 chỗ</td><td>09:00 · 5,5 giờ</td><td>700.000đ — cho phép hoàn</td><td>4,6/5 (5.604)</td></tr>
 <tr><td>Thành Lê — &quot;Sài Gòn - Cao Tốc - Nha Trang&quot;</td><td>Phòng nằm 24</td><td>08:15 · 5,5 giờ</td><td>500.000đ — cho phép hoàn</td><td>chưa có đánh giá</td></tr>
 <tr><td>An Anh — Sài Gòn - Nha Trang (giường nằm đôi)</td><td>Limousine 34 Phòng Đơn</td><td>22:30 · 7 giờ</td><td>370.000đ (đôi 450.000đ) — cho phép hoàn</td><td>4,9/5 (10.935)</td></tr>
 <tr><td>Đà Lạt ơi — Sài Gòn - Nha Trang (giường nằm đôi)</td><td>Limousine 24 Phòng ĐÔI</td><td>23:45 · 6,5 giờ</td><td>450.000đ (gốc 480.000đ) — cho phép hoàn</td><td>4,9/5 (5.103)</td></tr></tbody>
 </table>
-</div>
 <p class="table-note">Nguồn: danh sách chuyến mẫu 25/12/2026 trên trang tuyến Sài Gòn → Nha Trang của Vexere + bảng giá theo hãng, kiểm tra ngày 20/12/2026; giá mẫu là giá biến động theo chuyến — giá tham khảo, xác thực tại bước đặt.</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-5">Giá vé Tết 2027 Sài Gòn – Nha Trang: chưa có bảng giá (bối cảnh tham khảo)</h2>
+</div>
+<div class="prose">
 <p>Mọi con số trong trang này là giá ngày thường kiểm tra ngày 20/12/2026, KHÔNG phải giá vé Tết Đinh Mùi 2027. Trang tuyến Sài Gòn – Nha Trang hiện không hiển thị bảng giá Tết 2027 tĩnh nào; theo ghi nhận kho nghiên cứu của lane (kiểm tra gốc 14/12/2026), trang vexere.com/vexetet yêu cầu nhập nơi xuất phát, nơi đến và ngày đi để xem kế hoạch bán vé Tết, trong khi trang chủ Vexere treo banner &quot;Đặt vé Tết sớm - Giảm liền đến 25%&quot;. Muốn biết đúng giá ngày đi Tết, hãy nhập đúng ngày khởi hành trong công cụ đặt vé và đọc điều kiện hoàn/hủy ngay trên chuyến đó.</p>
 <p>Bối cảnh lịch sử để dự trù ngân sách (từ kho nghiên cứu, kiểm tra gốc 11/12/2026): theo bài hướng dẫn xe khách Việt Nam trên Vietnam Tourism, giá vé xe khách dịp Tết và lễ lớn tại Việt Nam có thể tăng gấp 2–3 lần ngày thường và thường hết chỗ trước nhiều tuần. Đối chiếu liên ngôn ngữ: bản hướng dẫn tiếng Anh cùng tuyến của lane (kiểm tra gốc 13/12/2026 trên trang tiếng Anh của Vexere) ghi hãng rẻ nhất Nhu Y 78 ở 250.000 VND, dải 250.000 – 1.100.000 VND, 53 hãng, ~588 chuyến/ngày — nhất quán với dải mà trang tiếng Việt hiển thị tại lần kiểm tra này; đọc hướng dẫn đầy đủ tại vtm-booking.com/vietnam-tet-2027-bus-guide-en/.</p>
+</div>
 <aside class="callout">
-<p class="callout-title">Tóm gọn: đặt thế nào cho tuyến Sài Gòn – Nha Trang</p>
-<p class="callout-text">Ngày thường: giá sàn 250.000đ (limousine 250.000đ, giường nằm 250.000đ, ô thấp nhất bảng 219.000đ TheSinhTourist) — đặt sớm 1–3 ngày là đủ cho khung giờ đẹp, nhớ đối chiếu cờ hoàn/hủy của đúng chuyến (chuyến VIP Khanh Phong mẫu ngày 25/12 gắn cờ không hoàn). Cuối tuần cao điểm và dịp Tết 2027 (chưa công bố giá): đặt sớm để giữ chỗ khung đẹp, vì giá dịp lễ có thể gấp 2–3 lần ngày thường theo dữ kiện lịch sử; luôn xác thực giá cuối cùng tại bước đặt.</p>
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.6v.2"/></svg>
+<div><p class="callout-title">Tóm gọn: đặt thế nào cho tuyến Sài Gòn – Nha Trang</p><p class="callout-text">Ngày thường: giá sàn 250.000đ (limousine 250.000đ, giường nằm 250.000đ, ô thấp nhất bảng 219.000đ TheSinhTourist) — đặt sớm 1–3 ngày là đủ cho khung giờ đẹp, nhớ đối chiếu cờ hoàn/hủy của đúng chuyến (chuyến VIP Khanh Phong mẫu ngày 25/12 gắn cờ không hoàn). Cuối tuần cao điểm và dịp Tết 2027 (chưa công bố giá): đặt sớm để giữ chỗ khung đẹp, vì giá dịp lễ có thể gấp 2–3 lần ngày thường theo dữ kiện lịch sử; luôn xác thực giá cuối cùng tại bước đặt.</p></div>
 </aside>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-6">Câu hỏi thường gặp khi mua vé xe Sài Gòn – Nha Trang</h2>
+</div>
+<div class="faq">
 <details class="faq-item">
-<summary>Vé xe Sài Gòn đi Nha Trang giá bao nhiêu?</summary>
-<p class="faq-body">Kiểm tra trực tiếp trang tuyến tiếng Việt của Vexere ngày 20/12/2026: dải giá niêm yết 250.000đ – 1.100.000đ cho 4 dòng xe. Sàn dòng limousine 250.000đ (Bình Minh Tải), sàn giường nằm 250.000đ (Hiếu Vinh), ô giá thấp nhất của bảng 55 nhà xe là TheSinhTourist (Sinh Cafe) 219.000đ ở bảng lọc giường nằm. Nhóm giường phòng (limousine giường) phổ biến dải 270.000đ – 365.000đ; giường nằm đôi riêng tư 400.000đ – 920.000đ. Mức giảm là giá khuyến mãi — giá tham khảo, xác thực tại bước đặt.</p>
+<summary><span class="sum-label">Vé xe Sài Gòn đi Nha Trang giá bao nhiêu?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Kiểm tra trực tiếp trang tuyến tiếng Việt của Vexere ngày 20/12/2026: dải giá niêm yết 250.000đ – 1.100.000đ cho 4 dòng xe. Sàn dòng limousine 250.000đ (Bình Minh Tải), sàn giường nằm 250.000đ (Hiếu Vinh), ô giá thấp nhất của bảng 55 nhà xe là TheSinhTourist (Sinh Cafe) 219.000đ ở bảng lọc giường nằm. Nhóm giường phòng (limousine giường) phổ biến dải 270.000đ – 365.000đ; giường nằm đôi riêng tư 400.000đ – 920.000đ. Mức giảm là giá khuyến mãi — giá tham khảo, xác thực tại bước đặt.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Đi xe hãng nào tốt: Hạnh Cafe có còn chạy, hãng nào nhiều đánh giá nhất?</summary>
-<p class="faq-body">Hãng &quot;Hạnh Cafe&quot; trên tuyến này có tên đầy đủ Hạnh Cafe - Hà Phương Limousine và vẫn khai thác Sài Gòn – Nha Trang: ngày 20/12/2026 trang tuyến ghi giá 270.000đ/vé, 6 chuyến/ngày, đón Quận 1 (273 Phạm Ngũ Lão), đánh giá 4,7/5 trên ~10.155 phản hồi. Hãng nhiều đánh giá nhất tuyến là Khanh Phong (4,8/5 trên 23.042 đánh giá, limousine 330.000đ/vé, chuyến VIP 20 giường phòng). Các tên lớn khác: Phương Trang 365.000đ/vé (4,8/5 trên 5.979), Vie Limousine 8 chỗ 550.000đ/vé (4,6/5 trên 5.604), An Anh 370.000đ/vé (4,9/5 trên 10.935).</p>
+<summary><span class="sum-label">Đi xe hãng nào tốt: Hạnh Cafe có còn chạy, hãng nào nhiều đánh giá nhất?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Hãng &quot;Hạnh Cafe&quot; trên tuyến này có tên đầy đủ Hạnh Cafe - Hà Phương Limousine và vẫn khai thác Sài Gòn – Nha Trang: ngày 20/12/2026 trang tuyến ghi giá 270.000đ/vé, 6 chuyến/ngày, đón Quận 1 (273 Phạm Ngũ Lão), đánh giá 4,7/5 trên ~10.155 phản hồi. Hãng nhiều đánh giá nhất tuyến là Khanh Phong (4,8/5 trên 23.042 đánh giá, limousine 330.000đ/vé, chuyến VIP 20 giường phòng). Các tên lớn khác: Phương Trang 365.000đ/vé (4,8/5 trên 5.979), Vie Limousine 8 chỗ 550.000đ/vé (4,6/5 trên 5.604), An Anh 370.000đ/vé (4,9/5 trên 10.935).</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Đặt vé ở đâu, có đặt online được không?</summary>
-<p class="faq-body">Đặt online trực tiếp trên trang tuyến Sài Gòn → Nha Trang của Vexere (liên kết đặt ở cuối trang này, gắn utm_source=growup-r8b để lane đo lường) — chọn nhà xe, chuyến và điểm đón rồi thanh toán online; Vexere hỗ trợ &quot;Thêm ngày về&quot; nếu muốn khóa cả hai chiều. Trang cũng nêu hotline đặt vé tuyến Sài Gòn – Nha Trang 1900 888684. Giá hiển thị trên trang tuyến là giá niêm yết lúc kiểm tra 20/12/2026; mức khuyến mãi biến động theo chuyến/giờ — xác thực lại tại bước đặt.</p>
+<summary><span class="sum-label">Đặt vé ở đâu, có đặt online được không?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Đặt online trực tiếp trên trang tuyến Sài Gòn → Nha Trang của Vexere (liên kết đặt ở cuối trang này, gắn utm_source=growup-r8b để lane đo lường) — chọn nhà xe, chuyến và điểm đón rồi thanh toán online; Vexere hỗ trợ &quot;Thêm ngày về&quot; nếu muốn khóa cả hai chiều. Trang cũng nêu hotline đặt vé tuyến Sài Gòn – Nha Trang 1900 888684. Giá hiển thị trên trang tuyến là giá niêm yết lúc kiểm tra 20/12/2026; mức khuyến mãi biến động theo chuyến/giờ — xác thực lại tại bước đặt.</p>
+</div>
 </details>
 <details class="faq-item">
-<summary>Giá vé xe Tết 2027 Sài Gòn đi Nha Trang đã có chưa? Đi mất bao lâu?</summary>
-<p class="faq-body">Chưa có bảng giá Tết 2027 công khai cho tuyến này (lần kiểm tra 20/12/2026): trang tuyến không hiển thị bảng giá Tết tĩnh, trang vexere.com/vexetet chỉ mở kế hoạch bán khi nhập đúng tuyến + ngày đi, và dữ kiện lịch sử cho thấy giá dịp Tết có thể gấp 2–3 lần ngày thường với chỗ hết sớm nhiều tuần. Về hành trình: quãng đường ~406 km, thời gian chạy trung bình ~8 giờ (chuyến nhanh nhất mẫu 5,5 giờ), ~609 chuyến/ngày từ 00:00 đến 23:59 nên có nhiều lựa chọn đêm 22:00–23:59.</p>
+<summary><span class="sum-label">Giá vé xe Tết 2027 Sài Gòn đi Nha Trang đã có chưa? Đi mất bao lâu?</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary>
+<div class="det-body">
+<p>Chưa có bảng giá Tết 2027 công khai cho tuyến này (lần kiểm tra 20/12/2026): trang tuyến không hiển thị bảng giá Tết tĩnh, trang vexere.com/vexetet chỉ mở kế hoạch bán khi nhập đúng tuyến + ngày đi, và dữ kiện lịch sử cho thấy giá dịp Tết có thể gấp 2–3 lần ngày thường với chỗ hết sớm nhiều tuần. Về hành trình: quãng đường ~406 km, thời gian chạy trung bình ~8 giờ (chuyến nhanh nhất mẫu 5,5 giờ), ~609 chuyến/ngày từ 00:00 đến 23:59 nên có nhiều lựa chọn đêm 22:00–23:59.</p>
+</div>
 </details>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-7">Dữ kiện có nguồn (kiểm tra ngày 20-12-2026)</h2>
+</div>
+<div class="prose">
 <p>1. Trang tuyến tiếng Việt của Vexere cho tuyến Sài Gòn đi Nha Trang - Khánh Hòa (tên trang hiển thị dấu &quot;Ngày cập nhật: 19/12/2026&quot;) cho khai thác 52 hãng xe theo dữ liệu cấu trúc của chính trang, khoảng 609 chuyến mỗi ngày chạy từ 00:00 đến 23:59, quãng đường 406 km, thời gian chạy trung bình 8 giờ; dải giá niêm yết trang nêu là 250.000đ – 1.100.000đ (câu nguyên văn trên trang: &quot;Xe đi Nha Trang - Khánh Hòa từ Sài Gòn giá vé 250000 -&gt; 1100000 VND, từ 00:00 -&gt; 23:59 của 52 hãng xe&quot;). Tiêu đề danh sách của trang hiển thị &quot;55 nhà xe ... 609 chuyến mỗi ngày&quot; — bảng giá bên dưới của trang này ghép cả hai nguồn của trang và gồm 55 nhà xe thực tế xuất hiện (3 hãng chỉ có bảng giá ở trang lọc giường nằm của cùng tuyến). — nguồn: https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-nha-trang-khanh-hoa-129t23591.html (kiểm tra ngày 2026-12-20)</p>
 <p>2. Giá sàn theo chính trang tuyến ngày 20/12/2026: sàn toàn tuyến 250.000đ (Hiếu Vinh — giường nằm, tuyến nối BX Miền Tây - BX Sông Hinh), sàn dòng limousine 250.000đ của Bình Minh Tải, sàn dòng giường nằm 250.000đ của Hiếu Vinh; sàn dòng limousine có đánh giá trung bình 4,2/5 trên 154.274 phản hồi và dòng giường nằm 4,4/5 trên 128.889 phản hồi. Tất cả là giá niêm yết lúc kiểm tra — giá tham khảo, cần xác thực tại bước đặt (ô giá thấp hơn duy nhất của bảng 55 — TheSinhTourist 219.000đ — nằm ở trang lọc giường nằm của cùng tuyến và được cite riêng với nguồn trang lọc). — nguồn: https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-nha-trang-khanh-hoa-129t23591.html (kiểm tra ngày 2026-12-20)</p>
 <p>3. Nhóm giá thấp nhất trong 52 hãng có bảng giá trên trang tuyến (từ 250.000đ đến 260.000đ, kiểm tra 20/12/2026): Bình Minh Tải (Giường nằm 250.000đ · Giường nằm đôi 289.000đ · Limousine 250.000đ); chuyến mẫu 25/12: 300.000đ (gốc 400.000đ), chuyến mẫu cho hoàn; Hiếu Vinh (Giường nằm 250.000đ); chuyến mẫu 25/12: 250.000đ, chuyến mẫu cho hoàn; Năm Rùm (Giường nằm 250.000đ); chuyến mẫu 25/12: 250.000đ, chuyến mẫu cho hoàn; Xe Nhà (Giường nằm 255.000đ · Limousine 382.500đ); chuyến mẫu 25/12: 289.000đ (gốc 340.000đ), chuyến mẫu cho hoàn; Phương Nam (Giường nằm 260.000đ · Limousine 400.000đ); chuyến mẫu 25/12: 260.000đ, chuyến mẫu cho hoàn; Tâm Hạnh (Giường nằm 260.000đ · Limousine 260.000đ); chuyến mẫu 25/12: 260.000đ (gốc 280.000đ), chuyến mẫu cho hoàn. — nguồn: https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-nha-trang-khanh-hoa-129t23591.html (kiểm tra ngày 2026-12-20)</p>
@@ -474,7 +613,13 @@ footer li a { color: #9cc6ef; }
 <p>12. Bối cảnh Tết (dữ kiện lịch sử từ kho nghiên cứu của lane, KHÔNG phải bảng giá Tết 2027): bài hướng dẫn xe khách Việt Nam trên Vietnam Tourism ghi nhận giá vé xe khách dịp Tết và ngày lễ tại Việt Nam có thể tăng gấp 2–3 lần ngày thường và thường hết chỗ trước nhiều tuần; ngày kiểm tra gốc 2026-12-11. — nguồn: https://www.vietnamtourism.com/en/vexere-vietnam-bus-the-complete-guide-to-booking-and-riding-in-2026 (kiểm tra ngày 2026-12-11)</p>
 <p>13. Trạng thái mở bán Tết Đinh Mùi 2027 ghi nhận trong kho nghiên cứu (kiểm tra gốc 2026-12-14, r1 slice): trang vexere.com/vexetet yêu cầu nhập nơi xuất phát, nơi đến và ngày đi để xem kế hoạch bán vé Tết, trong khi trang chủ Vexere treo banner &quot;Đặt vé Tết sớm - Giảm liền đến 25%&quot;; trang tuyến Sài Gòn – Nha Trang kiểm tra 20/12/2026 KHÔNG hiển thị bảng giá Tết 2027 tĩnh nào — mọi mức giá Tết 2027 của tuyến chưa được công bố công khai và sẽ chỉ hiện khi nhập đúng ngày đi trong công cụ đặt vé. — nguồn: https://vexere.com/vexetet (kiểm tra ngày 2026-12-14)</p>
 <p>14. Đối chiếu liên ngôn ngữ (bản hướng dẫn tiếng Anh cùng tuyến của lane, kiểm tra gốc 2026-12-13): trang tuyến tiếng Anh của Vexere cho Sai Gon → Nha Trang khi đó ghi hãng rẻ nhất Nhu Y 78 với 250.000 VND, dải 250.000 – 1.100.000 VND, 53 hãng xe, khoảng 588 chuyến/ngày, quãng đường ~407 km, ~8 giờ — nhất quán với dải 250.000đ – 1.100.000đ mà trang tiếng Việt hiển thị ở lần kiểm tra 20/12/2026; hướng dẫn đầy đủ bằng tiếng Anh: vtm-booking.com/vietnam-tet-2027-bus-guide-en/ (liên kết chéo, không trùng nội dung trang vi). — nguồn: https://vexere.com/en-US/bus-ticket-booking-from-sai-gon-to-nha-trang-khanh-hoa-129t23591.html (kiểm tra ngày 2026-12-13)</p>
+</div>
+</section>
+<section class="doc-sec">
+<div class="sec-head">
 <h2 id="sec-8">Bảng tổng hợp (kiểm tra 20-12-2026)</h2>
+</div>
+<div class="prose">
 <p>Đọc theo cột: dữ kiện | nguồn | ngày kiểm tra.</p>
 <p>Trang tuyến tiếng Việt của Vexere cho tuyến Sài Gòn đi Nha Trang - Khánh Hòa (tên trang hiển thị dấu &quot;Ngày cập nhật: 19/12/2026&quot;) cho khai thác 52 hãng xe theo dữ liệu cấu trúc của chính trang, khoảng 609 chuyến mỗi ngày chạy từ 00:00 đến 23:59, quãng đường 406 km, thời gian chạy trung bình 8 giờ; dải giá niêm yết trang nêu là 250.000đ – 1.100.000đ (câu nguyên văn trên trang: &quot;Xe đi Nha Trang - Khánh Hòa từ Sài Gòn giá vé 250000 -&gt; 1100000 VND, từ 00:00 -&gt; 23:59 của 52 hãng xe&quot;). Tiêu đề danh sách của trang hiển thị &quot;55 nhà xe ... 609 chuyến mỗi ngày&quot; — bảng giá bên dưới của trang này ghép cả hai nguồn của trang và gồm 55 nhà xe thực tế xuất hiện (3 hãng chỉ có bảng giá ở trang lọc giường nằm của cùng tuyến). | https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-nha-trang-khanh-hoa-129t23591.html | 2026-12-20</p>
 <p>Giá sàn theo chính trang tuyến ngày 20/12/2026: sàn toàn tuyến 250.000đ (Hiếu Vinh — giường nằm, tuyến nối BX Miền Tây - BX Sông Hinh), sàn dòng limousine 250.000đ của Bình Minh Tải, sàn dòng giường nằm 250.000đ của Hiếu Vinh; sàn dòng limousine có đánh giá trung bình 4,2/5 trên 154.274 phản hồi và dòng giường nằm 4,4/5 trên 128.889 phản hồi. Tất cả là giá niêm yết lúc kiểm tra — giá tham khảo, cần xác thực tại bước đặt (ô giá thấp hơn duy nhất của bảng 55 — TheSinhTourist 219.000đ — nằm ở trang lọc giường nằm của cùng tuyến và được cite riêng với nguồn trang lọc). | https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-nha-trang-khanh-hoa-129t23591.html | 2026-12-20</p>
@@ -490,6 +635,8 @@ footer li a { color: #9cc6ef; }
 <p>Bối cảnh Tết (dữ kiện lịch sử từ kho nghiên cứu của lane, KHÔNG phải bảng giá Tết 2027): bài hướng dẫn xe khách Việt Nam trên Vietnam Tourism ghi nhận giá vé xe khách dịp Tết và ngày lễ tại Việt Nam có thể tăng gấp 2–3 lần ngày thường và thường hết chỗ trước nhiều tuần; ngày kiểm tra gốc 2026-12-11. | https://www.vietnamtourism.com/en/vexere-vietnam-bus-the-complete-guide-to-booking-and-riding-in-2026 | 2026-12-11</p>
 <p>Trạng thái mở bán Tết Đinh Mùi 2027 ghi nhận trong kho nghiên cứu (kiểm tra gốc 2026-12-14, r1 slice): trang vexere.com/vexetet yêu cầu nhập nơi xuất phát, nơi đến và ngày đi để xem kế hoạch bán vé Tết, trong khi trang chủ Vexere treo banner &quot;Đặt vé Tết sớm - Giảm liền đến 25%&quot;; trang tuyến Sài Gòn – Nha Trang kiểm tra 20/12/2026 KHÔNG hiển thị bảng giá Tết 2027 tĩnh nào — mọi mức giá Tết 2027 của tuyến chưa được công bố công khai và sẽ chỉ hiện khi nhập đúng ngày đi trong công cụ đặt vé. | https://vexere.com/vexetet | 2026-12-14</p>
 <p>Đối chiếu liên ngôn ngữ (bản hướng dẫn tiếng Anh cùng tuyến của lane, kiểm tra gốc 2026-12-13): trang tuyến tiếng Anh của Vexere cho Sai Gon → Nha Trang khi đó ghi hãng rẻ nhất Nhu Y 78 với 250.000 VND, dải 250.000 – 1.100.000 VND, 53 hãng xe, khoảng 588 chuyến/ngày, quãng đường ~407 km, ~8 giờ — nhất quán với dải 250.000đ – 1.100.000đ mà trang tiếng Việt hiển thị ở lần kiểm tra 20/12/2026; hướng dẫn đầy đủ bằng tiếng Anh: vtm-booking.com/vietnam-tet-2027-bus-guide-en/ (liên kết chéo, không trùng nội dung trang vi). | https://vexere.com/en-US/bus-ticket-booking-from-sai-gon-to-nha-trang-khanh-hoa-129t23591.html | 2026-12-13</p>
+</div>
+</section>
 </main>
 <footer>
 <div class="col">
@@ -520,5 +667,8 @@ footer li a { color: #9cc6ef; }
 <p class="credit">© 2026 VTM Booking</p>
 </div>
 </footer>
+<div class="sticky-bar" role="group" aria-label="Đặt vé nhanh">
+<a class="sb-main" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">Vexere - Đặt vé online trên Web</a>
+</div>
 </body>
 </html>
