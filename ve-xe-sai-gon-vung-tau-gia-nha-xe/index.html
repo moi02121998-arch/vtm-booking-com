@@ -18,7 +18,7 @@
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://vtm-booking.com/ve-xe-sai-gon-vung-tau-gia-nha-xe/">
-<meta name="generated-at" content="2026-12-22T15:21:59.188Z">
+<meta name="generated-at" content="2026-12-22T15:36:41.032Z">
 <title>Vé xe Sài Gòn đi Vũng Tàu giá bao nhiêu? Bảng giá 15 nhà xe (Hoa Mai, Toàn Thắng, Phương Trang...) &amp; đặt ở đâu (cập nhật 20/12/2026)</title>
 <style>:root {
   color-scheme: light dark;
@@ -404,6 +404,31 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
     .cta-card { transition: box-shadow var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out); }
     .cta-card:hover { box-shadow: var(--shadow-2); transform: translateY(-0.25rem); }
     .cta-card:active { transform: translateY(1px); }
+    /* CN button anatomy (smzdm/qunar study, research/design-references-2026-12-22-cn.md):
+       the action is a warm GRADIENT pill with white bold text and a built-in chevron —
+       the eye lands on it before anything else on the card. Ours stays token-only
+       (accent -> accent-strong), min tap height kept, transform-only motion. */
+    .cta-btn, .sb-main {
+      background: linear-gradient(135deg, var(--accent) 0%, var(--accent-strong) 100%);
+      border-color: transparent;
+      transition: filter var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out);
+    }
+    .cta-btn:hover, .sb-main:hover {
+      filter: brightness(1.06);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-2);
+    }
+    .cta-btn:active, .sb-main:active { transform: translateY(1px); filter: brightness(0.97); }
+    .cta-btn::after, .sb-main::after {
+      content: '';
+      width: 0.45em; height: 0.45em; margin-left: 0.5rem;
+      border-right: 2px solid currentColor; border-bottom: 2px solid currentColor;
+      transform: rotate(-45deg);
+    }
+    /* Image hover zoom (B4): the only photo motion on the page — slow scale inside
+       the already-clipped frame; the frame never changes size, CLS stays 0. */
+    .fig-frame .soul-art { transition: transform var(--dur-slow) var(--ease-out-soft); }
+    .fig-frame:hover .soul-art { transform: scale(1.04); }
   }
 }
 @supports (animation-timeline: view()) {
