@@ -18,7 +18,7 @@
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://vtm-booking.com/ve-xe-ha-noi-di-thai-binh/">
-<meta name="generated-at" content="2026-12-22T11:22:47.220Z">
+<meta name="generated-at" content="2026-12-22T15:21:59.188Z">
 <title>Vé xe Hà Nội đi Thái Bình: 4 nhà xe trên Vexere (Thanh Bình Hải Âu, Phiệt Học, X.E Việt Nam, Hồng Kông), giá &amp; điểm đón (cập nhật 14/12/2026)</title>
 <style>:root {
   color-scheme: light dark;
@@ -41,6 +41,19 @@
   --radius: 12px;
   --measure: 68ch;
   --col: 760px;
+  /* Soul pass 2026-12-22 (brief design-soul-22-12): motion + imagery tokens,
+     values copied verbatim from design/tokens.css v1.1 sections 6-7 so the site
+     sheet and the approved design data speak one motion language. */
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+  --dur-slow: 400ms;
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --ease-out-soft: cubic-bezier(0.16, 1, 0.3, 1);
+  --motion-distance: 0.75rem;
+  --motion-distance-sm: 0.375rem;
+  --motion-stagger: 70ms;
+  --radius-img: 1rem;
+  --ratio-wide: 16 / 9;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -369,7 +382,44 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
   .cta-card:hover { box-shadow: var(--shadow-2); }
   .fare-table tbody tr:hover { background: var(--bg); }
   .cta-primary:hover .cta-btn, .sb-main:hover { background: var(--accent-strong); border-color: var(--accent-strong); }
-}</style>
+}
+/* --- soul layer (2026-12-22, brief design-soul-22-12; owner chat: motion +
+   real imagery from the local Qwen-Image engine). CSS-only, zero scripts.
+   TRANSFORM-ONLY entrances: opacity never gates text, so a frozen-render
+   engine (Googlebot, a headless screenshot) sees every word at frame zero;
+   the one opacity fade is reserved for decorative art. Entrance lives only
+   under prefers-reduced-motion: no-preference; the scroll reveal only under
+   @supports (animation-timeline: view()); every other engine paints the
+   finished layout (fill-mode backwards hands the element back to its own
+   rules when the animation ends — never forwards). Motion never carries
+   information, nothing loops, so WCAG 2.2.2 is never triggered. */
+@media (prefers-reduced-motion: no-preference) {
+  .rise { animation: rise var(--dur-slow) var(--ease-out-soft) backwards; }
+  .rise-sm { animation: rise-sm var(--dur-slow) var(--ease-out-soft) backwards; }
+  @keyframes rise{from{transform:translateY(var(--motion-distance))}to{transform:none}}
+  @keyframes rise-sm{from{transform:translateY(var(--motion-distance-sm))}to{transform:none}}
+  .sticky-bar { animation: sb-in var(--dur-slow) var(--ease-out-soft) 280ms backwards; }
+  @keyframes sb-in { from { transform: translateY(100%); } to { transform: none; } }
+  @media (hover: hover) {
+    .cta-card { transition: box-shadow var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out); }
+    .cta-card:hover { box-shadow: var(--shadow-2); transform: translateY(-0.25rem); }
+    .cta-card:active { transform: translateY(1px); }
+  }
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .fig.reveal { animation: fig-reveal linear backwards; animation-timeline: view(); animation-range: entry 0% entry 60%; }
+    @keyframes fig-reveal { from { transform: translateY(var(--motion-distance)); } to { transform: none; } }
+  }
+}
+/* Decorative figure frame (soul imagery): the art fills its own box, text
+   never sits on the picture, and the caption says what it is. */
+.fig { margin: 1.4rem 0 1.6rem; }
+.fig-frame { border-radius: var(--radius-img); overflow: hidden; border: 1px solid var(--border); }
+.fig-frame .soul-art { display: block; width: 100%; height: auto; aspect-ratio: var(--ratio-wide); object-fit: cover; }
+.fig-cap { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 0.55rem; font-size: 0.82rem; line-height: 1.45; color: var(--muted); }
+.fig-cap .chip-demo { display: inline-flex; align-items: center; padding: 0.1rem 0.55rem; border-radius: 999px; border: 1px dashed var(--border); color: var(--muted); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.02em; }
+@media print { .rise, .rise-sm, .fig.reveal, .sticky-bar { animation: none; } }</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Vé xe Hà Nội đi Thái Bình: 4 nhà xe trên Vexere (Thanh Bình Hải Âu, Phiệt Học, X.E Việt Nam, Hồng Kông), giá \u0026 điểm đón (cập nhật 14/12/2026)","datePublished":"2026-12-14","description":"So sánh 4 nhà xe Hà Nội đi Thái Bình trên Vexere (kiểm tra 14/12/2026): Thanh Bình Hải Âu 150.000đ, Phiệt Học 170.000đ, X.E Việt Nam 180.000đ, Hồng Kông từ 270.000đ (giá tham khảo). Phân biệt Xe Hải Âu vs Thanh Bình Hải Âu, so sánh limousine và ghế ngồi, điểm đón và bối cảnh Tết 2027.","inLanguage":"vi","mainEntityOfPage":"https://vtm-booking.com/ve-xe-ha-noi-di-thai-binh/"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://vtm-booking.com/"},{"@type":"ListItem","position":2,"name":"Vé xe Hà Nội đi Thái Bình: 4 nhà xe trên Vexere (Thanh Bình Hải Âu, Phiệt Học, X.E Việt Nam, Hồng Kông), giá \u0026 điểm đón (cập nhật 14/12/2026)","item":"https://vtm-booking.com/ve-xe-ha-noi-di-thai-binh/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Xe Hải Âu có chạy tuyến Hà Nội – Thái Bình trên Vexere không?","acceptedAnswer":{"@type":"Answer","text":"Tại ngày kiểm tra 14/12/2026, trang hãng \"Xe Hải Âu\" trên Vexere (chủ yếu chạy tuyến Hà Nội – Hải Phòng) hiển thị 0 chuyến cho chặng Hà Nội – Thái Bình và BX Gia Lâm – Thái Bình. Tuyến xuất phát từ Phòng chờ Hải Âu (Bến xe Gia Lâm, số 9 Ngô Gia Khảm) về Quầy vé Hải Âu (Bến xe Thái Bình) đang được mở bán dưới tên \"Thanh Bình Hải Âu\" (tự xưng \"Nhà xe Hải Âu Thanh Bình\"), giá ngày thường 150.000đ/vé, 12 chuyến/ngày."}},{"@type":"Question","name":"Vé xe Hà Nội đi Thái Bình giá bao nhiêu — đi limousine hay ghế ngồi?","acceptedAnswer":{"@type":"Answer","text":"Theo kiểm tra trực tiếp trên Vexere ngày 14/12/2026 (giá ngày thường): ghế ngồi 16 chỗ Thanh Bình Hải Âu rẻ nhất 150.000đ/vé (từ BX Gia Lâm); limousine 11 chỗ gồm Phiệt Học 170.000đ/vé (96 chuyến/ngày, 4,9/5) và X.E Việt Nam 180.000đ/vé (90 chuyến/ngày, 4,8/5); Hồng Kông chạy xe Limogreen 6 chỗ có mức ưu đãi đặt sớm 270.000đ (nội thành, gốc 300.000đ) và 350.000đ (từ Sân bay Nội Bài, gốc 400.000đ) — giá tham khảo, xác thực tại bước đặt."}},{"@type":"Question","name":"Nên đón xe ở đâu tại Hà Nội (Gia Lâm, Cầu Giấy, Giáp Bát, Hà Đông, Nội Bài)?","acceptedAnswer":{"@type":"Answer","text":"Gia Lâm/Long Biên: Thanh Bình Hải Âu tại BX Gia Lâm (Phòng chờ Hải Âu). Cầu Giấy/Mỹ Đình/Yên Hòa: Phiệt Học (88 Trương Công Giai; Ngã 3 Tú Mỡ – Nguyễn Quốc Trị) hoặc X.E Việt Nam (31A Nguyễn Quốc Trị). Đống Đa/Hai Bà Trưng/Hoàng Mai/Giáp Bát: Phiệt Học (Số 2 phố Vọng, 352 Giải Phóng, VP 468 Trần Khát Chân, CC N9 KĐT Đồng Tàu), X.E Việt Nam (72 Phố Vọng) hoặc Hồng Kông (Cafe Nhất Long, CC N5 KĐT Đồng Tàu). Hà Đông: X.E Việt Nam (Hồ Gươm Plaza 104 Trần Phú). Sân bay Nội Bài: Hồng Kông (Ga Nội Địa Cột E5 Tầng 1, chuyến 12:30)."}},{"@type":"Question","name":"Giá trong bài có phải giá vé Tết Đinh Mùi 2027 không, đặt vé ở đâu?","acceptedAnswer":{"@type":"Answer","text":"Không — toàn bộ giá 150.000đ – 350.000đ trong bảng là giá ngày thường quan sát ngày 14/12/2026. Tại ngày kiểm tra, Vexere chưa hiển thị bảng giá tĩnh dịp Tết 2027 cho tuyến Hà Nội – Thái Bình (trang vexere.com/vexetet yêu cầu chọn tuyến và ngày đi cụ thể). Bạn có thể tra chuyến và đặt trực tuyến qua thẻ Vexere ở đầu bài (liên kết tiếp thị) hoặc các đường dẫn tuyến Vexere trực tiếp ở phần Nguồn cuối trang, và nhớ xác thực giá cuối cùng tại bước đặt."}}]}</script>
@@ -394,10 +444,16 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 <p class="answer-date">Cập nhật: 14-12-2026</p>
 </div>
 <h1>Vé xe Hà Nội đi Thái Bình: nhà xe nào (Hải Âu, limousine), giá bao nhiêu, đặt ở đâu?</h1>
-<div class="answer-panel">
+<div class="answer-panel rise">
 <p class="lead">Tại ngày kiểm tra 14/12/2026, tuyến Hà Nội – Thái Bình trên Vexere chỉ có 4 nhà xe mở bán trực tuyến (~207 chuyến/ngày, ~119 km, ~2 giờ, không có xe giường nằm). Lưu ý quan trọng cho người tìm &#39;xe Hải Âu&#39;: trang Xe Hải Âu ghi 0 chuyến Hà Nội – Thái Bình, còn tuyến xuất phát từ Phòng chờ Hải Âu (BX Gia Lâm) đang bán dưới tên Thanh Bình Hải Âu — ghế ngồi 16 chỗ rẻ nhất tuyến 150.000đ (12 chuyến/ngày). Nhóm limousine 11 chỗ gồm Phiệt Học 170.000đ (96 chuyến/ngày, 4,9/5) và X.E Việt Nam 180.000đ (90 chuyến/ngày, 4,8/5); Hồng Kông chạy xe Limogreen 6 chỗ có ưu đãi đặt sớm 270.000đ–350.000đ (giá gốc 300.000đ–400.000đ; giá tham khảo, xác thực tại bước đặt). Toàn bộ mức giá trên là giá ngày thường tháng 12/2026, không phải bảng giá Tết Đinh Mùi 2027 — đặt vé và kiểm tra giá theo ngày cụ thể trên Vexere.</p>
 </div>
 </section>
+<figure class="fig fig-hero reveal">
+<div class="fig-frame">
+<img class="soul-art" src="/img/coastal-road-moon-1344.webp" alt="" aria-hidden="true" width="1344" height="768" loading="lazy" decoding="async">
+</div>
+<figcaption class="fig-cap"><span class="chip-demo">Ảnh minh họa</span><span>Cung đường về đêm — hình minh họa do VTM Booking tự dựng, không phải ảnh chụp tuyến thật (22-12-2026).</span></figcaption>
+</figure>
 <aside class="card-cta" aria-label="Đặt vé">
 <a class="cta-card cta-primary" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">
 <span class="cta-kicker">Đặt vé</span>
@@ -408,7 +464,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </aside>
 <p class="page-disclosure">Trang này có chứa liên kết tiếp thị (affiliate) tới Vexere (thẻ đặt vé phía trên); VTM Booking có thể nhận hoa hồng khi bạn đặt vé qua liên kết mà không phát sinh thêm chi phí cho bạn. Toàn bộ giá vé dưới đây là giá ngày thường quan sát ngày 14/12/2026 (không phải bảng giá Tết Đinh Mùi 2027); các mức ưu đãi đặt sớm hoặc chương trình khuyến mãi luân phiên là giá tham khảo, xác thực tại bước đặt.</p>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-1">Tổng quan tuyến Hà Nội đi Thái Bình trên Vexere (kiểm tra 14/12/2026)</h2>
 </div>
 <ul class="facts-grid">
@@ -436,7 +492,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-2">Tìm &quot;xe Hải Âu Hà Nội Thái Bình&quot;: phân biệt Xe Hải Âu và Thanh Bình Hải Âu</h2>
 </div>
 <div class="prose">
@@ -450,7 +506,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </aside>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-3">Bảng giá 4 nhà xe Hà Nội đi Thái Bình (quan sát ngày 14/12/2026)</h2>
 </div>
 <div class="prose">
@@ -468,7 +524,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-4">So sánh Limousine và Ghế ngồi: nên chọn loại nào?</h2>
 </div>
 <div class="prose">
@@ -490,7 +546,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-5">Chọn nhà xe theo điểm đón tại Hà Nội</h2>
 </div>
 <div class="prose">
@@ -503,7 +559,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-6">Bối cảnh về quê Tết Đinh Mùi 2027 và lưu ý đặt vé an toàn</h2>
 </div>
 <div class="prose">
@@ -518,7 +574,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </aside>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-7">Câu hỏi thường gặp</h2>
 </div>
 <div class="faq">
@@ -549,7 +605,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-8">Dữ kiện có nguồn (kiểm tra ngày 14-12-2026)</h2>
 </div>
 <div class="prose">
@@ -569,7 +625,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-9">Bảng tổng hợp (kiểm tra 14-12-2026)</h2>
 </div>
 <div class="prose">

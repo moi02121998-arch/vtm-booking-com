@@ -18,7 +18,7 @@
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://vtm-booking.com/ve-xe-sai-gon-phan-thiet-gia-nha-xe/">
-<meta name="generated-at" content="2026-12-22T11:22:47.220Z">
+<meta name="generated-at" content="2026-12-22T15:21:59.188Z">
 <title>Vé xe Sài Gòn đi Phan Thiết: giá, giờ, giường đôi &amp; nhà xe (quan sát 20/12/2026)</title>
 <style>:root {
   color-scheme: light dark;
@@ -41,6 +41,19 @@
   --radius: 12px;
   --measure: 68ch;
   --col: 760px;
+  /* Soul pass 2026-12-22 (brief design-soul-22-12): motion + imagery tokens,
+     values copied verbatim from design/tokens.css v1.1 sections 6-7 so the site
+     sheet and the approved design data speak one motion language. */
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+  --dur-slow: 400ms;
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --ease-out-soft: cubic-bezier(0.16, 1, 0.3, 1);
+  --motion-distance: 0.75rem;
+  --motion-distance-sm: 0.375rem;
+  --motion-stagger: 70ms;
+  --radius-img: 1rem;
+  --ratio-wide: 16 / 9;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -369,7 +382,44 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
   .cta-card:hover { box-shadow: var(--shadow-2); }
   .fare-table tbody tr:hover { background: var(--bg); }
   .cta-primary:hover .cta-btn, .sb-main:hover { background: var(--accent-strong); border-color: var(--accent-strong); }
-}</style>
+}
+/* --- soul layer (2026-12-22, brief design-soul-22-12; owner chat: motion +
+   real imagery from the local Qwen-Image engine). CSS-only, zero scripts.
+   TRANSFORM-ONLY entrances: opacity never gates text, so a frozen-render
+   engine (Googlebot, a headless screenshot) sees every word at frame zero;
+   the one opacity fade is reserved for decorative art. Entrance lives only
+   under prefers-reduced-motion: no-preference; the scroll reveal only under
+   @supports (animation-timeline: view()); every other engine paints the
+   finished layout (fill-mode backwards hands the element back to its own
+   rules when the animation ends — never forwards). Motion never carries
+   information, nothing loops, so WCAG 2.2.2 is never triggered. */
+@media (prefers-reduced-motion: no-preference) {
+  .rise { animation: rise var(--dur-slow) var(--ease-out-soft) backwards; }
+  .rise-sm { animation: rise-sm var(--dur-slow) var(--ease-out-soft) backwards; }
+  @keyframes rise{from{transform:translateY(var(--motion-distance))}to{transform:none}}
+  @keyframes rise-sm{from{transform:translateY(var(--motion-distance-sm))}to{transform:none}}
+  .sticky-bar { animation: sb-in var(--dur-slow) var(--ease-out-soft) 280ms backwards; }
+  @keyframes sb-in { from { transform: translateY(100%); } to { transform: none; } }
+  @media (hover: hover) {
+    .cta-card { transition: box-shadow var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out); }
+    .cta-card:hover { box-shadow: var(--shadow-2); transform: translateY(-0.25rem); }
+    .cta-card:active { transform: translateY(1px); }
+  }
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .fig.reveal { animation: fig-reveal linear backwards; animation-timeline: view(); animation-range: entry 0% entry 60%; }
+    @keyframes fig-reveal { from { transform: translateY(var(--motion-distance)); } to { transform: none; } }
+  }
+}
+/* Decorative figure frame (soul imagery): the art fills its own box, text
+   never sits on the picture, and the caption says what it is. */
+.fig { margin: 1.4rem 0 1.6rem; }
+.fig-frame { border-radius: var(--radius-img); overflow: hidden; border: 1px solid var(--border); }
+.fig-frame .soul-art { display: block; width: 100%; height: auto; aspect-ratio: var(--ratio-wide); object-fit: cover; }
+.fig-cap { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 0.55rem; font-size: 0.82rem; line-height: 1.45; color: var(--muted); }
+.fig-cap .chip-demo { display: inline-flex; align-items: center; padding: 0.1rem 0.55rem; border-radius: 999px; border: 1px dashed var(--border); color: var(--muted); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.02em; }
+@media print { .rise, .rise-sm, .fig.reveal, .sticky-bar { animation: none; } }</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Vé xe Sài Gòn đi Phan Thiết: giá, giờ, giường đôi \u0026 nhà xe (quan sát 20/12/2026)","datePublished":"2026-12-20","description":"Bảng giá 40 nhà xe Sài Gòn đi Phan Thiết kiểm tra trực tiếp trên Vexere ngày 20/12/2026 (dải 140.000đ – 1.200.000đ, ~729 chuyến/ngày, 180 km, ~4,2 giờ; sàn 140.000đ Cao Lâm; giường nằm đôi 200.000đ – 920.000đ), giờ chạy và giá Tâm Hạnh 160.000đ, Hạnh Cafe 150.000đ, Phương Trang (FUTA Bus Lines) 245.000đ, và trạng thái vé Tết 2027 \"vẫn chưa được công bố\".","inLanguage":"vi","mainEntityOfPage":"https://vtm-booking.com/ve-xe-sai-gon-phan-thiet-gia-nha-xe/"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://vtm-booking.com/"},{"@type":"ListItem","position":2,"name":"Vé xe Sài Gòn đi Phan Thiết: giá, giờ, giường đôi \u0026 nhà xe (quan sát 20/12/2026)","item":"https://vtm-booking.com/ve-xe-sai-gon-phan-thiet-gia-nha-xe/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Vé xe Sài Gòn đi Phan Thiết giá bao nhiêu tiền?","acceptedAnswer":{"@type":"Answer","text":"Kiểm tra trực tiếp trang tuyến tiếng Việt của Vexere ngày 20/12/2026: dải giá niêm yết 140.000đ – 1.200.000đ cho 4 dòng xe, giá trung bình toàn tuyến 670.000đ. Sàn toàn tuyến 140.000đ (Cao Lâm Limousine — giường nằm 140.000đ, limousine 140.000đ theo dữ liệu cấu trúc; ô ghế ngồi của hãng trong bảng giá là 200.000đ), Hạnh Cafe - Hà Phương Limousine 150.000đ, Tâm Hạnh 160.000đ, Phương Trang 245.000đ; ô cao nhất bảng 1.200.000đ (Evo Go, xe 4 chỗ). Mức giảm là giá khuyến mãi — giá tham khảo, xác thực tại bước đặt."}},{"@type":"Question","name":"Giường nằm đôi (phòng đôi riêng tư) Sài Gòn đi Phan Thiết giá bao nhiêu, hãng nào có?","acceptedAnswer":{"@type":"Answer","text":"Ngày 20/12/2026 có 12 hãng khai thác dòng giường nằm đôi với ~48 chuyến/ngày (8:00 – 23:50), sàn dòng 200.000đ: HM Happycar 200.000đ, Lâm Cường 220.000đ, Trọng Thủy Limousine 430.000đ, Mai Quyên 450.000đ, Mười Phương Express và Tân Phước Thành 500.000đ, Bốn Luyện Express 522.500đ, Trung Thành 550.000đ, Bình Tâm 554.600đ, Trung Nga (Nghệ An) 800.000đ, Mạnh Hùng 850.000đ, Thảo Mạnh Hùng 920.000đ (dải 200.000đ – 920.000đ; giá trung bình trang lọc ghi 615.000đ). Giờ chuyến đôi từng hãng xem bảng ở mục giường nằm đôi; giá tham khảo, xác thực tại bước đặt."}},{"@type":"Question","name":"Đi xe hãng nào tốt: Tâm Hạnh, Hạnh Cafe có còn chạy không, FUTA (Phương Trang) giá bao nhiêu?","acceptedAnswer":{"@type":"Answer","text":"Ngày 20/12/2026 cả hai hãng đều CÓ mặt trên trang tuyến: Tâm Hạnh giường nằm/limousine 160.000đ, 10 chuyến/ngày 07:30 – 22:30, 4,8/5 (135 đánh giá); Hạnh Cafe - Hà Phương Limousine giường nằm 150.000đ (ghế ngồi 160.000đ, limousine 150.000đ), nhiều chuyến qua Mũi Né, 4,7/5 (10.162 đánh giá). Truy vấn \"futa\": không có hãng tên FUTA trên trang tuyến — tên trong danh sách là Phương Trang (giường nằm/ghế ngồi/limousine 245.000đ, 4,8/5 trên 5.979 đánh giá); trang liên hệ futabus.vn (kiểm tra 19/12/2026) xác nhận danh tính \"Phương Trang - FUTA Bus Lines\", tổng đài 1900 6067. Hãng có nhiều đánh giá nhất trong bảng 40 nhà xe là Liên Hưng (4,4/5 trên 15.174 đánh giá, giường nằm/limousine 250.000đ)."}},{"@type":"Question","name":"Xe Sài Gòn Phan Thiết đi mấy giờ một chuyến, mất bao lâu?","acceptedAnswer":{"@type":"Answer","text":"Kiểm tra ngày 20/12/2026: khoảng 729 chuyến/ngày rải từ 00:00 đến 23:59 (FAQ trang: sớm nhất 0:00 của Evo Go; muộn nhất 23:59 — FAQ ghi Evo Go, dữ liệu cấu trúc ghi Phương Trang: hai cách tổng hợp cùng nguồn). Quãng đường ~180 km, thời gian chạy trung bình ~4,2 giờ theo trang; các chuyến mẫu trực tiếp Sài Gòn → Phan Thiết trong danh sách 25/12 chạy khoảng 2,5 – 4,5 giờ (Cao Lâm 03:30 và Hạnh Cafe 21:00 đều 2,5 giờ). Tính theo từng hãng: Tâm Hạnh 10 giờ/ngày, Hạnh Cafe dải 02:00 – 23:30, Phương Trang trải 06:00 – 23:59 — chọn ban đêm để kịp bãi biển sáng sớm."}},{"@type":"Question","name":"Đặt vé xe Sài Gòn đi Phan Thiết ở đâu, có đặt online được không?","acceptedAnswer":{"@type":"Answer","text":"Đặt online trực tiếp trên trang tuyến Sài Gòn → Phan Thiết của Vexere (liên kết đặt ở cuối trang này, gắn utm_source=growup-w6 để lane đo lường) — chọn nhà xe, chuyến và điểm đón rồi thanh toán online; Vexere hỗ trợ \"Thêm ngày về\" nếu muốn khóa cả hai chiều. Trang nêu hotline đặt vé 1900 888684; riêng hãng Phương Trang/FUTA có tổng đài riêng 1900 6067 (futabus.vn, kiểm tra 19/12/2026). Giá hiển thị là giá niêm yết lúc kiểm tra 20/12/2026; mức khuyến mãi biến động theo chuyến/giờ — xác thực lại tại bước đặt. Muốn so giá với tuyến khác, xem bảng so sánh tại vtm-booking.com/ve-xe-re-so-sanh-gia-nha-xe/."}},{"@type":"Question","name":"Giá vé xe Tết 2027 Sài Gòn đi Phan Thiết đã có chưa? Xe đi Phan Thiết Đà Lạt tra ở đâu?","acceptedAnswer":{"@type":"Answer","text":"Chưa có bảng giá Tết 2027 công khai cho tuyến này (nguyên văn trang tuyến ngày 20/12/2026: \"Vé xe tết 2027 từ Sài Gòn đi Phan Thiết vẫn chưa được công bố\"); riêng Phương Trang/FUTA đã mở đăng ký giữ chỗ Tết từ 17/12/2026 (chưa công bố giá tạm ứng/phí giữ chỗ; giá chính thức chờ cơ quan có thẩm quyền — nguồn futabus.vn 16/12/2026), lịch sử cho thấy giá dịp Tết có thể gấp 2–3 lần ngày thường. Còn cặp tuyến \"Phan Thiết – Đà Lạt\" (truy vấn \"xe đi phan thiết đà lạt\") là tuyến khác với trang này và chưa có bài riêng trên VTM Booking tại ngày viết — tra giá trực tiếp bằng công cụ đặt vé theo đúng cặp điểm đi – đến; tham khảo thêm hướng dẫn Sài Gòn – Đà Lạt tại vtm-booking.com/ve-xe-sai-gon-da-lat-gia-nha-xe/."}}]}</script>
@@ -394,10 +444,16 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 <p class="answer-date">Cập nhật: 20-12-2026</p>
 </div>
 <h1>Vé xe Sài Gòn đi Phan Thiết giá bao nhiêu, giờ nào, hãng nào (Tâm Hạnh, Hạnh Cafe, FUTA...) và giường nằm đôi giá bao nhiêu?</h1>
-<div class="answer-panel">
+<div class="answer-panel rise">
 <p class="lead">Kiểm tra trực tiếp trang tuyến Sài Gòn – Phan Thiết của Vexere ngày 2026-12-20 (dấu cập nhật nguồn 19/12/2026): 39 hãng xe theo dữ liệu cấu trúc (bảng giá dưới gồm 40 nhà xe thực tế có ô giá), ~729 chuyến/ngày 00:00–23:59, 180 km, ~4,2 giờ, dải giá 140.000đ – 1.200.000đ; sàn toàn tuyến 140.000đ (Cao Lâm Limousine), sàn giường nằm đôi 200.000đ (HM Happycar), dải giường nằm đôi 200.000đ – 920.000đ; Tâm Hạnh 160.000đ với 10 chuyến/ngày, Hạnh Cafe - Hà Phương Limousine 150.000đ, Phương Trang (FUTA Bus Lines theo futabus.vn) 245.000đ; vé Tết 2027 tuyến này &quot;vẫn chưa được công bố&quot; (nguyên văn trang); mọi giá là giá tham khảo — xác thực tại bước đặt.</p>
 </div>
 </section>
+<figure class="fig fig-hero reveal">
+<div class="fig-frame">
+<img class="soul-art" src="/img/coastal-road-moon-1344.webp" alt="" aria-hidden="true" width="1344" height="768" loading="lazy" decoding="async">
+</div>
+<figcaption class="fig-cap"><span class="chip-demo">Ảnh minh họa</span><span>Cung đường về đêm — hình minh họa do VTM Booking tự dựng, không phải ảnh chụp tuyến thật (22-12-2026).</span></figcaption>
+</figure>
 <aside class="card-cta" aria-label="Đặt vé">
 <a class="cta-card cta-primary" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">
 <span class="cta-kicker">Đặt vé</span>
@@ -408,7 +464,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </aside>
 <p class="page-disclosure">Trang này có chứa liên kết tiếp thị (affiliate); VTM Booking có thể nhận hoa hồng khi bạn đặt vé qua liên kết mà không làm tăng giá vé. Mọi mức giá, số chuyến và đánh giá đều được kiểm tra trực tiếp ngày 20/12/2026 trên nguồn công khai (nguồn tự ghi &quot;Ngày cập nhật: 19/12/2026&quot;; xem mục nguồn cuối trang); giá khuyến mãi có thể thay đổi theo giờ và ngày đi — hãy xác thực lại tại bước đặt.</p>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-1">Tổng quan tuyến Sài Gòn – Phan Thiết (kiểm tra ngày 20/12/2026)</h2>
 </div>
 <ul class="facts-grid">
@@ -436,7 +492,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-2">Bảng giá 40 nhà xe Sài Gòn đi Phan Thiết (Vexere, kiểm tra 20/12/2026)</h2>
 </div>
 <div class="prose">
@@ -491,7 +547,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-3">Tâm Hạnh Sài Gòn đi Phan Thiết: giá, giờ chạy (kiểm tra 20/12/2026)</h2>
 </div>
 <div class="prose">
@@ -515,7 +571,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-4">Hạnh Cafe Sài Gòn đi Phan Thiết: giá, giờ chạy (kiểm tra 20/12/2026)</h2>
 </div>
 <div class="prose">
@@ -539,7 +595,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-5">FUTA trên tuyến Sài Gòn – Phan Thiết: Phương Trang giá bao nhiêu (kiểm tra 20/12/2026)</h2>
 </div>
 <div class="prose">
@@ -560,7 +616,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-6">Giường nằm đôi Sài Gòn đi Phan Thiết: 200.000đ – 920.000đ (kiểm tra 20/12/2026)</h2>
 </div>
 <div class="prose">
@@ -582,7 +638,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-7">Giá vé Tết 2027 Sài Gòn – Phan Thiết: vẫn chưa được công bố (bối cảnh tham khảo)</h2>
 </div>
 <div class="prose">
@@ -595,7 +651,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </aside>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-8">Câu hỏi thường gặp khi mua vé xe Sài Gòn – Phan Thiết</h2>
 </div>
 <div class="faq">
@@ -638,7 +694,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-9">English summary: Saigon – Phan Thiet bus tickets (checked Dec 20, 2026)</h2>
 </div>
 <div class="prose">
@@ -648,7 +704,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-10">Dữ kiện có nguồn (kiểm tra ngày 20-12-2026)</h2>
 </div>
 <div class="prose">
@@ -670,7 +726,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-11">Bảng tổng hợp (kiểm tra 20-12-2026)</h2>
 </div>
 <div class="prose">

@@ -18,7 +18,7 @@
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://vtm-booking.com/ve-xe-ha-noi-di-ha-giang/">
-<meta name="generated-at" content="2026-12-22T11:22:47.220Z">
+<meta name="generated-at" content="2026-12-22T15:21:59.188Z">
 <title>Vé xe Hà Nội đi Hà Giang: giá, giờ, giường nằm &amp; limousine (quan sát 15/12/2026)</title>
 <style>:root {
   color-scheme: light dark;
@@ -41,6 +41,19 @@
   --radius: 12px;
   --measure: 68ch;
   --col: 760px;
+  /* Soul pass 2026-12-22 (brief design-soul-22-12): motion + imagery tokens,
+     values copied verbatim from design/tokens.css v1.1 sections 6-7 so the site
+     sheet and the approved design data speak one motion language. */
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+  --dur-slow: 400ms;
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --ease-out-soft: cubic-bezier(0.16, 1, 0.3, 1);
+  --motion-distance: 0.75rem;
+  --motion-distance-sm: 0.375rem;
+  --motion-stagger: 70ms;
+  --radius-img: 1rem;
+  --ratio-wide: 16 / 9;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -369,7 +382,44 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
   .cta-card:hover { box-shadow: var(--shadow-2); }
   .fare-table tbody tr:hover { background: var(--bg); }
   .cta-primary:hover .cta-btn, .sb-main:hover { background: var(--accent-strong); border-color: var(--accent-strong); }
-}</style>
+}
+/* --- soul layer (2026-12-22, brief design-soul-22-12; owner chat: motion +
+   real imagery from the local Qwen-Image engine). CSS-only, zero scripts.
+   TRANSFORM-ONLY entrances: opacity never gates text, so a frozen-render
+   engine (Googlebot, a headless screenshot) sees every word at frame zero;
+   the one opacity fade is reserved for decorative art. Entrance lives only
+   under prefers-reduced-motion: no-preference; the scroll reveal only under
+   @supports (animation-timeline: view()); every other engine paints the
+   finished layout (fill-mode backwards hands the element back to its own
+   rules when the animation ends — never forwards). Motion never carries
+   information, nothing loops, so WCAG 2.2.2 is never triggered. */
+@media (prefers-reduced-motion: no-preference) {
+  .rise { animation: rise var(--dur-slow) var(--ease-out-soft) backwards; }
+  .rise-sm { animation: rise-sm var(--dur-slow) var(--ease-out-soft) backwards; }
+  @keyframes rise{from{transform:translateY(var(--motion-distance))}to{transform:none}}
+  @keyframes rise-sm{from{transform:translateY(var(--motion-distance-sm))}to{transform:none}}
+  .sticky-bar { animation: sb-in var(--dur-slow) var(--ease-out-soft) 280ms backwards; }
+  @keyframes sb-in { from { transform: translateY(100%); } to { transform: none; } }
+  @media (hover: hover) {
+    .cta-card { transition: box-shadow var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out); }
+    .cta-card:hover { box-shadow: var(--shadow-2); transform: translateY(-0.25rem); }
+    .cta-card:active { transform: translateY(1px); }
+  }
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .fig.reveal { animation: fig-reveal linear backwards; animation-timeline: view(); animation-range: entry 0% entry 60%; }
+    @keyframes fig-reveal { from { transform: translateY(var(--motion-distance)); } to { transform: none; } }
+  }
+}
+/* Decorative figure frame (soul imagery): the art fills its own box, text
+   never sits on the picture, and the caption says what it is. */
+.fig { margin: 1.4rem 0 1.6rem; }
+.fig-frame { border-radius: var(--radius-img); overflow: hidden; border: 1px solid var(--border); }
+.fig-frame .soul-art { display: block; width: 100%; height: auto; aspect-ratio: var(--ratio-wide); object-fit: cover; }
+.fig-cap { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 0.55rem; font-size: 0.82rem; line-height: 1.45; color: var(--muted); }
+.fig-cap .chip-demo { display: inline-flex; align-items: center; padding: 0.1rem 0.55rem; border-radius: 999px; border: 1px dashed var(--border); color: var(--muted); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.02em; }
+@media print { .rise, .rise-sm, .fig.reveal, .sticky-bar { animation: none; } }</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Vé xe Hà Nội đi Hà Giang: giá, giờ, giường nằm \u0026 limousine (quan sát 15/12/2026)","datePublished":"2026-12-15","description":"Giá vé xe Hà Nội đi Hà Giang quan sát 15/12/2026 trên Vexere: 23 nhà xe, ~147 chuyến/ngày (5:00 – 23:50), ~262 km, ~6,2 giờ, dải giá 200.000đ – 550.000đ. Ghế ngồi từ 235.000đ, limousine 16 hãng từ 235.000đ (trang lọc ghi 285.000đ), giường nằm 12 hãng từ 200.000đ (Hải Thuỷ), cabin đôi (giường nằm đôi) từ 330.000đ (Ngọc Cường); còn có chặng Sapa – Hà Giang 6 hãng từ 285.000đ. Vé Tết Đinh Mùi 2027 tuyến này chưa công bố.","inLanguage":"vi","mainEntityOfPage":"https://vtm-booking.com/ve-xe-ha-noi-di-ha-giang/"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://vtm-booking.com/"},{"@type":"ListItem","position":2,"name":"Vé xe Hà Nội đi Hà Giang: giá, giờ, giường nằm \u0026 limousine (quan sát 15/12/2026)","item":"https://vtm-booking.com/ve-xe-ha-noi-di-ha-giang/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Vé xe Hà Nội đi Hà Giang bao nhiêu tiền?","acceptedAnswer":{"@type":"Answer","text":"Tại ngày kiểm tra 15/12/2026, dải giá quan sát trên trang tuyến Vexere là 200.000đ – 550.000đ (giá vé trung bình 375.000đ) cho 23 nhà xe. Rẻ nhất là 200.000đ của Hải Thuỷ (chuyến 05:00/05:40, chưa có đánh giá) và Toán Oanh (21:40/22:15, 2,5/5 từ 2 đánh giá). Theo dòng xe: giường nằm từ 200.000đ (12 hãng); cabin đôi (giường nằm đôi) 330.000đ – 370.000đ theo trang lọc (4 hãng nêu trên trang tuyến, từ Ngọc Cường 330.000đ); limousine từ 235.000đ theo khối dòng xe trang tuyến, dải 285.000đ – 550.000đ theo trang lọc (16 hãng); ghế ngồi từ 235.000đ (Bằng Phấn). Giá ngày thường tháng 12/2026 — xác thực giá theo ngày đi của bạn tại bước đặt."}},{"@type":"Question","name":"Xe Hà Nội đi Hà Giang mấy tiếng, một ngày mấy chuyến?","acceptedAnswer":{"@type":"Answer","text":"Trang tuyến Vexere (kiểm tra 15/12/2026) ghi khoảng 262 km, thời gian di chuyển ~6,2 giờ \"nếu mật độ giao thông thuận lợi\", trung bình ~147 chuyến/ngày trải từ 5:00 đến 23:50. Chuyến sớm nhất 5:00 (Hải Thuỷ); chuyến muộn nhất quan sát 23:50 (G8 SAPA OPEN TOUR). Khung 19:00 – 23:00 dày chuyến đêm (tới Hà Giang nửa đêm, hợp loop sáng hôm sau); khung 06:30 – 08:00 dày chuyến sáng. Trang lọc giường nằm hiển thị riêng 256 km/~6,4 giờ cho dòng nằm."}},{"@type":"Question","name":"Xe giường nằm, cabin đôi Hà Nội đi Hà Giang có hãng nào?","acceptedAnswer":{"@type":"Answer","text":"Giường nằm: mục hỏi đáp trang tuyến nêu 12 hãng — Hải Thuỷ, Toán Oanh, Bằng Phấn, Dũng Thịnh Travel, Cầu Mè, Vũ Hán Group, Đăng Quang (Hà Giang), Mạnh Quân, Ngọc Cường Bus, Quang Nghị, Vĩnh Thiện, G8 SAPA OPEN TOUR; trang lọc ghi ~123 chuyến/ngày, 4,1/5 (12.844 phản hồi). Cabin đôi (giường nằm đôi): trang tuyến nêu 4 hãng đặt online — Ngọc Cường (330.000đ, rẻ nhất), Quang Tuyến (Hà Giang), Sao Việt, Quang Giang (Hà Giang); trang lọc ghi dải 330.000đ – 370.000đ, ~33 chuyến/ngày, 06:30 – 23:00 (dữ liệu trang lọc nêu thêm Cầu Mè — điểm Vexere chưa nhất quán giữa các trang, hãy lọc theo ngày đi để xem danh sách thật)."}},{"@type":"Question","name":"Vé xe Sapa đi Hà Giang có không, giá bao nhiêu?","acceptedAnswer":{"@type":"Answer","text":"Có trang tuyến riêng trên Vexere: kiểm tra ngày 15/12/2026, chặng Sa Pa (Lào Cai) → Hà Giang ghi 6 hãng (Bằng Phấn, Sao Việt, Quang Tuyến (Hà Giang), Quang Nghị, Quang Giang (Hà Giang), Kết Đoàn Travel), ~23 chuyến/ngày từ 7:30 đến 23:00, ~288 km, ~6,4 giờ, dải giá 285.000đ – 400.000đ (trung bình 342.500đ). Giường nằm chỉ 3 hãng từ 285.000đ; cabin đôi 2 hãng (Sao Việt — đón đối diện chợ đêm Sapa, Quang Giang (Hà Giang)) từ 350.000đ. Chiều Hà Giang → Sa Pa tra riêng theo ngày đi trên Vexere."}},{"@type":"Question","name":"Vé xe Hà Giang về Hà Nội khác gì chiều đi?","acceptedAnswer":{"@type":"Answer","text":"Kiểm tra 15/12/2026 trên trang tuyến ngược: 23 nhà xe, ~147 chuyến/ngày từ 5:30 đến 23:59, ~220 km, ~6,3 giờ, dải giá 200.000đ – 530.000đ (rẻ nhất Hải Thuỷ 200.000đ, chuyến 05:30 sớm nhất). Chuyến muộn nhất 23:59 thuộc Sao Việt theo bảng tổng hợp của trang. Dòng cabin đôi chiều ngược có 5 hãng từ 280.000đ — thấp hơn chiều đi (330.000đ – 370.000đ); một số chuyến trả ngay sân bay Nội Bài (Mạnh Quân sảnh T1, Vũ Hán Group trạm thu phí km6)."}},{"@type":"Question","name":"Hanoi to Ha Giang bus: price and schedule?","acceptedAnswer":{"@type":"Answer","text":"Checked Dec 15, 2026 on Vexere (EN page of the same route): \"23 bus operators\", prices VND 200,000 – 550,000, bus schedule 05:00 – 23:50, ~147 trips/day, ~262 km, average ~6.2 hours; seat types seater, limousine, sleeper, limousine sleeper (double cabin). Cheapest fare VND 200,000 (Hai Thuy, 05:00/05:40 trips); sleeper from VND 200,000 (12 operators); double cabin from VND 330,000 (Ngoc Cuong, Quang Tuyen, Sao Viet, Quang Giang); limousine from VND 235,000 per the route-page seat-type block (the limousine filter page shows VND 285,000 – 550,000). E-tickets on phone/tablet are accepted. These are December 2026 normal-day prices; Tet 2027 fares for this route were not yet published at the check date — always verify the final price for your travel date at booking."}}]}</script>
@@ -394,10 +444,16 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 <p class="answer-date">Cập nhật: 15-12-2026</p>
 </div>
 <h1>Vé xe Hà Nội đi Hà Giang: giá bao nhiêu, mấy giờ, xe giường nằm / cabin đôi / limousine hãng nào (quan sát 15/12/2026)?</h1>
-<div class="answer-panel">
+<div class="answer-panel rise">
 <p class="lead">Tại ngày kiểm tra 15/12/2026, tuyến Hà Nội đi Hà Giang trên Vexere có 23 nhà xe khai thác, trung bình khoảng 147 chuyến/ngày chạy từ 5:00 đến 23:50, quãng đường khoảng 262 km, thời gian khoảng 6,2 giờ, dải giá quan sát 200.000đ – 550.000đ (rẻ nhất 200.000đ của Hải Thuỷ). Đủ 4 dòng xe: ghế ngồi (10 hãng, từ 235.000đ), limousine (16 hãng, từ 235.000đ), giường nằm (12 hãng, từ 200.000đ) và giường nằm đôi / cabin đôi (trang tuyến ghi 4 hãng: Ngọc Cường, Quang Tuyến (Hà Giang), Sao Việt, Quang Giang (Hà Giang) — từ 330.000đ). Vé Tết Đinh Mùi 2027 cho tuyến này chưa được công bố — tra giá theo ngày cụ thể trên Vexere.</p>
 </div>
 </section>
+<figure class="fig fig-hero reveal">
+<div class="fig-frame">
+<img class="soul-art" src="/img/coastal-road-moon-1344.webp" alt="" aria-hidden="true" width="1344" height="768" loading="lazy" decoding="async">
+</div>
+<figcaption class="fig-cap"><span class="chip-demo">Ảnh minh họa</span><span>Cung đường về đêm — hình minh họa do VTM Booking tự dựng, không phải ảnh chụp tuyến thật (22-12-2026).</span></figcaption>
+</figure>
 <aside class="card-cta" aria-label="Đặt vé">
 <a class="cta-card cta-primary" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">
 <span class="cta-kicker">Đặt vé</span>
@@ -408,7 +464,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </aside>
 <p class="page-disclosure">Trang này có chứa liên kết tiếp thị (affiliate) tới Vexere (thẻ đặt vé phía trên); VTM Booking có thể nhận hoa hồng khi bạn đặt vé qua liên kết mà không phát sinh thêm chi phí cho bạn. Toàn bộ giá vé dưới đây là giá ngày thường quan sát ngày 15/12/2026 (không phải bảng giá Tết Đinh Mùi 2027); mức giá trên banner hoặc các chương trình khuyến mãi là giá tham khảo, xác thực tại bước đặt.</p>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-1">Tổng quan tuyến Hà Nội đi Hà Giang trên Vexere (kiểm tra 15/12/2026)</h2>
 </div>
 <ul class="facts-grid">
@@ -436,7 +492,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-2">Dải giá theo dòng xe: giường nằm, cabin đôi, limousine, ghế ngồi (quan sát 15/12/2026)</h2>
 </div>
 <div class="prose">
@@ -454,7 +510,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-3">Xe giường nằm Hà Nội đi Hà Giang: 12 hãng, từ 200.000đ (quan sát 15/12/2026)</h2>
 </div>
 <div class="prose">
@@ -468,7 +524,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </aside>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-4">Xe đi Hà Giang cabin đôi (giường nằm đôi): hãng nào, giá bao nhiêu? (quan sát 15/12/2026)</h2>
 </div>
 <div class="prose">
@@ -481,7 +537,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </aside>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-5">Xe limousine Hà Nội đi Hà Giang: 16 hãng, từ 235.000đ (quan sát 15/12/2026)</h2>
 </div>
 <div class="prose">
@@ -491,7 +547,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-6">Bảng giá &amp; giờ chi tiết 23 nhà xe Hà Nội – Hà Giang (quan sát ngày 15/12/2026)</h2>
 </div>
 <div class="prose">
@@ -528,7 +584,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-7">Điểm đón – điểm trả: Mỹ Đình, phố cổ, Nội Bài → Cầu Mè, Phú, Đại Lộ Hữu Nghị…</h2>
 </div>
 <div class="prose">
@@ -542,7 +598,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </aside>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-8">Giờ chạy &amp; nên đi khung nào: chiều tối hay đi đêm?</h2>
 </div>
 <div class="prose">
@@ -552,7 +608,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-9">Cách đặt vé xe Hà Nội đi Hà Giang trên Vexere (5 bước theo hướng dẫn của trang tuyến)</h2>
 </div>
 <div class="prose">
@@ -562,7 +618,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-10">Vé xe Tết Đinh Mùi 2027 tuyến Hà Nội – Hà Giang: trạng thái mở bán (kiểm tra 15/12/2026)</h2>
 </div>
 <div class="prose">
@@ -576,7 +632,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </aside>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-11">Chặng Sapa – Hà Giang: 6 hãng, 23 chuyến/ngày từ 285.000đ (quan sát 15/12/2026)</h2>
 </div>
 <div class="prose">
@@ -586,7 +642,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-12">Chiều ngược Hà Giang → Hà Nội: 23 hãng, từ 200.000đ (quan sát 15/12/2026)</h2>
 </div>
 <div class="prose">
@@ -596,7 +652,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-13">Câu hỏi thường gặp</h2>
 </div>
 <div class="faq">
@@ -639,7 +695,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-14">English summary: Hanoi to Ha Giang bus (checked Dec 15, 2026)</h2>
 </div>
 <div class="prose">
@@ -649,7 +705,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-15">Dữ kiện có nguồn (kiểm tra ngày 15-12-2026)</h2>
 </div>
 <div class="prose">
@@ -670,7 +726,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-16">Bảng tổng hợp (kiểm tra 15-12-2026)</h2>
 </div>
 <div class="prose">

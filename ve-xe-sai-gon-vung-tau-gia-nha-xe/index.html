@@ -18,7 +18,7 @@
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://vtm-booking.com/ve-xe-sai-gon-vung-tau-gia-nha-xe/">
-<meta name="generated-at" content="2026-12-22T11:22:47.220Z">
+<meta name="generated-at" content="2026-12-22T15:21:59.188Z">
 <title>Vé xe Sài Gòn đi Vũng Tàu giá bao nhiêu? Bảng giá 15 nhà xe (Hoa Mai, Toàn Thắng, Phương Trang...) &amp; đặt ở đâu (cập nhật 20/12/2026)</title>
 <style>:root {
   color-scheme: light dark;
@@ -41,6 +41,19 @@
   --radius: 12px;
   --measure: 68ch;
   --col: 760px;
+  /* Soul pass 2026-12-22 (brief design-soul-22-12): motion + imagery tokens,
+     values copied verbatim from design/tokens.css v1.1 sections 6-7 so the site
+     sheet and the approved design data speak one motion language. */
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+  --dur-slow: 400ms;
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --ease-out-soft: cubic-bezier(0.16, 1, 0.3, 1);
+  --motion-distance: 0.75rem;
+  --motion-distance-sm: 0.375rem;
+  --motion-stagger: 70ms;
+  --radius-img: 1rem;
+  --ratio-wide: 16 / 9;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -369,7 +382,44 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
   .cta-card:hover { box-shadow: var(--shadow-2); }
   .fare-table tbody tr:hover { background: var(--bg); }
   .cta-primary:hover .cta-btn, .sb-main:hover { background: var(--accent-strong); border-color: var(--accent-strong); }
-}</style>
+}
+/* --- soul layer (2026-12-22, brief design-soul-22-12; owner chat: motion +
+   real imagery from the local Qwen-Image engine). CSS-only, zero scripts.
+   TRANSFORM-ONLY entrances: opacity never gates text, so a frozen-render
+   engine (Googlebot, a headless screenshot) sees every word at frame zero;
+   the one opacity fade is reserved for decorative art. Entrance lives only
+   under prefers-reduced-motion: no-preference; the scroll reveal only under
+   @supports (animation-timeline: view()); every other engine paints the
+   finished layout (fill-mode backwards hands the element back to its own
+   rules when the animation ends — never forwards). Motion never carries
+   information, nothing loops, so WCAG 2.2.2 is never triggered. */
+@media (prefers-reduced-motion: no-preference) {
+  .rise { animation: rise var(--dur-slow) var(--ease-out-soft) backwards; }
+  .rise-sm { animation: rise-sm var(--dur-slow) var(--ease-out-soft) backwards; }
+  @keyframes rise{from{transform:translateY(var(--motion-distance))}to{transform:none}}
+  @keyframes rise-sm{from{transform:translateY(var(--motion-distance-sm))}to{transform:none}}
+  .sticky-bar { animation: sb-in var(--dur-slow) var(--ease-out-soft) 280ms backwards; }
+  @keyframes sb-in { from { transform: translateY(100%); } to { transform: none; } }
+  @media (hover: hover) {
+    .cta-card { transition: box-shadow var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out); }
+    .cta-card:hover { box-shadow: var(--shadow-2); transform: translateY(-0.25rem); }
+    .cta-card:active { transform: translateY(1px); }
+  }
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .fig.reveal { animation: fig-reveal linear backwards; animation-timeline: view(); animation-range: entry 0% entry 60%; }
+    @keyframes fig-reveal { from { transform: translateY(var(--motion-distance)); } to { transform: none; } }
+  }
+}
+/* Decorative figure frame (soul imagery): the art fills its own box, text
+   never sits on the picture, and the caption says what it is. */
+.fig { margin: 1.4rem 0 1.6rem; }
+.fig-frame { border-radius: var(--radius-img); overflow: hidden; border: 1px solid var(--border); }
+.fig-frame .soul-art { display: block; width: 100%; height: auto; aspect-ratio: var(--ratio-wide); object-fit: cover; }
+.fig-cap { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 0.55rem; font-size: 0.82rem; line-height: 1.45; color: var(--muted); }
+.fig-cap .chip-demo { display: inline-flex; align-items: center; padding: 0.1rem 0.55rem; border-radius: 999px; border: 1px dashed var(--border); color: var(--muted); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.02em; }
+@media print { .rise, .rise-sm, .fig.reveal, .sticky-bar { animation: none; } }</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Vé xe Sài Gòn đi Vũng Tàu giá bao nhiêu? Bảng giá 15 nhà xe (Hoa Mai, Toàn Thắng, Phương Trang...) \u0026 đặt ở đâu (cập nhật 20/12/2026)","datePublished":"2026-12-20","description":"Bảng giá 15 nhà xe Sài Gòn đi Vũng Tàu kiểm tra trực tiếp trên trang tuyến Vexere ngày 20/12/2026 (trang ghi \"Ngày cập nhật: 19/12/2026\"): dải giá ngày thường 160.000đ–800.000đ, ~1.157 chuyến/ngày, ~117 km, ~2,8 giờ. Hoa Mai 180.000đ (ghế ngồi 10 chỗ, BX Miền Đông), Toàn Thắng - Vũng Tàu 180.000đ (ghế ngồi 16 chỗ, Quận 1), Phương Trang 170.000đ (ghế ngồi 28 chỗ, BX Miền Tây), nhóm limousine 210.000đ–230.000đ; kèm phân biệt trang tuyến tỉnh Bà Rịa-Vũng Tàu và lưu ý giá Tết 2027.","inLanguage":"vi","mainEntityOfPage":"https://vtm-booking.com/ve-xe-sai-gon-vung-tau-gia-nha-xe/"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://vtm-booking.com/"},{"@type":"ListItem","position":2,"name":"Vé xe Sài Gòn đi Vũng Tàu giá bao nhiêu? Bảng giá 15 nhà xe (Hoa Mai, Toàn Thắng, Phương Trang...) \u0026 đặt ở đâu (cập nhật 20/12/2026)","item":"https://vtm-booking.com/ve-xe-sai-gon-vung-tau-gia-nha-xe/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Vé xe Sài Gòn đi Vũng Tàu giá bao nhiêu?","acceptedAnswer":{"@type":"Answer","text":"Theo kiểm tra trực tiếp trên trang tuyến Vexere ngày 20/12/2026 (giá ngày thường): rẻ nhất là 160.000đ (Hiếu Limo Travel xe 7 chỗ; Hồng Minh Travel xe điện Vinfast giảm từ 200.000đ còn 160.000đ — giá tham khảo, xác thực tại bước đặt); Phương Trang 170.000đ (ghế ngồi 28 chỗ từ BX Miền Tây); Toàn Thắng - Vũng Tàu và Hoa Mai 180.000đ (ghế ngồi 16/10 chỗ); nhóm limousine 9-11 chỗ 210.000đ–230.000đ; mức 800.000đ là xe riêng cỡ 4 chỗ của Hoàng Hưng. Dải giá toàn tuyến quan sát 160.000đ–800.000đ, không phải giá Tết."}},{"@type":"Question","name":"Nên đi xe nhà nào: Hoa Mai, Toàn Thắng hay Phương Trang?","acceptedAnswer":{"@type":"Answer","text":"Cả ba đều có mức giá 170.000đ–180.000đ tại ngày kiểm tra 20/12/2026 nhưng đón/trả khác nhau: Hoa Mai 180.000đ đón tại BX Miền Đông, trả tại VP Hoa Mai Vũng Tàu (4,6/5 trên 5.379 nhận xét, chuyến mẫu sớm 06:00); Toàn Thắng - Vũng Tàu 180.000đ đón tại Quận 1 (4,9/5 trên 908 nhận xét — điểm cao nhất nhóm dày đánh giá); Phương Trang 170.000đ từ BX Miền Tây về BX Vũng Tàu (4,8/5 trên 5.989 nhận xét — nền đánh giá lớn nhất tuyến, ~4 giờ do chạy vòng bến xe). Chọn theo điểm đón gần bạn và khung giờ bạn cần; giá và giờ cụ thể cho ngày đi của bạn hãy tra trên trang tuyến Vexere."}},{"@type":"Question","name":"Đặt vé xe Sài Gòn đi Vũng Tàu ở đâu?","acceptedAnswer":{"@type":"Answer","text":"Nhanh nhất là đặt trực tuyến: thẻ Vexere ở đầu bài (liên kết tiếp thị — VTM Booking có thể nhận hoa hồng, không làm tăng giá vé) hoặc các liên kết trang tuyến/hãng Vexere ở phần Nguồn cuối trang (kèm utm_source=growup-r8a để đo lường, là liên kết thường không phải thẻ tiếp thị). Kênh chính thức của từng nhà xe cũng đặt được: ví dụ Phương Trang qua tổng đài 1900 6067 / app FUTA / futabus.vn, Toàn Thắng qua hotline 19006968, Hoa Mai qua hotline 0909200200 / 0901200200 / 0963200200 (theo trang hãng trên Vexere, kiểm tra 20/12/2026)."}},{"@type":"Question","name":"Đi xe Sài Gòn – Vũng Tàu đón ở đâu cho tiện?","acceptedAnswer":{"@type":"Answer","text":"Theo điểm đón công bố trên trang tuyến Vexere (kiểm tra 20/12/2026): ở khu trung tâm Quận 1 — chọn Toàn Thắng hoặc Vie Limousine (VP Quận 1); ở khu Đông (gần BX Miền Đông) — Hoa Mai; ở khu Tây (gần BX Miền Tây) — Phương Trang hoặc Huy Hoàng; cần đón sân bay Tân Sơn Nhất — Thành Vinh (09:30) hoặc xe riêng 4 chỗ của Hoàng Hưng (05:00, 800.000đ); cần đón khu sân bay Nguyễn Văn Trỗi — Anh Quốc Limousine (18:00). Hạng xe và giờ đón chính xác cho ngày đi của bạn hiển thị tại bước chọn chuyến trên Vexere."}},{"@type":"Question","name":"Giá trong bài có phải giá vé Tết Đinh Mùi 2027 không?","acceptedAnswer":{"@type":"Answer","text":"Không — toàn bộ mức giá 160.000đ–800.000đ trong bài là giá ngày thường quan sát ngày 20/12/2026 trên các chuyến mẫu 24–25/12/2026 của trang tuyến Vexere. Tại ngày kiểm tra, các trang tuyến đã fetch không công bố bảng giá Tết 2027 tĩnh nào (giá Tết chỉ hiện khi chọn đúng ngày đi cụ thể trên Vexere). Vũng Tàu cũng là tuyến nghỉ dưỡng — giá cuối tuần/dịp lễ có thể khác ngày thường. Bạn có thể tra ngày đi Tết qua thẻ Vexere đầu bài (liên kết tiếp thị) hoặc liên kết vexetet cuối trang, và xác thực giá cuối tại bước đặt."}}]}</script>
@@ -394,10 +444,16 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 <p class="answer-date">Cập nhật: 20-12-2026</p>
 </div>
 <h1>Vé xe Sài Gòn đi Vũng Tàu giá bao nhiêu, nhà xe nào (Hoa Mai, Toàn Thắng...), đặt ở đâu?</h1>
-<div class="answer-panel">
+<div class="answer-panel rise">
 <p class="lead">Kiểm tra trực tiếp trang tuyến Sài Gòn – Vũng Tàu của Vexere ngày 20/12/2026 (trang ghi &#39;Ngày cập nhật: 19/12/2026&#39;): 15 nhà xe khai thác, ~1.157 chuyến/ngày chạy từ 00:00 đến 23:59, ~117 km, ~2,8 giờ, dải giá ngày thường quan sát 160.000đ–800.000đ. Ba nhà xe được hỏi nhiều nhất: Hoa Mai 180.000đ (ghế ngồi 10 chỗ, BX Miền Đông → VP Hoa Mai Vũng Tàu, 4,6/5), Toàn Thắng - Vũng Tàu 180.000đ (ghế ngồi 16 chỗ, Quận 1 → Vũng Tàu, 4,9/5), Phương Trang 170.000đ (ghế ngồi 28 chỗ, BX Miền Tây → BX Vũng Tàu, 4,8/5). Nhóm limousine 9-11 chỗ dao động 210.000đ–230.000đ (Bến Thành, Thành Vinh, Hải Vân, Huy Hoàng, Anh Quốc, Vie); xe điện Vinfast của Hồng Minh Travel giảm từ 200.000đ còn 160.000đ (giá tham khảo, xác thực tại bước đặt); mức 800.000đ là xe 4 chỗ của Hoàng Hưng với 0 đánh giá. Đặt vé qua thẻ Vexere đầu bài (liên kết tiếp thị) hoặc liên kết tuyến trực tiếp cuối trang; giá Tết Đinh Mùi 2027 chưa có bảng tĩnh công bố — chọn đúng ngày đi để xem giá thật.</p>
 </div>
 </section>
+<figure class="fig fig-hero reveal">
+<div class="fig-frame">
+<img class="soul-art" src="/img/coastal-road-moon-1344.webp" alt="" aria-hidden="true" width="1344" height="768" loading="lazy" decoding="async">
+</div>
+<figcaption class="fig-cap"><span class="chip-demo">Ảnh minh họa</span><span>Cung đường về đêm — hình minh họa do VTM Booking tự dựng, không phải ảnh chụp tuyến thật (22-12-2026).</span></figcaption>
+</figure>
 <aside class="card-cta" aria-label="Đặt vé">
 <a class="cta-card cta-primary" href="https://shorten.asia/ZUuStQ5C" rel="sponsored nofollow noopener" target="_blank">
 <span class="cta-kicker">Đặt vé</span>
@@ -408,7 +464,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </aside>
 <p class="page-disclosure">Trang này có chứa liên kết tiếp thị (affiliate) tới Vexere (thẻ đặt vé phía trên); VTM Booking có thể nhận hoa hồng khi bạn đặt vé qua liên kết mà không phát sinh thêm chi phí cho bạn. Toàn bộ mức giá, giờ chạy và đánh giá dưới đây là quan sát trực tiếp ngày 20/12/2026 trên các trang công khai của vexere.com (mỗi ô giá ghi kèm nguồn và ngày kiểm tra; giá ưu đãi là giá tham khảo, xác thực tại bước đặt), không phải bảng giá Tết Đinh Mùi 2027. Số chuyến/ngày của từng nhà xe do Vexere tải bằng JavaScript nên bài chỉ ghi tổng tuyến và chuyến mẫu có ngày đi cụ thể; giá có thể thay đổi theo giờ và ngày đi — hãy xác thực lại tại bước đặt.</p>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-1">Tổng quan tuyến Sài Gòn đi Vũng Tàu trên Vexere (kiểm tra 20/12/2026)</h2>
 </div>
 <ul class="facts-grid">
@@ -436,7 +492,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-2">Bảng giá 14 nhà xe có chuyến mẫu Sài Gòn đi Vũng Tàu (quan sát ngày 20/12/2026)</h2>
 </div>
 <div class="prose">
@@ -464,7 +520,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-3">Hoa Mai Sài Gòn – Vũng Tàu: giá vé, giờ chạy và điểm đón (kiểm tra 20/12/2026)</h2>
 </div>
 <div class="prose">
@@ -477,7 +533,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </aside>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-4">Toàn Thắng - Vũng Tàu: giá vé, giờ chạy và điểm đón (kiểm tra 20/12/2026)</h2>
 </div>
 <div class="prose">
@@ -486,7 +542,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-5">Phương Trang Sài Gòn – Vũng Tàu: giá vé và đặt ở đâu (kiểm tra 20/12/2026)</h2>
 </div>
 <div class="prose">
@@ -495,7 +551,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-6">Chọn dòng xe nào: ghế ngồi, limousine, xe điện hay giường nằm?</h2>
 </div>
 <div class="prose">
@@ -515,7 +571,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-7">Bối cảnh về quê/du lịch Tết Đinh Mùi 2027 và lưu ý đặt vé an toàn</h2>
 </div>
 <div class="prose">
@@ -530,7 +586,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </aside>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-8">Câu hỏi thường gặp</h2>
 </div>
 <div class="faq">
@@ -567,7 +623,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-9">Dữ kiện có nguồn (kiểm tra ngày 20-12-2026)</h2>
 </div>
 <div class="prose">
@@ -591,7 +647,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-10">Bảng tổng hợp (kiểm tra 20-12-2026)</h2>
 </div>
 <div class="prose">

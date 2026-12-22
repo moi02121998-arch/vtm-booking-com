@@ -18,7 +18,7 @@
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://vtm-booking.com/ve-xe-ha-noi-di-sapa/">
-<meta name="generated-at" content="2026-12-22T11:22:47.220Z">
+<meta name="generated-at" content="2026-12-22T15:21:59.188Z">
 <title>Vé xe Hà Nội đi Sapa: giá, giờ, giường nằm &amp; cabin đôi (quan sát 14/12/2026)</title>
 <style>:root {
   color-scheme: light dark;
@@ -41,6 +41,19 @@
   --radius: 12px;
   --measure: 68ch;
   --col: 760px;
+  /* Soul pass 2026-12-22 (brief design-soul-22-12): motion + imagery tokens,
+     values copied verbatim from design/tokens.css v1.1 sections 6-7 so the site
+     sheet and the approved design data speak one motion language. */
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+  --dur-slow: 400ms;
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --ease-out-soft: cubic-bezier(0.16, 1, 0.3, 1);
+  --motion-distance: 0.75rem;
+  --motion-distance-sm: 0.375rem;
+  --motion-stagger: 70ms;
+  --radius-img: 1rem;
+  --ratio-wide: 16 / 9;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -369,7 +382,44 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
   .cta-card:hover { box-shadow: var(--shadow-2); }
   .fare-table tbody tr:hover { background: var(--bg); }
   .cta-primary:hover .cta-btn, .sb-main:hover { background: var(--accent-strong); border-color: var(--accent-strong); }
-}</style>
+}
+/* --- soul layer (2026-12-22, brief design-soul-22-12; owner chat: motion +
+   real imagery from the local Qwen-Image engine). CSS-only, zero scripts.
+   TRANSFORM-ONLY entrances: opacity never gates text, so a frozen-render
+   engine (Googlebot, a headless screenshot) sees every word at frame zero;
+   the one opacity fade is reserved for decorative art. Entrance lives only
+   under prefers-reduced-motion: no-preference; the scroll reveal only under
+   @supports (animation-timeline: view()); every other engine paints the
+   finished layout (fill-mode backwards hands the element back to its own
+   rules when the animation ends — never forwards). Motion never carries
+   information, nothing loops, so WCAG 2.2.2 is never triggered. */
+@media (prefers-reduced-motion: no-preference) {
+  .rise { animation: rise var(--dur-slow) var(--ease-out-soft) backwards; }
+  .rise-sm { animation: rise-sm var(--dur-slow) var(--ease-out-soft) backwards; }
+  @keyframes rise{from{transform:translateY(var(--motion-distance))}to{transform:none}}
+  @keyframes rise-sm{from{transform:translateY(var(--motion-distance-sm))}to{transform:none}}
+  .sticky-bar { animation: sb-in var(--dur-slow) var(--ease-out-soft) 280ms backwards; }
+  @keyframes sb-in { from { transform: translateY(100%); } to { transform: none; } }
+  @media (hover: hover) {
+    .cta-card { transition: box-shadow var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out); }
+    .cta-card:hover { box-shadow: var(--shadow-2); transform: translateY(-0.25rem); }
+    .cta-card:active { transform: translateY(1px); }
+  }
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .fig.reveal { animation: fig-reveal linear backwards; animation-timeline: view(); animation-range: entry 0% entry 60%; }
+    @keyframes fig-reveal { from { transform: translateY(var(--motion-distance)); } to { transform: none; } }
+  }
+}
+/* Decorative figure frame (soul imagery): the art fills its own box, text
+   never sits on the picture, and the caption says what it is. */
+.fig { margin: 1.4rem 0 1.6rem; }
+.fig-frame { border-radius: var(--radius-img); overflow: hidden; border: 1px solid var(--border); }
+.fig-frame .soul-art { display: block; width: 100%; height: auto; aspect-ratio: var(--ratio-wide); object-fit: cover; }
+.fig-cap { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 0.55rem; font-size: 0.82rem; line-height: 1.45; color: var(--muted); }
+.fig-cap .chip-demo { display: inline-flex; align-items: center; padding: 0.1rem 0.55rem; border-radius: 999px; border: 1px dashed var(--border); color: var(--muted); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.02em; }
+@media print { .rise, .rise-sm, .fig.reveal, .sticky-bar { animation: none; } }</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Vé xe Hà Nội đi Sapa: giá, giờ, giường nằm \u0026 cabin đôi (quan sát 14/12/2026)","datePublished":"2026-12-14","description":"Giá vé xe Hà Nội đi Sapa quan sát 14/12/2026 trên Vexere: giường nằm 212.500đ (SaPa Explore), cabin đôi (giường nằm đôi) 380.000đ–530.000đ của 4 hãng (King Express, S Trip, HK BUSLINES, Sao Việt), G8 SAPA OPEN TOUR 380.000đ–450.000đ; ~251 chuyến/ngày, ~341 km, ~5,6 giờ. Giá ngày thường — vé Tết Đinh Mùi 2027 tuyến này chưa công bố.","inLanguage":"vi","mainEntityOfPage":"https://vtm-booking.com/ve-xe-ha-noi-di-sapa/"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://vtm-booking.com/"},{"@type":"ListItem","position":2,"name":"Vé xe Hà Nội đi Sapa: giá, giờ, giường nằm \u0026 cabin đôi (quan sát 14/12/2026)","item":"https://vtm-booking.com/ve-xe-ha-noi-di-sapa/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Vé xe Hà Nội đi Sapa bao nhiêu tiền?","acceptedAnswer":{"@type":"Answer","text":"Tại ngày kiểm tra 14/12/2026, dải giá quan sát trên trang tuyến Vexere là 212.500đ – 570.000đ (trung bình 391.250đ) cho toàn tuyến 19 hãng. Theo dòng xe: giường nằm từ 212.500đ (SaPa Explore) và 250.000đ (King Express Bus); cabin đôi (giường nằm đôi) 380.000đ – 530.000đ (King Express 380.000đ, S Trip 390.000đ, HK BUSLINES 400.000đ, Sao Việt 450.000đ); limousine và ghế ngồi thấy từ 290.000đ – 570.000đ tùy hãng. Giá ngày thường tháng 12/2026 — xác thực giá theo ngày đi của bạn tại bước đặt."}},{"@type":"Question","name":"Xe đi Sapa cabin đôi (giường nằm đôi) có hãng nào?","acceptedAnswer":{"@type":"Answer","text":"Quan sát ngày 14/12/2026 trên trang lọc giường nằm đôi của Vexere: đúng 4 hãng bán trực tuyến — King Express Bus 380.000đ (07:01 – 23:01), S Trip Việt Nam 390.000đ (06:30 – 23:30), HK BUSLINES 400.000đ (00:00 – 23:45), Sao Việt 450.000đ (06:00 – 23:59). Nhóm này khoảng 107 chuyến/ngày, đánh giá trung bình 4,6/5 (8.647 phản hồi), thời gian hiển thị trên trang lọc ~6,2 giờ."}},{"@type":"Question","name":"Xe Hà Nội đi Sapa mấy tiếng, giờ nào chạy?","acceptedAnswer":{"@type":"Answer","text":"Trang tuyến Vexere (kiểm tra 14/12/2026) ghi khoảng 341 km, thời gian di chuyển trung bình ~5,6 giờ, trung bình ~251 chuyến/ngày trải từ 00:00 đến 23:59. Các khung giờ đêm quan sát gồm 00:00 – 01:30 và 22:00 – 23:59 (đi đêm tới Sa Pa sáng hôm sau); khung 06:30 – 08:45 có nhiều hãng chạy chuyến ngày. Dòng cabin đôi hiển thị ~6,2 giờ trên trang lọc giường nằm đôi."}},{"@type":"Question","name":"G8 SAPA OPEN TOUR giá bao nhiêu, có chạy tuyến này không? Còn Interbus Line?","acceptedAnswer":{"@type":"Answer","text":"G8 SAPA OPEN TOUR có trên trang tuyến Vexere ngày 14/12/2026: giường nằm 450.000đ, ghế ngồi 380.000đ, limousine 380.000đ; khung giờ quan sát 00:00 – 01:30, 04:00 – 04:05, 07:15, 23:15; đánh giá 4,7/5 (3.668 đánh giá). Tên Interbus Line thì KHÔNG xuất hiện trong danh sách nhà xe của trang tuyến tổng, trang lọc giường nằm và trang tiếng Anh tại ngày kiểm tra — hãy tra lại trang tuyến khi bạn đặt để xem danh sách hãng đang mở bán."}},{"@type":"Question","name":"Hanoi to Sapa bus: price and schedule?","acceptedAnswer":{"@type":"Answer","text":"Checked Dec 14, 2026 on Vexere (EN page of the same route): prices VND 212,500 – 570,000 (average 391,250), schedule 00:00 – 23:59 with ~251 buses/day from 19 companies, distance 341 km, ~5.6 hours; seat types seater, limousine, sleeper and limousine sleeper (double cabin). Sleeper from VND 212,500 (SaPa Explore); double-cabin (limousine sleeper) is sold online by 4 operators — King Express Bus 380,000, S Trip Viet Nam 390,000, HK BUSLINES 400,000, Sao Viet 450,000 (range 380,000 – 530,000). G8 SAPA OPEN TOUR: sleeper 450,000 / seater \u0026 limousine 380,000 (4.7/5, 3,668 reviews). These are December 2026 normal-day prices; Tet 2027 fares for this route were not yet published at the check date — always verify the final price for your travel date at booking."}}]}</script>
@@ -394,10 +444,16 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 <p class="answer-date">Cập nhật: 14-12-2026</p>
 </div>
 <h1>Vé xe Hà Nội đi Sapa giá bao nhiêu, mấy giờ, xe giường nằm và cabin đôi có gì (hanoi to sapa bus price / booking / schedule)?</h1>
-<div class="answer-panel">
+<div class="answer-panel rise">
 <p class="lead">Tại ngày kiểm tra 14/12/2026, tuyến Hà Nội – Sa Pa (Lào Cai) trên Vexere có 19 nhà xe (17 hãng hỗ trợ đặt vé trực tuyến), trung bình khoảng 251 chuyến/ngày chạy từ 00:00 đến 23:59, quãng đường khoảng 341 km, thời gian khoảng 5,6 giờ; dải giá quan sát 212.500đ – 570.000đ (trung bình 391.250đ, đánh giá chung 4,3/5 từ 15.888 đánh giá). Giường nằm quan sát thấp nhất: SaPa Explore 212.500đ/vé. Nhóm cabin đôi (giường nằm đôi) chỉ có 4 hãng mở bán trực tuyến — King Express Bus 380.000đ, S Trip Việt Nam 390.000đ, HK BUSLINES 400.000đ, Sao Việt 450.000đ (dải 380.000đ–530.000đ, trung bình 455.000đ, ~107 chuyến/ngày, 4,6/5). G8 SAPA OPEN TOUR bán giường nằm 450.000đ, ghế ngồi và limousine 380.000đ (4,7/5 từ 3.668 đánh giá). Tên Interbus Line không xuất hiện trong danh sách nhà xe quan sát trên các trang tuyến đã kiểm tra. Toàn bộ là giá ngày thường tháng 12/2026; vé Tết Đinh Mùi 2027 cho tuyến này chưa được công bố — tra giá theo ngày cụ thể trên Vexere.</p>
 </div>
 </section>
+<figure class="fig fig-hero reveal">
+<div class="fig-frame">
+<img class="soul-art" src="/img/coastal-road-moon-1344.webp" alt="" aria-hidden="true" width="1344" height="768" loading="lazy" decoding="async">
+</div>
+<figcaption class="fig-cap"><span class="chip-demo">Ảnh minh họa</span><span>Cung đường về đêm — hình minh họa do VTM Booking tự dựng, không phải ảnh chụp tuyến thật (22-12-2026).</span></figcaption>
+</figure>
 <aside class="card-cta" aria-label="Đặt vé">
 <a class="cta-card cta-primary" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">
 <span class="cta-kicker">Đặt vé</span>
@@ -408,7 +464,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </aside>
 <p class="page-disclosure">Trang này có chứa liên kết tiếp thị (affiliate) tới Vexere (thẻ đặt vé phía trên); VTM Booking có thể nhận hoa hồng khi bạn đặt vé qua liên kết mà không phát sinh thêm chi phí cho bạn. Toàn bộ giá vé dưới đây là giá ngày thường quan sát ngày 14/12/2026 (không phải bảng giá Tết Đinh Mùi 2027); mức giá trên banner hoặc các chương trình khuyến mãi là giá tham khảo, xác thực tại bước đặt.</p>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-1">Tổng quan tuyến Hà Nội đi Sa Pa trên Vexere (kiểm tra 14/12/2026)</h2>
 </div>
 <ul class="facts-grid">
@@ -436,7 +492,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-2">Dải giá theo dòng xe: giường nằm, cabin đôi, limousine, ghế ngồi (quan sát 14/12/2026)</h2>
 </div>
 <div class="prose">
@@ -454,7 +510,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-3">Xe đi Sapa cabin đôi (giường nằm đôi): 4 hãng đang bán trực tuyến (quan sát 14/12/2026)</h2>
 </div>
 <div class="prose">
@@ -477,7 +533,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </aside>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-4">Tìm &quot;sapa sleeper bus g8&quot; hay &quot;interbus line&quot;: nhà xe nào trên Vexere ngày 14/12/2026?</h2>
 </div>
 <div class="prose">
@@ -491,7 +547,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </aside>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-5">Bảng giá &amp; giờ chi tiết các nhà xe Hà Nội – Sa Pa (quan sát ngày 14/12/2026)</h2>
 </div>
 <div class="prose">
@@ -524,7 +580,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-6">Giờ chạy &amp; mẫu lịch trình: nên đi đêm hay đi ngày?</h2>
 </div>
 <div class="prose">
@@ -535,7 +591,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-7">Cách đặt vé xe Hà Nội đi Sapa trên Vexere (5 bước theo hướng dẫn của trang tuyến)</h2>
 </div>
 <div class="prose">
@@ -545,7 +601,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-8">Vé xe Tết Đinh Mùi 2027 tuyến Hà Nội – Sa Pa: trạng thái mở bán (kiểm tra 14/12/2026)</h2>
 </div>
 <div class="prose">
@@ -559,7 +615,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </aside>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-9">Câu hỏi thường gặp</h2>
 </div>
 <div class="faq">
@@ -596,7 +652,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-10">English summary: Hanoi to Sapa bus (checked Dec 14, 2026)</h2>
 </div>
 <div class="prose">
@@ -606,7 +662,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-11">Dữ kiện có nguồn (kiểm tra ngày 14-12-2026)</h2>
 </div>
 <div class="prose">
@@ -627,7 +683,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-12">Bảng tổng hợp (kiểm tra 14-12-2026)</h2>
 </div>
 <div class="prose">

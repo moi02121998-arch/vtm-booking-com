@@ -18,7 +18,7 @@
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://vtm-booking.com/ve-xe-ha-noi-di-quang-ninh/">
-<meta name="generated-at" content="2026-12-22T11:22:47.220Z">
+<meta name="generated-at" content="2026-12-22T15:21:59.188Z">
 <title>Vé xe Hà Nội đi Quảng Ninh (Hạ Long): giá, giờ chạy, limousine &amp; giường nằm (quan sát 15/12/2026)</title>
 <style>:root {
   color-scheme: light dark;
@@ -41,6 +41,19 @@
   --radius: 12px;
   --measure: 68ch;
   --col: 760px;
+  /* Soul pass 2026-12-22 (brief design-soul-22-12): motion + imagery tokens,
+     values copied verbatim from design/tokens.css v1.1 sections 6-7 so the site
+     sheet and the approved design data speak one motion language. */
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+  --dur-slow: 400ms;
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --ease-out-soft: cubic-bezier(0.16, 1, 0.3, 1);
+  --motion-distance: 0.75rem;
+  --motion-distance-sm: 0.375rem;
+  --motion-stagger: 70ms;
+  --radius-img: 1rem;
+  --ratio-wide: 16 / 9;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -369,7 +382,44 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
   .cta-card:hover { box-shadow: var(--shadow-2); }
   .fare-table tbody tr:hover { background: var(--bg); }
   .cta-primary:hover .cta-btn, .sb-main:hover { background: var(--accent-strong); border-color: var(--accent-strong); }
-}</style>
+}
+/* --- soul layer (2026-12-22, brief design-soul-22-12; owner chat: motion +
+   real imagery from the local Qwen-Image engine). CSS-only, zero scripts.
+   TRANSFORM-ONLY entrances: opacity never gates text, so a frozen-render
+   engine (Googlebot, a headless screenshot) sees every word at frame zero;
+   the one opacity fade is reserved for decorative art. Entrance lives only
+   under prefers-reduced-motion: no-preference; the scroll reveal only under
+   @supports (animation-timeline: view()); every other engine paints the
+   finished layout (fill-mode backwards hands the element back to its own
+   rules when the animation ends — never forwards). Motion never carries
+   information, nothing loops, so WCAG 2.2.2 is never triggered. */
+@media (prefers-reduced-motion: no-preference) {
+  .rise { animation: rise var(--dur-slow) var(--ease-out-soft) backwards; }
+  .rise-sm { animation: rise-sm var(--dur-slow) var(--ease-out-soft) backwards; }
+  @keyframes rise{from{transform:translateY(var(--motion-distance))}to{transform:none}}
+  @keyframes rise-sm{from{transform:translateY(var(--motion-distance-sm))}to{transform:none}}
+  .sticky-bar { animation: sb-in var(--dur-slow) var(--ease-out-soft) 280ms backwards; }
+  @keyframes sb-in { from { transform: translateY(100%); } to { transform: none; } }
+  @media (hover: hover) {
+    .cta-card { transition: box-shadow var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out); }
+    .cta-card:hover { box-shadow: var(--shadow-2); transform: translateY(-0.25rem); }
+    .cta-card:active { transform: translateY(1px); }
+  }
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .fig.reveal { animation: fig-reveal linear backwards; animation-timeline: view(); animation-range: entry 0% entry 60%; }
+    @keyframes fig-reveal { from { transform: translateY(var(--motion-distance)); } to { transform: none; } }
+  }
+}
+/* Decorative figure frame (soul imagery): the art fills its own box, text
+   never sits on the picture, and the caption says what it is. */
+.fig { margin: 1.4rem 0 1.6rem; }
+.fig-frame { border-radius: var(--radius-img); overflow: hidden; border: 1px solid var(--border); }
+.fig-frame .soul-art { display: block; width: 100%; height: auto; aspect-ratio: var(--ratio-wide); object-fit: cover; }
+.fig-cap { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 0.55rem; font-size: 0.82rem; line-height: 1.45; color: var(--muted); }
+.fig-cap .chip-demo { display: inline-flex; align-items: center; padding: 0.1rem 0.55rem; border-radius: 999px; border: 1px dashed var(--border); color: var(--muted); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.02em; }
+@media print { .rise, .rise-sm, .fig.reveal, .sticky-bar { animation: none; } }</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Vé xe Hà Nội đi Quảng Ninh (Hạ Long): giá, giờ chạy, limousine \u0026 giường nằm (quan sát 15/12/2026)","datePublished":"2026-12-15","description":"Giá vé xe Hà Nội đi Quảng Ninh (Hạ Long) quan sát 15/12/2026 trên Vexere: 34 nhà xe, ~526 chuyến/ngày (3:00 – 23:00), ~149 km, ~3,1 giờ, dải giá 190.000đ – 500.000đ. Ghế ngồi từ 190.000đ (Đào Thành), limousine từ 220.000đ (Hạ Long Xanh), giường nằm chỉ 2 hãng Ka Long chạy đêm từ 290.000đ (cabin 24–34 giường); chưa có cabin đôi. Vé Tết Đinh Mùi 2027 tuyến này chưa công bố.","inLanguage":"vi","mainEntityOfPage":"https://vtm-booking.com/ve-xe-ha-noi-di-quang-ninh/"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://vtm-booking.com/"},{"@type":"ListItem","position":2,"name":"Vé xe Hà Nội đi Quảng Ninh (Hạ Long): giá, giờ chạy, limousine \u0026 giường nằm (quan sát 15/12/2026)","item":"https://vtm-booking.com/ve-xe-ha-noi-di-quang-ninh/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Vé xe Hà Nội đi Quảng Ninh/Hạ Long bao nhiêu tiền?","acceptedAnswer":{"@type":"Answer","text":"Tại ngày kiểm tra 15/12/2026, dải giá quan sát trên trang tuyến Vexere là 190.000đ – 500.000đ cho 34 nhà xe. Theo dòng xe: ghế ngồi từ 190.000đ (Đào Thành (Quảng Ninh) — rẻ nhất tuyến nhưng 1,8/5 từ 20 đánh giá) và 215.000đ (Hùng Đức), 220.000đ (Hạ Long Xanh); limousine từ 220.000đ (Hạ Long Xanh) theo khối dòng xe, phổ biến 270.000đ – 300.000đ (Hạ Long Star 270.000đ, Hà Lan 280.000đ, Hạ Long Travel Limousine 300.000đ); nhóm Ka Long chạy đêm 290.000đ – 500.000đ (giường nằm: Ka Long (Hoàng Kiên) 290.000đ, Ka Long Trung Thuần 500.000đ; limousine 22 cabin: Ka Long (Tiến Trình) 420.000đ). Giá ngày thường tháng 12/2026 — xác thực giá theo ngày đi của bạn tại bước đặt."}},{"@type":"Question","name":"Xe giường nằm Hà Nội đi Hạ Long có không? Có cabin đôi không?","acceptedAnswer":{"@type":"Answer","text":"Có giường nằm nhưng rất ít: trang lọc giường nằm của Vexere (15/12/2026) ghi khoảng 3 chuyến/ngày, danh sách tổng hợp nêu 2 hãng Ka Long — Ka Long (Hoàng Kiên) 290.000đ, chuyến 22:00 (cabin 34 giường, tới Kênh Liêm 01:20) và Ka Long Trung Thuần 500.000đ, chuyến 22:30/23:00 (cabin 24 giường, tới Bến xe Bãi Cháy 02:20; có điểm đón Trạm thu phí Nội Bài). Cabin đôi (giường nằm đôi) thì chưa có: mục hỏi đáp của trang tuyến ghi \"Hiện tại chưa có nhà xe nào có loại xe giường nằm đôi khai thác tuyến Hà Nội đi Hạ Long - Quảng Ninh\"."}},{"@type":"Question","name":"Xe Hà Nội đi Hạ Long mấy tiếng, một ngày mấy chuyến?","acceptedAnswer":{"@type":"Answer","text":"Trang tuyến Vexere (kiểm tra 15/12/2026) ghi khoảng 149 km, thời gian ~3,1 giờ \"nếu mật độ giao thông thuận lợi\", trung bình ~526 chuyến/ngày chạy từ 3:00 đến 23:00; trang lọc giường nằm hiển thị ~171 km/~3,5 giờ cho riêng dòng nằm. Chuyến sớm nhất trang ghi 3:00 (Cửa Ông Limousine); khung 04:00 – 08:30 có nhiều hãng chạy; đi đêm muộn nhất có nhóm cabin Ka Long 21:30 – 23:00 (tới Hạ Long khoảng 01:20 – 02:20) hoặc ghế ngồi/limousine 21:00 – 21:01."}},{"@type":"Question","name":"Nhà xe nào được đánh giá tốt? Có xuống được Vân Đồn, Bãi Cháy không?","acceptedAnswer":{"@type":"Answer","text":"Mục hỏi đáp của trang tuyến nêu nhóm đánh giá tốt nhất: Lê Phan Travel, Hà Thành Travel, Ka Long Trung Thuần (đều 5/5 nhưng ít đánh giá). Nhóm điểm cao với số đánh giá dày quan sát cùng ngày: Hà Lan 4,8/5 (1.681), Hạ Long Travel Limousine 4,9/5 (984), Phúc Xuyên 4,4/5 (984), Duy Khánh Limousine 4,1/5 (893), Trung Thành Limousine 4,5/5 (749), Hạ Long Star Limousine 4,9/5 (410). Bãi Cháy là điểm trả phổ biến (Bến xe Bãi Cháy 17 Đường 279 của nhiều hãng); Tuần Châu, Hòn Gai, Kênh Liêm, Cẩm Phả cũng có trong danh sách. Không có điểm đón/trả nào tại Vân Đồn trong danh sách đã kiểm tra ngày 15/12/2026 (tên \"Vân Đồn\" chỉ nằm trong dữ liệu trang ở tên tuyến của chuyến đi qua, không phải điểm trả) — nếu cần xuống Vân Đồn, tra lại điểm trả theo ngày đi cụ thể hoặc xuống Bãi Cháy/Hạ Long rồi đi tiếp."}},{"@type":"Question","name":"Hanoi to Ha Long (Quang Ninh) bus: price and schedule?","acceptedAnswer":{"@type":"Answer","text":"Checked Dec 15, 2026 on Vexere (vi-VN route page \"Ha Noi di Ha Long - Quang Ninh\"): 34 operators, ~526 trips/day running 03:00 – 23:00, ~149 km, ~3.1 hours, fares VND 190,000 – 500,000. Seater from VND 190,000 (Dao Thanh — cheapest but 1.8/5), limousine from VND 220,000 (Ha Long Xanh; 29 operators run this type); sleeper berths are night-only by the Ka Long group: Ka Long (Hoang Kien) VND 290,000 at 22:00 (34-berth cabin) and Ka Long Trung Thuan VND 500,000 at 22:30/23:00 (24-berth cabin, pickup at Noi Bai toll station, drop at Bai Chay bus station ~02:20). No double-cabin (couple sleeper) on this route per the route page FAQ. Tet 2027 (Feb 6, 2027) fares for this route were not yet published at the check date — always verify the final price for your travel date at booking."}}]}</script>
@@ -394,10 +444,16 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 <p class="answer-date">Cập nhật: 15-12-2026</p>
 </div>
 <h1>Vé xe Hà Nội đi Quảng Ninh/Hạ Long: nhà xe nào, giá bao nhiêu, giờ chạy thế nào?</h1>
-<div class="answer-panel">
+<div class="answer-panel rise">
 <p class="lead">Tại ngày kiểm tra 15/12/2026, tuyến Hà Nội đi Hạ Long - Quảng Ninh trên Vexere có 34 nhà xe khai thác, trung bình khoảng 526 chuyến/ngày chạy từ 3:00 đến 23:00, quãng đường khoảng 149 km, thời gian khoảng 3,1 giờ, dải giá quan sát 190.000đ – 500.000đ (rẻ nhất 190.000đ của Đào Thành (Quảng Ninh)). Dòng xe: ghế ngồi (32 hãng, từ 190.000đ), limousine (29 hãng, từ 220.000đ Hạ Long Xanh), giường nằm (chỉ 2 hãng Ka Long chạy đêm, từ 290.000đ, cabin 24–34 giường); chưa có xe giường nằm đôi (cabin đôi). Vé Tết Đinh Mùi 2027 cho tuyến này chưa được công bố — tra giá theo ngày cụ thể trên Vexere.</p>
 </div>
 </section>
+<figure class="fig fig-hero reveal">
+<div class="fig-frame">
+<img class="soul-art" src="/img/coastal-road-moon-1344.webp" alt="" aria-hidden="true" width="1344" height="768" loading="lazy" decoding="async">
+</div>
+<figcaption class="fig-cap"><span class="chip-demo">Ảnh minh họa</span><span>Cung đường về đêm — hình minh họa do VTM Booking tự dựng, không phải ảnh chụp tuyến thật (22-12-2026).</span></figcaption>
+</figure>
 <aside class="card-cta" aria-label="Đặt vé">
 <a class="cta-card cta-primary" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">
 <span class="cta-kicker">Đặt vé</span>
@@ -408,7 +464,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </aside>
 <p class="page-disclosure">Trang này có chứa liên kết tiếp thị (affiliate) tới Vexere (thẻ đặt vé phía trên); VTM Booking có thể nhận hoa hồng khi bạn đặt vé qua liên kết mà không phát sinh thêm chi phí cho bạn. Toàn bộ giá vé dưới đây là giá ngày thường quan sát ngày 15/12/2026 (không phải bảng giá Tết Đinh Mùi 2027); mức giá trên banner hoặc các chương trình khuyến mãi là giá tham khảo, xác thực tại bước đặt.</p>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-1">Tổng quan tuyến Hà Nội đi Quảng Ninh (Hạ Long) trên Vexere (kiểm tra 15/12/2026)</h2>
 </div>
 <ul class="facts-grid">
@@ -436,7 +492,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-2">Dải giá theo dòng xe: ghế ngồi, limousine, giường nằm (quan sát 15/12/2026)</h2>
 </div>
 <div class="prose">
@@ -454,7 +510,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-3">Xe giường nằm Hà Nội đi Hạ Long: chỉ nhóm Ka Long chạy đêm (quan sát 15/12/2026)</h2>
 </div>
 <div class="prose">
@@ -476,7 +532,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </aside>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-4">Bảng giá &amp; giờ chi tiết 34 nhà xe Hà Nội – Hạ Long/Quảng Ninh (quan sát ngày 15/12/2026)</h2>
 </div>
 <div class="prose">
@@ -524,7 +580,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-5">Điểm đón – điểm trả: Bãi Cháy, Tuần Châu, Hòn Gai… còn Vân Đồn thì sao?</h2>
 </div>
 <div class="prose">
@@ -538,7 +594,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </aside>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-6">Giờ chạy &amp; nên đi khung nào: sáng sớm, khung ngày hay đi đêm?</h2>
 </div>
 <div class="prose">
@@ -548,7 +604,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-7">Cách đặt vé xe Hà Nội đi Quảng Ninh trên Vexere (5 bước theo hướng dẫn của trang tuyến)</h2>
 </div>
 <div class="prose">
@@ -558,7 +614,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-8">Vé xe Tết Đinh Mùi 2027 tuyến Hà Nội – Quảng Ninh: trạng thái mở bán (kiểm tra 15/12/2026)</h2>
 </div>
 <div class="prose">
@@ -572,7 +628,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </aside>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-9">Câu hỏi thường gặp</h2>
 </div>
 <div class="faq">
@@ -609,7 +665,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-10">English summary: Hanoi to Quang Ninh / Ha Long bus (checked Dec 15, 2026)</h2>
 </div>
 <div class="prose">
@@ -619,7 +675,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-11">Dữ kiện có nguồn (kiểm tra ngày 15-12-2026)</h2>
 </div>
 <div class="prose">
@@ -638,7 +694,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-12">Bảng tổng hợp (kiểm tra 15-12-2026)</h2>
 </div>
 <div class="prose">

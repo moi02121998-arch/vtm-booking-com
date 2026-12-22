@@ -18,7 +18,7 @@
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://vtm-booking.com/ve-xe-sai-gon-da-lat-gia-nha-xe/">
-<meta name="generated-at" content="2026-12-22T11:22:47.220Z">
+<meta name="generated-at" content="2026-12-22T15:21:59.188Z">
 <title>Vé xe Sài Gòn đi Đà Lạt giá bao nhiêu? Bảng giá 25 nhà xe &amp; kinh nghiệm mua khứ hồi (cập nhật 14/12/2026)</title>
 <style>:root {
   color-scheme: light dark;
@@ -41,6 +41,19 @@
   --radius: 12px;
   --measure: 68ch;
   --col: 760px;
+  /* Soul pass 2026-12-22 (brief design-soul-22-12): motion + imagery tokens,
+     values copied verbatim from design/tokens.css v1.1 sections 6-7 so the site
+     sheet and the approved design data speak one motion language. */
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+  --dur-slow: 400ms;
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --ease-out-soft: cubic-bezier(0.16, 1, 0.3, 1);
+  --motion-distance: 0.75rem;
+  --motion-distance-sm: 0.375rem;
+  --motion-stagger: 70ms;
+  --radius-img: 1rem;
+  --ratio-wide: 16 / 9;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -369,7 +382,44 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
   .cta-card:hover { box-shadow: var(--shadow-2); }
   .fare-table tbody tr:hover { background: var(--bg); }
   .cta-primary:hover .cta-btn, .sb-main:hover { background: var(--accent-strong); border-color: var(--accent-strong); }
-}</style>
+}
+/* --- soul layer (2026-12-22, brief design-soul-22-12; owner chat: motion +
+   real imagery from the local Qwen-Image engine). CSS-only, zero scripts.
+   TRANSFORM-ONLY entrances: opacity never gates text, so a frozen-render
+   engine (Googlebot, a headless screenshot) sees every word at frame zero;
+   the one opacity fade is reserved for decorative art. Entrance lives only
+   under prefers-reduced-motion: no-preference; the scroll reveal only under
+   @supports (animation-timeline: view()); every other engine paints the
+   finished layout (fill-mode backwards hands the element back to its own
+   rules when the animation ends — never forwards). Motion never carries
+   information, nothing loops, so WCAG 2.2.2 is never triggered. */
+@media (prefers-reduced-motion: no-preference) {
+  .rise { animation: rise var(--dur-slow) var(--ease-out-soft) backwards; }
+  .rise-sm { animation: rise-sm var(--dur-slow) var(--ease-out-soft) backwards; }
+  @keyframes rise{from{transform:translateY(var(--motion-distance))}to{transform:none}}
+  @keyframes rise-sm{from{transform:translateY(var(--motion-distance-sm))}to{transform:none}}
+  .sticky-bar { animation: sb-in var(--dur-slow) var(--ease-out-soft) 280ms backwards; }
+  @keyframes sb-in { from { transform: translateY(100%); } to { transform: none; } }
+  @media (hover: hover) {
+    .cta-card { transition: box-shadow var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out); }
+    .cta-card:hover { box-shadow: var(--shadow-2); transform: translateY(-0.25rem); }
+    .cta-card:active { transform: translateY(1px); }
+  }
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .fig.reveal { animation: fig-reveal linear backwards; animation-timeline: view(); animation-range: entry 0% entry 60%; }
+    @keyframes fig-reveal { from { transform: translateY(var(--motion-distance)); } to { transform: none; } }
+  }
+}
+/* Decorative figure frame (soul imagery): the art fills its own box, text
+   never sits on the picture, and the caption says what it is. */
+.fig { margin: 1.4rem 0 1.6rem; }
+.fig-frame { border-radius: var(--radius-img); overflow: hidden; border: 1px solid var(--border); }
+.fig-frame .soul-art { display: block; width: 100%; height: auto; aspect-ratio: var(--ratio-wide); object-fit: cover; }
+.fig-cap { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 0.55rem; font-size: 0.82rem; line-height: 1.45; color: var(--muted); }
+.fig-cap .chip-demo { display: inline-flex; align-items: center; padding: 0.1rem 0.55rem; border-radius: 999px; border: 1px dashed var(--border); color: var(--muted); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.02em; }
+@media print { .rise, .rise-sm, .fig.reveal, .sticky-bar { animation: none; } }</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Vé xe Sài Gòn đi Đà Lạt giá bao nhiêu? Bảng giá 25 nhà xe \u0026 kinh nghiệm mua khứ hồi (cập nhật 14/12/2026)","datePublished":"2026-12-14","description":"Bảng giá 25 nhà xe Sài Gòn đi Đà Lạt kiểm tra trực tiếp trên Vexere ngày 14/12/2026 (từ 189.000đ đến 700.000đ ngày thường), thời gian chạy, kinh nghiệm mua vé khứ hồi và lưu ý bối cảnh dịp Tết 2027.","inLanguage":"vi","mainEntityOfPage":"https://vtm-booking.com/ve-xe-sai-gon-da-lat-gia-nha-xe/"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://vtm-booking.com/"},{"@type":"ListItem","position":2,"name":"Vé xe Sài Gòn đi Đà Lạt giá bao nhiêu? Bảng giá 25 nhà xe \u0026 kinh nghiệm mua khứ hồi (cập nhật 14/12/2026)","item":"https://vtm-booking.com/ve-xe-sai-gon-da-lat-gia-nha-xe/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Vé xe Sài Gòn đi Đà Lạt hôm nay giá bao nhiêu?","acceptedAnswer":{"@type":"Answer","text":"Kiểm tra trực tiếp trên trang tuyến tiếng Việt của Vexere ngày 14/12/2026, giá vé ngày thường dao động từ 189.000đ đến 700.000đ (giá trung bình hiển thị 444.500đ). Nhóm giường nằm tiêu chuẩn như Điền Linh từ 280.000đ, Phương Trang 320.000đ; nhóm limousine phòng đơn/đôi phổ biến từ 300.000đ – 500.000đ. Các mức khuyến mãi như 189.000đ là giá tham khảo và cần xác thực lại tại bước đặt."}},{"@type":"Question","name":"Nhà xe nào rẻ nhất, nhà xe nào nhiều đánh giá tốt, và trên Vexere có bán vé Thành Bưởi không?","acceptedAnswer":{"@type":"Answer","text":"Ngày 14/12/2026 trên Vexere: rẻ nhất theo giá sàn là Điều Hòa (189.000đ) và Trung Đức Phát Limousine (199.000đ) — cả hai thuộc nhóm khuyến mãi. Nhóm nhiều đánh giá cao gồm Tiến Oanh (4,8/5 — 15.638 đánh giá), An Anh Limousine (4,8/5 — 10.971), Phương Trang (4,8/5 — 5.872), Đà Lạt ơi (4,8/5 — 5.062) và Bình Minh Tải (4,7/5 — 7.311). Nhà xe Thành Bưởi không có trong danh sách 25 hãng đang niêm yết trên trang tuyến này của Vexere tại thời điểm kiểm tra."}},{"@type":"Question","name":"Đi xe khách từ Sài Gòn lên Đà Lạt mất bao lâu, có chuyến chạy đêm không?","acceptedAnswer":{"@type":"Answer","text":"Quãng đường khoảng 324 km, thời gian di chuyển trung bình trên Vexere là khoảng 7,2 giờ (chuyến mẫu của các hãng dao động từ 5 giờ đến 8 giờ tùy điểm đón trả). Tuyến có khoảng 694 chuyến/ngày chạy liên tục từ 00:00 đến 23:59 nên rất nhiều lựa chọn chuyến đêm xuất phát khung 22:00 – 23:59."}},{"@type":"Question","name":"Có nên mua vé khứ hồi Sài Gòn – Đà Lạt không, chính sách đổi trả thế nào?","acceptedAnswer":{"@type":"Answer","text":"Vexere hỗ trợ đặt hai chiều bằng nút \"Thêm ngày về\" (chiều về có 24 nhà xe, ~758 chuyến/ngày, từ 189.000đ), nhưng trang tuyến không công bố mức giảm giá cố định riêng cho vé khứ hồi và cũng không công khai bảng phí hủy chi tiết từng hãng ngoài bước đặt (6/25 chuyến mẫu ngày 19–20/12 gắn cờ không hoàn). Vì vậy chỉ nên mua khứ hồi khi chắc ngày về (đặc biệt dịp Tết/cuối tuần để giữ chỗ); nếu lịch còn thay đổi, hãy đọc kỹ điều kiện hoàn/hủy ở bước thanh toán hoặc gọi tổng đài hỗ trợ đổi trả của Vexere 1900 888684."}},{"@type":"Question","name":"Giá vé xe Tết 2027 Sài Gòn đi Đà Lạt đã công bố cố định chưa?","acceptedAnswer":{"@type":"Answer","text":"Chưa có bảng giá Tết 2027 tĩnh trên trang tuyến. Ngày 14/12/2026, Vexere đã mở mục vé xe Tết Đinh Mùi 2027 (banner đặt sớm giảm đến 25%) nhưng trang vexere.com/vexetet yêu cầu nhập đúng tuyến và ngày đi để xem kế hoạch mở bán và giá từng chuyến. Về bối cảnh lịch sử, nguồn Vietnam Tourism ghi nhận giá xe khách dịp Tết có thể tăng gấp 2–3 lần ngày thường — hãy tra đúng ngày dự kiến đi để lấy giá thật."}}]}</script>
@@ -394,10 +444,16 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 <p class="answer-date">Cập nhật: 14-12-2026</p>
 </div>
 <h1>Vé xe Sài Gòn đi Đà Lạt giá bao nhiêu, nhà xe nào, có nên mua khứ hồi?</h1>
-<div class="answer-panel">
+<div class="answer-panel rise">
 <p class="lead">Kiểm tra trực tiếp trang tuyến Sài Gòn – Đà Lạt của Vexere ngày 14/12/2026: có 25 nhà xe khai thác (~694 chuyến/ngày, chạy từ 00:00 đến 23:59, quãng đường ~324 km, trung bình ~7,2 giờ). Giá sàn ngày thường niêm yết từ 189.000đ đến 700.000đ (rẻ nhất là Điều Hòa 189.000đ và Trung Đức Phát Limousine 199.000đ — cả hai đều thuộc nhóm khuyến mãi, giá tham khảo và cần xác thực tại bước đặt; Phương Trang niêm yết 320.000đ, Điền Linh Limousine từ 280.000đ, An Anh Limousine từ 360.000đ). Về vé khứ hồi: Vexere có tùy chọn &#39;Thêm ngày về&#39; (chiều Đà Lạt – Sài Gòn có 24 nhà xe, ~758 chuyến/ngày, từ 189.000đ), nhưng trang tuyến không công bố mức giảm cố định cho vé khứ hồi và cũng không công khai biểu phí hủy/đổi chi tiết của từng nhà xe — chỉ nên khóa khứ hồi khi chắc ngày về (đặc biệt dịp Tết/cuối tuần) và đọc kỹ điều kiện hoàn/hủy tại bước đặt.</p>
 </div>
 </section>
+<figure class="fig fig-hero reveal">
+<div class="fig-frame">
+<img class="soul-art" src="/img/coastal-road-moon-1344.webp" alt="" aria-hidden="true" width="1344" height="768" loading="lazy" decoding="async">
+</div>
+<figcaption class="fig-cap"><span class="chip-demo">Ảnh minh họa</span><span>Cung đường về đêm — hình minh họa do VTM Booking tự dựng, không phải ảnh chụp tuyến thật (22-12-2026).</span></figcaption>
+</figure>
 <aside class="card-cta" aria-label="Đặt vé">
 <a class="cta-card cta-primary" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">
 <span class="cta-kicker">Đặt vé</span>
@@ -408,7 +464,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </aside>
 <p class="page-disclosure">Trang này có chứa liên kết tiếp thị (affiliate); VTM Booking có thể nhận hoa hồng khi bạn đặt vé qua liên kết mà không làm tăng giá vé. Mọi mức giá, số chuyến và đánh giá đều được kiểm tra trực tiếp ngày 14/12/2026 trên nguồn công khai (xem mục nguồn cuối trang); giá khuyến mãi có thể thay đổi theo giờ và ngày đi — hãy xác thực lại tại bước đặt.</p>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-1">Tổng quan tuyến Sài Gòn – Đà Lạt (kiểm tra ngày 14/12/2026)</h2>
 </div>
 <ul class="facts-grid">
@@ -436,7 +492,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-2">Bảng so sánh giá 25 nhà xe Sài Gòn đi Đà Lạt hôm nay (14/12/2026)</h2>
 </div>
 <div class="prose">
@@ -475,7 +531,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-3">Chọn dòng xe và nhà xe theo nhu cầu</h2>
 </div>
 <div class="prose">
@@ -494,7 +550,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-4">Có nên mua vé khứ hồi Sài Gòn – Đà Lạt không? (đối chiếu chiều về &amp; chính sách đổi/hủy)</h2>
 </div>
 <div class="prose">
@@ -516,7 +572,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-5">Lưu ý giá vé dịp Tết 2027 (bối cảnh lịch sử — không bịa giá Tết)</h2>
 </div>
 <div class="prose">
@@ -529,7 +585,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </aside>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-6">Câu hỏi thường gặp khi mua vé xe Sài Gòn – Đà Lạt</h2>
 </div>
 <div class="faq">
@@ -566,7 +622,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-7">Dữ kiện có nguồn (kiểm tra ngày 14-12-2026)</h2>
 </div>
 <div class="prose">
@@ -586,7 +642,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-8">Bảng tổng hợp (kiểm tra 14-12-2026)</h2>
 </div>
 <div class="prose">

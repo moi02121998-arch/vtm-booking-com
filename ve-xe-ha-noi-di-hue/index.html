@@ -18,7 +18,7 @@
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://vtm-booking.com/ve-xe-ha-noi-di-hue/">
-<meta name="generated-at" content="2026-12-22T11:22:47.220Z">
+<meta name="generated-at" content="2026-12-22T15:21:59.188Z">
 <title>Vé xe Hà Nội đi Huế: giá, giờ, nhà xe (quan sát 15/12/2026)</title>
 <style>:root {
   color-scheme: light dark;
@@ -41,6 +41,19 @@
   --radius: 12px;
   --measure: 68ch;
   --col: 760px;
+  /* Soul pass 2026-12-22 (brief design-soul-22-12): motion + imagery tokens,
+     values copied verbatim from design/tokens.css v1.1 sections 6-7 so the site
+     sheet and the approved design data speak one motion language. */
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+  --dur-slow: 400ms;
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --ease-out-soft: cubic-bezier(0.16, 1, 0.3, 1);
+  --motion-distance: 0.75rem;
+  --motion-distance-sm: 0.375rem;
+  --motion-stagger: 70ms;
+  --radius-img: 1rem;
+  --ratio-wide: 16 / 9;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -369,7 +382,44 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
   .cta-card:hover { box-shadow: var(--shadow-2); }
   .fare-table tbody tr:hover { background: var(--bg); }
   .cta-primary:hover .cta-btn, .sb-main:hover { background: var(--accent-strong); border-color: var(--accent-strong); }
-}</style>
+}
+/* --- soul layer (2026-12-22, brief design-soul-22-12; owner chat: motion +
+   real imagery from the local Qwen-Image engine). CSS-only, zero scripts.
+   TRANSFORM-ONLY entrances: opacity never gates text, so a frozen-render
+   engine (Googlebot, a headless screenshot) sees every word at frame zero;
+   the one opacity fade is reserved for decorative art. Entrance lives only
+   under prefers-reduced-motion: no-preference; the scroll reveal only under
+   @supports (animation-timeline: view()); every other engine paints the
+   finished layout (fill-mode backwards hands the element back to its own
+   rules when the animation ends — never forwards). Motion never carries
+   information, nothing loops, so WCAG 2.2.2 is never triggered. */
+@media (prefers-reduced-motion: no-preference) {
+  .rise { animation: rise var(--dur-slow) var(--ease-out-soft) backwards; }
+  .rise-sm { animation: rise-sm var(--dur-slow) var(--ease-out-soft) backwards; }
+  @keyframes rise{from{transform:translateY(var(--motion-distance))}to{transform:none}}
+  @keyframes rise-sm{from{transform:translateY(var(--motion-distance-sm))}to{transform:none}}
+  .sticky-bar { animation: sb-in var(--dur-slow) var(--ease-out-soft) 280ms backwards; }
+  @keyframes sb-in { from { transform: translateY(100%); } to { transform: none; } }
+  @media (hover: hover) {
+    .cta-card { transition: box-shadow var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out); }
+    .cta-card:hover { box-shadow: var(--shadow-2); transform: translateY(-0.25rem); }
+    .cta-card:active { transform: translateY(1px); }
+  }
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .fig.reveal { animation: fig-reveal linear backwards; animation-timeline: view(); animation-range: entry 0% entry 60%; }
+    @keyframes fig-reveal { from { transform: translateY(var(--motion-distance)); } to { transform: none; } }
+  }
+}
+/* Decorative figure frame (soul imagery): the art fills its own box, text
+   never sits on the picture, and the caption says what it is. */
+.fig { margin: 1.4rem 0 1.6rem; }
+.fig-frame { border-radius: var(--radius-img); overflow: hidden; border: 1px solid var(--border); }
+.fig-frame .soul-art { display: block; width: 100%; height: auto; aspect-ratio: var(--ratio-wide); object-fit: cover; }
+.fig-cap { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 0.55rem; font-size: 0.82rem; line-height: 1.45; color: var(--muted); }
+.fig-cap .chip-demo { display: inline-flex; align-items: center; padding: 0.1rem 0.55rem; border-radius: 999px; border: 1px dashed var(--border); color: var(--muted); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.02em; }
+@media print { .rise, .rise-sm, .fig.reveal, .sticky-bar { animation: none; } }</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Vé xe Hà Nội đi Huế: giá, giờ, nhà xe (quan sát 15/12/2026)","datePublished":"2026-12-15","description":"Giá vé xe Hà Nội đi Huế quan sát 15/12/2026 trên Vexere: 31 nhà xe, ~114 chuyến/ngày (5:00 – 22:15), ~766 km, ~18,7 giờ, dải giá 429.000đ – 1.260.000đ, trung bình 844.500đ. Giường nằm 22 hãng từ 450.000đ, limousine 27 hãng từ 429.000đ, cabin đôi (giường nằm đôi) 13 hãng từ 429.000đ; tuyến không có xe ghế ngồi. Giá ngày thường — vé Tết Đinh Mùi 2027 tuyến này chưa công bố.","inLanguage":"vi","mainEntityOfPage":"https://vtm-booking.com/ve-xe-ha-noi-di-hue/"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://vtm-booking.com/"},{"@type":"ListItem","position":2,"name":"Vé xe Hà Nội đi Huế: giá, giờ, nhà xe (quan sát 15/12/2026)","item":"https://vtm-booking.com/ve-xe-ha-noi-di-hue/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Vé xe Hà Nội đi Huế bao nhiêu tiền?","acceptedAnswer":{"@type":"Answer","text":"Tại ngày kiểm tra 15/12/2026, dải giá quan sát trên trang tuyến Vexere là 429.000đ – 1.260.000đ (trang ghi giá vé trung bình 844.500đ) cho 31 nhà xe. Hỏi đáp của trang nêu hãng rẻ nhất: \"Vé xe rẻ nhất có mức giá là 429.000 đồng của nhà xe Tân Quang Dũng.\" (thẻ hãng ghi 429.000đ – 550.000đ). Theo dòng xe: giường nằm từ 450.000đ (22 hãng), limousine từ 429.000đ (27 hãng), cabin đôi (giường nằm đôi) từ 429.000đ (13 hãng); mức cao nhất bảng là Ngọc Phát 1.260.000đ. Giá ngày thường tháng 12/2026 — xác thực theo ngày đi tại bước đặt."}},{"@type":"Question","name":"Xe Hà Nội đi Huế mấy tiếng, một ngày mấy chuyến?","acceptedAnswer":{"@type":"Answer","text":"Trang tuyến Vexere (kiểm tra 15/12/2026) ghi khoảng 766 km, thời gian \"khoảng 18.7 tiếng, nếu mật độ giao thông thuận lợi\" (viết theo mốc trang là ~18,7 giờ), trung bình khoảng 114 chuyến/ngày trong khung 5:00 – 22:15. Chuyến sớm nhất theo hỏi đáp: 5:00 của G8 SAPA OPEN TOUR; khung 16:30 – 18:30 dày chuyến chiều tối. Đây là tuyến đêm dài — nên định mốc đến theo giờ xuất phát và kiểm tra giờ đến thật trên thẻ chuyến."}},{"@type":"Question","name":"Xe giường nằm, cabin đôi, limousine Hà Nội đi Huế có hãng nào?","acceptedAnswer":{"@type":"Answer","text":"Hỏi đáp trang tuyến nêu nhà xe được đánh giá tốt nhất: \"Tân Bảo Yến, Minh Mập Luxury, Sâm Hương\". Theo khối dòng xe của trang: giường nằm 22 hãng (từ 450.000đ — Phương Anh Travel (Huế)), limousine 27 hãng (từ 429.000đ — Tân Quang Dũng), giường nằm đôi (cabin đôi) 13 hãng (từ 429.000đ — Tân Quang Dũng); tuyến không có xe ghế ngồi. Nhóm đánh giá dày nhất bảng: Tân Kim Chi 4.651, HK BUSLINES 4.033, G8 SAPA OPEN TOUR 3.681. Danh sách đầy đủ 31 hãng ở bảng chi tiết phía trên."}},{"@type":"Question","name":"Vé xe Tết 2027 Hà Nội đi Huế đã bán chưa, giá bao nhiêu?","acceptedAnswer":{"@type":"Answer","text":"Chưa. Mục \"Đặt vé xe Tết 2027 từ Hà Nội đi Huế\" trên trang tuyến ghi \"Vé xe tết 2027 từ Hà Nội đi Huế vẫn chưa được công bố.\" tại ngày kiểm tra 15/12/2026. Mọi mức giá trong bài là giá ngày thường; ngữ cảnh Tết Đinh Mùi 2027 (Tết Thứ Bảy 06/02/2027, Eve Thứ Sáu 05/02/2027) lấy từ trang Eco Trip Asia cập nhật 27/11/2026. Khi Vexere công bố vé Tết tuyến này, hãy tra đúng ngày đi trên trang để thấy giá thật."}},{"@type":"Question","name":"Vé xe Huế về Hà Nội khác gì chiều đi?","acceptedAnswer":{"@type":"Answer","text":"Bài này quan sát chiều Hà Nội → Huế (kiểm tra 15/12/2026); chiều ngược Huế → Hà Nội có trang tuyến riêng trên Vexere với số hãng, giờ và giá riêng của chiều đó — tra trực tiếp trên Vexere theo ngày đi, đừng dùng số của chiều xuôi để suy cho chiều ngược."}},{"@type":"Question","name":"Hanoi to Hue bus: price and schedule?","acceptedAnswer":{"@type":"Answer","text":"Checked Dec 15, 2026 on Vexere (EN page of the same route): 31 companies, prices VND 429,000 – 1,260,000 (average fare VND 844,500), 114 trips per day departing 05:00 – 22:15, distance 766 km, about 18.7 hours travel time if traffic is smooth. Seat types: sleeper (22 operators, from VND 450,000), limousine (27 operators, from VND 429,000), double sleeper cabin (13 operators, from VND 429,000); no seater buses on this route. The route's aggregate rating block reads 4.0/5 from 22,469 passengers. E-tickets in smartphone or tablet are acceptable when you book on Vexere. These are December 2026 normal-day prices; Tet 2027 fares for this route were not yet published at the check date — always verify the final price for your travel date at booking."}}]}</script>
@@ -394,10 +444,16 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 <p class="answer-date">Cập nhật: 15-12-2026</p>
 </div>
 <h1>Vé xe Hà Nội đi Huế giá bao nhiêu, mấy giờ, nhà xe nào chạy?</h1>
-<div class="answer-panel">
+<div class="answer-panel rise">
 <p class="lead">Tại ngày kiểm tra 15/12/2026, trang tuyến Hà Nội – Huế (Thừa Thiên Huế) trên Vexere có 31 nhà xe khai thác, chạy trung bình khoảng 114 chuyến/ngày (hỏi đáp của trang ghi khung 5:00 đến 22:15), quãng đường khoảng 766 km, thời gian di chuyển khoảng 18,7 giờ &quot;nếu mật độ giao thông thuận lợi&quot;; dải giá quan sát 429.000đ – 1.260.000đ (trang ghi giá trung bình 844.500đ; khối đánh giá tổng hợp của trang chấm tuyến 4,0/5 từ 22.469 hành khách). Rẻ nhất theo hỏi đáp của trang: Tân Quang Dũng 429.000đ; mức cao nhất trong bảng: Ngọc Phát 1.260.000đ. Điểm đặc biệt: trang ghi tuyến này chưa có xe ghế ngồi — toàn bộ xe đều có giường. Giá ngày thường tháng 12/2026; vé Tết Đinh Mùi 2027 cho tuyến này chưa được công bố — tra giá theo ngày đi cụ thể trên Vexere.</p>
 </div>
 </section>
+<figure class="fig fig-hero reveal">
+<div class="fig-frame">
+<img class="soul-art" src="/img/coastal-road-moon-1344.webp" alt="" aria-hidden="true" width="1344" height="768" loading="lazy" decoding="async">
+</div>
+<figcaption class="fig-cap"><span class="chip-demo">Ảnh minh họa</span><span>Cung đường về đêm — hình minh họa do VTM Booking tự dựng, không phải ảnh chụp tuyến thật (22-12-2026).</span></figcaption>
+</figure>
 <aside class="card-cta" aria-label="Đặt vé">
 <a class="cta-card cta-primary" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">
 <span class="cta-kicker">Đặt vé</span>
@@ -408,7 +464,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </aside>
 <p class="page-disclosure">Trang này có chứa liên kết tiếp thị (affiliate) tới Vexere (thẻ đặt vé phía trên); VTM Booking có thể nhận hoa hồng khi bạn đặt vé qua liên kết mà không phát sinh thêm chi phí cho bạn. Toàn bộ giá vé dưới đây là giá ngày thường quan sát ngày 15/12/2026 (không phải bảng giá Tết Đinh Mùi 2027); mức giá trên banner hoặc các chương trình khuyến mãi là giá tham khảo, xác thực tại bước đặt. Khi hai trang của Vexere hiển thị số khác nhau (trang tuyến / trang lọc / khối tiêu đề), bài ghi đúng nguồn của từng số, không trộn.</p>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-1">Tổng quan tuyến Hà Nội đi Huế trên Vexere (kiểm tra 15/12/2026)</h2>
 </div>
 <ul class="facts-grid">
@@ -436,7 +492,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-2">Dải giá theo dòng xe: giường nằm, limousine, cabin đôi — và &quot;không có ghế ngồi&quot; (quan sát 15/12/2026)</h2>
 </div>
 <div class="prose">
@@ -454,7 +510,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-3">Các trang lọc của Vexere: mỗi trang ghi số riêng (kiểm tra 15/12/2026)</h2>
 </div>
 <div class="prose">
@@ -473,7 +529,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-4">&quot;Nhà xe uy tín đi Huế&quot; — chọn theo số của trang tuyến (kiểm tra 15/12/2026)</h2>
 </div>
 <div class="prose">
@@ -499,7 +555,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </aside>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-5">Bảng giá &amp; giờ chi tiết 31 nhà xe Hà Nội – Huế (quan sát ngày 15/12/2026)</h2>
 </div>
 <div class="prose">
@@ -544,7 +600,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-6">Giờ chạy &amp; mẫu lịch trình: tuyến đêm ~18,7 giờ (kiểm tra 15/12/2026)</h2>
 </div>
 <div class="prose">
@@ -554,7 +610,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-7">Cách đặt vé xe Hà Nội đi Huế trên Vexere (5 bước theo hướng dẫn của trang tuyến)</h2>
 </div>
 <div class="prose">
@@ -564,7 +620,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-8">Vé xe Tết Đinh Mùi 2027 tuyến Hà Nội – Huế: trạng thái mở bán (kiểm tra 15/12/2026)</h2>
 </div>
 <div class="prose">
@@ -578,7 +634,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </aside>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-9">Câu hỏi thường gặp</h2>
 </div>
 <div class="faq">
@@ -621,7 +677,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-10">English summary: Hanoi to Hue bus (checked Dec 15, 2026)</h2>
 </div>
 <div class="prose">
@@ -631,7 +687,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-11">Dữ kiện có nguồn (kiểm tra ngày 15-12-2026)</h2>
 </div>
 <div class="prose">
@@ -642,7 +698,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-12">Bảng tổng hợp (kiểm tra 15-12-2026)</h2>
 </div>
 <div class="prose">

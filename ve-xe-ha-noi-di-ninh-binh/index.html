@@ -18,7 +18,7 @@
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://vtm-booking.com/ve-xe-ha-noi-di-ninh-binh/">
-<meta name="generated-at" content="2026-12-22T11:22:47.220Z">
+<meta name="generated-at" content="2026-12-22T15:21:59.188Z">
 <title>Vé xe Hà Nội đi Ninh Bình: giá, giờ, limousine, khứ hồi &amp; Tết 2027 (quan sát 16/12/2026)</title>
 <style>:root {
   color-scheme: light dark;
@@ -41,6 +41,19 @@
   --radius: 12px;
   --measure: 68ch;
   --col: 760px;
+  /* Soul pass 2026-12-22 (brief design-soul-22-12): motion + imagery tokens,
+     values copied verbatim from design/tokens.css v1.1 sections 6-7 so the site
+     sheet and the approved design data speak one motion language. */
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+  --dur-slow: 400ms;
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --ease-out-soft: cubic-bezier(0.16, 1, 0.3, 1);
+  --motion-distance: 0.75rem;
+  --motion-distance-sm: 0.375rem;
+  --motion-stagger: 70ms;
+  --radius-img: 1rem;
+  --ratio-wide: 16 / 9;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -369,7 +382,44 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
   .cta-card:hover { box-shadow: var(--shadow-2); }
   .fare-table tbody tr:hover { background: var(--bg); }
   .cta-primary:hover .cta-btn, .sb-main:hover { background: var(--accent-strong); border-color: var(--accent-strong); }
-}</style>
+}
+/* --- soul layer (2026-12-22, brief design-soul-22-12; owner chat: motion +
+   real imagery from the local Qwen-Image engine). CSS-only, zero scripts.
+   TRANSFORM-ONLY entrances: opacity never gates text, so a frozen-render
+   engine (Googlebot, a headless screenshot) sees every word at frame zero;
+   the one opacity fade is reserved for decorative art. Entrance lives only
+   under prefers-reduced-motion: no-preference; the scroll reveal only under
+   @supports (animation-timeline: view()); every other engine paints the
+   finished layout (fill-mode backwards hands the element back to its own
+   rules when the animation ends — never forwards). Motion never carries
+   information, nothing loops, so WCAG 2.2.2 is never triggered. */
+@media (prefers-reduced-motion: no-preference) {
+  .rise { animation: rise var(--dur-slow) var(--ease-out-soft) backwards; }
+  .rise-sm { animation: rise-sm var(--dur-slow) var(--ease-out-soft) backwards; }
+  @keyframes rise{from{transform:translateY(var(--motion-distance))}to{transform:none}}
+  @keyframes rise-sm{from{transform:translateY(var(--motion-distance-sm))}to{transform:none}}
+  .sticky-bar { animation: sb-in var(--dur-slow) var(--ease-out-soft) 280ms backwards; }
+  @keyframes sb-in { from { transform: translateY(100%); } to { transform: none; } }
+  @media (hover: hover) {
+    .cta-card { transition: box-shadow var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out); }
+    .cta-card:hover { box-shadow: var(--shadow-2); transform: translateY(-0.25rem); }
+    .cta-card:active { transform: translateY(1px); }
+  }
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .fig.reveal { animation: fig-reveal linear backwards; animation-timeline: view(); animation-range: entry 0% entry 60%; }
+    @keyframes fig-reveal { from { transform: translateY(var(--motion-distance)); } to { transform: none; } }
+  }
+}
+/* Decorative figure frame (soul imagery): the art fills its own box, text
+   never sits on the picture, and the caption says what it is. */
+.fig { margin: 1.4rem 0 1.6rem; }
+.fig-frame { border-radius: var(--radius-img); overflow: hidden; border: 1px solid var(--border); }
+.fig-frame .soul-art { display: block; width: 100%; height: auto; aspect-ratio: var(--ratio-wide); object-fit: cover; }
+.fig-cap { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 0.55rem; font-size: 0.82rem; line-height: 1.45; color: var(--muted); }
+.fig-cap .chip-demo { display: inline-flex; align-items: center; padding: 0.1rem 0.55rem; border-radius: 999px; border: 1px dashed var(--border); color: var(--muted); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.02em; }
+@media print { .rise, .rise-sm, .fig.reveal, .sticky-bar { animation: none; } }</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Vé xe Hà Nội đi Ninh Bình: giá, giờ, limousine, khứ hồi \u0026 Tết 2027 (quan sát 16/12/2026)","datePublished":"2026-12-16","description":"Giá vé xe Hà Nội đi Ninh Bình quan sát 16/12/2026 trên Vexere: 82 km, ~2 giờ, ~717 chuyến/ngày (0:30 – 23:52), 29 nhà xe, dải giá 90.000đ – 650.000đ (trung bình 370.000đ). Limousine ~499 chuyến/ngày từ 140.000đ (Bình Minh Limousine); giường nằm ~83 chuyến/ngày từ 150.000đ (Tiến Tiến); có hãng đón tại sân bay Nội Bài (Zotadi, HKA GO, Tràng An Limousine T1); khứ hồi trong ngày quan sát được qua Tràng An Limousine 180.000đ/chiều. Vé Tết Đinh Mùi 2027 chưa công bố.","inLanguage":"vi","mainEntityOfPage":"https://vtm-booking.com/ve-xe-ha-noi-di-ninh-binh/"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://vtm-booking.com/"},{"@type":"ListItem","position":2,"name":"Vé xe Hà Nội đi Ninh Bình: giá, giờ, limousine, khứ hồi \u0026 Tết 2027 (quan sát 16/12/2026)","item":"https://vtm-booking.com/ve-xe-ha-noi-di-ninh-binh/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Vé xe Hà Nội đi Ninh Bình bao nhiêu tiền?","acceptedAnswer":{"@type":"Answer","text":"Tại ngày kiểm tra 16/12/2026, dải giá quan sát trên trang tuyến Vexere là 90.000đ – 650.000đ (dữ liệu cấu trúc khai báo 90000 → 650000 VND), giá vé trung bình của tuyến ghi 370.000đ. Theo dòng xe: ghế ngồi thấp nhất 90.000đ (Thành Hưng), phổ biến 150.000đ – 180.000đ; limousine 140.000đ – 650.000đ (thấp nhất Bình Minh Limousine, phổ biến 180.000đ); giường nằm 150.000đ – 650.000đ (thấp nhất Tiến Tiến); giường nằm đôi 273.000đ – 350.000đ (3 hãng). Giá ngày thường tháng 12/2026 — xác thực giá theo ngày đi của bạn tại bước đặt."}},{"@type":"Question","name":"Vé xe Hà Nội đi Ninh Bình mấy giờ một chuyến, mấy tiếng tới nơi?","acceptedAnswer":{"@type":"Answer","text":"Trang tuyến Vexere (kiểm tra 16/12/2026) ghi trung bình ~717 chuyến/ngày chạy từ 0:30 đến 23:52 của 29 nhà xe; thời gian di chuyển khoảng 2 giờ \"nếu mật độ giao thông thuận lợi\", quãng đường 82 km. Riêng Tràng An Limousine ghi thời gian ~1.3 giờ mỗi chiều; các thẻ hãng hiển thị 1h20m – 2h20m tùy hãng. Chuyến sớm nhất 0:30, muộn nhất 23:52 (FAQ ghi cả hai khung này của Nam Quỳnh Anh, trong khi bảng tổng hợp cùng trang ghi 23:52 thuộc FUTA HÀ SƠN — hai phần của nguồn chưa thống nhất)."}},{"@type":"Question","name":"Vé xe limousine Hà Nội đi Ninh Bình giá bao nhiêu, có hãng nào?","acceptedAnswer":{"@type":"Answer","text":"Trang lọc limousine của Vexere (16/12/2026): ~499 chuyến/ngày (0:30 – 23:52), giá 140.000đ – 650.000đ, rẻ nhất 140.000đ của Bình Minh Limousine; FAQ trang tuyến ghi 22 hãng limousine (Bình Minh, Nam Định, Bình An, Duy Khang, Tràng An, Hoa Lư, FUTA HÀ SƠN, X.E Việt Nam...). Nhóm chạy dày giá phổ biến 180.000đ: X.E Việt Nam (05:25 - 20:40), Zotadi (07:00 - 23:30), Tràng An Limousine (04:50 - 20:00), Hoa Lư Limousine (06:00 - 20:00). Lưu ý: phần giới thiệu của trang lọc ghi \"499 nhà xe\" (lặp số chuyến — lỗi mẫu của nguồn)."}},{"@type":"Question","name":"Vé xe giường nằm Hà Nội đi Ninh Bình có hãng nào, giá gì?","acceptedAnswer":{"@type":"Answer","text":"Trang lọc giường nằm của Vexere (16/12/2026): ~83 chuyến/ngày, 0:30 – 23:52, \"bởi 10 nhà xe\" (Hưng Long, Châu Tịnh, FUTA HÀ SƠN, Việt Lào (Đà Nẵng), G8 SAPA OPEN TOUR...), giá 150.000đ – 650.000đ, rẻ nhất 150.000đ của Tiến Tiến. Mâu thuẫn nguồn: FAQ trang tuyến tổng ghi dòng giường nằm chỉ 8 hãng — hai trang của cùng nguồn chưa thống nhất số hãng tại ngày kiểm tra. Với chặng 2 giờ, ghế ngồi/limousine vẫn là lựa chọn phổ biến cho hành trình trong ngày."}},{"@type":"Question","name":"Xe Hà Nội đi Ninh Bình hãng nào rẻ nhất?","acceptedAnswer":{"@type":"Answer","text":"Theo FAQ của trang tuyến Vexere (kiểm tra 16/12/2026): \"Vé xe rẻ nhất có mức giá là 90.000 đồng của nhà xe Thành Hưng (Ninh Bình)\" — ghế ngồi, 07:00 / 07:45 từ Bến xe Yên Nghĩa (đón thêm Xuân Mai) tới Bến xe Nho Quan, 5.0/5 nhưng chỉ từ 2 đánh giá. Các mức rẻ phổ biến khác: 150.000đ của Hà Thành Limousine (trả Phố Cổ Hoa Lư), Nam Định Limousine (150.000đ cả ghế và limousine), Tiến Tiến (150.000đ, 07:20 - 19:10), 130.000đ của HKA GO trong bảng tổng hợp. Nếu đích là Tràng An/Tam Cốc, cân nhắc hãng trả Bến thuyền Tràng An (Bình An 160.000đ) hoặc KDL Tam Cốc Bích Động (Daiichi 200.000đ) để bớt quãng đường nối."}},{"@type":"Question","name":"Đi Ninh Bình trong ngày khứ hồi được không?","acceptedAnswer":{"@type":"Answer","text":"Lịch quan sát được ngày 16/12/2026 cho phép: Tràng An Limousine chạy đúng hai chiều — Hà Nội → Ninh Bình 05:50 - 20:00 (giờ chi tiết 05:50 – 14:50 và 06:00 – 15:00) và Ninh Bình → Hà Nội 05:00 - 20:00 (giờ chi tiết 05:00 – 14:00), cùng giá 180.000đ/chiều, ~1.3 giờ mỗi chiều; toàn tuyến chạy 0:30 – 23:52 với ~717 chuyến/ngày nên còn nhiều lựa chọn về muộn. Trên hộp tìm kiếm Vexere có nút \"Thêm ngày về\" để khóa cả hai chiều trong một lần tra. Vé Tết 2027 tuyến này chưa mở bán — lịch khứ hồi Tết sẽ chỉ rõ khi công bố."}},{"@type":"Question","name":"Có xe Hà Nội đi Ninh Bình đón tại sân bay Nội Bài không?","acceptedAnswer":{"@type":"Answer","text":"CÓ — khác với tuyến Hà Nội – Tà Xùa (không trang nào liệt kê điểm đón Nội Bài khi kiểm tra cùng ngày). Ngày 16/12/2026, trang tuyến Hà Nội – Ninh Bình ghi: Zotadi đón \"Sân bay Nội Bài\" (180.000đ, các giờ 07:00 – 10:30, trả Tam Điệp / Tràng An); HKA GO đón \"Sân bay Nội Bài\" cùng 3 điểm khác (bảng ghi 06:45 - 19:40, 130.000đ); Tràng An Limousine đón \"Sảnh Nội Địa (T1) - Sân bay Nội Bài\" (180.000đ). Điểm đón là sảnh ĐẾN ga T1 (nội địa) — nếu hạ cánh T2, cần di chuyển sang T1 hoặc hỏi hãng; giờ đón theo giờ chuyến, không theo giờ bay — chọn chuyến trễ giờ hạ cánh ít nhất 1 – 1,5 tiếng và xác nhận với tổng đài 1900 888684."}},{"@type":"Question","name":"Chuyến xe nào xuống Bến thuyền Tràng An, Tam Cốc hoặc gần Chùa Bái Đính?","acceptedAnswer":{"@type":"Answer","text":"Theo điểm trả ghi trên trang tuyến Vexere ngày 16/12/2026: Bình An Limousine (160.000đ, 06:00 - 20:15) trả ngay \"Bến thuyền Tràng An\"; Daiichi Travel (200.000đ, 08:00 - 16:00) trả \"Điểm bán vé KDL Tam Cốc Bích Động\"; Zotadi trả \"Tràng An\" và \"Tam Điệp\"; Tam Coc Queen Travel (310.000đ) trả \"Tam Coc Rd, Tam Coc\"; Go24h và HKA GO trả \"Phố cổ Hoa Lư\" (HKA GO còn trả \"Vòng xoay Tam Cốc\"). Về Chùa Bái Đính: đánh giá khách trên thẻ hãng X.E Việt Nam mô tả xe trung chuyển từ 251 Lương Văn Thăng đến Chùa Bái Đính ~20km hai chiều với phụ phí 45.000đ — là trải nghiệm một hành khách ghi trên trang, hãy xác nhận lại với hãng khi đặt."}},{"@type":"Question","name":"Đặt vé xe Hà Nội đi Ninh Bình như thế nào?","acceptedAnswer":{"@type":"Answer","text":"Theo hướng dẫn 5 bước trên chính trang tuyến Vexere (kiểm tra 16/12/2026): (1) vào website Vexere hoặc app CH Play/App Store; (2) chọn điểm đi - điểm đến - ngày đi, bấm \"TÌM VÉ XE\" (có nút \"Thêm ngày về\" nếu đi khứ hồi); (3) chọn hãng và giờ khởi hành; (4) chọn giường/ghế, điểm đón, điểm trả, nhập thông tin hành khách; (5) chọn thanh toán trong 06 hình thức: tiền mặt tại cửa hàng tiện lợi/siêu thị, Visa/Master/JCB, thẻ ATM internet banking, chuyển khoản, ví MoMo/ZaloPay/AirPay/VNPay. Sau thanh toán bạn nhận SMS/email xác nhận; có mặt tại điểm đón trước 30 phút. Tổng đài: 1900 888684; kiểm tra vé: vexere.com/vi-VN/booking/ticketinfo. Banner trang ghi \"Cam kết hoàn 150% nếu nhà xe không cung cấp dịch vụ vận chuyển (*)\" — điều kiện theo nội dung (*) trên trang."}},{"@type":"Question","name":"Vé xe Tết 2027 Hà Nội – Ninh Bình đã mở bán chưa?","acceptedAnswer":{"@type":"Answer","text":"CHƯA — tại ngày kiểm tra 16/12/2026, mục \"Đặt vé xe Tết 2027 từ Hà Nội đi Ninh Bình\" trên Vexere ghi \"vẫn chưa được công bố\", và thông báo hẹn cập nhật giá vé, lịch trình, ngày giờ bán vé cho cả hai chiều \"Hà Nội - Ninh Bình và Ninh Bình - Hà Nội\" ngay khi có thông tin từ các hãng. Vì vậy mọi mức giá trong bài là giá ngày thường tháng 12/2026. Khi vé Tết mở bán, tra lại đúng ngày đi của bạn — giá Tết có thể khác hẳn giá ngày thường."}},{"@type":"Question","name":"Hanoi to Ninh Binh bus: price, schedule, limousine, airport pickup, Tet 2027?","acceptedAnswer":{"@type":"Answer","text":"Checked Dec 16, 2026 on Vexere (route page stamped \"Ngày cập nhật: 15/12/2026\"): Hanoi – Ninh Binh is a high-frequency short-haul route — route box reads 82 km, ~2 hours, average fare VND 370,000, ~717 trips/day from 0:30 to 23:52 by 29 operators (page title says 29, intro text says 32 — source-internal mismatch; structured data lists 26 online-booking operators), overall rating 4.6/5 from 19,113 passengers, observed fare range VND 90,000 – 650,000 (cheapest VND 90,000, Thanh Hung seater). Limousine line: ~499 trips/day, VND 140,000 – 650,000 (cheapest VND 140,000, Binh Minh Limousine; route FAQ counts 22 limo operators). Sleeper line: ~83 trips/day, VND 150,000 – 650,000 (cheapest VND 150,000, Tien Tien; source pages disagree — 8 vs 10 operators). Airport: unlike the Hanoi–Ta Xua route checked the same day, this route HAS Noi Bai pickups — Zotadi (\"San bay Noi Bai\"), HKA GO, and Trang An Limousine (\"Sanh Noi Dia (T1) - San bay Noi Bai\"). Same-day round trip is observed via Trang An Limousine: outbound 05:50 – 20:00, return 05:00 – 20:00, VND 180,000 each way, ~1.3 hours per leg; the operator also lists a dedicated \"Ha Noi di Trang An - Bai Dinh\" sub-route. Tet 2027 fares for this route were not yet published at the check date — verify the final price for your date at booking."}}]}</script>
@@ -394,10 +444,16 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 <p class="answer-date">Cập nhật: 16-12-2026</p>
 </div>
 <h1>Vé xe Hà Nội đi Ninh Bình giá bao nhiêu, mấy giờ, khứ hồi Tràng An – Bái Đính ra sao (hanoi to ninh binh bus price / booking / schedule)?</h1>
-<div class="answer-panel">
+<div class="answer-panel rise">
 <p class="lead">Tại ngày kiểm tra 16/12/2026 (các trang Vexere ghi &quot;Ngày cập nhật: 15/12/2026&quot;), Hà Nội – Ninh Bình là tuyến ngắn ngày LỚN, trái ngược tuyến núi nhỏ của wave trước: hộp thông tin tuyến ghi 82 km, ~2 giờ, giá vé trung bình 370.000đ, ~717 chuyến/ngày chạy 0:30 – 23:52 của 29 nhà xe (tiêu đề trang ghi &quot;29 hãng xe&quot;; phần mở đầu cùng trang lại viết &quot;32 nhà xe&quot; — mâu thuẫn của nguồn); dải giá quan sát 90.000đ – 650.000đ (rẻ nhất 90.000đ — Thành Hưng (Ninh Bình), ghế ngồi). Dòng limousine: ~499 chuyến/ngày, 140.000đ – 650.000đ (rẻ nhất 140.000đ — Bình Minh Limousine), trang tuyến nêu 22 hãng limousine; dòng giường nằm: ~83 chuyến/ngày, 150.000đ – 650.000đ (rẻ nhất 150.000đ — Tiến Tiến), hai trang của cùng nguồn chưa thống nhất số hãng (8 theo FAQ trang tuyến vs 10 theo trang lọc). Khác biệt lớn so với tuyến Tà Xùa: CÓ điểm đón tại sân bay Nội Bài (Zotadi, HKA GO, Tràng An Limousine — sảnh nội địa T1). Khứ hồi trong ngày quan sát được qua chính Tràng An Limousine: chiều đi 05:50 – 20:00 và chiều về 05:00 – 20:00, cùng giá 180.000đ, ~1,3 giờ, hãng này còn liệt kê riêng tuyến &quot;Hà Nội đi Tràng An - Bái Đính - Ninh Bình&quot;. Vé Tết Đinh Mùi 2027 cho tuyến này vẫn chưa được công bố — mọi giá trong bài là giá ngày thường 12/2026.</p>
 </div>
 </section>
+<figure class="fig fig-hero reveal">
+<div class="fig-frame">
+<img class="soul-art" src="/img/coastal-road-moon-1344.webp" alt="" aria-hidden="true" width="1344" height="768" loading="lazy" decoding="async">
+</div>
+<figcaption class="fig-cap"><span class="chip-demo">Ảnh minh họa</span><span>Cung đường về đêm — hình minh họa do VTM Booking tự dựng, không phải ảnh chụp tuyến thật (22-12-2026).</span></figcaption>
+</figure>
 <aside class="card-cta" aria-label="Đặt vé">
 <a class="cta-card cta-primary" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">
 <span class="cta-kicker">Đặt vé</span>
@@ -408,7 +464,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </aside>
 <p class="page-disclosure">Trang này có chứa liên kết tiếp thị (affiliate) tới Vexere (thẻ đặt vé phía trên); VTM Booking có thể nhận hoa hồng khi bạn đặt vé qua liên kết mà không phát sinh thêm chi phí cho bạn. Toàn bộ giá vé dưới đây là giá ngày thường quan sát ngày 16/12/2026 (không phải bảng giá Tết Đinh Mùi 2027 — vé Tết tuyến này chưa được công bố tại ngày kiểm tra); mức giá trên banner hoặc các chương trình khuyến mãi là giá tham khảo, xác thực tại bước đặt.</p>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-1">Tổng quan tuyến Hà Nội đi Ninh Bình trên Vexere (kiểm tra 16/12/2026)</h2>
 </div>
 <ul class="facts-grid">
@@ -437,7 +493,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-2">Giá vé xe Hà Nội đi Ninh Bình bao nhiêu? (quan sát 16/12/2026)</h2>
 </div>
 <div class="prose">
@@ -456,7 +512,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-3">Vé xe limousine Hà Nội đi Ninh Bình: giá, hãng, mật độ (quan sát 16/12/2026)</h2>
 </div>
 <div class="prose">
@@ -466,7 +522,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-4">Vé xe giường nằm Hà Nội đi Ninh Bình: giá, hãng, mâu thuẫn số liệu (quan sát 16/12/2026)</h2>
 </div>
 <div class="prose">
@@ -476,7 +532,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-5">Xe giường nằm đôi (cabin đôi) Hà Nội – Ninh Bình: 3 hãng, giá nào (quan sát 16/12/2026)</h2>
 </div>
 <div class="prose">
@@ -494,7 +550,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-6">Điểm đón – điểm trả: xuống đúng Tràng An, Tam Cốc, Hoa Lư (quan sát 16/12/2026)</h2>
 </div>
 <div class="prose">
@@ -508,7 +564,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </aside>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-7">Xe Hà Nội đi Ninh Bình đón tại sân bay Nội Bài: quan sát thực tế ngày 16/12/2026</h2>
 </div>
 <div class="prose">
@@ -521,7 +577,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </aside>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-8">Đi trong ngày khứ hồi Hà Nội – Ninh Bình: lịch quan sát được (kiểm tra 16/12/2026)</h2>
 </div>
 <div class="prose">
@@ -539,7 +595,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-9">Hãng xe Hà Nội đi Ninh Bình nào được đánh giá tốt? (quan sát 16/12/2026)</h2>
 </div>
 <div class="prose">
@@ -553,7 +609,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </aside>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-10">Cách đặt vé xe Hà Nội đi Ninh Bình trên Vexere (5 bước theo hướng dẫn của trang tuyến)</h2>
 </div>
 <div class="prose">
@@ -563,7 +619,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-11">Vé xe Tết Đinh Mùi 2027 tuyến Hà Nội – Ninh Bình: trạng thái mở bán (kiểm tra 16/12/2026)</h2>
 </div>
 <div class="prose">
@@ -577,7 +633,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </aside>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-12">Câu hỏi thường gặp</h2>
 </div>
 <div class="faq">
@@ -650,7 +706,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-13">English summary: Hanoi to Ninh Binh bus (checked Dec 16, 2026)</h2>
 </div>
 <div class="prose">
@@ -660,7 +716,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-14">Dữ kiện có nguồn (kiểm tra ngày 16-12-2026)</h2>
 </div>
 <div class="prose">
@@ -685,7 +741,7 @@ main .card-disclosure { margin: 0; padding-top: 0.6rem; border-top: 1px dashed v
 </div>
 </section>
 <section class="doc-sec">
-<div class="sec-head">
+<div class="sec-head rise-sm">
 <h2 id="sec-15">Bảng tổng hợp (kiểm tra 16-12-2026)</h2>
 </div>
 <div class="prose">
