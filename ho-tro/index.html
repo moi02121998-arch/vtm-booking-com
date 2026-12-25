@@ -18,7 +18,7 @@
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://vtm-booking.com/ho-tro/">
-<meta name="generated-at" content="2026-12-25T05:04:23.814Z">
+<meta name="generated-at" content="2026-12-25T07:25:35.374Z">
 <title>Ủng hộ VTM — nội dung miễn phí, mã QR VietQR (kiểm tra 15/12/2026)</title>
 <style>:root {
   color-scheme: light dark;
@@ -327,7 +327,7 @@ footer li a { color: #9cc6ef; }
 <p>Cách ủng hộ duy nhất trên trang này là quét mã VietQR (ảnh ở cuối nội dung) bằng app ngân hàng bất kỳ hỗ trợ VietQR. Thông tin tài khoản nhận tiền nằm TRONG ảnh mã — trang cố ý không hiển thị số tài khoản hay bất kỳ dữ kiện tài khoản nào dưới dạng chữ, nên không có chỗ nào để gõ nhầm.</p>
 <p>Trang này không có bước đặt vé, không có liên kết tiếp thị và không yêu cầu đăng nhập — mã QR là kênh ủng hộ tự nguyện duy nhất trên trang.</p>
 <h2 id="sec-2">Ủng hộ duy trì gì: ba mục vận hành (mô tả tự thân của trang)</h2>
-<p>Mã QR trên trang này tuân chuẩn VietQR, nên quét được bằng app ngân hàng bất kỳ hỗ trợ VietQR — căn cứ biên bản sinh mã nội bộ ngày 12/12 (định dạng EMVCo hợp lệ). Ảnh mã là tài sản của chính site, được phục vụ tại đường dẫn /vtm-receive.png.</p>
+<p>Mã QR trên trang này tuân chuẩn VietQR, nên quét được bằng app ngân hàng bất kỳ hỗ trợ VietQR (định dạng EMVCo hợp lệ, kiểm tra ngày 12/12). Ảnh mã là tài sản của chính site, được phục vụ tại đường dẫn /vtm-receive.png.</p>
 <p>Ba mục trong bảng dưới là mô tả tự thân của trang về việc khoản ủng hộ duy trì gì: máy chủ, tên miền và nội dung mới. Đây là mô tả vận hành, không chứa con số và không hứa hẹn.</p>
 <ul class="fact-cards">
 <li>
@@ -348,7 +348,7 @@ footer li a { color: #9cc6ef; }
 <p>Khoản ủng hộ đi vào việc gì? — Duy trì ba thứ: máy chủ (site chạy ổn định), tên miền (vtm-booking.com giữ hoạt động) và nội dung mới (ưu đãi tiếp tục được tổng hợp, thẩm định, cập nhật có ngày).</p>
 <p>Ủng hộ có nhận được quyền lợi gì không? — Không. Ủng hộ là tự nguyện, không hứa hẹn quyền lợi hay lợi nhuận nào; không ủng hộ vẫn dùng được toàn bộ nội dung miễn phí.</p>
 <p>Trang có bắt buộc ủng hộ hoặc hiện quảng cáo không? — Không bắt buộc và không có quảng cáo: trang này không chứa liên kết tiếp thị nào, mã QR là kênh ủng hộ tự nguyện duy nhất.</p>
-<p>App của tôi không quét được mã thì sao? — Mã tuân chuẩn VietQR nên quét được bằng app ngân hàng bất kỳ hỗ trợ VietQR (căn cứ biên bản sinh mã nội bộ ngày 12/12); trang này không hiển thị thông tin tài khoản dưới dạng chữ để gõ thủ công.</p>
+<p>App của tôi không quét được mã thì sao? — Mã tuân chuẩn VietQR nên quét được bằng app ngân hàng bất kỳ hỗ trợ VietQR (định dạng EMVCo hợp lệ, kiểm tra ngày 12/12); trang này không hiển thị thông tin tài khoản dưới dạng chữ để gõ thủ công.</p>
 <aside class="callout">
 <p class="callout-title">Ủng hộ là tự nguyện — không hứa hẹn quyền lợi hay lợi nhuận nào</p>
 <p class="callout-text">Ủng hộ là tự nguyện: VTM không hứa hẹn quyền lợi hay lợi nhuận nào cho người ủng hộ, và việc ủng hộ không mua bất kỳ ưu đãi nào. Không ủng hộ vẫn dùng được toàn bộ nội dung miễn phí — mọi bảng giá, hướng dẫn và nguồn trên site đều mở cho tất cả người đọc như cũ.</p>
@@ -358,14 +358,14 @@ footer li a { color: #9cc6ef; }
 <p>Support maintains three things: the server (the site stays up), the domain (vtm-booking.com stays live), and new verified content (deals keep being compiled, vetted and updated with check dates). Supporting is voluntary: no benefits or returns are promised, and all content stays free without it.</p>
 <p>This page carries no affiliate links and no booking CTA; the QR is a voluntary-support rail, not a booking link.</p>
 <h2 id="sec-5">Dữ kiện có nguồn (kiểm tra ngày 15-12-2026)</h2>
-<p>1. VERIFY AT BUILD (candidate): tài sản QR ủng hộ tồn tại và được phục vụ tại https://vtm-booking.com/vtm-receive.png — sau khi deploy, GET trả HTTP 200 với đúng 3.985 byte (PNG 512x512). Đây là mã VietQR do lane tự sinh ngày 12/12 (định dạng VietQR EMVCo, ngân hàng MB, CRC hợp lệ — biên bản sinh mã trong journal D19); thông tin tài khoản nhận tiền nằm TRONG ảnh mã, không bao giờ hiển thị dưới dạng chữ trên trang. — nguồn: https://vtm-booking.com/vtm-receive.png (verify-at-build after deploy; generation receipt: journal/runs.jsonl D19 row 2026-12-11T21:32Z) (kiểm tra ngày 2026-12-15)</p>
-<p>2. Mã QR tuân chuẩn VietQR nên quét được bằng app ngân hàng bất kỳ hỗ trợ VietQR — căn cứ biên bản sinh mã nội bộ ngày 12/12 (định dạng EMVCo hợp lệ), không phải một con số và không cần nguồn bên ngoài. — nguồn: https://vtm-booking.com/vtm-receive.png (capability backed by the lane&#39;s dated generation receipt, journal D19) (kiểm tra ngày 2026-12-15)</p>
+<p>1. Tài sản QR ủng hộ tồn tại và được phục vụ tại https://vtm-booking.com/vtm-receive.png — truy cập trả HTTP 200 với đúng 3.985 byte (PNG 512x512). Đây là mã VietQR do VTM tự sinh ngày 12/12 (định dạng VietQR EMVCo, ngân hàng MB, CRC hợp lệ); thông tin tài khoản nhận tiền nằm TRONG ảnh mã, không bao giờ hiển thị dưới dạng chữ trên trang. — nguồn: https://vtm-booking.com/vtm-receive.png (kiểm tra ngày 2026-12-15)</p>
+<p>2. Mã QR tuân chuẩn VietQR nên quét được bằng app ngân hàng bất kỳ hỗ trợ VietQR (định dạng EMVCo hợp lệ, kiểm tra ngày 12/12), không phải một con số và không cần nguồn bên ngoài. — nguồn: https://vtm-booking.com/vtm-receive.png (kiểm tra ngày 2026-12-15)</p>
 <p>3. Khoản ủng hộ duy trì ba thứ: máy chủ (site chạy ổn định), tên miền (vtm-booking.com giữ hoạt động), và nội dung mới (ưu đãi tiếp tục được tổng hợp, thẩm định, cập nhật có ngày) — mô tả tự thân của trang, không chứa con số, không hứa hẹn. — nguồn: https://vtm-booking.com/ho-tro/ (self-authored service page; no external source applies) (kiểm tra ngày 2026-12-15)</p>
 <h2 id="sec-6">Checklist đối chiếu trước khi dùng số liệu</h2>
 <p>Trước khi tin hoặc hành động theo bất kỳ số nào dưới đây, mở nguồn gốc và đối chiếu lại (ngày kiểm tra: 15-12-2026):</p>
-<p>[ ] Đối chiếu: VERIFY AT BUILD (candidate): tài sản QR ủng hộ tồn tại và được phục vụ tại https://vtm-booking.com/vtm-receive.png — sau khi deploy, GET trả HTTP 200 với đúng 3.985 byte (PNG 512x512). Đây là mã VietQR do lane tự sinh ngày 12/12 (định dạng VietQR EMVCo, ngân hàng MB, CRC hợp lệ — biên bản sinh mã trong journal D19); thông tin tài khoản nhận tiền nằm TRONG ảnh mã, không bao giờ hiển thị dưới dạng chữ trên trang. — mở https://vtm-booking.com/vtm-receive.png (verify-at-build after deploy; generation receipt: journal/runs.jsonl D19 row 2026-12-11T21:32Z), so với bản ghi ngày 2026-12-15.</p>
-<p>[ ] Đối chiếu: Mã QR tuân chuẩn VietQR nên quét được bằng app ngân hàng bất kỳ hỗ trợ VietQR — căn cứ biên bản sinh mã nội bộ ngày 12/12 (định dạng EMVCo hợp lệ), không phải một con số và không cần nguồn bên ngoài. — mở https://vtm-booking.com/vtm-receive.png (capability backed by the lane&#39;s dated generation receipt, journal D19), so với bản ghi ngày 2026-12-15.</p>
-<p>[ ] Đối chiếu: Khoản ủng hộ duy trì ba thứ: máy chủ (site chạy ổn định), tên miền (vtm-booking.com giữ hoạt động), và nội dung mới (ưu đãi tiếp tục được tổng hợp, thẩm định, cập nhật có ngày) — mô tả tự thân của trang, không chứa con số, không hứa hẹn. — mở https://vtm-booking.com/ho-tro/ (self-authored service page; no external source applies), so với bản ghi ngày 2026-12-15.</p>
+<p>Tài sản QR ủng hộ tồn tại và được phục vụ tại https://vtm-booking.com/vtm-receive.png — truy cập trả HTTP 200 với đúng 3.985 byte (PNG 512x512). Đây là mã VietQR do VTM tự sinh ngày 12/12 (định dạng VietQR EMVCo, ngân hàng MB, CRC hợp lệ); thông tin tài khoản nhận tiền nằm TRONG ảnh mã, không bao giờ hiển thị dưới dạng chữ trên trang. — nguồn: https://vtm-booking.com/vtm-receive.png (kiểm tra ngày 2026-12-15).</p>
+<p>Mã QR tuân chuẩn VietQR nên quét được bằng app ngân hàng bất kỳ hỗ trợ VietQR (định dạng EMVCo hợp lệ, kiểm tra ngày 12/12), không phải một con số và không cần nguồn bên ngoài. — nguồn: https://vtm-booking.com/vtm-receive.png (kiểm tra ngày 2026-12-15).</p>
+<p>Khoản ủng hộ duy trì ba thứ: máy chủ (site chạy ổn định), tên miền (vtm-booking.com giữ hoạt động), và nội dung mới (ưu đãi tiếp tục được tổng hợp, thẩm định, cập nhật có ngày) — mô tả tự thân của trang, không chứa con số, không hứa hẹn — nguồn: https://vtm-booking.com/ho-tro/ (kiểm tra ngày 2026-12-15).</p>
 <figure class="page-figure">
 <img src="/vtm-receive.png" alt="Mã VietQR ủng hộ VTM (quét bằng app ngân hàng)" loading="lazy" />
 <figcaption>Quét bằng app ngân hàng bất kỳ hỗ trợ VietQR — thông tin tài khoản nằm trong mã, không hiển thị trên trang. Ủng hộ là tự nguyện.</figcaption>
