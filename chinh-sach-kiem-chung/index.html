@@ -18,7 +18,7 @@
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://vtm-booking.com/chinh-sach-kiem-chung/">
-<meta name="generated-at" content="2026-12-27T02:21:01.510Z">
+<meta name="generated-at" content="2026-12-27T07:16:56.028Z">
 <title>Chính sách kiểm chứng của VTM — mỗi số có nguồn và ngày kiểm tra (22/12/2026)</title>
 <style>/* vtm-booking.com - design tokens v1.1 (light theme only, plan W4)
    The single source of truth for every colour, font, size, space, radius, shadow, motion and
@@ -406,6 +406,17 @@ footer li a:hover{text-decoration-thickness:var(--space-1)}
 .sb-main{flex:1}
 .has-bar footer{padding-bottom:calc(4.75rem + env(safe-area-inset-bottom,0px))}
 
+/* overflow family (brief unify1-chunk3-operator, P-bar pass 3): phone-width
+   guards so a wide dated table or a bare long token can never widen the page.
+   (a) under 48em a content table is its own scroll container — the futa
+   timeline/fare tables and the hub fare-cap table scroll INSIDE the content
+   column; desktop (>=48em) keeps the plain table layout;
+   (b) prose paragraphs break a bare long token (an app-store URL with no
+   break opportunity) instead of pushing the line box past the column. */
+main p{overflow-wrap:break-word}
+@media (max-width:47.99em){
+main .table-scroll table{display:block;overflow-x:auto;max-width:100%}
+}
 @media (min-width:48em){
 .head-row{min-height:var(--header-h-desktop)}
 nav.crumbs ol{font-size:var(--text-sm)}
