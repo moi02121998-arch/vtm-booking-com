@@ -18,7 +18,7 @@
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://vtm-booking.com/ve-xe-tet-2027/">
-<meta name="generated-at" content="2026-12-26T11:43:09.538Z">
+<meta name="generated-at" content="2026-12-27T02:21:01.510Z">
 <title>Vé xe Tết 2027: đã mở bán chưa, giá ra sao và đặt sớm thế nào (cập nhật 22/12/2026)</title>
 <style>/* vtm-booking.com - design tokens v1.1 (light theme only, plan W4)
    The single source of truth for every colour, font, size, space, radius, shadow, motion and
@@ -267,18 +267,20 @@
      Every animated state must also be reachable and readable with motion off. */
 }
 
-/* --- hub sheet (brief hub-unify1, UNIFY-1 chunk 1): kind:"hub" pages move onto
-   the house LIGHT chrome. The page <style> = the exact tokens.css bytes
-   (SITE_TOKENS_CSS, the route.mjs pattern) + this sheet + SOUL_CSS — the
-   route.mjs:556 order. Coverage = every class the hub JSON actually renders
-   (the article markup family: skip/header/crumbs chrome, aeo-answer, card-cta,
-   toc, h2 sections with paras/facts/timeline/table/callout/faq, sources
-   footer) ported from the ROUTE_CSS light look, written ONLY in the --c-*
-   token vocabulary: zero dark flip, zero colour literals (g-token,
-   roadmap 2.4; SVG art allow-list excepted, icons come from components/icons).
-   The first rule is the soul bridge: SOUL_CSS still sings the four legacy
-   token names (--accent/--accent-strong/--border/--muted); only hub pages
-   load this sheet, so the mapping can sit on body without a hub body class. */
+/* --- hub sheet (brief hub-unify1, UNIFY-1 chunk 1; chunk 2
+   unify1-chunk2-27-12 puts the TRUST cluster on the same sheet): kind:"hub"
+   and kind:"trust" pages move onto the house LIGHT chrome. The page <style> =
+   the exact tokens.css bytes (SITE_TOKENS_CSS, the route.mjs pattern) + this
+   sheet + SOUL_CSS — the route.mjs:556 order. Coverage = every class the hub
+   and trust JSONs actually render (the article markup family:
+   skip/header/crumbs chrome, aeo-answer, card-cta, toc, h2 sections with
+   paras/facts/timeline/table/callout/faq, sources footer) ported from the
+   ROUTE_CSS light look, written ONLY in the --c-* token vocabulary: zero dark
+   flip, zero colour literals (g-token, roadmap 2.4; SVG art allow-list
+   excepted, icons come from components/icons). The first rule is the soul
+   bridge: SOUL_CSS still sings the four legacy token names
+   (--accent/--accent-strong/--border/--muted); only hub + trust pages load
+   this sheet, so the mapping can sit on body without a page body class. */
 body{--accent:var(--c-accent);--accent-strong:var(--c-accent-hover);--border:var(--c-border);--muted:var(--c-muted)}
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:1rem}
@@ -297,13 +299,18 @@ footer :focus-visible{outline-color:var(--c-on-ink)}
 .skip:focus{top:var(--space-3)}
 
 /* header chrome (article markup: header > .col.head-row > .brand + .head-home)
-   on the route C01 look: a light surface bar with the ink ticket mark */
+   on the route C01 look: a light surface bar with the ink ticket mark. d33
+   LOOK polish (chunk 2, brief unify1-chunk2-27-12): spacing + active-state on
+   the EXISTING links — token-only, zero markup change; the route header's
+   full nav stays out (restructuring is not polish). */
 header{position:relative;z-index:10;background:var(--c-surface);border-bottom:1px solid var(--c-border-subtle)}
 .head-row{display:flex;align-items:center;justify-content:space-between;gap:var(--space-4);min-height:var(--header-h)}
+.head-row a[aria-current="page"]{text-decoration:underline;text-decoration-color:var(--c-ink)}
 .brand{display:inline-flex;align-items:center;gap:var(--space-2);font-family:var(--font-display);font-weight:var(--weight-announce);font-size:var(--text-lg);line-height:var(--leading-tight);color:var(--c-ink);text-decoration:none}
 .brand .mark{width:var(--space-6);height:var(--space-6);padding:var(--space-1);border-radius:var(--radius-sm);background:var(--c-ink);color:var(--c-surface-raised);flex:none}
-.head-home{display:inline-flex;align-items:center;min-height:var(--tap-min);font-size:var(--text-sm);font-weight:var(--weight-emphasize);line-height:var(--leading-ui);color:var(--c-ink);text-decoration:underline;text-decoration-color:var(--c-border);text-underline-offset:0.2em}
-.head-home:hover{text-decoration-color:var(--c-ink)}
+.head-home{display:inline-flex;align-items:center;min-height:var(--tap-min);padding:0 var(--space-3);border-radius:var(--radius-sm);font-size:var(--text-sm);font-weight:var(--weight-emphasize);line-height:var(--leading-ui);color:var(--c-ink);text-decoration:underline;text-decoration-color:var(--c-border);text-underline-offset:0.2em}
+.head-home:hover{background:var(--c-surface-raised);text-decoration-color:var(--c-ink)}
+.head-home:active{background:var(--c-bg)}
 
 /* breadcrumbs (article markup: nav.crumbs > .col > ol) on the route C02 look */
 nav.crumbs{border-bottom:1px solid var(--c-border-subtle)}
@@ -470,7 +477,7 @@ nav.crumbs ol{font-size:var(--text-sm)}
 .fig-cap { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 0.55rem; font-size: 0.82rem; line-height: 1.45; color: var(--muted); }
 .fig-cap .chip-demo { display: inline-flex; align-items: center; padding: 0.1rem 0.55rem; border-radius: 999px; border: 1px dashed var(--border); color: var(--muted); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.02em; }
 @media print { .rise, .rise-sm, .fig.reveal, .sticky-bar { animation: none; } }</style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Vé xe Tết 2027: đã mở bán chưa, giá ra sao và đặt sớm thế nào (cập nhật 22/12/2026)","datePublished":"2026-12-22","description":"Vé xe và vé tàu Tết Đinh Mùi 2027 đã mở bán. Ngày nghỉ 04–10/02/2027, ngày rẻ nhất chiều đi là 29 Tết, chiều về là mùng 4 — số liệu có ngày khảo sát, cập nhật 22/12/2026.","inLanguage":"vi","mainEntityOfPage":"https://vtm-booking.com/ve-xe-tet-2027/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Vé xe Tết 2027: đã mở bán chưa, giá ra sao và đặt sớm thế nào (cập nhật 22/12/2026)","datePublished":"2026-12-27","description":"Vé xe và vé tàu Tết Đinh Mùi 2027 đã mở bán. Ngày nghỉ 04–10/02/2027, ngày rẻ nhất chiều đi là 29 Tết, chiều về là mùng 4 — số liệu có ngày khảo sát, cập nhật 22/12/2026.","inLanguage":"vi","mainEntityOfPage":"https://vtm-booking.com/ve-xe-tet-2027/"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://vtm-booking.com/"},{"@type":"ListItem","position":2,"name":"Vé xe Tết 2027","item":"https://vtm-booking.com/ve-xe-tet-2027/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Vé Tết Đinh Mùi 2027 đã mở bán chưa?","acceptedAnswer":{"@type":"Answer","text":"Đã mở bán: vé xe trên Vexere bán rộng rãi (kiểm tra 12/12/2026), vé tàu ĐSVN mở bán khách lẻ từ 08:00 ngày 05/9/2026, vé máy bay Vietnam Airlines Group mở bán từ 25/08/2026 cho giai đoạn bay 22/01–20/02/2027."}},{"@type":"Question","name":"Tết 2027 nghỉ mấy ngày?","acceptedAnswer":{"@type":"Answer","text":"Công chức, viên chức nghỉ 7 ngày liên tục, từ thứ Năm 04/02/2027 đến hết thứ Tư 10/02/2027. Mùng 1 Tết rơi vào thứ Bảy 06/02/2027; năm này không có ngày 30 Chạp."}},{"@type":"Question","name":"Đi ngày nào, về ngày nào rẻ nhất?","acceptedAnswer":{"@type":"Answer","text":"Chiều đi rẻ nhất vào 29 Tết (05/02/2027) ở 18/21 cặp tuyến khảo sát; 27 Tết (03/02) là ngày đắt nhất. Chiều về rẻ nhất vào mùng 4 (15/19 cặp tuyến); tránh mùng 7 và mùng 8."}},{"@type":"Question","name":"Vé xe bus Tết giá bao nhiêu?","acceptedAnswer":{"@type":"Answer","text":"Tại ngày kiểm tra 12/12/2026, bảng giá vé xe Tết theo tuyến chưa hiển thị công khai — cần tra cứu theo chuyến. Mức 'Từ 200.000đ/250.000đ' trên trang chủ là giá sàn ngày thường, không phải giá Tết."}}]}</script>
 </head>
@@ -488,16 +495,16 @@ nav.crumbs ol{font-size:var(--text-sm)}
 </ol></div>
 </nav>
 <main id="content" class="col">
-<section class="aeo-answer" data-answer-date="2026-12-22">
+<section class="aeo-answer" data-answer-date="2026-12-27">
 <p class="answer-eyebrow">HỎI – ĐÁP</p>
 <h1>Vé Tết Đinh Mùi 2027 đã mở bán chưa và đặt sớm thế nào để không mất chiều về?</h1>
-<p class="answer-date">Cập nhật: 22-12-2026</p>
+<p class="answer-date">Cập nhật: 27-12-2026</p>
 <p class="short-answer">Có — vé Tết Đinh Mùi 2027 đã mở bán: vé xe trên Vexere đã bán rộng rãi, vé tàu ĐSVN mở bán khách lẻ từ 08:00 ngày 05/9/2026, vé máy bay Vietnam Airlines Group mở bán từ 25/08/2026 (giai đoạn bay 22/01–20/02/2027). Tết nghỉ 7 ngày, từ 04/02 đến hết 10/02/2027. Theo khảo sát giá tàu ngày 08/12/2026: chiều đi rẻ nhất vào 29 Tết (05/02), đắt nhất vào 27 Tết; chiều về rẻ nhất vào mùng 4. Đặt sớm giúp giữ được chiều về và hưởng ưu đãi đang còn hiệu lực.</p>
 </section>
 <aside class="card-cta">
 <p><a class="card-link" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">Vexere - Đặt vé online trên Web</a></p>
 <p class="card-blurb">Đặt vé xe Tết Đinh Mùi 2027 trên Vexere: hơn 3000 hãng xe, nhắc lịch mở bán sớm, kịp về quê đoàn viên.</p>
-<p class="card-disclosure">📣 Quảng cáo — bài có chứa liên kết tiếp thị; chúng tôi có thể nhận hoa hồng khi bạn mua qua liên kết.</p>
+<p class="card-disclosure">Quảng cáo — bài có chứa liên kết tiếp thị; chúng tôi có thể nhận hoa hồng khi bạn mua qua liên kết.</p>
 </aside>
 <p class="page-disclosure">Trang này có chứa liên kết tiếp thị (affiliate); VTM Booking có thể nhận hoa hồng khi bạn đặt vé qua liên kết. Mọi mức giá trong trang đều ghi kèm ngày khảo sát.</p>
 <nav class="toc" aria-label="Mục lục">
@@ -510,6 +517,7 @@ nav.crumbs ol{font-size:var(--text-sm)}
 <li><a href="#sec-5">Đặt sớm được gì?</a></li>
 <li><a href="#sec-6">Đổi trả và hạn mức cần biết</a></li>
 <li><a href="#sec-7">Câu hỏi thường gặp</a></li>
+<li><a href="#sec-8">Trần / khung giá vé Tết 2027 (chưa phải giá bán)</a></li>
 </ol>
 </nav>
 <h2 id="sec-1">Tết Đinh Mùi 2027 rơi vào ngày nào, nghỉ mấy ngày?</h2>
@@ -632,6 +640,21 @@ nav.crumbs ol{font-size:var(--text-sm)}
 <summary>Vé xe bus Tết giá bao nhiêu?</summary>
 <p class="faq-body">Tại ngày kiểm tra 12/12/2026, bảng giá vé xe Tết theo tuyến chưa hiển thị công khai — cần tra cứu theo chuyến. Mức &#39;Từ 200.000đ/250.000đ&#39; trên trang chủ là giá sàn ngày thường, không phải giá Tết.</p>
 </details>
+<h2 id="sec-8">Trần / khung giá vé Tết 2027 (chưa phải giá bán)</h2>
+<p>Khung trần giá Tết tại Bến xe Miền Đông mới (TP.HCM): theo kế hoạch phục vụ Tết Nguyên đán 2027 được Báo Sài Gòn Giải Phóng dẫn (bài đăng 22/11/2026, bản lưu 27/12/2026), giá vé xe khách tại bến được điều chỉnh tăng tối đa 40%-60% tùy tuyến và thời điểm; với các tuyến đường dài đi miền Bắc, giá vé giường nằm chất lượng cao có thể vượt 4,2 triệu đồng/lượt. Đây là trần/khung giá tham chiếu theo cửa sổ ngày, chưa phải giá bán.</p>
+<p>Giá thật của chuyến bạn đi chỉ hiện ra khi tra cứu chuyến cụ thể. Nguyên tắc tại bến theo bản lưu: nhà xe phải gửi phương án bán vé trước ngày 10/12/2026 và bán đúng giá kê khai (ngaytet.vn, cập nhật 26/12/2026, bản lưu 27/12/2026). Mọi dòng trong bảng dưới đều là trần/khung giá tham chiếu, chưa phải giá bán — nguồn và ngày kiểm tra ghi ngay trong từng dòng.</p>
+<div class="table-scroll">
+<table>
+<thead><tr><th>Nhóm tuyến / giai đoạn</th><th>Trần hoặc khung giá tham chiếu</th><th>Trạng thái dữ kiện — nguồn</th></tr></thead>
+<tbody><tr><td>Tuyến từ Quảng Ngãi trở ra khu vực miền Bắc</td><td>không quá +40%: 22/1 - 25/1/2027; tối đa +60%: 26/1 đến hết 9/2/2027</td><td>Trần/khung giá tham chiếu, chưa phải giá bán — nguồn: Báo Sài Gòn Giải Phóng, bản lưu 27/12/2026 (kiểm tra 2026-12-27)</td></tr>
+<tr><td>Tuyến Gia Lai, Đắk Lắk</td><td>không quá +40%: 23/1 - 25/1/2027; tối đa +60%: 26/1 đến hết 9/2/2027</td><td>Trần/khung giá tham chiếu, chưa phải giá bán — nguồn: Báo Sài Gòn Giải Phóng, bản lưu 27/12/2026 (kiểm tra 2026-12-27)</td></tr>
+<tr><td>Tuyến Khánh Hòa, Lâm Đồng</td><td>không quá +40%: 26/1 - 29/1/2027; tối đa +60%: 30/1 đến hết 10/2/2027</td><td>Trần/khung giá tham chiếu, chưa phải giá bán — nguồn: Báo Sài Gòn Giải Phóng, bản lưu 27/12/2026 (kiểm tra 2026-12-27)</td></tr>
+<tr><td>Đồng Nai, Tây Ninh, khu vực miền Tây, tuyến nội tỉnh TP.HCM</td><td>không quá +40%: 1/2 đến hết 12/2/2027</td><td>Trần/khung giá tham chiếu, chưa phải giá bán — nguồn: Báo Sài Gòn Giải Phóng, bản lưu 27/12/2026 (kiểm tra 2026-12-27)</td></tr>
+<tr><td>Đường dài đi miền Bắc (cự ly khoảng 1.620-1.950 km), giường nằm loại 1</td><td>giá phổ biến 3,55 - 4,27 triệu đồng/lượt; có thể vượt 4,2 triệu đồng/lượt; cao nhất: đi Quảng Ninh khoảng 4,27 triệu, đi Lào Cai khoảng 4,25 triệu đồng/lượt</td><td>Trần/khung giá tham chiếu, chưa phải giá bán — nguồn: Báo Sài Gòn Giải Phóng, bản lưu 27/12/2026 (kiểm tra 2026-12-27)</td></tr>
+<tr><td>Giá tham chiếu TP.HCM - Hà Nội ngày thường (khoảng 1.750 km)</td><td>giường nằm loại 1 khoảng 3,83 triệu đồng/lượt; loại 2 khoảng 3,33 triệu; loại 3 khoảng 3,02 triệu</td><td>Trần/khung giá tham chiếu, chưa phải giá bán — nguồn: ngaytet.vn, cập nhật 26/12/2026 (kiểm tra 2026-12-27)</td></tr></tbody>
+</table>
+</div>
+<p class="table-note">Mọi số trong bảng là trần/khung giá tham chiếu theo kế hoạch của bến xe và báo chí có bản lưu — KHÔNG phải bảng giá bán vé Tết 2027; giá vé thật hiển thị khi tra chuyến cụ thể. Nguồn, bản lưu và ngày kiểm tra 2026-12-27 của từng dòng ghi ngay trong dòng.</p>
 </main>
 <footer>
 <div class="col">
@@ -644,6 +667,8 @@ nav.crumbs ol{font-size:var(--text-sm)}
 <li><a href="https://moc.gov.vn/vn/tin-tuc/1336/98458/nganh-duong-sat-da-ban-107-000-ve-tau-tet-dinh-mui-2027-dat-88-so-ve-mo-ban-tren-tuyen-ha-noi--tp-hcm.aspx" rel="noopener">Bộ GTVT (moc.gov.vn) — Ngành Đường sắt đã bán 107.000 vé tàu tết Đinh Mùi 2027, đạt 88% số vé mở bán trên tuyến Hà Nội - TP.HCM (bài đăng 06/12/2026)</a> — kiểm tra ngày: <span class="src-date">2026-12-21</span></li>
 <li><a href="https://baodanang.vn/gia-ve-di-lai-dip-tet-co-xu-huong-tang-3360441.html" rel="noopener">Báo Đà Nẵng — Giá vé đi lại dịp tết có xu hướng tăng (bài đăng 04/12/2026; nhân viên quầy vé nhà xe Tân Kim Chi, tuyến Đà Nẵng - Hà Nội)</a> — kiểm tra ngày: <span class="src-date">2026-12-21</span></li>
 <li><a href="https://dantri.com.vn/kinh-doanh/ve-may-bay-tet-chieu-gia-cao-khan-ve-chieu-nguoc-lai-co-gia-49000-dong-20261220082359043.htm" rel="noopener">Dân trí — Vé máy bay Tết: Chiều giá cao khan vé, chiều ngược lại có giá 49.000 đồng (bài đăng 20/12/2026; giá khảo sát ngày 30/1/2027, chưa gồm thuế phí)</a> — kiểm tra ngày: <span class="src-date">2026-12-21</span></li>
+<li><a href="https://www.sggp.org.vn/gia-ve-tet-tai-ben-xe-mien-dong-moi-co-the-tang-den-60-post883080.html" rel="noopener">Báo Sài Gòn Giải Phóng — &#39;Giá vé tết tại Bến xe Miền Đông mới có thể tăng đến 60%&#39; (bài đăng 22/11/2026; khung tăng 40%-60% theo cửa sổ, giường nằm loại 1 đường dài 3,55-4,27 triệu)</a> — kiểm tra ngày: <span class="src-date">2026-12-27</span></li>
+<li><a href="https://ngaytet.vn/ve-xe-tet-2027/" rel="noopener">ngaytet.vn — &#39;Vé xe Tết 2027: lịch mở bán, bảng giá tuyến nóng &amp; kinh nghiệm săn vé xe khách về quê&#39; (cập nhật 26/12/2026; giá tham chiếu TP.HCM - Hà Nội giường nằm 3,83/3,33/3,02 triệu, khoảng 1.750 km)</a> — kiểm tra ngày: <span class="src-date">2026-12-27</span></li>
 </ul>
 <h2>Trang tin cậy</h2>
 <ul>
