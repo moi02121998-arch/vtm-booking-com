@@ -18,7 +18,7 @@
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://vtm-booking.com/chinh-sach-kiem-chung/">
-<meta name="generated-at" content="2026-12-27T07:16:56.028Z">
+<meta name="generated-at" content="2026-12-28T23:19:10.251Z">
 <title>Chính sách kiểm chứng của VTM — mỗi số có nguồn và ngày kiểm tra (22/12/2026)</title>
 <style>/* vtm-booking.com - design tokens v1.1 (light theme only, plan W4)
    The single source of truth for every colour, font, size, space, radius, shadow, motion and
@@ -405,6 +405,11 @@ footer li a:hover{text-decoration-thickness:var(--space-1)}
 .sticky-bar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;align-items:center;gap:var(--space-3);padding:var(--space-3) var(--gutter);padding-bottom:calc(var(--space-3) + env(safe-area-inset-bottom,0px));background:var(--c-surface);border-top:1px solid var(--c-border-subtle);box-shadow:var(--shadow-2)}
 .sb-main{flex:1}
 .has-bar footer{padding-bottom:calc(4.75rem + env(safe-area-inset-bottom,0px))}
+/* pbar (pbar-conformance-28-12): brief p4 — the four-line sticky label makes the
+   bar about 94px, so the T-03 pages' footers sat under it; the mobile clearance
+   rises to 7.5rem + safe-area (the 48em desktop reset below keeps --space-7). */
+.has-bar footer{padding-bottom:calc(7.5rem + env(safe-area-inset-bottom,0px))}
+/* /pbar (pbar-conformance-28-12) */
 
 /* overflow family (brief unify1-chunk3-operator, P-bar pass 3): phone-width
    guards so a wide dated table or a bare long token can never widen the page.
@@ -426,6 +431,26 @@ nav.crumbs ol{font-size:var(--text-sm)}
 @media (prefers-reduced-motion: reduce){
 *,*::before,*::after{transition-duration:0.01ms!important;animation-duration:0.01ms!important}
 }
+/* pbar (pbar-conformance-28-12): P-bar pass 4 measured 12px crumbs/stamps/
+   disclosure/TOC-label text and 18px TOC links on the light pages below 48em —
+   the mobile floor lifts every visible sub-14px rule of this sheet to 0.875rem
+   (14px) and gives the TOC links a 24px tap floor; desktop sizes stay as they
+   are (the crumb links already ride --tap-min). */
+@media (max-width:47.99em){
+nav.crumbs ol{font-size:0.875rem}
+.answer-date{font-size:0.875rem}
+.card-disclosure{font-size:0.875rem}
+.page-disclosure{font-size:0.875rem}
+.toc-label{font-size:0.875rem}
+.toc li::before{font-size:0.875rem}
+.toc a{display:inline-flex;align-items:center;min-height:1.5rem}
+.src-date{font-size:0.875rem}
+.table-note{font-size:0.875rem}
+.table-scroll th{font-size:0.875rem}
+.tl-date{font-size:0.875rem}
+footer h2{font-size:0.875rem}
+}
+/* /pbar (pbar-conformance-28-12) */
 /* --- soul layer (2026-12-22, brief design-soul-22-12; owner chat: motion +
    real imagery from the local Qwen-Image engine). CSS-only, zero scripts.
    TRANSFORM-ONLY entrances: opacity never gates text, so a frozen-render
@@ -487,7 +512,15 @@ nav.crumbs ol{font-size:var(--text-sm)}
 .fig-frame .soul-art { display: block; width: 100%; height: auto; aspect-ratio: var(--ratio-wide); object-fit: cover; }
 .fig-cap { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 0.55rem; font-size: 0.82rem; line-height: 1.45; color: var(--muted); }
 .fig-cap .chip-demo { display: inline-flex; align-items: center; padding: 0.1rem 0.55rem; border-radius: 999px; border: 1px dashed var(--border); color: var(--muted); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.02em; }
-@media print { .rise, .rise-sm, .fig.reveal, .sticky-bar { animation: none; } }</style>
+@media print { .rise, .rise-sm, .fig.reveal, .sticky-bar { animation: none; } }
+/* pbar (pbar-conformance-28-12): P-bar pass 4 measured 11.52-13.12px figure
+   captions ("captions" in the brief) below 48em — the caption floor is 0.875rem
+   (14px); desktop sizes stay as they are. */
+@media (max-width:47.99em){
+.fig-cap{font-size:0.875rem}
+.fig-cap .chip-demo{font-size:0.875rem}
+}
+/* /pbar (pbar-conformance-28-12) */</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Chính sách kiểm chứng của VTM — mỗi số có nguồn và ngày kiểm tra (22/12/2026)","datePublished":"2026-12-22","description":"Chính sách kiểm chứng của VTM (22/12/2026): số chỉ lên trang sau khi được đối chiếu trực tiếp với nguồn chính thức; mỗi số đăng kèm nguồn và ngày kiểm tra; rà lại hằng ngày, cập nhật trong cùng ngày nguồn đổi; checklist để bạn tự đối chiếu lại.","inLanguage":"vi","mainEntityOfPage":"https://vtm-booking.com/chinh-sach-kiem-chung/"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://vtm-booking.com/"},{"@type":"ListItem","position":2,"name":"Chính sách kiểm chứng của VTM — mỗi số có nguồn và ngày kiểm tra (22/12/2026)","item":"https://vtm-booking.com/chinh-sach-kiem-chung/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Snippet tìm kiếm có được dùng để cập nhật số không?","acceptedAnswer":{"@type":"Answer","text":"Không. Số chỉ được cập nhật từ bản chụp trực tiếp nguồn chính thức của lane; snippet tìm kiếm chỉ là dấu hiệu để đi kiểm tra lại nguồn."}},{"@type":"Question","name":"Dấu \"kiểm tra ngày\" trên mỗi số nghĩa là gì?","acceptedAnswer":{"@type":"Answer","text":"Là ngày gần nhất lane chụp và đối chiếu nguồn gốc cho số đó; sau ngày đó nguồn có thể đã thay đổi, nên hãy đối chiếu lại trước khi hành động."}},{"@type":"Question","name":"Nếu nguồn gốc thay đổi thì sao?","acceptedAnswer":{"@type":"Answer","text":"Dữ kiện có ngày được rà lại theo lịch hằng ngày; khi nguồn đổi, trang được cập nhật trong cùng ngày phát hiện và dấu ngày kiểm tra cập nhật theo."}},{"@type":"Question","name":"Số nào không được đăng?","acceptedAnswer":{"@type":"Answer","text":"Mọi số lane không tự đọc được trên nguồn chính thức — ví dụ trạng thái bên trong app FUTA mà lane không cài. Trang có thể nói về giới hạn quan sát đó, nhưng không đăng nó như một dữ kiện."}}]}</script>
