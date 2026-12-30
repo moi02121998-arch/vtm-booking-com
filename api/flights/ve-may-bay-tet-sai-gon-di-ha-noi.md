@@ -1,6 +1,6 @@
 # Vé máy bay Sài Gòn đi Hà Nội — ngày 02/02/2027
 
-- Giá lấy lúc 20:37 ngày 30/12/2026 (giờ Việt Nam)
+- Giá lấy lúc 05:17 ngày 31/12/2026 (giờ Việt Nam)
 - Nguồn: https://www.bestprice.vn/ve-may-bay/ho-chi-minh-di-ha-noi
 - Giá thấp nhất một chiều: 3.683.981đ
 
@@ -24,12 +24,12 @@
 | Vietjet Air | VJ-168 | 19:15 | 21:25 | 3.683.981đ | có |
 | Sun PhuQuoc Airways | 9G-802 | 05:00 | 07:10 | 3.824.181đ | có |
 | Sun PhuQuoc Airways | 9G-808 | 06:30 | 08:40 | 3.824.181đ | có |
+| Sun PhuQuoc Airways | 9G-810 | 07:15 | 09:25 | 3.824.181đ | có |
 | Sun PhuQuoc Airways | 9G-856 | 16:45 | 18:55 | 3.824.181đ | có |
+| Sun PhuQuoc Airways | 9G-860 | 18:00 | 20:10 | 3.824.181đ | có |
 | Sun PhuQuoc Airways | 9G-868 | 18:35 | 20:45 | 3.824.181đ | có |
 | Sun PhuQuoc Airways | 9G-880 | 21:10 | 23:20 | 3.824.181đ | có |
 | Sun PhuQuoc Airways | 9G-8802 | 03:00 | 05:10 | 3.824.181đ | có |
-| Sun PhuQuoc Airways | 9G-8804 | 03:35 | 05:45 | 3.824.181đ | có |
-| Sun PhuQuoc Airways | 9G-8806 | 04:15 | 06:25 | 3.824.181đ | có |
 
 Giá ghi ở trên là giá nguồn đang hiển thị cho đúng ngày đi; nguồn không ghi rõ thì chưa thể khẳng định giá đã gồm thuế và phí — hãy xem giá cuối trên trang nguồn trước khi thanh toán.
 
@@ -37,5 +37,5 @@ Liên kết đặt vé: https://go.isclix.com/deep_link/7098682366363473886/4756
 
 Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.
 
-Giá thay đổi theo ngày; giá lấy lúc 20:37 ngày 30/12/2026 (giờ Việt Nam) — hãy kiểm tra lại trước khi đặt.
+Giá thay đổi theo ngày; giá lấy lúc 05:17 ngày 31/12/2026 (giờ Việt Nam) — hãy kiểm tra lại trước khi đặt.
 Muốn so với xe khách: https://vtm-booking.com/api/routes/ve-xe-tet-sai-gon-di-ha-noi.md

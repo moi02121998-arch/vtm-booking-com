@@ -6,9 +6,9 @@
   "to": "Buôn Ma Thuột",
   "travelDate": "2027-02-02",
   "season": "tet-2027",
-  "capturedAt": "2026-12-30T20:31:28+07:00",
+  "capturedAt": "2026-12-31T05:11:26+07:00",
   "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-buon-ma-thuot-dak-lak-129t25005151.html?date=02-02-2027",
-  "sourceSha256": "effa83a5b7093ecf897b37a574a5164b9d1dbdf2c6de09fcaa46ad749db13682",
+  "sourceSha256": "3c2ab0df50622bf3fd9eab78e1b90ba2517a40665e35e40c46971e57fdf4694d",
   "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-tet-sai-gon-di-buon-ma-thuot&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-tet-sai-gon-di-buon-ma-thuot&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-buon-ma-thuot-dak-lak-129t25005151.html%3Fdate%3D02-02-2027",
   "affiliate": true,
   "affiliateDisclosure": "Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.",
@@ -16,15 +16,15 @@
   "priceFrom": 502000,
   "cheapest": {
     "operator": "Phương Trang",
-    "departure": "08:00",
+    "departure": "06:45",
     "price": 502000
   },
   "trips": [
     {
       "operator": "Phương Trang",
       "vehicle": "Limousine giường nằm 34 chỗ",
-      "departure": "08:00",
-      "durationMin": 466,
+      "departure": "06:45",
+      "durationMin": 541,
       "rating": 4.8,
       "ratingCount": 6154,
       "seatsLeft": 16,
@@ -45,8 +45,8 @@
     {
       "operator": "Phương Trang",
       "vehicle": "Limousine giường nằm 34 chỗ",
-      "departure": "12:00",
-      "durationMin": 466,
+      "departure": "10:45",
+      "durationMin": 541,
       "rating": 4.8,
       "ratingCount": 6154,
       "seatsLeft": 21,
@@ -56,8 +56,8 @@
     {
       "operator": "Phương Trang",
       "vehicle": "Limousine giường nằm 34 chỗ",
-      "departure": "06:00",
-      "durationMin": 466,
+      "departure": "04:45",
+      "durationMin": 541,
       "rating": 4.8,
       "ratingCount": 6154,
       "seatsLeft": 22,
@@ -71,40 +71,40 @@
       "durationMin": 550,
       "rating": 4.8,
       "ratingCount": 6154,
-      "seatsLeft": 17,
+      "seatsLeft": 15,
       "price": 502000,
       "listPrice": null
     },
     {
       "operator": "Phương Trang",
       "vehicle": "Limousine giường nằm 34 chỗ",
-      "departure": "20:00",
-      "durationMin": 466,
+      "departure": "13:45",
+      "durationMin": 541,
       "rating": 4.8,
       "ratingCount": 6154,
-      "seatsLeft": 1,
+      "seatsLeft": 11,
       "price": 502000,
       "listPrice": null
     },
     {
       "operator": "Phương Trang",
       "vehicle": "Limousine giường nằm 34 chỗ",
-      "departure": "15:00",
-      "durationMin": 466,
-      "rating": 4.8,
-      "ratingCount": 6154,
-      "seatsLeft": 14,
-      "price": 502000,
-      "listPrice": null
-    },
-    {
-      "operator": "Phương Trang",
-      "vehicle": "Limousine giường nằm 34 chỗ",
-      "departure": "14:00",
-      "durationMin": 466,
+      "departure": "12:45",
+      "durationMin": 541,
       "rating": 4.8,
       "ratingCount": 6154,
       "seatsLeft": 22,
+      "price": 502000,
+      "listPrice": null
+    },
+    {
+      "operator": "Phương Trang",
+      "vehicle": "Limousine giường nằm 34 chỗ",
+      "departure": "11:10",
+      "durationMin": 550,
+      "rating": 4.8,
+      "ratingCount": 6154,
+      "seatsLeft": 21,
       "price": 502000,
       "listPrice": null
     },
@@ -217,41 +217,30 @@
       "seatsLeft": 30,
       "price": 550000,
       "listPrice": null
-    },
-    {
-      "operator": "Kumho Samco",
-      "vehicle": "Limousine 33 phòng đơn",
-      "departure": "09:45",
-      "durationMin": 405,
-      "rating": 4.7,
-      "ratingCount": 2972,
-      "seatsLeft": 7,
-      "price": 550000,
-      "listPrice": null
     }
   ],
   "faq": [
     {
       "q": "Xe Sài Gòn đi Buôn Ma Thuột giá bao nhiêu?",
-      "a": "Giá thấp nhất trong 19 chuyến đầu danh sách trên Vexere ngày 02/02/2027 là 502.000đ của Phương Trang, chuyến 08:00. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."
+      "a": "Giá thấp nhất trong 18 chuyến đầu danh sách trên Vexere ngày 02/02/2027 là 502.000đ của Phương Trang, chuyến 06:45. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."
     },
     {
       "q": "Xe Sài Gòn đi Buôn Ma Thuột đi bao lâu?",
-      "a": "Trong 19 chuyến đầu danh sách trên Vexere ngày 02/02/2027: chuyến nhanh nhất chạy khoảng 5 giờ 30 phút, chậm nhất khoảng 9 giờ 10 phút."
+      "a": "Trong 18 chuyến đầu danh sách trên Vexere ngày 02/02/2027: chuyến nhanh nhất chạy khoảng 5 giờ 30 phút, chậm nhất khoảng 9 giờ 10 phút."
     },
     {
       "q": "Chuyến xe Sài Gòn đi Buôn Ma Thuột sớm nhất lúc mấy giờ?",
-      "a": "Trong 19 chuyến đầu danh sách trên Vexere ngày 02/02/2027, chuyến sớm nhất khởi hành 06:00 của Phương Trang."
+      "a": "Trong 18 chuyến đầu danh sách trên Vexere ngày 02/02/2027, chuyến sớm nhất khởi hành 04:45 của Phương Trang."
     },
     {
       "q": "Tuyến này có những nhà xe nào?",
-      "a": "Trong 19 chuyến đầu danh sách trên Vexere ngày 02/02/2027 có 3 nhà xe, ví dụ Kumho Samco, Lục Mão, Phương Trang."
+      "a": "Trong 18 chuyến đầu danh sách trên Vexere ngày 02/02/2027 có 3 nhà xe, ví dụ Kumho Samco, Lục Mão, Phương Trang."
     },
     {
       "q": "Đặt vé Sài Gòn đi Buôn Ma Thuột ở đâu?",
-      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 20:31 ngày 30/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
+      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 05:11 ngày 31/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
     }
   ],
-  "note": "Giá lấy lúc 20:31 ngày 30/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
+  "note": "Giá lấy lúc 05:11 ngày 31/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
   "pageUrl": "https://vtm-booking.com/ve-xe-tet-sai-gon-di-buon-ma-thuot/"
 }

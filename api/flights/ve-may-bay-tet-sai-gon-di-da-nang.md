@@ -1,6 +1,6 @@
 # Vé máy bay Sài Gòn đi Đà Nẵng — ngày 02/02/2027
 
-- Giá lấy lúc 20:37 ngày 30/12/2026 (giờ Việt Nam)
+- Giá lấy lúc 05:17 ngày 31/12/2026 (giờ Việt Nam)
 - Nguồn: https://www.bestprice.vn/ve-may-bay/ho-chi-minh-di-da-nang
 - Giá thấp nhất một chiều: 2.366.381đ
 
@@ -14,7 +14,6 @@
 | Sun PhuQuoc Airways | 9G-8952 | 01:20 | 02:45 | 2.583.181đ | có |
 | Sun PhuQuoc Airways | 9G-8954 | 02:45 | 04:10 | 2.583.181đ | có |
 | Sun PhuQuoc Airways | 9G-954 | 05:10 | 06:35 | 2.583.181đ | có |
-| Vietnam Airlines | VN-6030 | 05:45 | 07:15 | 2.597.181đ | có |
 | Vietnam Airlines | VN-6528 | 23:10 | 00:40 | 2.597.181đ | có |
 | Vietnam Airlines | VN-7100 | 01:15 | 02:35 | 2.597.181đ | có |
 | Vietnam Airlines | VN-7104 | 02:15 | 03:45 | 2.597.181đ | có |
@@ -30,6 +29,7 @@
 | Vietnam Airlines | VN-126 | 11:10 | 12:30 | 4.001.181đ | có |
 | Vietnam Airlines | VN-134 | 15:15 | 16:35 | 4.001.181đ | có |
 | Vietnam Airlines | VN-140 | 16:45 | 18:05 | 4.001.181đ | có |
+| Vietnam Airlines | VN-142 | 19:05 | 20:25 | 4.001.181đ | có |
 
 Giá ghi ở trên là giá nguồn đang hiển thị cho đúng ngày đi; nguồn không ghi rõ thì chưa thể khẳng định giá đã gồm thuế và phí — hãy xem giá cuối trên trang nguồn trước khi thanh toán.
 
@@ -37,4 +37,4 @@ Liên kết đặt vé: https://go.isclix.com/deep_link/7098682366363473886/4756
 
 Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.
 
-Giá thay đổi theo ngày; giá lấy lúc 20:37 ngày 30/12/2026 (giờ Việt Nam) — hãy kiểm tra lại trước khi đặt.
+Giá thay đổi theo ngày; giá lấy lúc 05:17 ngày 31/12/2026 (giờ Việt Nam) — hãy kiểm tra lại trước khi đặt.

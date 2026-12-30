@@ -1,6 +1,6 @@
 # Vé máy bay Sài Gòn đi Vinh — ngày 02/02/2027
 
-- Giá lấy lúc 20:37 ngày 30/12/2026 (giờ Việt Nam)
+- Giá lấy lúc 05:17 ngày 31/12/2026 (giờ Việt Nam)
 - Nguồn: https://www.bestprice.vn/ve-may-bay/ho-chi-minh-di-vinh
 - Giá thấp nhất một chiều: 3.727.181đ
 
@@ -18,5 +18,5 @@ Liên kết đặt vé: https://go.isclix.com/deep_link/7098682366363473886/4756
 
 Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.
 
-Giá thay đổi theo ngày; giá lấy lúc 20:37 ngày 30/12/2026 (giờ Việt Nam) — hãy kiểm tra lại trước khi đặt.
+Giá thay đổi theo ngày; giá lấy lúc 05:17 ngày 31/12/2026 (giờ Việt Nam) — hãy kiểm tra lại trước khi đặt.
 Muốn so với xe khách: https://vtm-booking.com/api/routes/ve-xe-tet-sai-gon-di-nghe-an.md

@@ -4,11 +4,11 @@
   "service": "ve-xe",
   "from": "Sài Gòn",
   "to": "Phan Thiết",
-  "travelDate": "2027-01-13",
-  "capturedAt": "2026-12-30T20:30:56+07:00",
-  "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-phan-thiet-binh-thuan-129t2961.html?date=13-01-2027",
-  "sourceSha256": "1313497a83fced835ce5a2ff32fbb4129c327074b222fc2ab7e7caeb3f81eefe",
-  "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-sai-gon-phan-thiet-gia-nha-xe&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-sai-gon-phan-thiet-gia-nha-xe&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-phan-thiet-binh-thuan-129t2961.html%3Fdate%3D13-01-2027",
+  "travelDate": "2027-01-14",
+  "capturedAt": "2026-12-31T05:10:54+07:00",
+  "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-phan-thiet-binh-thuan-129t2961.html?date=14-01-2027",
+  "sourceSha256": "886702ff7a2e290df80289b21b7b8e06422ddca4f7177bdf627a386c7b4eedb8",
+  "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-sai-gon-phan-thiet-gia-nha-xe&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-sai-gon-phan-thiet-gia-nha-xe&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-phan-thiet-binh-thuan-129t2961.html%3Fdate%3D14-01-2027",
   "affiliate": true,
   "affiliateDisclosure": "Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.",
   "operatorsOnFirstPage": 10,
@@ -37,7 +37,7 @@
       "durationMin": 150,
       "rating": 4.7,
       "ratingCount": 5924,
-      "seatsLeft": 31,
+      "seatsLeft": 29,
       "price": 150000,
       "listPrice": 180000
     },
@@ -59,7 +59,7 @@
       "durationMin": 210,
       "rating": 4.8,
       "ratingCount": 6492,
-      "seatsLeft": 34,
+      "seatsLeft": 33,
       "price": 170000,
       "listPrice": 200000
     },
@@ -103,18 +103,18 @@
       "durationMin": 195,
       "rating": 4.7,
       "ratingCount": 10259,
-      "seatsLeft": 32,
+      "seatsLeft": 34,
       "price": 190000,
       "listPrice": 240000
     },
     {
       "operator": "Phương Trang",
-      "vehicle": "Limousine giường nằm 34 chỗ",
+      "vehicle": "Ghế ngồi 28 chỗ",
       "departure": "13:00",
-      "durationMin": 375,
+      "durationMin": 240,
       "rating": 4.8,
       "ratingCount": 6154,
-      "seatsLeft": 34,
+      "seatsLeft": 28,
       "price": 245000,
       "listPrice": null
     },
@@ -122,7 +122,7 @@
       "operator": "Phương Trang",
       "vehicle": "Limousine giường nằm 34 chỗ",
       "departure": "13:00",
-      "durationMin": 270,
+      "durationMin": 375,
       "rating": 4.8,
       "ratingCount": 6154,
       "seatsLeft": 34,
@@ -158,7 +158,7 @@
       "durationMin": 300,
       "rating": 4.8,
       "ratingCount": 1940,
-      "seatsLeft": 16,
+      "seatsLeft": 15,
       "price": 300000,
       "listPrice": 350000
     },
@@ -169,7 +169,7 @@
       "durationMin": 270,
       "rating": 4.8,
       "ratingCount": 1940,
-      "seatsLeft": 16,
+      "seatsLeft": 15,
       "price": 300000,
       "listPrice": 350000
     },
@@ -209,7 +209,7 @@
     {
       "operator": "Toàn Khải",
       "vehicle": "Limousine 9 chỗ",
-      "departure": "02:00",
+      "departure": "16:00",
       "durationMin": 200,
       "rating": 4.5,
       "ratingCount": 762,
@@ -243,25 +243,25 @@
   "faq": [
     {
       "q": "Xe Sài Gòn đi Phan Thiết giá bao nhiêu?",
-      "a": "Giá thấp nhất trong 20 chuyến đầu danh sách trên Vexere ngày 13/01/2027 là 140.000đ của Cao Lâm Limousine, chuyến 16:00. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."
+      "a": "Giá thấp nhất trong 20 chuyến đầu danh sách trên Vexere ngày 14/01/2027 là 140.000đ của Cao Lâm Limousine, chuyến 16:00. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."
     },
     {
       "q": "Xe Sài Gòn đi Phan Thiết đi bao lâu?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 13/01/2027: chuyến nhanh nhất chạy khoảng 2 giờ 30 phút, chậm nhất khoảng 6 giờ 15 phút."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 14/01/2027: chuyến nhanh nhất chạy khoảng 2 giờ 30 phút, chậm nhất khoảng 6 giờ 15 phút."
     },
     {
       "q": "Chuyến xe Sài Gòn đi Phan Thiết sớm nhất lúc mấy giờ?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 13/01/2027, chuyến sớm nhất khởi hành 02:00 của Toàn Khải."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 14/01/2027, chuyến sớm nhất khởi hành 07:10 của ADT Limousine."
     },
     {
       "q": "Tuyến này có những nhà xe nào?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 13/01/2027 có 10 nhà xe, ví dụ Cao Lâm Limousine, Nam Hải Limousine, Hạnh Cafe - Hà Phương Limousine."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 14/01/2027 có 10 nhà xe, ví dụ Cao Lâm Limousine, Nam Hải Limousine, Hạnh Cafe - Hà Phương Limousine."
     },
     {
       "q": "Đặt vé Sài Gòn đi Phan Thiết ở đâu?",
-      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 20:30 ngày 30/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
+      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 05:10 ngày 31/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
     }
   ],
-  "note": "Giá lấy lúc 20:30 ngày 30/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
+  "note": "Giá lấy lúc 05:10 ngày 31/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
   "pageUrl": "https://vtm-booking.com/ve-xe-sai-gon-phan-thiet-gia-nha-xe/"
 }

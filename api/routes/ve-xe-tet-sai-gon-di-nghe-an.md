@@ -1,6 +1,6 @@
 # Vé xe Sài Gòn đi Nghệ An — ngày 02/02/2027
 
-- Giá lấy lúc 20:31 ngày 30/12/2026 (giờ Việt Nam)
+- Giá lấy lúc 05:11 ngày 31/12/2026 (giờ Việt Nam)
 - Nguồn: https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-nghe-an-129t1411.html?date=02-02-2027
 - Giá thấp nhất trong 20 chuyến đầu danh sách trên Vexere: 500.000đ
 - Chuyến rẻ nhất: Chiến Thế, 04:40, 500.000đ
@@ -37,11 +37,11 @@
 
 **Tuyến này có những nhà xe nào?** Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027 có 5 nhà xe, ví dụ Thành Nhân - Hải Phòng, Hoàng Long (Quảng Ninh), Hoàng Long Hải Vân.
 
-**Đặt vé Sài Gòn đi Nghệ An ở đâu?** Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 20:31 ngày 30/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán.
+**Đặt vé Sài Gòn đi Nghệ An ở đâu?** Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 05:11 ngày 31/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán.
 
 Liên kết đặt vé: https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-tet-sai-gon-di-nghe-an&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-tet-sai-gon-di-nghe-an&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-nghe-an-129t1411.html%3Fdate%3D02-02-2027
 
 Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.
 
-Giá thay đổi theo ngày; giá lấy lúc 20:31 ngày 30/12/2026 (giờ Việt Nam) — hãy kiểm tra lại trước khi đặt.
+Giá thay đổi theo ngày; giá lấy lúc 05:11 ngày 31/12/2026 (giờ Việt Nam) — hãy kiểm tra lại trước khi đặt.
 Trang cho người dùng: https://vtm-booking.com/ve-xe-tet-sai-gon-di-nghe-an/

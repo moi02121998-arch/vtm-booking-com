@@ -6,13 +6,13 @@
   "to": "Tuy Hòa",
   "travelDate": "2027-02-02",
   "season": "tet-2027",
-  "capturedAt": "2026-12-30T20:31:28+07:00",
+  "capturedAt": "2026-12-31T05:11:26+07:00",
   "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-tuy-hoa-phu-yen-129t25081.html?date=02-02-2027",
-  "sourceSha256": "75ddfdcbbf09a96e11fe8bcbafc0e73e1dedb0e5e15d63b34f456468e0a80451",
+  "sourceSha256": "7c856f3fb49b60479f5c9e5ec372ef30fc00a4ecf4a4770658e364e8f11805b1",
   "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-tet-sai-gon-di-tuy-hoa&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-tet-sai-gon-di-tuy-hoa&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-tuy-hoa-phu-yen-129t25081.html%3Fdate%3D02-02-2027",
   "affiliate": true,
   "affiliateDisclosure": "Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.",
-  "operatorsOnFirstPage": 12,
+  "operatorsOnFirstPage": 11,
   "priceFrom": 685000,
   "cheapest": {
     "operator": "Happy Travel Bus",
@@ -56,19 +56,19 @@
     {
       "operator": "Bình Phương",
       "vehicle": "Limousine 36 phòng VIP",
-      "departure": "12:00",
-      "durationMin": 720,
+      "departure": "06:30",
+      "durationMin": 690,
       "rating": 4.1,
       "ratingCount": 338,
-      "seatsLeft": 5,
+      "seatsLeft": 6,
       "price": 850000,
       "listPrice": null
     },
     {
       "operator": "Bình Phương",
       "vehicle": "Limousine 36 phòng VIP",
-      "departure": "06:30",
-      "durationMin": 690,
+      "departure": "06:00",
+      "durationMin": 720,
       "rating": 4.1,
       "ratingCount": 338,
       "seatsLeft": 6,
@@ -82,7 +82,7 @@
       "durationMin": 495,
       "rating": 4.6,
       "ratingCount": 2501,
-      "seatsLeft": 27,
+      "seatsLeft": 26,
       "price": 1000000,
       "listPrice": null
     },
@@ -175,17 +175,6 @@
       "listPrice": 1549000
     },
     {
-      "operator": "Ba Quy",
-      "vehicle": "Limousine 22 chỗ",
-      "departure": "04:00",
-      "durationMin": 495,
-      "rating": 5,
-      "ratingCount": 71,
-      "seatsLeft": 1,
-      "price": 1800000,
-      "listPrice": null
-    },
-    {
       "operator": "Trọng Thủy Limousine",
       "vehicle": "Limousine 24 phòng Đôi",
       "departure": "21:00",
@@ -199,12 +188,12 @@
     {
       "operator": "Tài Phát Limousine",
       "vehicle": "Limousine 24 Phòng Đôi",
-      "departure": "17:12",
-      "durationMin": 573,
+      "departure": "19:30",
+      "durationMin": 495,
       "rating": 5,
       "ratingCount": 2056,
-      "seatsLeft": 6,
-      "price": 2100000,
+      "seatsLeft": 7,
+      "price": 2000000,
       "listPrice": null
     },
     {
@@ -225,6 +214,17 @@
       "durationMin": 495,
       "rating": 3.8,
       "ratingCount": 432,
+      "seatsLeft": 6,
+      "price": 2100000,
+      "listPrice": null
+    },
+    {
+      "operator": "Tài Phát Limousine",
+      "vehicle": "Limousine 24 Phòng Đôi",
+      "departure": "17:12",
+      "durationMin": 573,
+      "rating": 5,
+      "ratingCount": 2056,
       "seatsLeft": 6,
       "price": 2100000,
       "listPrice": null
@@ -252,17 +252,17 @@
     },
     {
       "q": "Chuyến xe Sài Gòn đi Tuy Hòa sớm nhất lúc mấy giờ?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027, chuyến sớm nhất khởi hành 04:00 của Ba Quy."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027, chuyến sớm nhất khởi hành 06:00 của Bình Phương."
     },
     {
       "q": "Tuyến này có những nhà xe nào?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027 có 12 nhà xe, ví dụ Khang Thịnh, Bình Phương, Phú Quý Buslines."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027 có 11 nhà xe, ví dụ Khang Thịnh, Bình Phương, Phú Quý Buslines."
     },
     {
       "q": "Đặt vé Sài Gòn đi Tuy Hòa ở đâu?",
-      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 20:31 ngày 30/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
+      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 05:11 ngày 31/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
     }
   ],
-  "note": "Giá lấy lúc 20:31 ngày 30/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
+  "note": "Giá lấy lúc 05:11 ngày 31/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
   "pageUrl": "https://vtm-booking.com/ve-xe-tet-sai-gon-di-tuy-hoa/"
 }

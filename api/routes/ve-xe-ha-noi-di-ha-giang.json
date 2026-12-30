@@ -4,53 +4,42 @@
   "service": "ve-xe",
   "from": "Hà Nội",
   "to": "Hà Giang",
-  "travelDate": "2027-01-13",
-  "capturedAt": "2026-12-30T20:30:56+07:00",
-  "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-ha-giang-ha-giang-124t22171.html?date=13-01-2027",
-  "sourceSha256": "f9b86a6b9d08e8c3ff7ba5b7b8506cf1b070cd16bdc5481dafeaf46374c489cc",
-  "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-ha-noi-di-ha-giang&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-ha-noi-di-ha-giang&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-ha-noi-di-ha-giang-ha-giang-124t22171.html%3Fdate%3D13-01-2027",
+  "travelDate": "2027-01-14",
+  "capturedAt": "2026-12-31T05:10:54+07:00",
+  "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-ha-giang-ha-giang-124t22171.html?date=14-01-2027",
+  "sourceSha256": "361dbdc13f154afc8a01ffbe341e6fcdf81b49d93bfaf486f51018121dcd86ee",
+  "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-ha-noi-di-ha-giang&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-ha-noi-di-ha-giang&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-ha-noi-di-ha-giang-ha-giang-124t22171.html%3Fdate%3D14-01-2027",
   "affiliate": true,
   "affiliateDisclosure": "Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.",
-  "operatorsOnFirstPage": 11,
-  "priceFrom": 280000,
+  "operatorsOnFirstPage": 6,
+  "priceFrom": 235000,
   "cheapest": {
-    "operator": "Cầu Mè",
-    "departure": "21:00",
-    "price": 280000
+    "operator": "Bằng Phấn",
+    "departure": "20:30",
+    "price": 235000
   },
   "trips": [
     {
-      "operator": "Cầu Mè",
-      "vehicle": "Giường nằm 41 chỗ",
-      "departure": "21:00",
-      "durationMin": 420,
-      "rating": 4.6,
-      "ratingCount": 155,
-      "seatsLeft": 41,
-      "price": 280000,
-      "listPrice": 300000
+      "operator": "Bằng Phấn",
+      "vehicle": "Giường nằm 44 chỗ",
+      "departure": "20:30",
+      "durationMin": 475,
+      "rating": 4.8,
+      "ratingCount": 2668,
+      "seatsLeft": 38,
+      "price": 235000,
+      "listPrice": 250000
     },
     {
-      "operator": "Cầu Mè",
-      "vehicle": "Giường nằm 41 chỗ",
-      "departure": "09:30",
-      "durationMin": 420,
-      "rating": 4.6,
-      "ratingCount": 155,
-      "seatsLeft": 41,
-      "price": 280000,
-      "listPrice": 300000
-    },
-    {
-      "operator": "Ngọc Sơn (Hà Giang)",
-      "vehicle": "Limousine 24 cabin",
-      "departure": "12:30",
+      "operator": "Dũng Thịnh Travel",
+      "vehicle": "Giường nằm 40 chỗ",
+      "departure": "18:45",
       "durationMin": 330,
-      "rating": 4.7,
-      "ratingCount": 47,
-      "seatsLeft": 24,
-      "price": 320000,
-      "listPrice": 350000
+      "rating": 2.9,
+      "ratingCount": 89,
+      "seatsLeft": 40,
+      "price": 300000,
+      "listPrice": null
     },
     {
       "operator": "Ngọc Sơn (Hà Giang)",
@@ -64,25 +53,14 @@
       "listPrice": 350000
     },
     {
-      "operator": "Quang Nghị",
+      "operator": "Quang Tuyến (Hà Giang)",
       "vehicle": "Limousine giường phòng 24 chỗ",
-      "departure": "22:00",
+      "departure": "23:00",
       "durationMin": 390,
-      "rating": 4,
-      "ratingCount": 890,
-      "seatsLeft": 21,
-      "price": 330000,
-      "listPrice": 350000
-    },
-    {
-      "operator": "Quang Nghị",
-      "vehicle": "Limousine giường phòng 22 chỗ",
-      "departure": "15:30",
-      "durationMin": 390,
-      "rating": 4,
-      "ratingCount": 890,
-      "seatsLeft": 22,
-      "price": 330000,
+      "rating": 4.3,
+      "ratingCount": 477,
+      "seatsLeft": 23,
+      "price": 335000,
       "listPrice": 350000
     },
     {
@@ -92,28 +70,61 @@
       "durationMin": 360,
       "rating": 4.8,
       "ratingCount": 2668,
-      "seatsLeft": 5,
-      "price": 335000,
-      "listPrice": 350000
-    },
-    {
-      "operator": "Quang Tuyến (Hà Giang)",
-      "vehicle": "Limousine giường phòng 24 chỗ",
-      "departure": "23:00",
-      "durationMin": 390,
-      "rating": 4.3,
-      "ratingCount": 477,
-      "seatsLeft": 22,
+      "seatsLeft": 4,
       "price": 335000,
       "listPrice": 350000
     },
     {
       "operator": "Bằng Phấn",
       "vehicle": "xe Cabin cung điện 24 phòng",
-      "departure": "13:30",
-      "durationMin": 375,
+      "departure": "16:00",
+      "durationMin": 390,
       "rating": 4.8,
       "ratingCount": 2668,
+      "seatsLeft": 24,
+      "price": 335000,
+      "listPrice": 350000
+    },
+    {
+      "operator": "Bằng Phấn",
+      "vehicle": "xe Cabin cung điện 24 phòng",
+      "departure": "12:01",
+      "durationMin": 390,
+      "rating": 4.8,
+      "ratingCount": 2668,
+      "seatsLeft": 8,
+      "price": 335000,
+      "listPrice": 350000
+    },
+    {
+      "operator": "Bằng Phấn",
+      "vehicle": "xe Cabin cung điện 24 phòng",
+      "departure": "09:00",
+      "durationMin": 390,
+      "rating": 4.8,
+      "ratingCount": 2668,
+      "seatsLeft": 12,
+      "price": 335000,
+      "listPrice": 350000
+    },
+    {
+      "operator": "Quang Tuyến (Hà Giang)",
+      "vehicle": "Limousine giường phòng 24 chỗ",
+      "departure": "14:00",
+      "durationMin": 390,
+      "rating": 4.3,
+      "ratingCount": 477,
+      "seatsLeft": 24,
+      "price": 335000,
+      "listPrice": 350000
+    },
+    {
+      "operator": "Quang Tuyến (Hà Giang)",
+      "vehicle": "Limousine giường phòng 24 chỗ",
+      "departure": "08:00",
+      "durationMin": 390,
+      "rating": 4.3,
+      "ratingCount": 477,
       "seatsLeft": 24,
       "price": 335000,
       "listPrice": 350000
@@ -136,7 +147,84 @@
       "durationMin": 425,
       "rating": 4.5,
       "ratingCount": 4046,
-      "seatsLeft": 19,
+      "seatsLeft": 7,
+      "price": 350000,
+      "listPrice": null
+    },
+    {
+      "operator": "Sao Việt",
+      "vehicle": "Limousine giường phòng 21 chỗ (WC Hồng)",
+      "departure": "10:30",
+      "durationMin": 425,
+      "rating": 4.5,
+      "ratingCount": 4046,
+      "seatsLeft": 21,
+      "price": 350000,
+      "listPrice": null
+    },
+    {
+      "operator": "Sao Việt",
+      "vehicle": "Limousine giường phòng 21 chỗ (WC Hồng)",
+      "departure": "20:30",
+      "durationMin": 425,
+      "rating": 4.5,
+      "ratingCount": 4046,
+      "seatsLeft": 5,
+      "price": 350000,
+      "listPrice": null
+    },
+    {
+      "operator": "Sao Việt",
+      "vehicle": "Limousine giường phòng 21 chỗ (WC Hồng)",
+      "departure": "08:30",
+      "durationMin": 425,
+      "rating": 4.5,
+      "ratingCount": 4046,
+      "seatsLeft": 21,
+      "price": 350000,
+      "listPrice": null
+    },
+    {
+      "operator": "Sao Việt",
+      "vehicle": "Limousine giường phòng 21 chỗ (WC Hồng)",
+      "departure": "22:00",
+      "durationMin": 425,
+      "rating": 4.5,
+      "ratingCount": 4046,
+      "seatsLeft": 13,
+      "price": 350000,
+      "listPrice": null
+    },
+    {
+      "operator": "Sao Việt",
+      "vehicle": "Limousine giường phòng 21 chỗ (WC Hồng)",
+      "departure": "14:30",
+      "durationMin": 425,
+      "rating": 4.5,
+      "ratingCount": 4046,
+      "seatsLeft": 17,
+      "price": 350000,
+      "listPrice": null
+    },
+    {
+      "operator": "Sao Việt",
+      "vehicle": "Limousine giường phòng 21 chỗ (WC Hồng)",
+      "departure": "20:25",
+      "durationMin": 425,
+      "rating": 4.5,
+      "ratingCount": 4046,
+      "seatsLeft": 2,
+      "price": 350000,
+      "listPrice": null
+    },
+    {
+      "operator": "Sao Việt",
+      "vehicle": "Limousine giường phòng 21 chỗ (WC Hồng)",
+      "departure": "20:31",
+      "durationMin": 425,
+      "rating": 4.5,
+      "ratingCount": 4046,
+      "seatsLeft": 3,
       "price": 350000,
       "listPrice": null
     },
@@ -147,121 +235,33 @@
       "durationMin": 360,
       "rating": 4.5,
       "ratingCount": 687,
-      "seatsLeft": 19,
-      "price": 350000,
-      "listPrice": null
-    },
-    {
-      "operator": "Sao Việt",
-      "vehicle": "Limousine giường phòng 21 chỗ (WC Hồng)",
-      "departure": "22:45",
-      "durationMin": 425,
-      "rating": 4.5,
-      "ratingCount": 4046,
-      "seatsLeft": 13,
-      "price": 350000,
-      "listPrice": null
-    },
-    {
-      "operator": "Mạnh Quân",
-      "vehicle": "Cabin cung điện 24 phòng",
-      "departure": "08:30",
-      "durationMin": 405,
-      "rating": 4.5,
-      "ratingCount": 687,
-      "seatsLeft": 24,
-      "price": 350000,
-      "listPrice": null
-    },
-    {
-      "operator": "Bus Vip Limousine Ha Giang",
-      "vehicle": "Limousine 9 chỗ",
-      "departure": "06:30",
-      "durationMin": 360,
-      "rating": 4.8,
-      "ratingCount": 32,
-      "seatsLeft": 9,
-      "price": 369000,
-      "listPrice": null
-    },
-    {
-      "operator": "Quang Giang (Hà Giang)",
-      "vehicle": "Cabin 24 phòng",
-      "departure": "22:00",
-      "durationMin": 301,
-      "rating": 4.4,
-      "ratingCount": 11,
-      "seatsLeft": 24,
-      "price": 370000,
-      "listPrice": 400000
-    },
-    {
-      "operator": "Quang Giang (Hà Giang)",
-      "vehicle": "Cabin 24 phòng",
-      "departure": "10:30",
-      "durationMin": 301,
-      "rating": 4.4,
-      "ratingCount": 11,
-      "seatsLeft": 24,
-      "price": 370000,
-      "listPrice": 400000
-    },
-    {
-      "operator": "G8 SAPA OPEN TOUR",
-      "vehicle": "Limousine giường 24 chỗ",
-      "departure": "13:22",
-      "durationMin": 320,
-      "rating": 4.5,
-      "ratingCount": 3720,
-      "seatsLeft": 21,
-      "price": 400000,
-      "listPrice": null
-    },
-    {
-      "operator": "Đăng Quang (Hà Giang)",
-      "vehicle": "Limousine 24 chỗ",
-      "departure": "20:30",
-      "durationMin": 425,
-      "rating": 4.1,
-      "ratingCount": 59,
-      "seatsLeft": 20,
-      "price": 400000,
-      "listPrice": null
-    },
-    {
-      "operator": "Đăng Quang (Hà Giang)",
-      "vehicle": "Limousine 24 chỗ",
-      "departure": "17:30",
-      "durationMin": 425,
-      "rating": 4.1,
-      "ratingCount": 59,
-      "seatsLeft": 24,
-      "price": 400000,
+      "seatsLeft": 11,
+      "price": 550000,
       "listPrice": null
     }
   ],
   "faq": [
     {
       "q": "Xe Hà Nội đi Hà Giang giá bao nhiêu?",
-      "a": "Giá thấp nhất trong 20 chuyến đầu danh sách trên Vexere ngày 13/01/2027 là 280.000đ của Cầu Mè, chuyến 21:00. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."
+      "a": "Giá thấp nhất trong 20 chuyến đầu danh sách trên Vexere ngày 14/01/2027 là 235.000đ của Bằng Phấn, chuyến 20:30. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."
     },
     {
       "q": "Xe Hà Nội đi Hà Giang đi bao lâu?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 13/01/2027: chuyến nhanh nhất chạy khoảng 5 giờ 1 phút, chậm nhất khoảng 7 giờ 5 phút."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 14/01/2027: chuyến nhanh nhất chạy khoảng 5 giờ 30 phút, chậm nhất khoảng 7 giờ 55 phút."
     },
     {
       "q": "Chuyến xe Hà Nội đi Hà Giang sớm nhất lúc mấy giờ?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 13/01/2027, chuyến sớm nhất khởi hành 06:30 của Bus Vip Limousine Ha Giang."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 14/01/2027, chuyến sớm nhất khởi hành 08:00 của Quang Tuyến (Hà Giang)."
     },
     {
       "q": "Tuyến này có những nhà xe nào?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 13/01/2027 có 11 nhà xe, ví dụ Sao Việt, Bằng Phấn, Quang Tuyến (Hà Giang)."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 14/01/2027 có 6 nhà xe, ví dụ Sao Việt, Quang Tuyến (Hà Giang), Bằng Phấn."
     },
     {
       "q": "Đặt vé Hà Nội đi Hà Giang ở đâu?",
-      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 20:30 ngày 30/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
+      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 05:10 ngày 31/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
     }
   ],
-  "note": "Giá lấy lúc 20:30 ngày 30/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
+  "note": "Giá lấy lúc 05:10 ngày 31/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
   "pageUrl": "https://vtm-booking.com/ve-xe-ha-noi-di-ha-giang/"
 }

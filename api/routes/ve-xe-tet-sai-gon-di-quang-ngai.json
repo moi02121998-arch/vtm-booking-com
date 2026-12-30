@@ -6,9 +6,9 @@
   "to": "Quảng Ngãi",
   "travelDate": "2027-02-02",
   "season": "tet-2027",
-  "capturedAt": "2026-12-30T20:31:28+07:00",
+  "capturedAt": "2026-12-31T05:11:26+07:00",
   "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-quang-ngai-129t1481.html?date=02-02-2027",
-  "sourceSha256": "97bcaaea171b14c75d139b0c73e82cbdf695a10840059ffa3c1cde5f940886f0",
+  "sourceSha256": "b8525089506b82503202509bad4520b3e213293f9a3187c1c980d9451ac9e833",
   "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-tet-sai-gon-di-quang-ngai&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-tet-sai-gon-di-quang-ngai&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-quang-ngai-129t1481.html%3Fdate%3D02-02-2027",
   "affiliate": true,
   "affiliateDisclosure": "Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.",
@@ -60,7 +60,7 @@
       "durationMin": 830,
       "rating": 4.7,
       "ratingCount": 426,
-      "seatsLeft": 30,
+      "seatsLeft": 29,
       "price": 1149000,
       "listPrice": 1199000
     },
@@ -122,11 +122,11 @@
     {
       "operator": "Thuận Tâm",
       "vehicle": "Giường nằm 4X chỗ (TẾT)",
-      "departure": "13:02",
+      "departure": "19:02",
       "durationMin": 960,
       "rating": 4.3,
       "ratingCount": 167,
-      "seatsLeft": 24,
+      "seatsLeft": 7,
       "price": 1200000,
       "listPrice": null
     },
@@ -214,7 +214,7 @@
       "durationMin": 870,
       "rating": 4.2,
       "ratingCount": 2031,
-      "seatsLeft": 1,
+      "seatsLeft": 2,
       "price": 1550000,
       "listPrice": null
     },
@@ -260,9 +260,9 @@
     },
     {
       "q": "Đặt vé Sài Gòn đi Quảng Ngãi ở đâu?",
-      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 20:31 ngày 30/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
+      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 05:11 ngày 31/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
     }
   ],
-  "note": "Giá lấy lúc 20:31 ngày 30/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
+  "note": "Giá lấy lúc 05:11 ngày 31/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
   "pageUrl": "https://vtm-booking.com/ve-xe-tet-sai-gon-di-quang-ngai/"
 }
