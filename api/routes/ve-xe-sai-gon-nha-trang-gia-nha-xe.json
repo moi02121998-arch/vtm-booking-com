@@ -4,42 +4,31 @@
   "service": "ve-xe",
   "from": "Sài Gòn",
   "to": "Nha Trang",
-  "travelDate": "2027-01-15",
-  "capturedAt": "2026-12-29T22:30:05+07:00",
-  "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-nha-trang-khanh-hoa-129t23591.html?date=15-01-2027",
-  "sourceSha256": "e9b317732dfd2a6f88b62822addacfc2eb807742bc4e81673a02f7e881c971c8",
-  "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-sai-gon-nha-trang-gia-nha-xe&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-sai-gon-nha-trang-gia-nha-xe&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-nha-trang-khanh-hoa-129t23591.html%3Fdate%3D15-01-2027",
+  "travelDate": "2027-01-13",
+  "capturedAt": "2026-12-30T20:30:56+07:00",
+  "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-nha-trang-khanh-hoa-129t23591.html?date=13-01-2027",
+  "sourceSha256": "52a792e1bdacbbbfb3a4da31a1aebf6d0ef9d7457a742db91655cf7d61bb9f23",
+  "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-sai-gon-nha-trang-gia-nha-xe&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-sai-gon-nha-trang-gia-nha-xe&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-nha-trang-khanh-hoa-129t23591.html%3Fdate%3D13-01-2027",
   "affiliate": true,
   "affiliateDisclosure": "Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.",
   "operatorsOnFirstPage": 12,
-  "priceFrom": 280000,
+  "priceFrom": 255000,
   "cheapest": {
-    "operator": "Huỳnh Gia",
-    "departure": "22:30",
-    "price": 280000
+    "operator": "Xe Nhà",
+    "departure": "22:10",
+    "price": 255000
   },
   "trips": [
-    {
-      "operator": "Huỳnh Gia",
-      "vehicle": "Giường nằm 34 chỗ (WC)",
-      "departure": "22:30",
-      "durationMin": 350,
-      "rating": 4.8,
-      "ratingCount": 10505,
-      "seatsLeft": 25,
-      "price": 280000,
-      "listPrice": 350000
-    },
     {
       "operator": "Xe Nhà",
       "vehicle": "Giường nằm 40 chỗ (WC)",
       "departure": "22:10",
       "durationMin": 435,
       "rating": 4.8,
-      "ratingCount": 3728,
-      "seatsLeft": 13,
-      "price": 289000,
-      "listPrice": 340000
+      "ratingCount": 3730,
+      "seatsLeft": 16,
+      "price": 255000,
+      "listPrice": 300000
     },
     {
       "operator": "Xe Nhà",
@@ -47,21 +36,21 @@
       "departure": "22:20",
       "durationMin": 435,
       "rating": 4.8,
-      "ratingCount": 3728,
-      "seatsLeft": 7,
-      "price": 297500,
-      "listPrice": 350000
+      "ratingCount": 3730,
+      "seatsLeft": 10,
+      "price": 263500,
+      "listPrice": 310000
     },
     {
-      "operator": "Nam Hải Limousine",
-      "vehicle": "Limousine 34 giường",
-      "departure": "23:00",
-      "durationMin": 440,
+      "operator": "Huỳnh Gia",
+      "vehicle": "Giường nằm 34 chỗ (WC)",
+      "departure": "22:30",
+      "durationMin": 350,
       "rating": 4.8,
-      "ratingCount": 6479,
-      "seatsLeft": 28,
-      "price": 320000,
-      "listPrice": null
+      "ratingCount": 10509,
+      "seatsLeft": 34,
+      "price": 280000,
+      "listPrice": 350000
     },
     {
       "operator": "Trà Lan Viên",
@@ -69,20 +58,9 @@
       "departure": "22:30",
       "durationMin": 440,
       "rating": 4.8,
-      "ratingCount": 4947,
-      "seatsLeft": 26,
-      "price": 320000,
-      "listPrice": null
-    },
-    {
-      "operator": "Nam Hải Limousine",
-      "vehicle": "Limousine 34 giường",
-      "departure": "22:20",
-      "durationMin": 440,
-      "rating": 4.8,
-      "ratingCount": 6479,
-      "seatsLeft": 33,
-      "price": 320000,
+      "ratingCount": 4949,
+      "seatsLeft": 23,
+      "price": 280000,
       "listPrice": null
     },
     {
@@ -91,30 +69,63 @@
       "departure": "22:15",
       "durationMin": 440,
       "rating": 4.8,
-      "ratingCount": 4947,
-      "seatsLeft": 24,
-      "price": 320000,
+      "ratingCount": 4949,
+      "seatsLeft": 26,
+      "price": 280000,
       "listPrice": null
     },
     {
-      "operator": "Khanh Phong",
-      "vehicle": "Limousine 32 giường nằm (WC)",
+      "operator": "Nam Hải Limousine",
+      "vehicle": "Limousine 34 giường",
+      "departure": "23:00",
+      "durationMin": 440,
+      "rating": 4.8,
+      "ratingCount": 6492,
+      "seatsLeft": 32,
+      "price": 300000,
+      "listPrice": 320000
+    },
+    {
+      "operator": "Bình Minh Tải",
+      "vehicle": "Limousine 22 Phòng Đôi VIP (WC)",
+      "departure": "22:30",
+      "durationMin": 405,
+      "rating": 4.7,
+      "ratingCount": 7618,
+      "seatsLeft": 19,
+      "price": 300000,
+      "listPrice": 400000
+    },
+    {
+      "operator": "Nam Hải Limousine",
+      "vehicle": "Limousine 34 giường",
+      "departure": "22:20",
+      "durationMin": 440,
+      "rating": 4.8,
+      "ratingCount": 6492,
+      "seatsLeft": 33,
+      "price": 300000,
+      "listPrice": 320000
+    },
+    {
+      "operator": "Bình Minh Tải",
+      "vehicle": "Limousine 32 Phòng VIP (WC)",
       "departure": "22:50",
-      "durationMin": 370,
-      "rating": 4.9,
-      "ratingCount": 23164,
-      "seatsLeft": 28,
-      "price": 330000,
-      "listPrice": 380000
+      "durationMin": 405,
+      "rating": 4.7,
+      "ratingCount": 7618,
+      "seatsLeft": 32,
+      "price": 320000,
+      "listPrice": 370000
     },
     {
       "operator": "Khanh Phong",
       "vehicle": "Limousine 32 giường nằm (WC)",
       "departure": "23:20",
-      "durationMin": 355,
+      "durationMin": 370,
       "rating": 4.9,
-      "ratingCount": 23164,
-      "seatsLeft": 29,
+      "ratingCount": 23180,
+      "seatsLeft": 31,
       "price": 330000,
       "listPrice": 380000
     },
@@ -124,8 +135,8 @@
       "departure": "22:30",
       "durationMin": 420,
       "rating": 4.9,
-      "ratingCount": 4007,
-      "seatsLeft": 23,
+      "ratingCount": 4010,
+      "seatsLeft": 30,
       "price": 330000,
       "listPrice": 380000
     },
@@ -135,43 +146,21 @@
       "departure": "20:00",
       "durationMin": 480,
       "rating": 4.8,
-      "ratingCount": 10960,
-      "seatsLeft": 19,
+      "ratingCount": 10962,
+      "seatsLeft": 20,
       "price": 339000,
       "listPrice": null
     },
     {
-      "operator": "Bình Minh Tải",
-      "vehicle": "Limousine 32 Phòng VIP (WC)",
-      "departure": "22:50",
-      "durationMin": 405,
-      "rating": 4.7,
-      "ratingCount": 7593,
-      "seatsLeft": 31,
-      "price": 350000,
-      "listPrice": 370000
-    },
-    {
-      "operator": "Việt Nhật",
-      "vehicle": "Limousine 24 Giường",
-      "departure": "22:30",
+      "operator": "Đà Lạt ơi",
+      "vehicle": "Limousine 24 Phòng ĐÔI",
+      "departure": "23:45",
       "durationMin": 390,
-      "rating": 4.9,
-      "ratingCount": 990,
-      "seatsLeft": 23,
+      "rating": 4.8,
+      "ratingCount": 5161,
+      "seatsLeft": 22,
       "price": 350000,
-      "listPrice": 450000
-    },
-    {
-      "operator": "Bình Minh Tải",
-      "vehicle": "Limousine 32 Phòng VIP (WC)",
-      "departure": "22:15",
-      "durationMin": 405,
-      "rating": 4.7,
-      "ratingCount": 7593,
-      "seatsLeft": 31,
-      "price": 350000,
-      "listPrice": 370000
+      "listPrice": 480000
     },
     {
       "operator": "Nhật Dương - Bình Minh Bus",
@@ -179,8 +168,19 @@
       "departure": "12:30",
       "durationMin": 411,
       "rating": 4.9,
-      "ratingCount": 9929,
-      "seatsLeft": 18,
+      "ratingCount": 9931,
+      "seatsLeft": 20,
+      "price": 380000,
+      "listPrice": 450000
+    },
+    {
+      "operator": "Nhật Dương - Bình Minh Bus",
+      "vehicle": "Limousine 22 Phòng Đôi Luxury (WC)",
+      "departure": "05:00",
+      "durationMin": 420,
+      "rating": 4.9,
+      "ratingCount": 9931,
+      "seatsLeft": 16,
       "price": 380000,
       "listPrice": 450000
     },
@@ -201,67 +201,67 @@
       "departure": "23:00",
       "durationMin": 350,
       "rating": 4.8,
-      "ratingCount": 10505,
-      "seatsLeft": 20,
+      "ratingCount": 10509,
+      "seatsLeft": 21,
       "price": 400000,
       "listPrice": 520000
     },
     {
-      "operator": "Hoàng Kim (Nha Trang)",
-      "vehicle": "Limousine 22 Phòng (WC)",
-      "departure": "22:45",
-      "durationMin": 420,
-      "rating": 4.9,
-      "ratingCount": 150,
-      "seatsLeft": 21,
-      "price": 400000,
-      "listPrice": 500000
-    },
-    {
-      "operator": "Nhật Dương - Bình Minh Bus",
-      "vehicle": "Limousine 22 Phòng Đôi Luxury (WC)",
-      "departure": "23:00",
-      "durationMin": 420,
-      "rating": 4.9,
-      "ratingCount": 9929,
-      "seatsLeft": 19,
-      "price": 429000,
-      "listPrice": 479000
-    },
-    {
       "operator": "Đà Lạt ơi",
       "vehicle": "Limousine 24 Phòng ĐÔI",
-      "departure": "23:45",
-      "durationMin": 390,
+      "departure": "22:45",
+      "durationMin": 450,
       "rating": 4.8,
-      "ratingCount": 5156,
-      "seatsLeft": 19,
+      "ratingCount": 5161,
+      "seatsLeft": 22,
+      "price": 400000,
+      "listPrice": null
+    },
+    {
+      "operator": "Khanh Phong",
+      "vehicle": "Limousine 20 giường phòng (WC)",
+      "departure": "21:05",
+      "durationMin": 370,
+      "rating": 4.9,
+      "ratingCount": 23180,
+      "seatsLeft": 20,
       "price": 450000,
-      "listPrice": 480000
+      "listPrice": 550000
+    },
+    {
+      "operator": "Việt Nhật",
+      "vehicle": "Limousine 24 Giường",
+      "departure": "22:30",
+      "durationMin": 390,
+      "rating": 4.9,
+      "ratingCount": 990,
+      "seatsLeft": 21,
+      "price": 450000,
+      "listPrice": null
     }
   ],
   "faq": [
     {
       "q": "Xe Sài Gòn đi Nha Trang giá bao nhiêu?",
-      "a": "Giá thấp nhất trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027 là 280.000đ của Huỳnh Gia, chuyến 22:30. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."
+      "a": "Giá thấp nhất trong 20 chuyến đầu danh sách trên Vexere ngày 13/01/2027 là 255.000đ của Xe Nhà, chuyến 22:10. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."
     },
     {
       "q": "Xe Sài Gòn đi Nha Trang đi bao lâu?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027: chuyến nhanh nhất chạy khoảng 5 giờ 50 phút, chậm nhất khoảng 8 giờ."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 13/01/2027: chuyến nhanh nhất chạy khoảng 5 giờ 50 phút, chậm nhất khoảng 8 giờ."
     },
     {
       "q": "Chuyến xe Sài Gòn đi Nha Trang sớm nhất lúc mấy giờ?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027, chuyến sớm nhất khởi hành 12:30 của Nhật Dương - Bình Minh Bus."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 13/01/2027, chuyến sớm nhất khởi hành 05:00 của Nhật Dương - Bình Minh Bus."
     },
     {
       "q": "Tuyến này có những nhà xe nào?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027 có 12 nhà xe, ví dụ Nhật Dương - Bình Minh Bus, Đà Lạt ơi, Bình Minh Tải."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 13/01/2027 có 12 nhà xe, ví dụ Nhật Dương - Bình Minh Bus, Đà Lạt ơi, Bình Minh Tải."
     },
     {
       "q": "Đặt vé Sài Gòn đi Nha Trang ở đâu?",
-      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 22:30 ngày 29/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
+      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 20:30 ngày 30/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
     }
   ],
-  "note": "Giá lấy lúc 22:30 ngày 29/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
+  "note": "Giá lấy lúc 20:30 ngày 30/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
   "pageUrl": "https://vtm-booking.com/ve-xe-sai-gon-nha-trang-gia-nha-xe/"
 }

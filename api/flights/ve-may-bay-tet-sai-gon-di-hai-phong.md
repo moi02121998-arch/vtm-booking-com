@@ -1,6 +1,6 @@
 # Vé máy bay Sài Gòn đi Hải Phòng — ngày 02/02/2027
 
-- Giá lấy lúc 10:22 ngày 30/12/2026 (giờ Việt Nam)
+- Giá lấy lúc 20:37 ngày 30/12/2026 (giờ Việt Nam)
 - Nguồn: https://www.bestprice.vn/ve-may-bay/ho-chi-minh-di-hai-phong
 - Giá thấp nhất một chiều: 3.435.581đ
 
@@ -18,7 +18,6 @@
 | Vietjet Air | VJ-276 | 18:05 | 20:05 | 5.962.781đ | có |
 | Vietjet Air | VJ-286 | 16:30 | 18:30 | 5.962.781đ | có |
 | Vietnam Airlines | VN-1188 | 20:35 | 22:40 | 6.606.181đ | có |
-| Vietnam Airlines | VN-6442 | 13:10 | 15:20 | 6.606.181đ | có |
 
 Giá ghi ở trên là giá nguồn đang hiển thị cho đúng ngày đi; nguồn không ghi rõ thì chưa thể khẳng định giá đã gồm thuế và phí — hãy xem giá cuối trên trang nguồn trước khi thanh toán.
 
@@ -26,4 +25,4 @@ Liên kết đặt vé: https://go.isclix.com/deep_link/7098682366363473886/4756
 
 Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.
 
-Giá thay đổi theo ngày; giá lấy lúc 10:22 ngày 30/12/2026 (giờ Việt Nam) — hãy kiểm tra lại trước khi đặt.
+Giá thay đổi theo ngày; giá lấy lúc 20:37 ngày 30/12/2026 (giờ Việt Nam) — hãy kiểm tra lại trước khi đặt.

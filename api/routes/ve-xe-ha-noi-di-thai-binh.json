@@ -4,72 +4,28 @@
   "service": "ve-xe",
   "from": "Hà Nội",
   "to": "Thái Bình",
-  "travelDate": "2027-01-15",
-  "capturedAt": "2026-12-29T22:30:05+07:00",
-  "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-thai-binh-124t1541.html?date=15-01-2027",
-  "sourceSha256": "dacad4e536ce7763f8106321ef2905f0f0ca7c9c381d782016f5a9b50a53c0f3",
-  "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-ha-noi-di-thai-binh&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-ha-noi-di-thai-binh&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-ha-noi-di-thai-binh-124t1541.html%3Fdate%3D15-01-2027",
+  "travelDate": "2027-01-13",
+  "capturedAt": "2026-12-30T20:30:56+07:00",
+  "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-thai-binh-124t1541.html?date=13-01-2027",
+  "sourceSha256": "9d00d8c330811af5d20769461ccedb8947fd31aa539dd6bc1b61b243ff1239d2",
+  "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-ha-noi-di-thai-binh&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-ha-noi-di-thai-binh&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-ha-noi-di-thai-binh-124t1541.html%3Fdate%3D13-01-2027",
   "affiliate": true,
   "affiliateDisclosure": "Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.",
   "operatorsOnFirstPage": 3,
   "priceFrom": 150000,
   "cheapest": {
     "operator": "Thanh Bình Hải Âu",
-    "departure": "14:40",
+    "departure": "10:15",
     "price": 150000
   },
   "trips": [
     {
       "operator": "Thanh Bình Hải Âu",
       "vehicle": "Ghế ngồi 16 chỗ",
-      "departure": "14:40",
+      "departure": "10:15",
       "durationMin": 140,
       "rating": 4.9,
-      "ratingCount": 102,
-      "seatsLeft": 15,
-      "price": 150000,
-      "listPrice": null
-    },
-    {
-      "operator": "Thanh Bình Hải Âu",
-      "vehicle": "Ghế ngồi 16 chỗ",
-      "departure": "16:40",
-      "durationMin": 140,
-      "rating": 4.9,
-      "ratingCount": 102,
-      "seatsLeft": 15,
-      "price": 150000,
-      "listPrice": null
-    },
-    {
-      "operator": "Thanh Bình Hải Âu",
-      "vehicle": "Ghế ngồi 16 chỗ",
-      "departure": "09:00",
-      "durationMin": 140,
-      "rating": 4.9,
-      "ratingCount": 102,
-      "seatsLeft": 15,
-      "price": 150000,
-      "listPrice": null
-    },
-    {
-      "operator": "Thanh Bình Hải Âu",
-      "vehicle": "Ghế ngồi 16 chỗ",
-      "departure": "17:20",
-      "durationMin": 140,
-      "rating": 4.9,
-      "ratingCount": 102,
-      "seatsLeft": 15,
-      "price": 150000,
-      "listPrice": null
-    },
-    {
-      "operator": "Thanh Bình Hải Âu",
-      "vehicle": "Ghế ngồi 16 chỗ",
-      "departure": "06:30",
-      "durationMin": 140,
-      "rating": 4.9,
-      "ratingCount": 102,
+      "ratingCount": 103,
       "seatsLeft": 15,
       "price": 150000,
       "listPrice": null
@@ -80,7 +36,51 @@
       "departure": "18:00",
       "durationMin": 140,
       "rating": 4.9,
-      "ratingCount": 102,
+      "ratingCount": 103,
+      "seatsLeft": 15,
+      "price": 150000,
+      "listPrice": null
+    },
+    {
+      "operator": "Thanh Bình Hải Âu",
+      "vehicle": "Ghế ngồi 16 chỗ",
+      "departure": "06:30",
+      "durationMin": 140,
+      "rating": 4.9,
+      "ratingCount": 103,
+      "seatsLeft": 15,
+      "price": 150000,
+      "listPrice": null
+    },
+    {
+      "operator": "Thanh Bình Hải Âu",
+      "vehicle": "Ghế ngồi 16 chỗ",
+      "departure": "13:00",
+      "durationMin": 140,
+      "rating": 4.9,
+      "ratingCount": 103,
+      "seatsLeft": 15,
+      "price": 150000,
+      "listPrice": null
+    },
+    {
+      "operator": "Thanh Bình Hải Âu",
+      "vehicle": "Ghế ngồi 16 chỗ",
+      "departure": "14:15",
+      "durationMin": 140,
+      "rating": 4.9,
+      "ratingCount": 103,
+      "seatsLeft": 15,
+      "price": 150000,
+      "listPrice": null
+    },
+    {
+      "operator": "Thanh Bình Hải Âu",
+      "vehicle": "Ghế ngồi 16 chỗ",
+      "departure": "16:45",
+      "durationMin": 140,
+      "rating": 4.9,
+      "ratingCount": 103,
       "seatsLeft": 15,
       "price": 150000,
       "listPrice": null
@@ -91,7 +91,7 @@
       "departure": "18:36",
       "durationMin": 110,
       "rating": 4.9,
-      "ratingCount": 377,
+      "ratingCount": 378,
       "seatsLeft": 11,
       "price": 170000,
       "listPrice": null
@@ -102,7 +102,7 @@
       "departure": "13:51",
       "durationMin": 95,
       "rating": 4.9,
-      "ratingCount": 377,
+      "ratingCount": 378,
       "seatsLeft": 11,
       "price": 170000,
       "listPrice": null
@@ -113,7 +113,7 @@
       "departure": "16:30",
       "durationMin": 100,
       "rating": 4.9,
-      "ratingCount": 377,
+      "ratingCount": 378,
       "seatsLeft": 11,
       "price": 170000,
       "listPrice": null
@@ -124,7 +124,7 @@
       "departure": "09:36",
       "durationMin": 110,
       "rating": 4.9,
-      "ratingCount": 377,
+      "ratingCount": 378,
       "seatsLeft": 11,
       "price": 170000,
       "listPrice": null
@@ -135,7 +135,7 @@
       "departure": "04:30",
       "durationMin": 100,
       "rating": 4.9,
-      "ratingCount": 377,
+      "ratingCount": 378,
       "seatsLeft": 11,
       "price": 170000,
       "listPrice": null
@@ -146,7 +146,7 @@
       "departure": "19:30",
       "durationMin": 100,
       "rating": 4.9,
-      "ratingCount": 377,
+      "ratingCount": 378,
       "seatsLeft": 11,
       "price": 170000,
       "listPrice": null
@@ -154,76 +154,10 @@
     {
       "operator": "X.E Việt Nam",
       "vehicle": "Limousine 11 chỗ",
-      "departure": "18:55",
-      "durationMin": 145,
-      "rating": 4.8,
-      "ratingCount": 2400,
-      "seatsLeft": 11,
-      "price": 180000,
-      "listPrice": null
-    },
-    {
-      "operator": "X.E Việt Nam",
-      "vehicle": "Limousine 11 chỗ",
-      "departure": "19:10",
-      "durationMin": 110,
-      "rating": 4.8,
-      "ratingCount": 2400,
-      "seatsLeft": 11,
-      "price": 180000,
-      "listPrice": null
-    },
-    {
-      "operator": "X.E Việt Nam",
-      "vehicle": "Limousine 11 chỗ",
-      "departure": "19:10",
-      "durationMin": 130,
-      "rating": 4.8,
-      "ratingCount": 2400,
-      "seatsLeft": 11,
-      "price": 180000,
-      "listPrice": null
-    },
-    {
-      "operator": "X.E Việt Nam",
-      "vehicle": "Limousine 11 chỗ",
-      "departure": "18:55",
-      "durationMin": 145,
-      "rating": 4.8,
-      "ratingCount": 2400,
-      "seatsLeft": 11,
-      "price": 180000,
-      "listPrice": null
-    },
-    {
-      "operator": "X.E Việt Nam",
-      "vehicle": "Limousine 11 chỗ",
-      "departure": "19:10",
-      "durationMin": 130,
-      "rating": 4.8,
-      "ratingCount": 2400,
-      "seatsLeft": 11,
-      "price": 180000,
-      "listPrice": null
-    },
-    {
-      "operator": "X.E Việt Nam",
-      "vehicle": "Limousine 11 chỗ",
-      "departure": "19:10",
-      "durationMin": 110,
-      "rating": 4.8,
-      "ratingCount": 2400,
-      "seatsLeft": 11,
-      "price": 180000,
-      "listPrice": null
-    },
-    {
-      "operator": "X.E Việt Nam",
-      "vehicle": "Limousine 11 chỗ",
       "departure": "09:50",
-      "durationMin": 130,
+      "durationMin": 110,
       "rating": 4.8,
-      "ratingCount": 2400,
+      "ratingCount": 2401,
       "seatsLeft": 11,
       "price": 180000,
       "listPrice": null
@@ -234,7 +168,73 @@
       "departure": "09:35",
       "durationMin": 145,
       "rating": 4.8,
-      "ratingCount": 2400,
+      "ratingCount": 2401,
+      "seatsLeft": 11,
+      "price": 180000,
+      "listPrice": null
+    },
+    {
+      "operator": "X.E Việt Nam",
+      "vehicle": "Limousine 11 chỗ",
+      "departure": "09:35",
+      "durationMin": 145,
+      "rating": 4.8,
+      "ratingCount": 2401,
+      "seatsLeft": 11,
+      "price": 180000,
+      "listPrice": null
+    },
+    {
+      "operator": "X.E Việt Nam",
+      "vehicle": "Limousine 11 chỗ",
+      "departure": "09:50",
+      "durationMin": 130,
+      "rating": 4.8,
+      "ratingCount": 2401,
+      "seatsLeft": 11,
+      "price": 180000,
+      "listPrice": null
+    },
+    {
+      "operator": "X.E Việt Nam",
+      "vehicle": "Limousine 11 chỗ",
+      "departure": "09:50",
+      "durationMin": 130,
+      "rating": 4.8,
+      "ratingCount": 2401,
+      "seatsLeft": 11,
+      "price": 180000,
+      "listPrice": null
+    },
+    {
+      "operator": "X.E Việt Nam",
+      "vehicle": "Limousine 11 chỗ",
+      "departure": "09:50",
+      "durationMin": 110,
+      "rating": 4.8,
+      "ratingCount": 2401,
+      "seatsLeft": 11,
+      "price": 180000,
+      "listPrice": null
+    },
+    {
+      "operator": "X.E Việt Nam",
+      "vehicle": "Limousine 11 chỗ",
+      "departure": "18:10",
+      "durationMin": 130,
+      "rating": 4.8,
+      "ratingCount": 2401,
+      "seatsLeft": 11,
+      "price": 180000,
+      "listPrice": null
+    },
+    {
+      "operator": "X.E Việt Nam",
+      "vehicle": "Limousine 11 chỗ",
+      "departure": "18:10",
+      "durationMin": 130,
+      "rating": 4.8,
+      "ratingCount": 2401,
       "seatsLeft": 11,
       "price": 180000,
       "listPrice": null
@@ -243,25 +243,25 @@
   "faq": [
     {
       "q": "Xe Hà Nội đi Thái Bình giá bao nhiêu?",
-      "a": "Giá thấp nhất trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027 là 150.000đ của Thanh Bình Hải Âu, chuyến 14:40. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."
+      "a": "Giá thấp nhất trong 20 chuyến đầu danh sách trên Vexere ngày 13/01/2027 là 150.000đ của Thanh Bình Hải Âu, chuyến 10:15. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."
     },
     {
       "q": "Xe Hà Nội đi Thái Bình đi bao lâu?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027: chuyến nhanh nhất chạy khoảng 1 giờ 35 phút, chậm nhất khoảng 2 giờ 25 phút."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 13/01/2027: chuyến nhanh nhất chạy khoảng 1 giờ 35 phút, chậm nhất khoảng 2 giờ 25 phút."
     },
     {
       "q": "Chuyến xe Hà Nội đi Thái Bình sớm nhất lúc mấy giờ?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027, chuyến sớm nhất khởi hành 04:30 của Phiệt Học."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 13/01/2027, chuyến sớm nhất khởi hành 04:30 của Phiệt Học."
     },
     {
       "q": "Tuyến này có những nhà xe nào?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027 có 3 nhà xe, ví dụ Phiệt Học, X.E Việt Nam, Thanh Bình Hải Âu."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 13/01/2027 có 3 nhà xe, ví dụ X.E Việt Nam, Phiệt Học, Thanh Bình Hải Âu."
     },
     {
       "q": "Đặt vé Hà Nội đi Thái Bình ở đâu?",
-      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 22:30 ngày 29/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
+      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 20:30 ngày 30/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
     }
   ],
-  "note": "Giá lấy lúc 22:30 ngày 29/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
+  "note": "Giá lấy lúc 20:30 ngày 30/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
   "pageUrl": "https://vtm-booking.com/ve-xe-ha-noi-di-thai-binh/"
 }

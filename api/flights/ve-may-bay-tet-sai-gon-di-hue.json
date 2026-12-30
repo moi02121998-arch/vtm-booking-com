@@ -5,7 +5,7 @@
   "to": "Huế",
   "travelDate": "2027-02-02",
   "returnDate": "2027-02-11",
-  "capturedAt": "2026-12-30T10:22:59+07:00",
+  "capturedAt": "2026-12-30T20:37:55+07:00",
   "sourceUrl": "https://www.bestprice.vn/ve-may-bay/ho-chi-minh-di-hue",
   "railId": "bestprice",
   "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/4756680517290724173?sub4=oneatweb&sub1=ve-may-bay-tet-sai-gon-di-hue&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=bestprice&utm_content=ve-may-bay-tet-sai-gon-di-hue&url=https%3A%2F%2Fwww.bestprice.vn%2Fve-may-bay%2Ftim-kiem-ve%3FFrom%3DH%25E1%25BB%2593%2BCh%25C3%25AD%2BMinh%2B%2528SGN%2529%26From_Code%3DSGN%26To%3DHu%25E1%25BA%25BF%2B%2528HUI%2529%26To_Code%3DHUI%26Depart%3D02%252F02%252F2027%26Type%3Doneway%26ADT%3D1%26CHD%3D0%26INF%3D0",
@@ -25,16 +25,8 @@
       "arrival": "01:45",
       "price": 2485181,
       "priceIncludesTax": true
-    },
-    {
-      "airline": "Vietjet Air",
-      "flightNo": "VJ-1316",
-      "departure": "21:30",
-      "arrival": "22:55",
-      "price": 4990781,
-      "priceIncludesTax": true
     }
   ],
   "relatedBusSlug": "ve-xe-tet-sai-gon-di-hue",
-  "note": "Giá vé lấy lúc 10:22 ngày 30/12/2026 (giờ Việt Nam); giá thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt và thanh toán."
+  "note": "Giá vé lấy lúc 20:37 ngày 30/12/2026 (giờ Việt Nam); giá thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt và thanh toán."
 }

@@ -6,28 +6,105 @@
   "to": "Buôn Ma Thuột",
   "travelDate": "2027-02-02",
   "season": "tet-2027",
-  "capturedAt": "2026-12-29T22:47:06+07:00",
+  "capturedAt": "2026-12-30T20:31:28+07:00",
   "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-buon-ma-thuot-dak-lak-129t25005151.html?date=02-02-2027",
-  "sourceSha256": "a18b423c204ce8df36c1e61c2525be2fc70f3bbc8e642987c75ebf4701df08ca",
+  "sourceSha256": "effa83a5b7093ecf897b37a574a5164b9d1dbdf2c6de09fcaa46ad749db13682",
   "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-tet-sai-gon-di-buon-ma-thuot&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-tet-sai-gon-di-buon-ma-thuot&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-buon-ma-thuot-dak-lak-129t25005151.html%3Fdate%3D02-02-2027",
   "affiliate": true,
   "affiliateDisclosure": "Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.",
-  "operatorsOnFirstPage": 4,
+  "operatorsOnFirstPage": 3,
   "priceFrom": 502000,
   "cheapest": {
     "operator": "Phương Trang",
-    "departure": "09:05",
+    "departure": "08:00",
     "price": 502000
   },
   "trips": [
     {
       "operator": "Phương Trang",
       "vehicle": "Limousine giường nằm 34 chỗ",
-      "departure": "09:05",
-      "durationMin": 480,
+      "departure": "08:00",
+      "durationMin": 466,
       "rating": 4.8,
-      "ratingCount": 6141,
-      "seatsLeft": 20,
+      "ratingCount": 6154,
+      "seatsLeft": 16,
+      "price": 502000,
+      "listPrice": null
+    },
+    {
+      "operator": "Phương Trang",
+      "vehicle": "Limousine giường nằm 34 chỗ",
+      "departure": "08:10",
+      "durationMin": 550,
+      "rating": 4.8,
+      "ratingCount": 6154,
+      "seatsLeft": 19,
+      "price": 502000,
+      "listPrice": null
+    },
+    {
+      "operator": "Phương Trang",
+      "vehicle": "Limousine giường nằm 34 chỗ",
+      "departure": "12:00",
+      "durationMin": 466,
+      "rating": 4.8,
+      "ratingCount": 6154,
+      "seatsLeft": 21,
+      "price": 502000,
+      "listPrice": null
+    },
+    {
+      "operator": "Phương Trang",
+      "vehicle": "Limousine giường nằm 34 chỗ",
+      "departure": "06:00",
+      "durationMin": 466,
+      "rating": 4.8,
+      "ratingCount": 6154,
+      "seatsLeft": 22,
+      "price": 502000,
+      "listPrice": null
+    },
+    {
+      "operator": "Phương Trang",
+      "vehicle": "Limousine giường nằm 34 chỗ",
+      "departure": "13:10",
+      "durationMin": 550,
+      "rating": 4.8,
+      "ratingCount": 6154,
+      "seatsLeft": 17,
+      "price": 502000,
+      "listPrice": null
+    },
+    {
+      "operator": "Phương Trang",
+      "vehicle": "Limousine giường nằm 34 chỗ",
+      "departure": "20:00",
+      "durationMin": 466,
+      "rating": 4.8,
+      "ratingCount": 6154,
+      "seatsLeft": 1,
+      "price": 502000,
+      "listPrice": null
+    },
+    {
+      "operator": "Phương Trang",
+      "vehicle": "Limousine giường nằm 34 chỗ",
+      "departure": "15:00",
+      "durationMin": 466,
+      "rating": 4.8,
+      "ratingCount": 6154,
+      "seatsLeft": 14,
+      "price": 502000,
+      "listPrice": null
+    },
+    {
+      "operator": "Phương Trang",
+      "vehicle": "Limousine giường nằm 34 chỗ",
+      "departure": "14:00",
+      "durationMin": 466,
+      "rating": 4.8,
+      "ratingCount": 6154,
+      "seatsLeft": 22,
       "price": 502000,
       "listPrice": null
     },
@@ -37,7 +114,7 @@
       "departure": "09:00",
       "durationMin": 450,
       "rating": 4.7,
-      "ratingCount": 2970,
+      "ratingCount": 2972,
       "seatsLeft": 7,
       "price": 550000,
       "listPrice": null
@@ -49,7 +126,7 @@
       "durationMin": 520,
       "rating": 5,
       "ratingCount": 43,
-      "seatsLeft": 17,
+      "seatsLeft": 11,
       "price": 550000,
       "listPrice": null
     },
@@ -59,8 +136,8 @@
       "departure": "07:00",
       "durationMin": 450,
       "rating": 4.7,
-      "ratingCount": 2970,
-      "seatsLeft": 31,
+      "ratingCount": 2972,
+      "seatsLeft": 30,
       "price": 550000,
       "listPrice": null
     },
@@ -71,7 +148,7 @@
       "durationMin": 520,
       "rating": 5,
       "ratingCount": 43,
-      "seatsLeft": 22,
+      "seatsLeft": 13,
       "price": 550000,
       "listPrice": null
     },
@@ -81,52 +158,8 @@
       "departure": "09:00",
       "durationMin": 330,
       "rating": 4.7,
-      "ratingCount": 2970,
-      "seatsLeft": 31,
-      "price": 550000,
-      "listPrice": null
-    },
-    {
-      "operator": "Lục Mão",
-      "vehicle": "Limousine 34 Phòng",
-      "departure": "22:50",
-      "durationMin": 470,
-      "rating": 5,
-      "ratingCount": 43,
-      "seatsLeft": 17,
-      "price": 550000,
-      "listPrice": null
-    },
-    {
-      "operator": "Kumho Samco",
-      "vehicle": "Limousine 33 phòng đơn",
-      "departure": "11:00",
-      "durationMin": 330,
-      "rating": 4.7,
-      "ratingCount": 2970,
-      "seatsLeft": 7,
-      "price": 550000,
-      "listPrice": null
-    },
-    {
-      "operator": "Kumho Samco",
-      "vehicle": "Limousine 33 phòng đơn",
-      "departure": "09:30",
-      "durationMin": 420,
-      "rating": 4.7,
-      "ratingCount": 2970,
-      "seatsLeft": 7,
-      "price": 550000,
-      "listPrice": null
-    },
-    {
-      "operator": "Kumho Samco",
-      "vehicle": "Limousine 33 phòng đơn",
-      "departure": "09:45",
-      "durationMin": 405,
-      "rating": 4.7,
-      "ratingCount": 2970,
-      "seatsLeft": 7,
+      "ratingCount": 2972,
+      "seatsLeft": 30,
       "price": 550000,
       "listPrice": null
     },
@@ -137,132 +170,88 @@
       "durationMin": 470,
       "rating": 5,
       "ratingCount": 43,
-      "seatsLeft": 22,
+      "seatsLeft": 13,
       "price": 550000,
       "listPrice": null
     },
     {
-      "operator": "Quý Thảo (Đắk Lắk)",
-      "vehicle": "Giường nằm 41 chỗ",
-      "departure": "21:34",
-      "durationMin": 396,
-      "rating": 4.5,
-      "ratingCount": 1968,
-      "seatsLeft": 1,
-      "price": 560000,
+      "operator": "Kumho Samco",
+      "vehicle": "Limousine 33 phòng đơn",
+      "departure": "09:30",
+      "durationMin": 420,
+      "rating": 4.7,
+      "ratingCount": 2972,
+      "seatsLeft": 7,
+      "price": 550000,
       "listPrice": null
     },
     {
-      "operator": "Quý Thảo (Đắk Lắk)",
-      "vehicle": "Giường nằm 41 chỗ",
-      "departure": "21:34",
-      "durationMin": 461,
-      "rating": 4.5,
-      "ratingCount": 1968,
-      "seatsLeft": 1,
-      "price": 560000,
+      "operator": "Kumho Samco",
+      "vehicle": "Limousine 33 phòng đơn",
+      "departure": "07:30",
+      "durationMin": 420,
+      "rating": 4.7,
+      "ratingCount": 2972,
+      "seatsLeft": 30,
+      "price": 550000,
       "listPrice": null
     },
     {
-      "operator": "Quý Thảo (Đắk Lắk)",
-      "vehicle": "Giường nằm 41 chỗ",
-      "departure": "21:34",
-      "durationMin": 376,
-      "rating": 4.5,
-      "ratingCount": 1968,
-      "seatsLeft": 1,
-      "price": 560000,
+      "operator": "Lục Mão",
+      "vehicle": "Limousine 34 Phòng",
+      "departure": "22:50",
+      "durationMin": 470,
+      "rating": 5,
+      "ratingCount": 43,
+      "seatsLeft": 11,
+      "price": 550000,
       "listPrice": null
     },
     {
-      "operator": "Quý Thảo (Đắk Lắk)",
-      "vehicle": "Giường nằm 41 chỗ",
-      "departure": "21:34",
-      "durationMin": 396,
-      "rating": 4.5,
-      "ratingCount": 1968,
-      "seatsLeft": 1,
-      "price": 560000,
+      "operator": "Kumho Samco",
+      "vehicle": "Limousine 33 phòng đơn",
+      "departure": "07:45",
+      "durationMin": 405,
+      "rating": 4.7,
+      "ratingCount": 2972,
+      "seatsLeft": 30,
+      "price": 550000,
       "listPrice": null
     },
     {
-      "operator": "Quý Thảo (Đắk Lắk)",
-      "vehicle": "Giường nằm 41 chỗ",
-      "departure": "21:34",
-      "durationMin": 471,
-      "rating": 4.5,
-      "ratingCount": 1968,
-      "seatsLeft": 1,
-      "price": 560000,
-      "listPrice": null
-    },
-    {
-      "operator": "Quý Thảo (Đắk Lắk)",
-      "vehicle": "Giường nằm 41 chỗ",
-      "departure": "21:54",
-      "durationMin": 376,
-      "rating": 4.5,
-      "ratingCount": 1968,
-      "seatsLeft": 1,
-      "price": 560000,
-      "listPrice": null
-    },
-    {
-      "operator": "Quý Thảo (Đắk Lắk)",
-      "vehicle": "Giường nằm 41 chỗ",
-      "departure": "21:54",
-      "durationMin": 441,
-      "rating": 4.5,
-      "ratingCount": 1968,
-      "seatsLeft": 1,
-      "price": 560000,
-      "listPrice": null
-    },
-    {
-      "operator": "Quý Thảo (Đắk Lắk)",
-      "vehicle": "Giường nằm 41 chỗ",
-      "departure": "21:54",
-      "durationMin": 441,
-      "rating": 4.5,
-      "ratingCount": 1968,
-      "seatsLeft": 1,
-      "price": 560000,
-      "listPrice": null
-    },
-    {
-      "operator": "Quý Thảo (Đắk Lắk)",
-      "vehicle": "Giường nằm 41 chỗ",
-      "departure": "22:14",
-      "durationMin": 356,
-      "rating": 4.5,
-      "ratingCount": 1968,
-      "seatsLeft": 1,
-      "price": 560000,
+      "operator": "Kumho Samco",
+      "vehicle": "Limousine 33 phòng đơn",
+      "departure": "09:45",
+      "durationMin": 405,
+      "rating": 4.7,
+      "ratingCount": 2972,
+      "seatsLeft": 7,
+      "price": 550000,
       "listPrice": null
     }
   ],
   "faq": [
     {
       "q": "Xe Sài Gòn đi Buôn Ma Thuột giá bao nhiêu?",
-      "a": "Giá thấp nhất trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027 là 502.000đ của Phương Trang, chuyến 09:05. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."
+      "a": "Giá thấp nhất trong 19 chuyến đầu danh sách trên Vexere ngày 02/02/2027 là 502.000đ của Phương Trang, chuyến 08:00. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."
     },
     {
       "q": "Xe Sài Gòn đi Buôn Ma Thuột đi bao lâu?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027: chuyến nhanh nhất chạy khoảng 5 giờ 30 phút, chậm nhất khoảng 8 giờ 40 phút."
+      "a": "Trong 19 chuyến đầu danh sách trên Vexere ngày 02/02/2027: chuyến nhanh nhất chạy khoảng 5 giờ 30 phút, chậm nhất khoảng 9 giờ 10 phút."
     },
     {
       "q": "Chuyến xe Sài Gòn đi Buôn Ma Thuột sớm nhất lúc mấy giờ?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027, chuyến sớm nhất khởi hành 07:00 của Kumho Samco."
+      "a": "Trong 19 chuyến đầu danh sách trên Vexere ngày 02/02/2027, chuyến sớm nhất khởi hành 06:00 của Phương Trang."
     },
     {
       "q": "Tuyến này có những nhà xe nào?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027 có 4 nhà xe, ví dụ Kumho Samco, Lục Mão, Quý Thảo (Đắk Lắk)."
+      "a": "Trong 19 chuyến đầu danh sách trên Vexere ngày 02/02/2027 có 3 nhà xe, ví dụ Kumho Samco, Lục Mão, Phương Trang."
     },
     {
       "q": "Đặt vé Sài Gòn đi Buôn Ma Thuột ở đâu?",
-      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 22:47 ngày 29/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
+      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 20:31 ngày 30/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
     }
   ],
-  "note": "Giá lấy lúc 22:47 ngày 29/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
+  "note": "Giá lấy lúc 20:31 ngày 30/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
   "pageUrl": "https://vtm-booking.com/ve-xe-tet-sai-gon-di-buon-ma-thuot/"
 }

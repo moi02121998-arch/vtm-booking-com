@@ -6,62 +6,62 @@
   "to": "Hà Tĩnh",
   "travelDate": "2027-02-02",
   "season": "tet-2027",
-  "capturedAt": "2026-12-29T22:47:06+07:00",
+  "capturedAt": "2026-12-30T20:31:28+07:00",
   "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-ha-tinh-129t1251.html?date=02-02-2027",
-  "sourceSha256": "d1a3008293f05b014837ae0b4365eb0929d6858192def3d0738a011dc7214399",
+  "sourceSha256": "6349e9670c0223abd98760d4fc560cebeb67c63bcc79e2919fbc2e1cbeec17d7",
   "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-tet-sai-gon-di-ha-tinh&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-tet-sai-gon-di-ha-tinh&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-ha-tinh-129t1251.html%3Fdate%3D02-02-2027",
   "affiliate": true,
   "affiliateDisclosure": "Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.",
-  "operatorsOnFirstPage": 6,
-  "priceFrom": 1000000,
+  "operatorsOnFirstPage": 4,
+  "priceFrom": 750000,
   "cheapest": {
-    "operator": "Lộc Thủy",
-    "departure": "16:02",
-    "price": 1000000
+    "operator": "Quỳnh Hằng",
+    "departure": "19:05",
+    "price": 750000
   },
   "trips": [
     {
-      "operator": "Lộc Thủy",
-      "vehicle": "Giường nằm 46 chỗ",
-      "departure": "16:02",
+      "operator": "Quỳnh Hằng",
+      "vehicle": "Giường nằm 32 chỗ (WC)",
+      "departure": "19:05",
+      "durationMin": 1350,
+      "rating": 3,
+      "ratingCount": 2,
+      "seatsLeft": null,
+      "price": 750000,
+      "listPrice": null
+    },
+    {
+      "operator": "Quỳnh Hằng",
+      "vehicle": "Giường nằm 32 chỗ (WC)",
+      "departure": "13:10",
+      "durationMin": 1765,
+      "rating": 3,
+      "ratingCount": 2,
+      "seatsLeft": null,
+      "price": 750000,
+      "listPrice": null
+    },
+    {
+      "operator": "Quỳnh Hằng",
+      "vehicle": "Giường nằm 32 chỗ (WC)",
+      "departure": "19:05",
       "durationMin": 1410,
-      "rating": 4.9,
-      "ratingCount": 31,
+      "rating": 3,
+      "ratingCount": 2,
       "seatsLeft": null,
-      "price": 1000000,
+      "price": 750000,
       "listPrice": null
     },
     {
-      "operator": "Hoàng Long (Đỏ)",
-      "vehicle": "Giường nằm 42 chỗ",
-      "departure": "11:30",
-      "durationMin": 1770,
-      "rating": 4.7,
-      "ratingCount": 449,
+      "operator": "Quỳnh Hằng",
+      "vehicle": "Giường nằm 32 chỗ (WC)",
+      "departure": "13:10",
+      "durationMin": 1705,
+      "rating": 3,
+      "ratingCount": 2,
       "seatsLeft": null,
-      "price": 1100000,
-      "listPrice": 1150000
-    },
-    {
-      "operator": "Hoàng Long 36",
-      "vehicle": "Giường nằm 44 chỗ",
-      "departure": "18:00",
-      "durationMin": 1680,
-      "rating": 1,
-      "ratingCount": 1,
-      "seatsLeft": null,
-      "price": 1150000,
-      "listPrice": null
-    },
-    {
-      "operator": "Hoàng Long 36",
-      "vehicle": "Giường nằm 44 chỗ",
-      "departure": "17:30",
-      "durationMin": 1710,
-      "rating": 1,
-      "ratingCount": 1,
-      "seatsLeft": null,
-      "price": 1150000,
+      "price": 750000,
       "listPrice": null
     },
     {
@@ -111,8 +111,8 @@
     {
       "operator": "Hoàng Long (Quảng Ninh)",
       "vehicle": "Sơ đồ giường nằm 40 chỗ",
-      "departure": "10:00",
-      "durationMin": 1410,
+      "departure": "10:50",
+      "durationMin": 1360,
       "rating": 2.3,
       "ratingCount": 67,
       "seatsLeft": 40,
@@ -133,7 +133,7 @@
     {
       "operator": "Hoàng Long Hải Vân",
       "vehicle": "Giường nằm 40 chỗ",
-      "departure": "16:30",
+      "departure": "10:30",
       "durationMin": 1490,
       "rating": 2.3,
       "ratingCount": 214,
@@ -144,8 +144,19 @@
     {
       "operator": "Hoàng Long (Quảng Ninh)",
       "vehicle": "Sơ đồ giường nằm 40 chỗ",
-      "departure": "10:50",
-      "durationMin": 1360,
+      "departure": "10:00",
+      "durationMin": 1410,
+      "rating": 2.3,
+      "ratingCount": 67,
+      "seatsLeft": 40,
+      "price": 2400000,
+      "listPrice": null
+    },
+    {
+      "operator": "Hoàng Long (Quảng Ninh)",
+      "vehicle": "Sơ đồ giường nằm 40 chỗ",
+      "departure": "16:30",
+      "durationMin": 1380,
       "rating": 2.3,
       "ratingCount": 67,
       "seatsLeft": 40,
@@ -159,28 +170,6 @@
       "durationMin": 1380,
       "rating": 2.3,
       "ratingCount": 67,
-      "seatsLeft": 40,
-      "price": 2400000,
-      "listPrice": null
-    },
-    {
-      "operator": "Hoàng Long (Quảng Ninh)",
-      "vehicle": "Sơ đồ giường nằm 40 chỗ",
-      "departure": "16:30",
-      "durationMin": 1380,
-      "rating": 2.3,
-      "ratingCount": 67,
-      "seatsLeft": 40,
-      "price": 2400000,
-      "listPrice": null
-    },
-    {
-      "operator": "Hoàng Long Hải Vân",
-      "vehicle": "Giường nằm 40 chỗ",
-      "departure": "07:30",
-      "durationMin": 1670,
-      "rating": 2.3,
-      "ratingCount": 214,
       "seatsLeft": 40,
       "price": 2400000,
       "listPrice": null
@@ -221,8 +210,19 @@
     {
       "operator": "Hoàng Long Hải Vân",
       "vehicle": "Giường nằm 40 chỗ",
-      "departure": "10:30",
+      "departure": "16:30",
       "durationMin": 1490,
+      "rating": 2.3,
+      "ratingCount": 214,
+      "seatsLeft": 40,
+      "price": 2400000,
+      "listPrice": null
+    },
+    {
+      "operator": "Hoàng Long Hải Vân",
+      "vehicle": "Giường nằm 40 chỗ",
+      "departure": "07:30",
+      "durationMin": 1670,
       "rating": 2.3,
       "ratingCount": 214,
       "seatsLeft": 40,
@@ -244,11 +244,11 @@
   "faq": [
     {
       "q": "Xe Sài Gòn đi Hà Tĩnh giá bao nhiêu?",
-      "a": "Giá thấp nhất trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027 là 1.000.000đ của Lộc Thủy, chuyến 16:02. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."
+      "a": "Giá thấp nhất trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027 là 750.000đ của Quỳnh Hằng, chuyến 19:05. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."
     },
     {
       "q": "Xe Sài Gòn đi Hà Tĩnh đi bao lâu?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027: chuyến nhanh nhất chạy khoảng 22 giờ 40 phút, chậm nhất khoảng 31 giờ 50 phút."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027: chuyến nhanh nhất chạy khoảng 22 giờ 30 phút, chậm nhất khoảng 31 giờ 50 phút."
     },
     {
       "q": "Chuyến xe Sài Gòn đi Hà Tĩnh sớm nhất lúc mấy giờ?",
@@ -256,13 +256,13 @@
     },
     {
       "q": "Tuyến này có những nhà xe nào?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027 có 6 nhà xe, ví dụ Hoàng Long (Quảng Ninh), Thành Nhân - Hải Phòng, Hoàng Long Hải Vân."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027 có 4 nhà xe, ví dụ Hoàng Long (Quảng Ninh), Thành Nhân - Hải Phòng, Hoàng Long Hải Vân."
     },
     {
       "q": "Đặt vé Sài Gòn đi Hà Tĩnh ở đâu?",
-      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 22:47 ngày 29/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
+      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 20:31 ngày 30/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
     }
   ],
-  "note": "Giá lấy lúc 22:47 ngày 29/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
+  "note": "Giá lấy lúc 20:31 ngày 30/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
   "pageUrl": "https://vtm-booking.com/ve-xe-tet-sai-gon-di-ha-tinh/"
 }

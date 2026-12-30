@@ -1,13 +1,12 @@
 # Vé máy bay Sài Gòn đi Huế — ngày 02/02/2027
 
-- Giá lấy lúc 10:22 ngày 30/12/2026 (giờ Việt Nam)
+- Giá lấy lúc 20:37 ngày 30/12/2026 (giờ Việt Nam)
 - Nguồn: https://www.bestprice.vn/ve-may-bay/ho-chi-minh-di-hue
 - Giá thấp nhất một chiều: 2.485.181đ
 
 | Hãng | Số hiệu | Khởi hành | Đến | Giá một chiều | Gồm thuế phí? |
 |---|---|---|---|---|---|
 | Vietjet Air | VJ-1308 | 00:20 | 01:45 | 2.485.181đ | có |
-| Vietjet Air | VJ-1316 | 21:30 | 22:55 | 4.990.781đ | có |
 
 Giá ghi ở trên là giá nguồn đang hiển thị cho đúng ngày đi; nguồn không ghi rõ thì chưa thể khẳng định giá đã gồm thuế và phí — hãy xem giá cuối trên trang nguồn trước khi thanh toán.
 
@@ -15,5 +14,5 @@ Liên kết đặt vé: https://go.isclix.com/deep_link/7098682366363473886/4756
 
 Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.
 
-Giá thay đổi theo ngày; giá lấy lúc 10:22 ngày 30/12/2026 (giờ Việt Nam) — hãy kiểm tra lại trước khi đặt.
+Giá thay đổi theo ngày; giá lấy lúc 20:37 ngày 30/12/2026 (giờ Việt Nam) — hãy kiểm tra lại trước khi đặt.
 Muốn so với xe khách: https://vtm-booking.com/api/routes/ve-xe-tet-sai-gon-di-hue.md

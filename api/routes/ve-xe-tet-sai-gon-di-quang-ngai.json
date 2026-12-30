@@ -6,9 +6,9 @@
   "to": "Quảng Ngãi",
   "travelDate": "2027-02-02",
   "season": "tet-2027",
-  "capturedAt": "2026-12-29T22:47:06+07:00",
+  "capturedAt": "2026-12-30T20:31:28+07:00",
   "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-quang-ngai-129t1481.html?date=02-02-2027",
-  "sourceSha256": "a5278214a77888029c70124dde6d7c609bd8e7ca6374f871a649f58fa63386c0",
+  "sourceSha256": "97bcaaea171b14c75d139b0c73e82cbdf695a10840059ffa3c1cde5f940886f0",
   "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-tet-sai-gon-di-quang-ngai&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-tet-sai-gon-di-quang-ngai&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-quang-ngai-129t1481.html%3Fdate%3D02-02-2027",
   "affiliate": true,
   "affiliateDisclosure": "Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.",
@@ -34,11 +34,11 @@
     {
       "operator": "Rạng Đông Buslines",
       "vehicle": "Ghế ngồi 45 chỗ",
-      "departure": "16:00",
+      "departure": "19:00",
       "durationMin": 980,
       "rating": 4.7,
       "ratingCount": 1908,
-      "seatsLeft": 25,
+      "seatsLeft": 30,
       "price": 860000,
       "listPrice": null
     },
@@ -50,30 +50,19 @@
       "rating": 4.7,
       "ratingCount": 426,
       "seatsLeft": 27,
-      "price": 1099000,
-      "listPrice": 1149000
+      "price": 1149000,
+      "listPrice": 1199000
     },
     {
       "operator": "Phú Quý Buslines",
       "vehicle": "Giường nằm 46C",
-      "departure": "15:40",
-      "durationMin": 765,
+      "departure": "14:35",
+      "durationMin": 830,
       "rating": 4.7,
       "ratingCount": 426,
       "seatsLeft": 30,
-      "price": 1099000,
-      "listPrice": 1149000
-    },
-    {
-      "operator": "Phú Quý Buslines",
-      "vehicle": "Giường nằm 46C",
-      "departure": "15:40",
-      "durationMin": 740,
-      "rating": 4.7,
-      "ratingCount": 426,
-      "seatsLeft": 30,
-      "price": 1099000,
-      "listPrice": 1149000
+      "price": 1149000,
+      "listPrice": 1199000
     },
     {
       "operator": "Chơn Mỹ",
@@ -109,24 +98,35 @@
       "listPrice": null
     },
     {
-      "operator": "Chơn Mỹ",
-      "vehicle": "Giường nằm 44 chỗ",
-      "departure": "19:00",
-      "durationMin": 960,
-      "rating": 3.2,
-      "ratingCount": 144,
-      "seatsLeft": 16,
-      "price": 1150000,
-      "listPrice": null
-    },
-    {
       "operator": "Khang Thịnh",
       "vehicle": "Giường nằm 4x chỗ",
       "departure": "09:30",
       "durationMin": 765,
       "rating": 4.6,
-      "ratingCount": 2500,
-      "seatsLeft": 41,
+      "ratingCount": 2501,
+      "seatsLeft": 40,
+      "price": 1200000,
+      "listPrice": null
+    },
+    {
+      "operator": "Rạng Đông Buslines",
+      "vehicle": "Giường nằm 40 chỗ",
+      "departure": "14:00",
+      "durationMin": 980,
+      "rating": 4.7,
+      "ratingCount": 1908,
+      "seatsLeft": 7,
+      "price": 1200000,
+      "listPrice": null
+    },
+    {
+      "operator": "Thuận Tâm",
+      "vehicle": "Giường nằm 4X chỗ (TẾT)",
+      "departure": "13:02",
+      "durationMin": 960,
+      "rating": 4.3,
+      "ratingCount": 167,
+      "seatsLeft": 24,
       "price": 1200000,
       "listPrice": null
     },
@@ -142,6 +142,28 @@
       "listPrice": null
     },
     {
+      "operator": "Khang Thịnh",
+      "vehicle": "Giường nằm 4x chỗ",
+      "departure": "21:30",
+      "durationMin": 810,
+      "rating": 4.6,
+      "ratingCount": 2501,
+      "seatsLeft": 8,
+      "price": 1200000,
+      "listPrice": null
+    },
+    {
+      "operator": "Khang Thịnh",
+      "vehicle": "Giường nằm 4x chỗ",
+      "departure": "16:50",
+      "durationMin": 790,
+      "rating": 4.6,
+      "ratingCount": 2501,
+      "seatsLeft": 7,
+      "price": 1200000,
+      "listPrice": null
+    },
+    {
       "operator": "Bình Tâm",
       "vehicle": "Xe tăng cường giường nằm 46 chỗ",
       "departure": "08:00",
@@ -153,69 +175,47 @@
       "listPrice": null
     },
     {
+      "operator": "Bình Tâm",
+      "vehicle": "Xe tăng cường giường nằm 46 chỗ",
+      "departure": "09:00",
+      "durationMin": 810,
+      "rating": 4.5,
+      "ratingCount": 398,
+      "seatsLeft": 8,
+      "price": 1200000,
+      "listPrice": null
+    },
+    {
       "operator": "Tuấn Tú Express",
       "vehicle": "Giường nằm 46 chỗ (Xe Hợp Đồng)",
       "departure": "09:02",
       "durationMin": 870,
-      "rating": 4.3,
+      "rating": 4.2,
       "ratingCount": 2031,
       "seatsLeft": 1,
       "price": 1200000,
       "listPrice": null
     },
     {
-      "operator": "Thuận Tâm",
-      "vehicle": "Giường nằm 4X chỗ (TẾT)",
-      "departure": "13:02",
-      "durationMin": 960,
-      "rating": 4.3,
-      "ratingCount": 167,
-      "seatsLeft": 27,
-      "price": 1200000,
-      "listPrice": null
-    },
-    {
-      "operator": "Khang Thịnh",
-      "vehicle": "Giường nằm 4x chỗ",
-      "departure": "07:50",
-      "durationMin": 790,
-      "rating": 4.6,
-      "ratingCount": 2500,
-      "seatsLeft": 21,
-      "price": 1200000,
-      "listPrice": null
-    },
-    {
-      "operator": "Rạng Đông Buslines",
-      "vehicle": "Giường nằm 40 chỗ",
-      "departure": "20:00",
-      "durationMin": 980,
+      "operator": "Phú Quý Buslines",
+      "vehicle": "Luxury 34 Phòng",
+      "departure": "13:10",
+      "durationMin": 845,
       "rating": 4.7,
-      "ratingCount": 1908,
-      "seatsLeft": 3,
-      "price": 1200000,
-      "listPrice": null
+      "ratingCount": 426,
+      "seatsLeft": 12,
+      "price": 1499000,
+      "listPrice": 1549000
     },
     {
-      "operator": "Khang Thịnh",
-      "vehicle": "Giường nằm 4x chỗ",
-      "departure": "21:30",
-      "durationMin": 810,
-      "rating": 4.6,
-      "ratingCount": 2500,
-      "seatsLeft": 10,
-      "price": 1200000,
-      "listPrice": null
-    },
-    {
-      "operator": "Bình Tâm",
-      "vehicle": "Xe tăng cường giường nằm 46 chỗ",
-      "departure": "10:00",
-      "durationMin": 810,
-      "rating": 4.5,
-      "ratingCount": 398,
-      "seatsLeft": 9,
-      "price": 1200000,
+      "operator": "Tuấn Tú Express",
+      "vehicle": "Luxury 34 Phòng (Xe Hợp Đồng)",
+      "departure": "09:03",
+      "durationMin": 870,
+      "rating": 4.2,
+      "ratingCount": 2031,
+      "seatsLeft": 1,
+      "price": 1550000,
       "listPrice": null
     },
     {
@@ -225,7 +225,7 @@
       "durationMin": 870,
       "rating": 4.6,
       "ratingCount": 980,
-      "seatsLeft": 3,
+      "seatsLeft": 2,
       "price": 1700000,
       "listPrice": null
     },
@@ -235,7 +235,7 @@
       "departure": "20:00",
       "durationMin": 780,
       "rating": 4.9,
-      "ratingCount": 9929,
+      "ratingCount": 9931,
       "seatsLeft": 1,
       "price": 2900000,
       "listPrice": null
@@ -252,17 +252,17 @@
     },
     {
       "q": "Chuyến xe Sài Gòn đi Quảng Ngãi sớm nhất lúc mấy giờ?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027, chuyến sớm nhất khởi hành 07:50 của Khang Thịnh."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027, chuyến sớm nhất khởi hành 08:00 của Bình Tâm."
     },
     {
       "q": "Tuyến này có những nhà xe nào?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027 có 10 nhà xe, ví dụ Khang Thịnh, Phú Quý Buslines, Nhật Dương - Bình Minh Bus."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027 có 10 nhà xe, ví dụ Phú Quý Buslines, Khang Thịnh, Rạng Đông Buslines."
     },
     {
       "q": "Đặt vé Sài Gòn đi Quảng Ngãi ở đâu?",
-      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 22:47 ngày 29/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
+      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 20:31 ngày 30/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
     }
   ],
-  "note": "Giá lấy lúc 22:47 ngày 29/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
+  "note": "Giá lấy lúc 20:31 ngày 30/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
   "pageUrl": "https://vtm-booking.com/ve-xe-tet-sai-gon-di-quang-ngai/"
 }
