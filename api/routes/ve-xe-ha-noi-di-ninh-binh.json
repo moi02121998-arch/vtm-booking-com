@@ -1,0 +1,267 @@
+{
+  "schema": 1,
+  "slug": "ve-xe-ha-noi-di-ninh-binh",
+  "service": "ve-xe",
+  "from": "Hà Nội",
+  "to": "Ninh Bình",
+  "travelDate": "2027-01-15",
+  "capturedAt": "2026-12-29T22:30:05+07:00",
+  "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-ninh-binh-124t1421.html?date=15-01-2027",
+  "sourceSha256": "67a8d6dbb158eb1d9d89c78539fd932af646718b9e63ff4b5bdc5a8f5bca2363",
+  "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-ha-noi-di-ninh-binh&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-ha-noi-di-ninh-binh&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-ha-noi-di-ninh-binh-124t1421.html%3Fdate%3D15-01-2027",
+  "affiliate": true,
+  "affiliateDisclosure": "Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.",
+  "operatorsOnFirstPage": 12,
+  "priceFrom": 130000,
+  "cheapest": {
+    "operator": "HKA GO",
+    "departure": "10:41",
+    "price": 130000
+  },
+  "trips": [
+    {
+      "operator": "HKA GO",
+      "vehicle": "Xe 18 chỗ",
+      "departure": "10:41",
+      "durationMin": 115,
+      "rating": 4.9,
+      "ratingCount": 192,
+      "seatsLeft": 15,
+      "price": 130000,
+      "listPrice": null
+    },
+    {
+      "operator": "HKA GO",
+      "vehicle": "Xe 18 chỗ",
+      "departure": "07:41",
+      "durationMin": 115,
+      "rating": 4.9,
+      "ratingCount": 192,
+      "seatsLeft": 17,
+      "price": 130000,
+      "listPrice": null
+    },
+    {
+      "operator": "Bình Minh Limousine",
+      "vehicle": "Limousine 11 chỗ",
+      "departure": "15:00",
+      "durationMin": 90,
+      "rating": 4.6,
+      "ratingCount": 405,
+      "seatsLeft": 11,
+      "price": 140000,
+      "listPrice": 150000
+    },
+    {
+      "operator": "Bình Minh Limousine",
+      "vehicle": "Limousine 11 chỗ",
+      "departure": "08:00",
+      "durationMin": 90,
+      "rating": 4.6,
+      "ratingCount": 405,
+      "seatsLeft": 11,
+      "price": 140000,
+      "listPrice": 150000
+    },
+    {
+      "operator": "Hà Thành Limousine (Nam Định)",
+      "vehicle": "Ghế ngồi 16 chỗ",
+      "departure": "10:00",
+      "durationMin": 100,
+      "rating": 5,
+      "ratingCount": 50,
+      "seatsLeft": 15,
+      "price": 150000,
+      "listPrice": null
+    },
+    {
+      "operator": "Nam Định Limousine",
+      "vehicle": "Limousine 11 chỗ",
+      "departure": "15:35",
+      "durationMin": 95,
+      "rating": 4.9,
+      "ratingCount": 186,
+      "seatsLeft": 11,
+      "price": 150000,
+      "listPrice": null
+    },
+    {
+      "operator": "Hà Thành Limousine (Nam Định)",
+      "vehicle": "Ghế ngồi 16 chỗ",
+      "departure": "08:00",
+      "durationMin": 100,
+      "rating": 5,
+      "ratingCount": 50,
+      "seatsLeft": 15,
+      "price": 150000,
+      "listPrice": null
+    },
+    {
+      "operator": "Nam Định Limousine",
+      "vehicle": "Limousine 11 chỗ",
+      "departure": "16:35",
+      "durationMin": 95,
+      "rating": 4.9,
+      "ratingCount": 186,
+      "seatsLeft": 11,
+      "price": 150000,
+      "listPrice": null
+    },
+    {
+      "operator": "X.E Việt Nam",
+      "vehicle": "Limousine 11 chỗ",
+      "departure": "12:30",
+      "durationMin": 115,
+      "rating": 4.8,
+      "ratingCount": 2400,
+      "seatsLeft": 11,
+      "price": 180000,
+      "listPrice": null
+    },
+    {
+      "operator": "Zotadi",
+      "vehicle": "Limo Green",
+      "departure": "12:30",
+      "durationMin": 120,
+      "rating": 4.7,
+      "ratingCount": 81,
+      "seatsLeft": 6,
+      "price": 180000,
+      "listPrice": 190000
+    },
+    {
+      "operator": "Tràng An Limousine",
+      "vehicle": "Limousine 12 chỗ",
+      "departure": "12:50",
+      "durationMin": 80,
+      "rating": 4.6,
+      "ratingCount": 1314,
+      "seatsLeft": 11,
+      "price": 180000,
+      "listPrice": null
+    },
+    {
+      "operator": "X.E Việt Nam",
+      "vehicle": "Limousine 11 chỗ",
+      "departure": "12:30",
+      "durationMin": 115,
+      "rating": 4.8,
+      "ratingCount": 2400,
+      "seatsLeft": 11,
+      "price": 180000,
+      "listPrice": null
+    },
+    {
+      "operator": "Tràng An Limousine",
+      "vehicle": "Limousine 12 chỗ",
+      "departure": "08:00",
+      "durationMin": 80,
+      "rating": 4.6,
+      "ratingCount": 1314,
+      "seatsLeft": 11,
+      "price": 180000,
+      "listPrice": null
+    },
+    {
+      "operator": "Zotadi",
+      "vehicle": "Limo Green",
+      "departure": "08:30",
+      "durationMin": 120,
+      "rating": 4.7,
+      "ratingCount": 81,
+      "seatsLeft": 6,
+      "price": 180000,
+      "listPrice": 190000
+    },
+    {
+      "operator": "Ninh Bình Car",
+      "vehicle": "Limousine 11 chỗ",
+      "departure": "10:00",
+      "durationMin": 80,
+      "rating": 4.4,
+      "ratingCount": 552,
+      "seatsLeft": 9,
+      "price": 190000,
+      "listPrice": null
+    },
+    {
+      "operator": "Ninh Bình Car",
+      "vehicle": "Limousine 11 chỗ",
+      "departure": "10:01",
+      "durationMin": 80,
+      "rating": 4.4,
+      "ratingCount": 552,
+      "seatsLeft": 14,
+      "price": 190000,
+      "listPrice": null
+    },
+    {
+      "operator": "Ninh Bình Discovery Bus",
+      "vehicle": "Limousine 11 chỗ",
+      "departure": "11:30",
+      "durationMin": 120,
+      "rating": 4.3,
+      "ratingCount": 152,
+      "seatsLeft": 11,
+      "price": 250000,
+      "listPrice": null
+    },
+    {
+      "operator": "Việt Lào (Đà Nẵng)",
+      "vehicle": "Limousine 24 Phòng VIP (KL)",
+      "departure": "08:30",
+      "durationMin": 150,
+      "rating": 4.6,
+      "ratingCount": 1509,
+      "seatsLeft": 24,
+      "price": 300000,
+      "listPrice": 500000
+    },
+    {
+      "operator": "Tam Coc Queen Travel",
+      "vehicle": "Xe Limousine 11 chỗ",
+      "departure": "07:30",
+      "durationMin": 120,
+      "rating": 4,
+      "ratingCount": 31,
+      "seatsLeft": 11,
+      "price": 310000,
+      "listPrice": null
+    },
+    {
+      "operator": "FUTA HÀ SƠN",
+      "vehicle": "Limousine 24 chỗ",
+      "departure": "17:30",
+      "durationMin": 145,
+      "rating": 4.8,
+      "ratingCount": 1587,
+      "seatsLeft": 25,
+      "price": 400000,
+      "listPrice": null
+    }
+  ],
+  "faq": [
+    {
+      "q": "Xe Hà Nội đi Ninh Bình giá bao nhiêu?",
+      "a": "Giá thấp nhất trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027 là 130.000đ của HKA GO, chuyến 10:41. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."
+    },
+    {
+      "q": "Xe Hà Nội đi Ninh Bình đi bao lâu?",
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027: chuyến nhanh nhất chạy khoảng 1 giờ 20 phút, chậm nhất khoảng 2 giờ 30 phút."
+    },
+    {
+      "q": "Chuyến xe Hà Nội đi Ninh Bình sớm nhất lúc mấy giờ?",
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027, chuyến sớm nhất khởi hành 07:30 của Tam Coc Queen Travel."
+    },
+    {
+      "q": "Tuyến này có những nhà xe nào?",
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027 có 12 nhà xe, ví dụ X.E Việt Nam, Bình Minh Limousine, HKA GO."
+    },
+    {
+      "q": "Đặt vé Hà Nội đi Ninh Bình ở đâu?",
+      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 22:30 ngày 29/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
+    }
+  ],
+  "note": "Giá lấy lúc 22:30 ngày 29/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
+  "pageUrl": "https://vtm-booking.com/ve-xe-ha-noi-di-ninh-binh/"
+}

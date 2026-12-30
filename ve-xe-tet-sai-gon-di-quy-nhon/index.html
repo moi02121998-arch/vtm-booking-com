@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="vi" data-zcode-design>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FBF7EF">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<meta name="robots" content="max-image-preview:large">
+<link rel="alternate" type="application/rss+xml" title="VTM Booking — Cẩm nang vé Tết &amp; đặt vé" href="https://vtm-booking.com/feed.xml">
+<meta name="description" content="20 chuyến đầu trên Vexere, 11 nhà xe, tuyến Sài Gòn – Quy Nhơn, giá từ 685.000đ, Giá đổi theo ngày đi; kiểm tra lại khi đặt.">
+<meta property="og:title" content="Vé Tết 2027 Sài Gòn – Quy Nhơn: từ 685.000đ">
+<meta property="og:description" content="20 chuyến đầu trên Vexere, 11 nhà xe, tuyến Sài Gòn – Quy Nhơn, giá từ 685.000đ, Giá đổi theo ngày đi; kiểm tra lại khi đặt.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vtm-booking.com/ve-xe-tet-sai-gon-di-quy-nhon/">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary">
+
+<link rel="canonical" href="https://vtm-booking.com/ve-xe-tet-sai-gon-di-quy-nhon/">
+<meta name="generated-at" content="2026-12-30T02:57:55.200Z">
+<title>Vé Tết 2027 Sài Gòn – Quy Nhơn: từ 685.000đ</title>
+<style>/* vtm-booking.com - design tokens v1.1 (light theme only, plan W4)
+   The single source of truth for every colour, font, size, space, radius, shadow, motion and
+   imagery value (G-TOKEN). Authored 2026-12-20 by worker-designer from the reference board in
+   research/design-references-2026-12-20.md. Extended 2026-12-22 (soul pass, brief
+   design-soul-22-12): section 6 carries the motion layer and section 7 Imagery is new. No v1
+   value changed, so a page cut on v1 renders the same on this file.
+
+   RULES FOR THIS FILE
+   - Exactly one root selector. The reduced-motion rule below is written as a NOTE so it never
+     opens a second one (frozen contract: one root block per page).
+   - No colour literal outside this file (SVG art allow-list excepted). A new value starts here.
+   - Light theme only. Dark tokens are parked until gate S1 closes.
+   - Every ratio in a comment is computed with the WCAG 2.x relative-luminance formula.
+     Body-text pairs are >= 4.5:1; control-boundary pairs are >= 3:1.
+   - How to read a ratio line: "ink / bg 13.55" = --c-ink used as text on --c-bg.
+   - This block is embedded byte for byte in every prototype and route page, so it holds only
+     custom properties (plus the one color-scheme line): no rule, no keyframes, no query.
+*/
+
+:root {
+  color-scheme: light;
+
+  /* ------------------------------------------------------------------ */
+  /* 1. Colour                                                          */
+  /* ------------------------------------------------------------------ */
+  /* Direction (board verdict, 8 usable references): a calm warm-cream canvas, ONE deep navy
+     ink for all text and for the chrome, ONE deep amber reserved for the action and the price.
+     - The incumbent night navy is kept as the ink: it already owns the identity and it carries
+       14:1 on white, so it can do work the old chrome never asked of it.
+     - The incumbent gold is demoted to a pale surface tint: a bright gold button cannot reach
+       4.5:1 with any text colour, so as an action colour it would always spend trust.
+     - Saturated full-bleed brand heroes (Vexere blue, Futa orange) are rejected for a guide. */
+
+  --c-bg:               #FBF7EF;  /* warm cream canvas (the incumbent cream)            */
+  --c-surface:          #FFFFFF;  /* cards, tables, header, sticky bar                   */
+  --c-surface-raised:   #FFF1CC;  /* pale gold: the answer panel and callouts            */
+  --c-ink:              #0F2A4A;  /* deep navy: all text, headings, the footer ground    */
+  --c-muted:            #4A5B74;  /* secondary text, meta, captions                      */
+  --c-border:           #8C8577;  /* meaningful boundaries: controls, chip outlines      */
+  --c-border-subtle:    #E6E0D3;  /* hairline dividers only; never the sole edge of a control */
+  --c-link:             #1B4FA0;  /* links and the focus ring (navy-blue, the ink family) */
+  --c-accent:           #A84E06;  /* deep amber: the ONE action colour                   */
+  --c-accent-hover:     #823A04;  /* accent on hover and active                          */
+  --c-on-accent:        #FFFFFF;  /* text and icon on the accent fill                    */
+  --c-price:            #A84E06;  /* by rule the same value as the accent: action + price */
+  --c-good:             #1B6B3A;  /* verified / on sale                                  */
+  --c-warn:             #B3261E;  /* sold out / stale / changed                          */
+  --c-on-ink:           #FBF7EF;  /* text on the ink ground                              */
+  --c-on-ink-muted:     #B9C4D6;  /* secondary text on the ink ground                    */
+
+  /* Contrast pairs, computed 2026-12-20            on bg   on surface   on surface-raised
+     --c-ink            body text and headings      13.55     14.48         12.90
+     --c-muted          secondary text (>= 4.5)      6.47      6.91          6.15
+     --c-link           links, focus ring (>= 4.5)   7.35      7.86          7.00
+     --c-accent         price, accent text (>= 4.5)  5.23      5.59          4.98
+     --c-good           status text (>= 4.5)         6.12      6.54          5.83
+     --c-warn           status text (>= 4.5)         6.12      6.54          5.82
+     --c-border         control boundary (>= 3)      3.43      3.66          3.26
+     --c-border-subtle  decorative only (< 3)        1.23      1.32          1.17
+     On fills
+     --c-on-accent       on --c-accent        5.59     on --c-accent-hover  8.22
+     --c-on-ink          on --c-ink          13.55     --c-surface (a white button) on --c-ink  14.48
+     --c-on-ink-muted    on --c-ink           8.23
+     Fills against their ground (non-text, >= 3)
+     --c-accent fill on --c-surface 5.59 | on --c-bg 5.23 | on --c-surface-raised 4.98
+     RULE: the accent fill never sits directly on the ink ground (it falls below 3:1 there).
+     On the ink ground the primary action is a --c-surface fill with --c-ink text.
+     RULE: --c-border-subtle is never the only edge of a control (1.32:1 on white).
+     RULE: --c-accent on --c-ink is 2.59, which is why the two never meet without a light edge. */
+
+  /* ------------------------------------------------------------------ */
+  /* 2. Type faces                                                      */
+  /* ------------------------------------------------------------------ */
+  /* Pair: Be Vietnam Pro (display) + Lexend (body). Both SIL OFL 1.1, both variable upstream,
+     both cover the full Vietnamese set including stacked diacritics (coverage and licence to be
+     verified at fetch time). Chosen from the board, judged by eye (font names were not read from
+     the sites' CSS): at least 5 of the 8 usable references appear to run ONE sans family across
+     display and body, and the Vietnamese references share the same generic geometric sans look.
+     Every fallback below carries
+     Vietnamese diacritics, so the page stays coherent before the web fonts arrive.
+     Speed budget (rubric): at most 2 font files, self-hosted, zero external font requests. */
+
+  --font-display: "Be Vietnam Pro", "Lexend", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+  --font-body:    "Lexend", "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+
+  /* PLANNED font-face blocks. The files are NOT in the tree (no binaries were downloaded on
+     2026-12-20). A coder slice fetches, subsets and receipts them in assets/LICENSES.md.
+     Target files (2):
+       data/site/static/fonts/be-vietnam-pro-700-vietnamese-latin.woff2   display, weight 700
+       data/site/static/fonts/lexend-var-vietnamese-latin.woff2           body, weights 400-600
+
+  @font-face {
+    font-family: "Be Vietnam Pro";
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url("/static/fonts/be-vietnam-pro-700-vietnamese-latin.woff2") format("woff2");
+  }
+  @font-face {
+    font-family: "Lexend";
+    font-style: normal;
+    font-weight: 400 600;
+    font-display: swap;
+    src: url("/static/fonts/lexend-var-vietnamese-latin.woff2") format("woff2");
+  }
+  */
+
+  /* Type roles
+     h1 (article) --text-2xl | h1 (home hero) --text-3xl | h2 --text-xl | h3 --text-lg
+     body --text-base | answer lead --text-md | UI text --text-sm | caption --text-xs
+     Weights: read 400 (body), emphasize 500 (UI, labels), announce 700 (headings, buttons). */
+  --weight-read:      400;
+  --weight-emphasize: 500;
+  --weight-announce:  700;
+
+  /* Type scale, mobile first; each fluid step settles at 1440. */
+  --text-xs:  0.75rem;                                  /* 12  captions, date stamps (the floor)  */
+  --text-sm:  0.875rem;                                 /* 14  UI text, chips, secondary          */
+  --text-base: 1rem;                                    /* 16  body                                */
+  --text-md:  clamp(1.0625rem, 1rem + 0.3vw, 1.125rem); /* 17-18  answer lead                    */
+  --text-lg:  clamp(1.125rem, 1rem + 0.6vw, 1.25rem);   /* 18-20  h3, card titles                */
+  --text-xl:  clamp(1.375rem, 1.2rem + 0.9vw, 1.75rem); /* 22-28  h2                             */
+  --text-2xl: clamp(1.625rem, 1.3rem + 1.6vw, 2.25rem); /* 26-36  h1 on articles                 */
+  --text-3xl: clamp(1.875rem, 1.4rem + 2.4vw, 2.75rem); /* 30-44  home hero, section leads       */
+
+  /* Vietnamese leading and tracking. Not negotiable: the language stacks two marks on
+     vowels such as e-with-circumflex-and-acute, so tight display leading and strong negative
+     tracking clip marks. */
+  --leading-display:  1.2;     /* h1, h2. Never tighter for Vietnamese            */
+  --leading-tight:    1.35;    /* h3, card titles, table heads                    */
+  --leading-body:     1.65;    /* prose, table cells, list items                  */
+  --leading-ui:       1.4;     /* buttons, chips, nav, captions                   */
+  --tracking-caps:    0.08em;  /* required on every all-caps label                */
+  --tracking-display: -0.01em; /* the most negative tracking allowed              */
+  --measure:          42.5rem; /* prose line length, about 68 characters at 16 px */
+
+  /* ------------------------------------------------------------------ */
+  /* 3. Spacing and layout                                              */
+  /* ------------------------------------------------------------------ */
+  --space-1: 0.25rem;   /* 4  */
+  --space-2: 0.5rem;    /* 8  */
+  --space-3: 0.75rem;   /* 12 */
+  --space-4: 1rem;      /* 16 */
+  --space-5: 1.5rem;    /* 24 */
+  --space-6: 2rem;      /* 32 */
+  --space-7: 3rem;      /* 48 */
+  --space-8: 4rem;      /* 64 */
+
+  --container-page:  76rem;                  /* 1216 px widest content column          */
+  --gutter:          clamp(1rem, 4vw, 2rem);  /* side padding: 16 px at 390, 32 px at 1440 */
+  --tap-min:         2.75rem;                 /* 44 px, the smallest tap target          */
+  --header-h:        3.5rem;                  /* 56 px at 390                            */
+  --header-h-desktop: 4.5rem;                 /* 72 px from 1024                         */
+
+  /* Breakpoints are not tokens (a media query cannot read a custom property); the values are
+     fixed here so nothing else invents its own:
+       390  mobile, the base styles, no query
+       768  @media (min-width: 48em)
+       1024 @media (min-width: 64em)
+       1440 no query: the container simply reaches --container-page                    */
+
+  /* ------------------------------------------------------------------ */
+  /* 4. Radius                                                          */
+  /* ------------------------------------------------------------------ */
+  --radius-sm:   0.375rem;  /* 6   inputs, inner chips            */
+  --radius-md:   0.75rem;   /* 12  cards, tables, answer panel   */
+  --radius-lg:   1.25rem;   /* 20  hero panels from 1024         */
+  --radius-pill: 999rem;    /*     buttons, status chips         */
+
+  /* ------------------------------------------------------------------ */
+  /* 5. Elevation                                                       */
+  /* ------------------------------------------------------------------ */
+  --shadow-1:   0 1px 2px rgba(15, 42, 74, 0.06), 0 4px 14px rgba(15, 42, 74, 0.06);    /* hover lift */
+  --shadow-2:   0 1px 4px rgba(15, 42, 74, 0.10), 0 10px 30px rgba(15, 42, 74, 0.16);   /* sticky bar, sheet */
+  --focus-ring: 0 0 0 3px var(--c-link);
+
+  /* ------------------------------------------------------------------ */
+  /* 6. Motion                                                          */
+  /* ------------------------------------------------------------------ */
+  /* Soul pass 2026-12-22 (owner chat 22-12: give the house pages a soul and motion): a CSS-only
+     motion layer on top of the two v1 durations. No v1 value changed.
+     - Zero scripts on load: every effect is a transition or a keyframe in the stylesheet.
+     - Durations follow the craft floor: hover feedback <= 150 ms, entering UI 200-300 ms, a
+       container morph or a page entrance 300-500 ms. Nothing non-cross-screen runs past 500 ms.
+     - A curve for opacity and colour; the spring only for rotation and scale that should feel
+       physical. No looping, ambient or parallax motion, so WCAG 2.2.2 (pause) is never triggered.
+     - Motion never carries information: every state it shows is also shown by colour, position
+       or label, and is reachable with motion off.
+     - The LCP candidate of a template (home: h1 and hero sub; route: h1 and answer lead) is never
+       held back: it enters at step 0 or stays static, so the answer paints when it did on v1.
+     - SAFETY RULE (never hide a fact). An entrance exists only inside
+       @media (prefers-reduced-motion: no-preference); a scroll reveal only inside
+       @supports (animation-timeline: view()). Outside those blocks the element carries no
+       opacity, visibility or transform rule at all, so a browser that ignores the block, or an
+       animation that never runs, paints the finished layout. The hidden state lives in the
+       "from" keyframe only, never in the element's own rule. */
+
+  --dur-fast: 120ms;                          /* hover, focus, chip toggle (seen often: <= 200)  */
+  --dur-base: 200ms;                          /* disclosure, sticky-bar enter, sheet            */
+  --dur-slow: 400ms;                          /* entrance, fold morph, scroll reveal            */
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);     /* state change: the front-loaded standard curve   */
+  --ease-out-soft: cubic-bezier(0.16, 1, 0.3, 1);  /* entrance: decelerates into place, no overshoot */
+  --ease-spring: cubic-bezier(0.34, 1.4, 0.64, 1); /* rotation and scale only: a damped spring     */
+  --motion-distance: 0.75rem;                 /* 12  entrance travel of a block                  */
+  --motion-distance-sm: 0.375rem;             /* 6   entrance travel of a chip, a line, the bar  */
+  --motion-stagger: 70ms;                     /* delay step between siblings; at most four steps,
+                                                 so the last element starts at 280 ms           */
+  --motion-lift: -0.25rem;                    /* -4  hover lift of a card                        */
+  --motion-press: 1px;                        /* active press: the control moves down            */
+
+  /* ------------------------------------------------------------------ */
+  /* 7. Imagery                                                         */
+  /* ------------------------------------------------------------------ */
+  /* First set 2026-12-22 (soul pass): local Qwen-Image-2.1 renders in the house palette, the
+     palette spoken in the prompt (deep navy sky, warm cream light, amber-gold accents): one
+     wordless, unbranded set. Receipts: data/site/design/assets/LICENSES.md.
+     - Art is decoration. It is never the LCP element: alt="" + aria-hidden="true", explicit
+       width and height (CLS stays 0), lazy below the first screen.
+     - Text never sits on a picture. Art fills its own box or melts into the ink band above it;
+       no text run shares a pixel with an image.
+     - A picture is labelled for what it is (the page label reads "Ảnh minh họa", an illustration)
+       and never passes for a photograph of a real operator, a real vehicle or a place as it is
+       today. */
+
+  --radius-img:    1rem;                      /* 16  image and figure frames (a card keeps --radius-md) */
+  --ratio-panorama: 21 / 9;                   /* the hero art strip, full bleed                    */
+  --ratio-wide:    16 / 9;                    /* section figure at full column width               */
+  --ratio-tall:    4 / 5;                     /* figure beside prose, 768 and up                   */
+  --img-frame:     1px solid var(--c-border-subtle);   /* the only frame an image wears: no shadow    */
+  --img-fade-top:  linear-gradient(180deg, rgba(15, 42, 74, 0) 0%, rgba(15, 42, 74, 1) 100%);
+                                               /* mask: the art melts into the ink band above it   */
+
+  /* prefers-reduced-motion NOTE: the renderer must emit the rule below OUTSIDE the token block,
+     without opening a second root selector. It is a second fence: every entrance and reveal is
+     already written inside @media (prefers-reduced-motion: no-preference), so with the
+     preference set nothing starts and the page paints complete.
+
+       @media (prefers-reduced-motion: reduce) {
+         *, *::before, *::after {
+           transition-duration: 0.01ms !important;
+           animation-duration: 0.01ms !important;
+         }
+       }
+
+     Every animated state must also be reachable and readable with motion off. */
+
+  /* ------------------------------------------------------------------ */
+  /* 8. Vertical-format kit (DELTA, brief ui-kit-vertical-format-28-12)  */
+  /* ------------------------------------------------------------------ */
+  /* This block IS the file data/site/design/tokens-vertical-format.delta.css. It declares
+     NEW custom properties only (tile surfaces, table lines, the live pulse, three motion
+     values): no v1.1 value above changes. In the three prototypes of the brief it sits inside
+     the single root of this file, after section 7, so a page still carries ONE root selector.
+     The coder port merges it here, exactly as written, with its pins.
+     Ratios follow the WCAG 2.x relative-luminance formula (computed 2026-12-29).
+     tile-muted = #F2ECDF, table-line = #D8D1C2, live = #1B6B3A.
+
+     Contrast pairs of this delta                      on tile-muted   on surface   on bg
+     --c-ink        tile name                            12.30          14.48       13.55
+     --c-muted      tile status, "Đang chuẩn bị"          5.87           6.91        6.47
+     --c-link       links                                 6.67           7.86        7.35
+     --c-accent     price, accent text (>= 4.5)           4.75           5.59        5.23
+     --c-border     control boundary (>= 3)               3.11           3.66        3.43
+     Fills against their ground (non-text)
+     --c-tile-muted fill on --c-bg 1.10 (a tint, never a boundary: the muted tile is not a
+                                        control and wears no control edge)
+     --c-table-line on --c-surface 1.52 | on --c-bg 1.42 (decorative only, < 3: never the sole
+                                        edge of a control)
+     --c-live       on --c-surface 6.54 | on --c-bg 6.12 | on --c-surface-raised 5.83 */
+
+  /* Tile surfaces. The live tile keeps --c-surface through an alias, so a tile never names a
+     page surface by accident. The "Đang chuẩn bị" tile is a closed tint one step under the
+     canvas: it reads as present but not actionable, and it spends no accent. */
+  --c-tile-live:       var(--c-surface);  /* the live tile ground                                */
+  --c-tile-muted:      #F2ECDF;           /* "Đang chuẩn bị" tile ground (no button, no link)   */
+
+  /* Table lines. One value between the hairline (--c-border-subtle) and the control boundary
+     (--c-border): comparison rows and fare rows are separated, not boxed. */
+  --c-table-line:      #D8D1C2;           /* row rule of the comparison table and the fare rows */
+
+  /* The live pulse. The dot is the SECOND signal of a fresh capture; the stamp text carries
+     the date and stays readable with the dot removed. */
+  --c-live:            #1B6B3A;           /* the live dot (the verified green, --c-good)       */
+  --live-dot:          0.5rem;            /* 8   dot diameter                                    */
+  --live-ring-from:    0 0 0 0 color-mix(in srgb, var(--c-live) 45%, transparent);
+  --live-ring-to:      0 0 0 0.5rem color-mix(in srgb, var(--c-live) 0%, transparent);
+                                          /* the ring opens from 45% green to nothing        */
+
+  /* Kit motion. The pulse is FINITE by design: --pulse-count x --dur-pulse = 3.2 s, under the
+     5 s of WCAG 2.2.2, so the section 6 rule "no looping motion" holds. The dot announces
+     the stamp when the page paints, then rests. Written only inside the no-preference query. */
+  --dur-pulse:         1600ms;            /* one pulse of the live dot                           */
+  --pulse-count:       2;                 /* pulses per page load, then rest                     */
+  --ease-pulse:        cubic-bezier(0.4, 0, 0.2, 1);  /* symmetric: the ring opens and fades   */
+
+  /* First-screen shapes and one hover fill of the kit. */
+  --ratio-strip:       10 / 3;             /* the first-screen image strip at 390 (390 x 117)    */
+  --ratio-square:      1 / 1;              /* the first-screen image beside the headline, 768 up */
+  --c-ink-hover:       color-mix(in srgb, var(--c-ink) 86%, var(--c-bg));
+                                          /* ink-fill button on hover: --c-on-ink on it 11.9    */
+}
+
+/* ===== vertical-format kit — component rules (brief ui-kit-vertical-format-28-12, 2026-12-29).
+   Rules only: every colour, size, space, radius, shadow and motion value below is a custom
+   property of the token block (tokens.css + the delta). No literal lives here. ===== */
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;font-family:var(--font-body);font-size:var(--text-base);font-weight:var(--weight-read);line-height:var(--leading-body);color:var(--c-ink);background:var(--c-bg)}
+h1,h2,h3,h4{margin:0;font-family:var(--font-display);font-weight:var(--weight-announce);letter-spacing:var(--tracking-display);line-height:var(--leading-display);text-wrap:balance}
+h1{font-size:var(--text-2xl)}
+h2{font-size:var(--text-xl)}
+h3{font-size:var(--text-lg);line-height:var(--leading-tight)}
+p,ul,ol,dl,dd,figure,blockquote{margin:0}
+ul,ol{padding:0;list-style:none}
+img{display:block;max-width:100%;height:auto}
+svg{display:block}
+a{color:inherit}
+table{border-collapse:collapse}
+.wrap{max-width:var(--container-page);margin-inline:auto;padding-inline:var(--gutter)}
+.vh{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.sprite{position:absolute;width:0;height:0;overflow:hidden}
+:focus-visible{outline:3px solid var(--c-link);outline-offset:var(--space-1)}
+footer :focus-visible{outline-color:var(--c-on-ink)}
+.skip{position:absolute;left:var(--gutter);top:calc(var(--space-8) * -1);z-index:100;display:inline-flex;align-items:center;min-height:var(--tap-min);padding:0 var(--space-5);background:var(--c-ink);color:var(--c-on-ink);border-radius:var(--radius-pill);font-weight:var(--weight-emphasize);text-decoration:none}
+.skip:focus{top:var(--space-3)}
+
+/* atoms */
+.ico{width:1.125rem;height:1.125rem;flex:none}
+.ico-l{width:1.75rem;height:1.75rem;flex:none}
+.ico-s{width:0.875rem;height:0.875rem;flex:none}
+.eyebrow{font-size:var(--text-sm);font-weight:var(--weight-emphasize);line-height:var(--leading-ui);letter-spacing:var(--tracking-caps);text-transform:uppercase;color:var(--c-muted)}
+.lede{font-size:var(--text-md)}
+.muted{color:var(--c-muted)}
+.num{font-variant-numeric:tabular-nums}
+.fp{color:var(--c-price);font-weight:var(--weight-announce);font-variant-numeric:tabular-nums;white-space:nowrap}
+.pl{font-size:var(--text-xs);font-weight:var(--weight-emphasize);letter-spacing:var(--tracking-caps);text-transform:uppercase;color:var(--c-muted);line-height:var(--leading-ui)}
+.stamp,.stamp-live{display:inline-flex;align-items:center;gap:var(--space-2);font-size:var(--text-xs);line-height:var(--leading-ui);color:var(--c-muted);font-variant-numeric:tabular-nums}
+.stamp .ico-s{color:var(--c-muted)}
+.live{display:inline-block;width:var(--live-dot);height:var(--live-dot);border-radius:var(--radius-pill);background:var(--c-live);flex:none}
+.chip{display:inline-flex;align-items:center;gap:var(--space-1);min-height:1.75rem;padding:0 var(--space-3);border:1px solid var(--c-border);border-radius:var(--radius-pill);background:var(--c-surface);color:var(--c-ink);font-size:var(--text-xs);font-weight:var(--weight-emphasize);line-height:var(--leading-ui);font-variant-numeric:tabular-nums;white-space:nowrap}
+.chip .ico-s{color:var(--c-muted)}
+.chip-good{color:var(--c-good);border-color:var(--c-good)}
+.chip-soft{background:var(--c-surface-raised);border-color:transparent}
+.chip-muted{color:var(--c-muted);background:var(--c-tile-muted);border-color:transparent}
+.rate{display:inline-flex;align-items:center;gap:var(--space-1);font-size:var(--text-sm);font-weight:var(--weight-emphasize);line-height:var(--leading-ui);font-variant-numeric:tabular-nums;white-space:nowrap}
+.rate .ico-s{color:var(--c-accent)}
+.rate .rc{font-weight:var(--weight-read);color:var(--c-muted)}
+.rate .ico-s.off{color:var(--c-border)}
+
+/* CTA. ONE accent fill per viewport: the primary action. Boards with several actions use the
+   ink fill (.btn-ink) or the ink outline (.btn) so the accent stays the price and the ONE action. */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--space-2);min-height:var(--tap-min);padding:0 var(--space-5);border:1px solid var(--c-ink);border-radius:var(--radius-pill);background:var(--c-surface);color:var(--c-ink);font-family:var(--font-display);font-weight:var(--weight-announce);font-size:var(--text-base);line-height:var(--leading-ui);text-align:center;text-decoration:none;cursor:pointer;transition:background-color var(--dur-fast) var(--ease-out),border-color var(--dur-fast) var(--ease-out),color var(--dur-fast) var(--ease-out),transform var(--dur-fast) var(--ease-out)}
+.btn:hover{background:var(--c-ink);color:var(--c-on-ink)}
+.btn:active{transform:translateY(var(--motion-press))}
+.btn-accent{border-color:var(--c-accent);background:var(--c-accent);color:var(--c-on-accent)}
+.btn-accent:hover{border-color:var(--c-accent-hover);background:var(--c-accent-hover);color:var(--c-on-accent)}
+.btn-ink{background:var(--c-ink);color:var(--c-on-ink)}
+.btn-ink:hover{border-color:var(--ink-hover);background:var(--ink-hover);color:var(--c-on-ink)}
+.btn-sm{padding:0 var(--space-4);font-size:var(--text-sm)}
+.link-arrow{display:inline-flex;align-items:center;gap:var(--space-2);min-height:var(--tap-min);font-weight:var(--weight-emphasize);color:var(--c-link);text-decoration:underline;text-decoration-color:var(--c-border);text-underline-offset:0.2em}
+.link-arrow .ico-s{transition:transform var(--dur-fast) var(--ease-out)}
+.link-arrow:hover .ico-s{transform:translateX(var(--space-1))}
+
+/* header (C01 on the kit) */
+.site-header{background:var(--c-surface);border-bottom:1px solid var(--c-border-subtle)}
+.head-row{position:relative;display:flex;align-items:center;gap:var(--space-4);min-height:var(--header-h)}
+.brand{display:inline-flex;align-items:center;gap:var(--space-3);font-family:var(--font-display);font-weight:var(--weight-announce);font-size:var(--text-lg);line-height:var(--leading-tight);color:var(--c-ink);text-decoration:none;white-space:nowrap}
+.brand-name{letter-spacing:var(--tracking-display)}
+.brand-mark{display:inline-flex;align-items:center;justify-content:center;width:var(--space-6);height:var(--space-6);flex:none;border-radius:var(--radius-sm);background:var(--c-ink);color:var(--c-surface-raised)}
+.site-nav{display:none}
+.nav-quick{display:inline-flex;align-items:center;gap:var(--space-2);margin-left:auto;min-height:var(--tap-min);font-size:var(--text-sm);font-weight:var(--weight-emphasize);line-height:var(--leading-ui);color:var(--c-ink);text-decoration:underline;text-decoration-color:var(--c-border);text-underline-offset:0.2em}
+.menu{position:relative}
+.menu-btn{display:inline-flex;align-items:center;justify-content:center;width:var(--tap-min);height:var(--tap-min);border-radius:var(--radius-sm);color:var(--c-ink);cursor:pointer;list-style:none}
+.menu-btn::-webkit-details-marker{display:none}
+.menu-btn::marker{content:""}
+.menu-btn:hover{background:var(--c-bg)}
+.menu-btn:active{background:var(--c-surface-raised)}
+.menu-sheet{position:absolute;right:0;top:100%;z-index:5;display:grid;gap:var(--space-1);width:min(calc(100vw - 2 * var(--gutter)), 18rem);padding:var(--space-3);background:var(--c-surface);border:1px solid var(--c-border);border-radius:var(--radius-md);box-shadow:var(--shadow-2)}
+.menu-sheet a{display:flex;align-items:center;min-height:var(--tap-min);padding:0 var(--space-3);border-radius:var(--radius-sm);font-family:var(--font-display);font-weight:var(--weight-emphasize);font-size:var(--text-lg);line-height:var(--leading-tight);color:var(--c-ink);text-decoration:none}
+.menu-sheet a:hover{background:var(--c-bg)}
+.menu-sheet a[aria-current]{text-decoration:underline;text-underline-offset:0.2em}
+.nav-link{display:inline-flex;align-items:center;min-height:var(--tap-min);border-bottom:2px solid var(--c-surface);padding-inline:var(--space-1);font-size:var(--text-sm);font-weight:var(--weight-emphasize);line-height:var(--leading-ui);color:var(--c-ink);text-decoration:none}
+.nav-link:hover{border-bottom-color:var(--c-ink)}
+.nav-link[aria-current]{border-bottom-color:var(--c-ink)}
+@media (min-width:48em){
+.head-row{min-height:var(--header-h-desktop)}
+.site-nav{display:block;margin-left:auto}
+.site-nav ul{display:flex;gap:var(--space-5)}
+.nav-quick{display:none}
+}
+@media (min-width:64em){.menu{display:none}}
+
+/* breadcrumb (travel-finish step 5): its own strip with the same offset the
+   route hero-meta carries, so it never starts flush under the header and no
+   stray hairline shows above the menu icon */
+.crumbs{padding-block:var(--space-2) var(--space-3);background:var(--c-surface);border-bottom:1px solid var(--c-border-subtle)}
+.crumbs-inner{max-width:var(--container-page);margin-inline:auto;padding-inline:var(--gutter)}
+.crumbs ol{display:flex;align-items:center;flex-wrap:wrap;gap:var(--space-2);min-width:0;font-size:var(--text-xs);line-height:var(--leading-ui);color:var(--c-muted)}
+.crumbs li{display:flex;align-items:center;gap:var(--space-2);min-width:0}
+.crumbs a{display:inline-flex;align-items:center;min-height:var(--tap-min);color:var(--c-ink);text-decoration:underline;text-decoration-color:var(--c-border);text-underline-offset:0.2em}
+.crumb-sep{width:var(--space-3);height:var(--space-3);flex:none;color:var(--c-border)}
+.crumb-current{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.crumbs .root{display:none}
+@media (min-width:48em){.crumbs ol{font-size:var(--text-sm)}.crumbs .root{display:flex}}
+
+/* section header */
+.sec{margin-top:var(--space-7)}
+.sec-head{display:grid;gap:var(--space-2);margin-bottom:var(--space-5)}
+.sec-head .note{font-size:var(--text-sm);line-height:var(--leading-body);color:var(--c-muted);max-width:var(--measure)}
+
+/* jump navigation: anchor links, no script */
+.jumps{margin-top:var(--space-7)}
+.jumps ul{display:flex;flex-wrap:wrap;gap:var(--space-2)}
+.jumps a{display:inline-flex;align-items:center;gap:var(--space-2);min-height:var(--tap-min);padding:0 var(--space-4);border:1px solid var(--c-border);border-radius:var(--radius-pill);background:var(--c-surface);color:var(--c-ink);font-size:var(--text-sm);font-weight:var(--weight-emphasize);line-height:var(--leading-ui);text-decoration:none;font-variant-numeric:tabular-nums;transition:background-color var(--dur-fast) var(--ease-out),color var(--dur-fast) var(--ease-out)}
+.jumps a:hover{background:var(--c-ink);color:var(--c-on-ink)}
+.jumps .n{color:var(--c-muted);font-weight:var(--weight-read)}
+.jumps a:hover .n{color:var(--c-on-ink-muted)}
+
+/* operator mark: an SVG monogram tile (no operator logo or photo exists with rights) */
+.mark{width:2.5rem;height:2.5rem;flex:none}
+.mark rect{fill:var(--c-surface-raised);stroke:transparent}
+.mark text{font-family:var(--font-display);font-weight:var(--weight-announce);font-size:0.875rem;fill:var(--c-ink);letter-spacing:0}
+.mark-ink rect{fill:var(--c-ink)}
+.mark-ink text{fill:var(--c-on-ink)}
+.mark-line rect{fill:var(--c-surface);stroke:var(--c-border)}
+.mark-line text{fill:var(--c-ink)}
+.mark .sm{font-size:0.6875rem}
+
+/* review card: quote, stars, date, source, the reply */
+.reviews{display:grid;gap:var(--space-4)}
+.review{display:grid;gap:var(--space-3);padding:var(--space-4);background:var(--c-surface);border:1px solid var(--c-border-subtle);border-radius:var(--radius-md)}
+.rv-top{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-2) var(--space-3);font-size:var(--text-sm);line-height:var(--leading-ui);color:var(--c-muted)}
+.rv-stars{display:inline-flex;gap:0.125rem;color:var(--c-accent)}
+.rv-text{font-size:var(--text-base);line-height:var(--leading-body)}
+.rv-reply{display:grid;gap:var(--space-2);padding:var(--space-3) var(--space-4);background:var(--c-bg);border-radius:var(--radius-sm);font-size:var(--text-sm);line-height:var(--leading-body)}
+.rv-reply .tag{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-1) var(--space-2);font-size:var(--text-xs);font-weight:var(--weight-emphasize);line-height:var(--leading-ui);letter-spacing:var(--tracking-caps);text-transform:uppercase;color:var(--c-muted);font-variant-numeric:tabular-nums}
+.rv-reply .tag time{letter-spacing:0;text-transform:none;font-weight:var(--weight-read)}
+@media (min-width:64em){.reviews{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}}
+
+/* sticky action bar (phones only; position, no script) */
+/* travel-finish step 4: ONE row, at most 76px — price left, button right.
+   The two-line note bar is retired; the safety note lives in the page. */
+.sticky-bar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;align-items:center;gap:var(--space-3);padding:var(--space-2) var(--gutter);padding-bottom:calc(var(--space-2) + env(safe-area-inset-bottom, 0px));background:var(--c-surface);border-top:1px solid var(--c-border-subtle);box-shadow:var(--shadow-2)}
+.sticky-bar .sb-price{flex:1;color:var(--c-muted);font-size:var(--text-sm);line-height:var(--leading-ui);white-space:nowrap;margin:0}
+.sticky-bar .sb-price b{color:var(--c-price);font-weight:var(--weight-announce);font-size:var(--text-lg);font-variant-numeric:tabular-nums}
+.sticky-bar .sb-main{flex:2;min-height:2.75rem;padding:0 var(--space-4);font-size:var(--text-sm);white-space:nowrap;justify-content:center;text-align:center}
+@media (min-width:48em){.sticky-bar .sb-main{flex:none;min-width:14rem}}
+.sb-note{font-size:var(--text-xs);line-height:var(--leading-ui);color:var(--c-muted)}
+.sb-note b{color:var(--c-ink);font-weight:var(--weight-emphasize)}
+.has-bar{padding-bottom:calc(8.5rem + env(safe-area-inset-bottom, 0px))}
+@media (min-width:48em){.sticky-bar{display:none}.has-bar{padding-bottom:0}}
+
+/* callout: a fact the reader must not miss, quoted with its source */
+.callout{display:grid;grid-template-columns:auto minmax(0,1fr);gap:var(--space-4);padding:var(--space-5);border-radius:var(--radius-md);background:var(--c-surface-raised)}
+.callout>.ico{color:var(--c-ink);margin-top:var(--space-1)}
+.callout-title{font-family:var(--font-display);font-weight:var(--weight-announce);font-size:var(--text-lg);line-height:var(--leading-tight)}
+.callout-text{margin-top:var(--space-2);font-size:var(--text-base);line-height:var(--leading-body)}
+.callout .src{margin-top:var(--space-3);font-size:var(--text-xs);line-height:var(--leading-ui);color:var(--c-muted)}
+.callout .link-arrow{margin-top:var(--space-2)}
+
+/* evidence note */
+.evidence{display:grid;gap:var(--space-3);padding:var(--space-4);border:1px solid var(--c-border-subtle);border-radius:var(--radius-md);background:var(--c-surface);font-size:var(--text-sm);line-height:var(--leading-body)}
+.evidence ul{display:grid;gap:var(--space-2);list-style:disc;padding-left:var(--space-5)}
+
+/* footer: the bare landmark, the source list, the trust links, the credit */
+footer{margin-top:var(--space-8);padding-block:var(--space-7);background:var(--c-ink);color:var(--c-on-ink);border-top:var(--space-1) solid var(--c-surface-raised)}
+.foot-cols{display:grid;gap:var(--space-6)}
+@media (min-width:48em){.foot-cols{grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));column-gap:var(--space-7)}}
+footer a{color:var(--c-on-ink);text-decoration:underline;text-decoration-color:var(--c-on-ink-muted);text-underline-offset:0.2em}
+footer a:hover{text-decoration-thickness:var(--space-1)}
+.foot-brand .brand{color:var(--c-on-ink)}
+.foot-brand .brand-mark{background:var(--c-surface-raised);color:var(--c-ink)}
+.foot-tagline{margin-top:var(--space-3);color:var(--c-on-ink-muted);max-width:var(--measure)}
+.disclosure{margin-top:var(--space-3);font-size:var(--text-xs);line-height:var(--leading-body);color:var(--c-on-ink-muted);max-width:var(--measure)}
+footer h2{margin-top:var(--space-6);margin-bottom:var(--space-2);font-family:var(--font-body);font-size:var(--text-xs);font-weight:var(--weight-emphasize);line-height:var(--leading-ui);letter-spacing:var(--tracking-caps);text-transform:uppercase;color:var(--c-on-ink-muted)}
+footer ul{display:grid;gap:var(--space-2)}
+footer li{font-size:var(--text-sm);line-height:var(--leading-body)}
+footer li a{display:inline;padding-block:var(--space-3);margin-block:calc(var(--space-3) * -1)}
+.src-date{color:var(--c-on-ink-muted);font-variant-numeric:tabular-nums}
+.foot-trust ul{display:flex;flex-wrap:wrap;gap:var(--space-2) var(--space-5)}
+.credit{margin-top:var(--space-6);font-size:var(--text-sm);color:var(--c-on-ink-muted)}
+
+
+.picker-group{margin-top:var(--space-5)}
+.picker-group:first-child{margin-top:0}
+.picker-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-2)}
+.picker-grid li > a,.picker-grid li > span{display:grid;gap:var(--space-1);min-height:var(--tap-min);padding:var(--space-2) var(--space-3);border:1px solid var(--c-border-subtle);border-radius:var(--radius-md);background:var(--c-surface);text-decoration:none;color:var(--c-ink)}
+.picker-grid li a:hover{border-color:var(--c-border)}
+.picker-grid .pk-route{display:flex;align-items:center;gap:var(--space-1);font-weight:var(--weight-emphasize);font-size:var(--text-sm);line-height:var(--leading-ui);min-width:0}
+.picker-grid .pk-route .crumb-sep{width:0.75rem;height:0.75rem;flex:none;color:var(--c-border)}
+.picker-grid .pk-price{color:var(--c-price);font-weight:var(--weight-announce);font-size:var(--text-sm);font-variant-numeric:tabular-nums}
+.picker-grid .pk-date{color:var(--c-muted);font-size:var(--text-xs);line-height:var(--leading-ui)}
+@media (min-width:48em){.picker-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:64em){.picker-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.tet-grid{grid-template-columns:1fr}
+@media (min-width:48em){.tet-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:64em){.tet-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.tet-more{margin-top:var(--space-4)}
+/* page disclosure (travel-finish): shared by home/hub/route bodies */
+.page-disclosure{margin-top:var(--space-5);font-size:var(--text-sm);line-height:var(--leading-body);color:var(--c-muted);max-width:var(--measure)}
+/* how-it-works / link-list rows: shared by home + offer hubs (travel-finish:
+   moved to KIT_CSS so every page that emits .how carries its rules) */
+.how{display:grid;gap:var(--space-3);max-width:var(--measure)}
+.how li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:var(--space-3);align-items:start;font-size:var(--text-base);line-height:var(--leading-body)}
+.how .step-n{display:inline-flex;align-items:center;justify-content:center;width:var(--space-6);height:var(--space-6);border-radius:var(--radius-pill);background:var(--c-surface-raised);color:var(--c-ink);font-family:var(--font-display);font-weight:var(--weight-announce);font-size:var(--text-sm)}
+
+/* motion. Zero scripts: a finite entrance, a finite pulse, press feedback. The hidden state
+   lives in the "from" keyframe only, so nothing is ever invisible; fill mode is backwards. */
+@keyframes rise{from{opacity:0;transform:translateY(var(--motion-distance))}}
+@keyframes live-pulse{0%{box-shadow:var(--live-ring-from)}70%,100%{box-shadow:var(--live-ring-to)}}
+@media (prefers-reduced-motion: no-preference){
+html{scroll-behavior:smooth}
+.rise{animation:rise var(--dur-slow) var(--ease-out-soft) backwards}
+.rise:nth-child(2){animation-delay:var(--motion-stagger)}
+.rise:nth-child(3){animation-delay:calc(var(--motion-stagger) * 2)}
+.rise:nth-child(4){animation-delay:calc(var(--motion-stagger) * 3)}
+.live{animation:live-pulse var(--dur-pulse) var(--ease-pulse) var(--pulse-count)}
+}
+/* note-lines floor (travel-finish): 14px running notes on the shared sheet */
+p.stamp{font-size:var(--text-sm)}
+.callout .src{font-size:var(--text-sm)}
+.disclosure{font-size:var(--text-sm)}
+@media (prefers-reduced-motion: reduce){
+*,*::before,*::after{transition-duration:0.01ms!important;animation-duration:0.01ms!important}
+}
+/* ===== route article (unit) — first-screen contract + evidence layer. Values from the token block only. ===== */
+.aeo-answer{display:grid;gap:var(--space-2);padding-block:var(--space-3) var(--space-5)}
+.hero-copy{display:grid;gap:var(--space-2)}
+.hero-media{margin-inline:calc(var(--gutter) * -1)}
+.hero-media img{width:100%;aspect-ratio:var(--ratio-strip);object-fit:cover}
+.hero-meta{display:flex;align-items:center;justify-content:space-between;gap:var(--space-3);padding-block:var(--space-1)}
+.hero-meta .cap{font-size:var(--text-xs);line-height:var(--leading-ui);color:var(--c-muted);white-space:nowrap}
+.aeo-answer h1 .fp{white-space:nowrap}
+.conclusion{font-size:var(--text-md);line-height:var(--leading-body);max-width:var(--measure)}
+.cta-row{display:none}
+.cta-row .src-note{font-size:var(--text-xs);line-height:var(--leading-ui);color:var(--c-muted);max-width:var(--measure)}
+
+/* hero at 768 and up: the copy in one block (so the image cannot stretch its rows) */
+@media (min-width:48em){
+.aeo-answer{grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:center;gap:var(--space-7);padding-block:var(--space-5) var(--space-6)}
+.hero-copy{display:grid;gap:var(--space-3)}
+.hero-media{margin:0;order:2}
+.hero-media img{aspect-ratio:var(--ratio-square);border-radius:var(--radius-img);border:var(--img-frame)}
+.hero-meta{padding-block:0;min-height:var(--tap-min)}
+.cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-3) var(--space-4)}
+}
+@media (min-width:64em){.aeo-answer{gap:var(--space-8)}}
+
+/* comparison table: labelled blocks at 390, a real table from 768.
+   Per-cell rules carry the element in their selector (th.c-op, td.c-fare), so they outrank the
+   generic display rules at both widths and the table query never has to repeat them. */
+.cmp{background:var(--c-surface);border:1px solid var(--c-border-subtle);border-radius:var(--radius-md);overflow:hidden}
+.cmp-cap{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:var(--space-1) var(--space-3);padding:var(--space-2) var(--space-4);background:var(--c-bg);border-bottom:1px solid var(--c-border-subtle);font-size:var(--text-sm);font-weight:var(--weight-emphasize);line-height:var(--leading-ui)}
+.cmp-cap .k{font-weight:var(--weight-read);color:var(--c-muted);font-variant-numeric:tabular-nums}
+.cmp table,.cmp tbody,.cmp tr,.cmp th,.cmp td{display:block}
+.cmp thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.cmp .k{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.cmp tbody tr{display:grid;grid-template-columns:auto auto auto minmax(0,1fr) auto;grid-template-rows:auto auto;column-gap:var(--space-1);row-gap:var(--space-1);align-items:center;padding:var(--space-3) var(--space-4);border-top:1px solid var(--c-table-line)}
+.cmp tbody tr:first-child{border-top:0}
+.cmp tbody tr.is-best{background:color-mix(in srgb, var(--c-surface-raised) 35%, var(--c-surface))}
+.cmp th.c-op{min-width:0;text-align:left;grid-column:1 / 5;grid-row:1}
+.op-in{display:flex;align-items:center;gap:var(--space-3);min-width:0}
+.c-op .mark{display:none}   /* phones: the name is the identifier; the monogram tile shows from 768 */
+.c-op .t{display:grid;gap:var(--space-1);min-width:0}
+.c-op .n{font-family:var(--font-display);font-weight:var(--weight-announce);font-size:var(--text-base);line-height:var(--leading-tight)}
+.c-op .veh{font-size:var(--text-xs);line-height:var(--leading-ui);color:var(--c-muted)}
+.cmp td.c-fare{text-align:right;grid-column:5;grid-row:1}
+.fare-in{display:grid;justify-items:end;gap:var(--space-1)}
+.c-fare .fp{font-size:var(--text-lg)}
+.c-fare .list{font-size:var(--text-xs);line-height:var(--leading-ui);color:var(--c-muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.cmp td.c-dep{grid-column:1;grid-row:2}
+.cmp td.c-dur{grid-column:2;grid-row:2}
+.cmp td.c-rate{grid-column:3;grid-row:2}
+.c-rate .ico-s,.c-dep .ico-s{display:none}   /* the star and the clock return with the table head from 768 */
+.c-seats .w{display:none}   /* "Còn" and "trống" hide on phones ("Chỉ còn" stays); screen readers get the full cell */
+.cmp td.c-seats{grid-column:4;grid-row:2}
+.cmp td.c-book{grid-column:5;grid-row:2;text-align:right}
+.in{display:inline-flex;align-items:center;gap:var(--space-1)}
+.cmp td.c-dep,.cmp td.c-dur,.cmp td.c-seats{font-size:var(--text-sm);font-weight:var(--weight-emphasize);line-height:var(--leading-ui);font-variant-numeric:tabular-nums;white-space:nowrap}
+.cmp td.c-seats{white-space:normal}
+.cmp td.c-rate{font-size:var(--text-xs);line-height:var(--leading-ui);font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--c-muted)}
+.c-rate b{color:var(--c-ink);font-weight:var(--weight-emphasize)}
+.c-rate .ico-s{color:var(--c-accent)}
+.c-book .btn{min-width:3rem;padding:0 var(--space-2)}
+.cmp-foot{padding:var(--space-3) var(--space-4);border-top:1px solid var(--c-table-line);font-size:var(--text-xs);line-height:var(--leading-ui);color:var(--c-muted);font-variant-numeric:tabular-nums}
+@media (min-width:48em){
+.cmp table{display:table;width:100%;table-layout:fixed}
+.cmp thead{display:table-header-group;position:static;width:auto;height:auto;overflow:visible;clip:auto;white-space:normal}
+.cmp tbody{display:table-row-group}
+.cmp tbody tr,.cmp thead tr{display:table-row}
+.cmp th,.cmp td{display:table-cell;padding:var(--space-3) var(--space-2);text-align:left;vertical-align:middle;border-top:1px solid var(--c-table-line)}
+.c-op .mark{display:block}
+.c-rate .ico-s,.c-dep .ico-s{display:block}
+.c-seats .w{display:inline}
+.cmp td.c-rate{font-size:var(--text-sm)}
+.cmp .k{display:none}
+.cmp thead th{padding-block:var(--space-3);font-size:var(--text-xs);font-weight:var(--weight-emphasize);letter-spacing:var(--tracking-caps);text-transform:uppercase;line-height:var(--leading-ui);color:var(--c-muted);background:var(--c-bg);border-top:0;border-bottom:1px solid var(--c-border)}
+.cmp tbody tr:first-child th,.cmp tbody tr:first-child td{border-top:0}
+.cmp thead th:nth-child(1){width:23%}
+.cmp thead th:nth-child(2){width:11%}
+.cmp thead th:nth-child(3){width:11%}
+.cmp thead th:nth-child(4){width:13%}
+.cmp thead th:nth-child(5){width:16%}
+.cmp thead th:nth-child(6){width:16%}
+.cmp thead th:nth-child(7){width:10%}
+.c-op .veh{font-size:var(--text-sm)}
+.cmp td.c-fare{text-align:left}
+.fare-in{justify-items:start}
+.c-fare .fp{font-size:var(--text-lg)}
+.cmp td.c-dep,.cmp td.c-dur,.cmp td.c-seats,.cmp td.c-rate{white-space:normal}
+.cmp td.c-seats .in,.cmp td.c-dur .in{display:inline;white-space:normal}
+.c-book .btn{width:100%;min-width:0}
+.cmp tbody tr:hover{background:var(--c-bg)}
+.cmp tbody tr.is-best:hover{background:color-mix(in srgb, var(--c-surface-raised) 35%, var(--c-bg))}
+}
+@media (min-width:64em){
+.cmp thead th:nth-child(1){width:25%}
+.cmp thead th:nth-child(2){width:10%}
+.cmp thead th:nth-child(3){width:10%}
+.cmp thead th:nth-child(4){width:12%}
+.cmp thead th:nth-child(5){width:15%}
+.cmp thead th:nth-child(6){width:16%}
+.cmp thead th:nth-child(7){width:12%}
+}
+
+.rate-sum ul.bars{display:grid;gap:var(--space-2);max-width:var(--measure)}
+.bars li{display:grid;grid-template-columns:3rem minmax(0,1fr) 4rem;align-items:center;gap:var(--space-3);font-size:var(--text-sm);line-height:var(--leading-ui);font-variant-numeric:tabular-nums}
+.bars .bl{color:var(--c-muted)}
+.bars .bt{display:block;height:var(--space-2);border-radius:var(--radius-pill);background:var(--c-table-line);overflow:hidden}
+.bars .bt span{display:block;height:100%;border-radius:var(--radius-pill);background:var(--c-ink)}
+.bars .bv{font-weight:var(--weight-emphasize);text-align:right}
+/* note lines (parity with the live renderer's pbar pass, 2026-12-28, kept LAST so it
+   outranks the equal-specificity rules above): every visible running-text note line carries
+   --text-sm (14px, 0.875rem) at EVERY width — a source line, a disclosure or a method note is
+   running text, never a label. Chips, rates, kickers and the inline stamp label stay
+   --text-xs; p.stamp is the standalone note paragraph, not the stamp. */
+p.stamp{font-size:var(--text-sm)}
+.callout .src{font-size:var(--text-sm)}
+.disclosure{font-size:var(--text-sm)}
+.cta-row .src-note{font-size:var(--text-sm)}
+.cmp-foot{font-size:var(--text-sm)}
+
+/* route FAQ + related-routes (travel-finish step 1 coverage): one marker per
+   FAQ row, 44px tap area, dividers; the related block gets heading space. */
+.faq{border-bottom:1px solid var(--c-border-subtle)}
+.faq .faq-item{border-top:1px solid var(--c-border-subtle)}
+.faq .faq-item:first-child{border-top:0}
+.faq .faq-item > summary{display:flex;align-items:center;justify-content:space-between;gap:var(--space-4);min-height:var(--tap-min);padding-block:var(--space-4);color:var(--c-ink);cursor:pointer;list-style:none}
+.faq .faq-item > summary::-webkit-details-marker{display:none}
+.faq .faq-item > summary::marker{content:""}
+.sum-label{font-weight:var(--weight-announce)}
+.det-body{padding-block:0 var(--space-4);font-size:var(--text-sm);line-height:var(--leading-body);max-width:var(--measure)}
+.det-body p{margin:0}
+.related-routes{margin-top:var(--space-7)}
+.flight-link{margin-top:var(--space-7)}
+.flight-link .how{max-width:none}
+
+/* ===== route v2 (travel-integrate reviewer 6, 9, 10) ====================
+   Phone: no picture above the price; trip rows separated; the sticky bar is
+   ONE line (price + button, at most 76px); safety note lives in the page. */
+/* (travel-finish step 4: the sticky one-row shape lives in KIT_CSS; every
+   page with a bar — route, /ve-xe/, FUTA — renders the same one-row bar) */
+.cmp td.c-dep .in{display:inline-flex;flex-direction:column;align-items:flex-start;gap:0}
+.cmp td.c-dep .in b{font-size:var(--text-base)}
+.cmp td.c-dur .in b{font-weight:var(--weight-read);color:var(--c-muted)}
+.cmp td.c-rate .in b{margin-left:0.15rem}
+/* phone: the seat phrase gets its own line under the fare, never under the
+   round button; unknown seats render nothing */
+.cmp td.c-seats .in.seats{white-space:nowrap}
+@media (max-width:47.99em){
+.cmp tbody tr{grid-template-columns:auto auto minmax(0,1fr) auto}
+.cmp td.c-seats{grid-column:1 / 4;grid-row:auto}
+.cmp td.c-seats .k{display:none}
+}
+.more-trips{border-top:1px solid var(--c-table-line)}
+.more-trips summary{display:flex;align-items:center;justify-content:space-between;gap:var(--space-3);min-height:var(--tap-min);padding:var(--space-3) var(--space-4);cursor:pointer;list-style:none;font-family:var(--font-display);font-weight:var(--weight-emphasize);color:var(--c-ink)}
+.more-trips summary::-webkit-details-marker{display:none}
+.more-trips summary::marker{content:""}
+.more-trips summary::after{content:'';flex:none;width:0.5em;height:0.5em;border-right:2px solid var(--c-muted);border-bottom:2px solid var(--c-muted);transform:rotate(45deg)}
+.more-trips[open] summary::after{transform:rotate(225deg)}
+.more-trips table{table-layout:fixed}
+@media (min-width:48em){
+.cmp td.c-dep .in{flex-direction:row;gap:var(--space-1)}
+.cmp td.c-dur .in b{font-weight:var(--weight-emphasize);color:var(--c-ink)}
+/* 768 squeeze: the seat sentence is compact ("Còn 33 chỗ" / "Chỉ còn 4 chỗ")
+   and the rating count hides ("★ 4,6"), both return at 64em where the columns
+   re-split wider — fixed layout never lets nowrap text collide */
+.cmp td.c-seats .w{display:none}
+.cmp td.c-rate .rc{display:none}
+.cmp th,.cmp td{padding-right:var(--space-3)}
+}
+@media (min-width:64em){
+.cmp td.c-seats .w{display:inline}
+.cmp td.c-rate .rc{display:inline}
+}
+.sb-note{font-size:var(--text-sm)}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Vé Tết 2027 Sài Gòn – Quy Nhơn: từ 685.000đ","datePublished":"2026-12-29","description":"20 chuyến đầu trên Vexere, 11 nhà xe, tuyến Sài Gòn – Quy Nhơn, giá từ 685.000đ, Giá đổi theo ngày đi; kiểm tra lại khi đặt.","inLanguage":"vi","mainEntityOfPage":"https://vtm-booking.com/ve-xe-tet-sai-gon-di-quy-nhon/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://vtm-booking.com/"},{"@type":"ListItem","position":2,"name":"Vé xe khách","item":"https://vtm-booking.com/ve-xe/"},{"@type":"ListItem","position":3,"name":"Sài Gòn – Quy Nhơn","item":"https://vtm-booking.com/ve-xe-tet-sai-gon-di-quy-nhon/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Xe Sài Gòn đi Quy Nhơn giá bao nhiêu?","acceptedAnswer":{"@type":"Answer","text":"Giá thấp nhất trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027 là 685.000đ của Happy Travel Bus, chuyến 20:56. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."}},{"@type":"Question","name":"Xe Sài Gòn đi Quy Nhơn đi bao lâu?","acceptedAnswer":{"@type":"Answer","text":"Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027: chuyến nhanh nhất chạy khoảng 10 giờ, chậm nhất khoảng 13 giờ."}},{"@type":"Question","name":"Chuyến xe Sài Gòn đi Quy Nhơn sớm nhất lúc mấy giờ?","acceptedAnswer":{"@type":"Answer","text":"Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027, chuyến sớm nhất khởi hành 07:00 của Nguyên Khang Limousine."}},{"@type":"Question","name":"Tuyến này có những nhà xe nào?","acceptedAnswer":{"@type":"Answer","text":"Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027 có 11 nhà xe, ví dụ Happy Travel Bus, Nhật Dương - Bình Minh Bus, Tài Phát Limousine."}},{"@type":"Question","name":"Đặt vé Sài Gòn đi Quy Nhơn ở đâu?","acceptedAnswer":{"@type":"Answer","text":"Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 22:47 ngày 29/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."}}]}</script>
+</head>
+<body class="has-bar t-travel-kit">
+<a class="skip" href="#content">Tới nội dung chính</a>
+<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol><symbol id="i-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></symbol><symbol id="i-chev-r" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></symbol><symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v4M16 3v4M3.5 10.5h17"/><rect x="3.5" y="5" width="17" height="15" rx="2"/></symbol><symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol><symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.5 5.5L20 9.3l-4 4 1 5.7-5-2.8-5 2.8 1-5.7-4-4 5.5-.8Z"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol><symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6Z"/><path d="M9 12l2 2 4-4"/></symbol><symbol id="i-ticket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4Z"/><path d="M14 6.5v11" stroke-dasharray="0.1 3.3"/></symbol><symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol><symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5Z"/><path d="M4 20.5V5.5M9 8h7"/></symbol><symbol id="i-chip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol><symbol id="i-server" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="7" rx="2"/><rect x="4" y="13" width="16" height="7" rx="2"/><path d="M8 7.5h.01M8 16.5h.01"/></symbol><symbol id="i-reply" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7 4 12l5 5"/><path d="M4 12h9a7 7 0 0 1 7 7"/></symbol><symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5M12 8h.01"/></symbol><symbol id="i-bus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="13" rx="2"/><path d="M4 11h16M8 4v7M16 4v7"/><circle cx="8" cy="19" r="1.5"/><circle cx="16" cy="19" r="1.5"/></symbol><symbol id="i-route" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.5 6H14a4 4 0 0 1 0 8h-4a4 4 0 0 0 0 8h5.5"/></symbol><symbol id="i-star-f" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.8l2.7 5.7 6.2.8-4.6 4.3 1.2 6.1L12 16.8l-5.5 2.9 1.2-6.1L3.1 9.3l6.2-.8Z"/></symbol><symbol id="i-plane" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 13.5 3 11V9l7.5 1 4-5.5a1.6 1.6 0 0 1 3 1l-2 6 5 3.5v1.5l-5.5-1-2 5h-1.5l.5-5-3.5-.5Z"/></symbol><symbol id="i-bed" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-8m0 4h18v4m0-4v-2a2 2 0 0 0-2-2h-9v4"/><path d="M7 10.5a1.5 1.5 0 1 0 0-.01"/></symbol><symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/></symbol></svg>
+<header class="site-header"><div class="wrap head-row"><a class="brand" href="../" rel="home"><span class="brand-mark"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-ticket"/></svg></span><span class="brand-name">VTM Booking</span></a><nav class="site-nav" aria-label="Điều hướng chính"><ul><li><a class="nav-link" href="../">Trang chủ</a></li><li><a class="nav-link" href="../ve-xe/" aria-current="page">Vé xe khách</a></li><li><a class="nav-link" href="../ve-xe-tet-2027/">Vé xe Tết 2027</a></li><li><a class="nav-link" href="../ho-tro/">Hỗ trợ</a></li></ul></nav><a class="nav-quick" href="../ve-xe/"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-ticket"/></svg>Đặt vé xe</a><details class="menu"><summary class="menu-btn" aria-label="Mở menu"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg><span class="vh">Menu</span></summary><div class="menu-sheet"><ul><li><a class="nav-link" href="../">Trang chủ</a></li><li><a class="nav-link" href="../ve-xe/" aria-current="page">Vé xe khách</a></li><li><a class="nav-link" href="../ve-xe-tet-2027/">Vé xe Tết 2027</a></li><li><a class="nav-link" href="../ho-tro/">Hỗ trợ</a></li></ul></div></details></div></header>
+<nav class="crumbs" aria-label="Breadcrumb"><ol class="crumbs-inner"><li class="root"><a href="../">Trang chủ</a><svg class="crumb-sep" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></li><li><a href="../ve-xe/">Vé xe khách</a><svg class="crumb-sep" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></li><li><span class="crumb-current" aria-current="page">Sài Gòn – Quy Nhơn</span></li></ol></nav>
+<main id="content" class="wrap">
+<section class="aeo-answer" data-answer-date="2026-12-29" aria-labelledby="bai-h">
+<div class="hero-copy">
+<h1 id="bai-h">Vé Tết 2027 Sài Gòn – Quy Nhơn: từ <span class="fp">685.000đ</span></h1>
+<span class="stamp-live"><span class="live" aria-hidden="true"></span>Giá lấy lúc 22:47 ngày 29/12/2026</span>
+<p class="conclusion">Rẻ nhất hiện tại là Happy Travel Bus, chuyến 20:56, 685.000đ.</p>
+<div class="cta-row">
+<p><a class="btn btn-accent" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&amp;sub1=ve-xe-tet-sai-gon-di-quy-nhon&amp;sub2=cta&amp;utm_source=growup-site&amp;utm_medium=affiliate&amp;utm_campaign=vexere-web&amp;utm_content=ve-xe-tet-sai-gon-di-quy-nhon&amp;url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-quy-nhon-binh-dinh-129t2681.html%3Fdate%3D02-02-2027" rel="sponsored nofollow noopener" target="_blank"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-ticket"/></svg>Xem chỗ trống trên Vexere</a></p>
+<p class="src-note">Giá cho ngày đi 02/02/2027; kiểm tra lại chỗ và giá ở bước đặt. Không chuyển khoản cho tài khoản cá nhân.</p>
+</div>
+</div>
+</section>
+<section class="sec" id="so-sanh" aria-labelledby="ss-h" style="margin-top:0">
+<div class="cmp">
+<p class="cmp-cap" id="ss-h"><span>20 chuyến đầu trên Vexere</span><span class="k">Xếp theo giá tăng dần · giá lấy lúc 22:47 ngày 29/12/2026</span></p>
+<table>
+<caption class="vh">So sánh 20 chuyến đầu trên Vexere cho Sài Gòn – Quy Nhơn, ngày đi 02/02/2027: nhà xe, giờ khởi hành, thời gian chạy, đánh giá, ghế trống và giá từng chuyến, lấy lúc 22:47 ngày 29/12/2026</caption>
+<thead><tr><th scope="col">Nhà xe</th><th scope="col">Khởi hành</th><th scope="col">Thời gian chạy</th><th scope="col">Đánh giá</th><th scope="col">Ghế trống</th><th scope="col">Giá từ</th><th scope="col">Đặt</th></tr></thead>
+<tbody><tr class="is-best">
+<th scope="row" class="c-op"><span class="op-in"><svg class="mark " viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="1" y="1" width="38" height="38" rx="10" stroke-width="1"/><text x="20" y="25.5" text-anchor="middle">HT</text></svg><span class="t"><span class="n">Happy Travel Bus</span><span class="veh">Ghế ngồi 45 chỗ</span></span></span></th>
+<td class="c-dep"><span class="k">Khởi hành </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg><b>20:56</b></span></td>
+<td class="c-dur"><span class="k">Thời gian chạy </span><span class="in"><b>11h5m</b></span></td>
+<td class="c-rate"><span class="k">Đánh giá </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-star-f"/></svg><b>4,7</b> <span class="rc">(259)</span></span></td>
+<td class="c-seats"><span class="k">Ghế </span><span class="in seats"><span class="w">Còn </span>45 chỗ<span class="w"> trống</span></span></td>
+<td class="c-fare"><span class="k">Giá </span><span class="fare-in"><span class="fp">685.000đ</span><span class="list"><s>735.000đ</s> -7%</span></span></td>
+<td class="c-book"><a class="btn btn-sm" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&amp;sub1=ve-xe-tet-sai-gon-di-quy-nhon&amp;sub2=cmp&amp;utm_source=growup-site&amp;utm_medium=affiliate&amp;utm_campaign=vexere-web&amp;utm_content=ve-xe-tet-sai-gon-di-quy-nhon&amp;url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-quy-nhon-binh-dinh-129t2681.html%3Fdate%3D02-02-2027" rel="sponsored nofollow noopener" target="_blank">Đặt</a></td>
+</tr>
+<tr>
+<th scope="row" class="c-op"><span class="op-in"><svg class="mark mark-ink" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="1" y="1" width="38" height="38" rx="10" stroke-width="1"/><text x="20" y="25.5" text-anchor="middle">HT</text></svg><span class="t"><span class="n">Happy Travel Bus</span><span class="veh">Ghế ngồi 45 chỗ</span></span></span></th>
+<td class="c-dep"><span class="k">Khởi hành </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg><b>21:00</b></span></td>
+<td class="c-dur"><span class="k">Thời gian chạy </span><span class="in"><b>10h35m</b></span></td>
+<td class="c-rate"><span class="k">Đánh giá </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-star-f"/></svg><b>4,7</b> <span class="rc">(259)</span></span></td>
+<td class="c-seats"><span class="k">Ghế </span><span class="in seats"><span class="w">Còn </span>25 chỗ<span class="w"> trống</span></span></td>
+<td class="c-fare"><span class="k">Giá </span><span class="fare-in"><span class="fp">685.000đ</span><span class="list"><s>735.000đ</s> -7%</span></span></td>
+<td class="c-book"><a class="btn btn-sm" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&amp;sub1=ve-xe-tet-sai-gon-di-quy-nhon&amp;sub2=cmp&amp;utm_source=growup-site&amp;utm_medium=affiliate&amp;utm_campaign=vexere-web&amp;utm_content=ve-xe-tet-sai-gon-di-quy-nhon&amp;url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-quy-nhon-binh-dinh-129t2681.html%3Fdate%3D02-02-2027" rel="sponsored nofollow noopener" target="_blank">Đặt</a></td>
+</tr>
+<tr>
+<th scope="row" class="c-op"><span class="op-in"><svg class="mark mark-line" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="1" y="1" width="38" height="38" rx="10" stroke-width="1"/><text x="20" y="25.5" text-anchor="middle">MH</text></svg><span class="t"><span class="n">Mạnh Hùng</span><span class="veh">Giường nằm 4x chỗ</span></span></span></th>
+<td class="c-dep"><span class="k">Khởi hành </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg><b>14:00</b></span></td>
+<td class="c-dur"><span class="k">Thời gian chạy </span><span class="in"><b>10h40m</b></span></td>
+<td class="c-rate"><span class="k">Đánh giá </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-star-f"/></svg><b>3,8</b> <span class="rc">(431)</span></span></td>
+<td class="c-seats"><span class="k">Ghế </span><span class="in seats"><span class="w">Còn </span>5 chỗ<span class="w"> trống</span></span></td>
+<td class="c-fare"><span class="k">Giá </span><span class="fare-in"><span class="fp">770.000đ</span></span></td>
+<td class="c-book"><a class="btn btn-sm" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&amp;sub1=ve-xe-tet-sai-gon-di-quy-nhon&amp;sub2=cmp&amp;utm_source=growup-site&amp;utm_medium=affiliate&amp;utm_campaign=vexere-web&amp;utm_content=ve-xe-tet-sai-gon-di-quy-nhon&amp;url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-quy-nhon-binh-dinh-129t2681.html%3Fdate%3D02-02-2027" rel="sponsored nofollow noopener" target="_blank">Đặt</a></td>
+</tr>
+<tr>
+<th scope="row" class="c-op"><span class="op-in"><svg class="mark " viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="1" y="1" width="38" height="38" rx="10" stroke-width="1"/><text x="20" y="25.5" text-anchor="middle">MH</text></svg><span class="t"><span class="n">Mạnh Hùng</span><span class="veh">Giường nằm 4x chỗ</span></span></span></th>
+<td class="c-dep"><span class="k">Khởi hành </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg><b>14:02</b></span></td>
+<td class="c-dur"><span class="k">Thời gian chạy </span><span class="in"><b>10h40m</b></span></td>
+<td class="c-rate"><span class="k">Đánh giá </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-star-f"/></svg><b>3,8</b> <span class="rc">(431)</span></span></td>
+<td class="c-seats"><span class="k">Ghế </span><span class="in seats">Chỉ còn 3 chỗ</span></td>
+<td class="c-fare"><span class="k">Giá </span><span class="fare-in"><span class="fp">770.000đ</span></span></td>
+<td class="c-book"><a class="btn btn-sm" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&amp;sub1=ve-xe-tet-sai-gon-di-quy-nhon&amp;sub2=cmp&amp;utm_source=growup-site&amp;utm_medium=affiliate&amp;utm_campaign=vexere-web&amp;utm_content=ve-xe-tet-sai-gon-di-quy-nhon&amp;url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-quy-nhon-binh-dinh-129t2681.html%3Fdate%3D02-02-2027" rel="sponsored nofollow noopener" target="_blank">Đặt</a></td>
+</tr>
+<tr>
+<th scope="row" class="c-op"><span class="op-in"><svg class="mark mark-ink" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="1" y="1" width="38" height="38" rx="10" stroke-width="1"/><text x="20" y="25.5" text-anchor="middle">NK</text></svg><span class="t"><span class="n">Nguyên Khang Limousine</span><span class="veh">Giường nằm 40 chỗ</span></span></span></th>
+<td class="c-dep"><span class="k">Khởi hành </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg><b>07:00</b></span></td>
+<td class="c-dur"><span class="k">Thời gian chạy </span><span class="in"><b>10h30m</b></span></td>
+<td class="c-rate"><span class="k">Đánh giá </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-star-f"/></svg><b>4,9</b> <span class="rc">(28)</span></span></td>
+<td class="c-seats"><span class="k">Ghế </span><span class="in seats"><span class="w">Còn </span>16 chỗ<span class="w"> trống</span></span></td>
+<td class="c-fare"><span class="k">Giá </span><span class="fare-in"><span class="fp">800.000đ</span></span></td>
+<td class="c-book"><a class="btn btn-sm" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&amp;sub1=ve-xe-tet-sai-gon-di-quy-nhon&amp;sub2=cmp&amp;utm_source=growup-site&amp;utm_medium=affiliate&amp;utm_campaign=vexere-web&amp;utm_content=ve-xe-tet-sai-gon-di-quy-nhon&amp;url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-quy-nhon-binh-dinh-129t2681.html%3Fdate%3D02-02-2027" rel="sponsored nofollow noopener" target="_blank">Đặt</a></td>
+</tr>
+<tr>
+<th scope="row" class="c-op"><span class="op-in"><svg class="mark mark-line" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="1" y="1" width="38" height="38" rx="10" stroke-width="1"/><text x="20" y="25.5" text-anchor="middle">NK</text></svg><span class="t"><span class="n">Nguyên Khang Limousine</span><span class="veh">Giường nằm 40 chỗ</span></span></span></th>
+<td class="c-dep"><span class="k">Khởi hành </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg><b>13:30</b></span></td>
+<td class="c-dur"><span class="k">Thời gian chạy </span><span class="in"><b>10h30m</b></span></td>
+<td class="c-rate"><span class="k">Đánh giá </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-star-f"/></svg><b>4,9</b> <span class="rc">(28)</span></span></td>
+<td class="c-seats"><span class="k">Ghế </span><span class="in seats"><span class="w">Còn </span>14 chỗ<span class="w"> trống</span></span></td>
+<td class="c-fare"><span class="k">Giá </span><span class="fare-in"><span class="fp">800.000đ</span></span></td>
+<td class="c-book"><a class="btn btn-sm" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&amp;sub1=ve-xe-tet-sai-gon-di-quy-nhon&amp;sub2=cmp&amp;utm_source=growup-site&amp;utm_medium=affiliate&amp;utm_campaign=vexere-web&amp;utm_content=ve-xe-tet-sai-gon-di-quy-nhon&amp;url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-quy-nhon-binh-dinh-129t2681.html%3Fdate%3D02-02-2027" rel="sponsored nofollow noopener" target="_blank">Đặt</a></td>
+</tr>
+<tr>
+<th scope="row" class="c-op"><span class="op-in"><svg class="mark " viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="1" y="1" width="38" height="38" rx="10" stroke-width="1"/><text x="20" y="25.5" text-anchor="middle">KT</text></svg><span class="t"><span class="n">Khang Thịnh</span><span class="veh">Giường nằm 4x chỗ</span></span></span></th>
+<td class="c-dep"><span class="k">Khởi hành </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg><b>20:30</b></span></td>
+<td class="c-dur"><span class="k">Thời gian chạy </span><span class="in"><b>13h</b></span></td>
+<td class="c-rate"><span class="k">Đánh giá </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-star-f"/></svg><b>4,6</b> <span class="rc">(2.500)</span></span></td>
+<td class="c-seats"><span class="k">Ghế </span><span class="in seats"><span class="w">Còn </span>31 chỗ<span class="w"> trống</span></span></td>
+<td class="c-fare"><span class="k">Giá </span><span class="fare-in"><span class="fp">1.000.000đ</span></span></td>
+<td class="c-book"><a class="btn btn-sm" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&amp;sub1=ve-xe-tet-sai-gon-di-quy-nhon&amp;sub2=cmp&amp;utm_source=growup-site&amp;utm_medium=affiliate&amp;utm_campaign=vexere-web&amp;utm_content=ve-xe-tet-sai-gon-di-quy-nhon&amp;url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-quy-nhon-binh-dinh-129t2681.html%3Fdate%3D02-02-2027" rel="sponsored nofollow noopener" target="_blank">Đặt</a></td>
+</tr>
+<tr>
+<th scope="row" class="c-op"><span class="op-in"><svg class="mark mark-ink" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="1" y="1" width="38" height="38" rx="10" stroke-width="1"/><text x="20" y="25.5" text-anchor="middle">KT</text></svg><span class="t"><span class="n">Khang Thịnh</span><span class="veh">Giường nằm 4x chỗ</span></span></span></th>
+<td class="c-dep"><span class="k">Khởi hành </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg><b>20:30</b></span></td>
+<td class="c-dur"><span class="k">Thời gian chạy </span><span class="in"><b>10h</b></span></td>
+<td class="c-rate"><span class="k">Đánh giá </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-star-f"/></svg><b>4,6</b> <span class="rc">(2.500)</span></span></td>
+<td class="c-seats"><span class="k">Ghế </span><span class="in seats"><span class="w">Còn </span>35 chỗ<span class="w"> trống</span></span></td>
+<td class="c-fare"><span class="k">Giá </span><span class="fare-in"><span class="fp">1.000.000đ</span></span></td>
+<td class="c-book"><a class="btn btn-sm" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&amp;sub1=ve-xe-tet-sai-gon-di-quy-nhon&amp;sub2=cmp&amp;utm_source=growup-site&amp;utm_medium=affiliate&amp;utm_campaign=vexere-web&amp;utm_content=ve-xe-tet-sai-gon-di-quy-nhon&amp;url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-quy-nhon-binh-dinh-129t2681.html%3Fdate%3D02-02-2027" rel="sponsored nofollow noopener" target="_blank">Đặt</a></td>
+</tr></tbody>
+</table>
+<details class="more-trips">
+<summary><span class="sum-label">Xem thêm 12 chuyến</span></summary>
+<table>
+<tbody><tr>
+<th scope="row" class="c-op"><span class="op-in"><svg class="mark mark-line" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="1" y="1" width="38" height="38" rx="10" stroke-width="1"/><text x="20" y="25.5" text-anchor="middle">QP</text></svg><span class="t"><span class="n">Quốc Phong Limousine</span><span class="veh">Limousine 24 phòng</span></span></span></th>
+<td class="c-dep"><span class="k">Khởi hành </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg><b>16:45</b></span></td>
+<td class="c-dur"><span class="k">Thời gian chạy </span><span class="in"><b>11h</b></span></td>
+<td class="c-rate"><span class="k">Đánh giá </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-star-f"/></svg><b>4,9</b> <span class="rc">(48)</span></span></td>
+<td class="c-seats"><span class="k">Ghế </span><span class="in seats">Chỉ còn 2 chỗ</span></td>
+<td class="c-fare"><span class="k">Giá </span><span class="fare-in"><span class="fp">1.450.000đ</span></span></td>
+<td class="c-book"><a class="btn btn-sm" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&amp;sub1=ve-xe-tet-sai-gon-di-quy-nhon&amp;sub2=cmp&amp;utm_source=growup-site&amp;utm_medium=affiliate&amp;utm_campaign=vexere-web&amp;utm_content=ve-xe-tet-sai-gon-di-quy-nhon&amp;url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-quy-nhon-binh-dinh-129t2681.html%3Fdate%3D02-02-2027" rel="sponsored nofollow noopener" target="_blank">Đặt</a></td>
+</tr>
+<tr>
+<th scope="row" class="c-op"><span class="op-in"><svg class="mark " viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="1" y="1" width="38" height="38" rx="10" stroke-width="1"/><text x="20" y="25.5" text-anchor="middle">TM</text></svg><span class="t"><span class="n">Thảo Mạnh Hùng</span><span class="veh">Limousine 22 Phòng Đơn</span></span></span></th>
+<td class="c-dep"><span class="k">Khởi hành </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg><b>19:01</b></span></td>
+<td class="c-dur"><span class="k">Thời gian chạy </span><span class="in"><b>10h20m</b></span></td>
+<td class="c-rate"><span class="k">Đánh giá </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-star-f"/></svg><b>4,1</b> <span class="rc">(388)</span></span></td>
+<td class="c-seats"><span class="k">Ghế </span><span class="in seats"><span class="w">Còn </span>18 chỗ<span class="w"> trống</span></span></td>
+<td class="c-fare"><span class="k">Giá </span><span class="fare-in"><span class="fp">1.450.000đ</span></span></td>
+<td class="c-book"><a class="btn btn-sm" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&amp;sub1=ve-xe-tet-sai-gon-di-quy-nhon&amp;sub2=cmp&amp;utm_source=growup-site&amp;utm_medium=affiliate&amp;utm_campaign=vexere-web&amp;utm_content=ve-xe-tet-sai-gon-di-quy-nhon&amp;url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-quy-nhon-binh-dinh-129t2681.html%3Fdate%3D02-02-2027" rel="sponsored nofollow noopener" target="_blank">Đặt</a></td>
+</tr>
+<tr>
+<th scope="row" class="c-op"><span class="op-in"><svg class="mark mark-ink" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="1" y="1" width="38" height="38" rx="10" stroke-width="1"/><text x="20" y="25.5" text-anchor="middle">QP</text></svg><span class="t"><span class="n">Quốc Phong Limousine</span><span class="veh">Limousine 24 phòng</span></span></span></th>
+<td class="c-dep"><span class="k">Khởi hành </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg><b>09:45</b></span></td>
+<td class="c-dur"><span class="k">Thời gian chạy </span><span class="in"><b>11h</b></span></td>
+<td class="c-rate"><span class="k">Đánh giá </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-star-f"/></svg><b>4,9</b> <span class="rc">(48)</span></span></td>
+<td class="c-seats"><span class="k">Ghế </span><span class="in seats"><span class="w">Còn </span>12 chỗ<span class="w"> trống</span></span></td>
+<td class="c-fare"><span class="k">Giá </span><span class="fare-in"><span class="fp">1.450.000đ</span></span></td>
+<td class="c-book"><a class="btn btn-sm" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&amp;sub1=ve-xe-tet-sai-gon-di-quy-nhon&amp;sub2=cmp&amp;utm_source=growup-site&amp;utm_medium=affiliate&amp;utm_campaign=vexere-web&amp;utm_content=ve-xe-tet-sai-gon-di-quy-nhon&amp;url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-quy-nhon-binh-dinh-129t2681.html%3Fdate%3D02-02-2027" rel="sponsored nofollow noopener" target="_blank">Đặt</a></td>
+</tr>
+<tr>
+<th scope="row" class="c-op"><span class="op-in"><svg class="mark mark-line" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="1" y="1" width="38" height="38" rx="10" stroke-width="1"/><text x="20" y="25.5" text-anchor="middle">TM</text></svg><span class="t"><span class="n">Thảo Mạnh Hùng</span><span class="veh">Limousine 22 Phòng Đơn</span></span></span></th>
+<td class="c-dep"><span class="k">Khởi hành </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg><b>17:01</b></span></td>
+<td class="c-dur"><span class="k">Thời gian chạy </span><span class="in"><b>12h20m</b></span></td>
+<td class="c-rate"><span class="k">Đánh giá </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-star-f"/></svg><b>4,1</b> <span class="rc">(388)</span></span></td>
+<td class="c-seats"><span class="k">Ghế </span><span class="in seats"><span class="w">Còn </span>18 chỗ<span class="w"> trống</span></span></td>
+<td class="c-fare"><span class="k">Giá </span><span class="fare-in"><span class="fp">1.450.000đ</span></span></td>
+<td class="c-book"><a class="btn btn-sm" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&amp;sub1=ve-xe-tet-sai-gon-di-quy-nhon&amp;sub2=cmp&amp;utm_source=growup-site&amp;utm_medium=affiliate&amp;utm_campaign=vexere-web&amp;utm_content=ve-xe-tet-sai-gon-di-quy-nhon&amp;url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-quy-nhon-binh-dinh-129t2681.html%3Fdate%3D02-02-2027" rel="sponsored nofollow noopener" target="_blank">Đặt</a></td>
+</tr>
+<tr>
+<th scope="row" class="c-op"><span class="op-in"><svg class="mark " viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="1" y="1" width="38" height="38" rx="10" stroke-width="1"/><text x="20" y="25.5" text-anchor="middle">TT</text></svg><span class="t"><span class="n">Trọng Thủy Limousine</span><span class="veh">Limousine 24 phòng Đôi</span></span></span></th>
+<td class="c-dep"><span class="k">Khởi hành </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg><b>20:30</b></span></td>
+<td class="c-dur"><span class="k">Thời gian chạy </span><span class="in"><b>10h30m</b></span></td>
+<td class="c-rate"><span class="k">Đánh giá </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-star-f"/></svg><b>4,9</b> <span class="rc">(1.930)</span></span></td>
+<td class="c-seats"><span class="k">Ghế </span><span class="in seats"><span class="w">Còn </span>8 chỗ<span class="w"> trống</span></span></td>
+<td class="c-fare"><span class="k">Giá </span><span class="fare-in"><span class="fp">1.900.000đ</span></span></td>
+<td class="c-book"><a class="btn btn-sm" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&amp;sub1=ve-xe-tet-sai-gon-di-quy-nhon&amp;sub2=cmp&amp;utm_source=growup-site&amp;utm_medium=affiliate&amp;utm_campaign=vexere-web&amp;utm_content=ve-xe-tet-sai-gon-di-quy-nhon&amp;url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-quy-nhon-binh-dinh-129t2681.html%3Fdate%3D02-02-2027" rel="sponsored nofollow noopener" target="_blank">Đặt</a></td>
+</tr>
+<tr>
+<th scope="row" class="c-op"><span class="op-in"><svg class="mark mark-ink" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="1" y="1" width="38" height="38" rx="10" stroke-width="1"/><text x="20" y="25.5" text-anchor="middle">TT</text></svg><span class="t"><span class="n">Trọng Thủy Limousine</span><span class="veh">Limousine 24 phòng Đôi</span></span></span></th>
+<td class="c-dep"><span class="k">Khởi hành </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg><b>19:00</b></span></td>
+<td class="c-dur"><span class="k">Thời gian chạy </span><span class="in"><b>10h30m</b></span></td>
+<td class="c-rate"><span class="k">Đánh giá </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-star-f"/></svg><b>4,9</b> <span class="rc">(1.930)</span></span></td>
+<td class="c-seats"><span class="k">Ghế </span><span class="in seats"><span class="w">Còn </span>11 chỗ<span class="w"> trống</span></span></td>
+<td class="c-fare"><span class="k">Giá </span><span class="fare-in"><span class="fp">1.900.000đ</span></span></td>
+<td class="c-book"><a class="btn btn-sm" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&amp;sub1=ve-xe-tet-sai-gon-di-quy-nhon&amp;sub2=cmp&amp;utm_source=growup-site&amp;utm_medium=affiliate&amp;utm_campaign=vexere-web&amp;utm_content=ve-xe-tet-sai-gon-di-quy-nhon&amp;url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-quy-nhon-binh-dinh-129t2681.html%3Fdate%3D02-02-2027" rel="sponsored nofollow noopener" target="_blank">Đặt</a></td>
+</tr>
+<tr>
+<th scope="row" class="c-op"><span class="op-in"><svg class="mark mark-line" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="1" y="1" width="38" height="38" rx="10" stroke-width="1"/><text x="20" y="25.5" text-anchor="middle">TP</text></svg><span class="t"><span class="n">Tài Phát Limousine</span><span class="veh">Limousine 24 Phòng Đôi</span></span></span></th>
+<td class="c-dep"><span class="k">Khởi hành </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg><b>18:05</b></span></td>
+<td class="c-dur"><span class="k">Thời gian chạy </span><span class="in"><b>10h10m</b></span></td>
+<td class="c-rate"><span class="k">Đánh giá </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-star-f"/></svg><b>5</b> <span class="rc">(2.056)</span></span></td>
+<td class="c-seats"><span class="k">Ghế </span><span class="in seats"><span class="w">Còn </span>10 chỗ<span class="w"> trống</span></span></td>
+<td class="c-fare"><span class="k">Giá </span><span class="fare-in"><span class="fp">2.000.000đ</span></span></td>
+<td class="c-book"><a class="btn btn-sm" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&amp;sub1=ve-xe-tet-sai-gon-di-quy-nhon&amp;sub2=cmp&amp;utm_source=growup-site&amp;utm_medium=affiliate&amp;utm_campaign=vexere-web&amp;utm_content=ve-xe-tet-sai-gon-di-quy-nhon&amp;url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-quy-nhon-binh-dinh-129t2681.html%3Fdate%3D02-02-2027" rel="sponsored nofollow noopener" target="_blank">Đặt</a></td>
+</tr>
+<tr>
+<th scope="row" class="c-op"><span class="op-in"><svg class="mark " viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="1" y="1" width="38" height="38" rx="10" stroke-width="1"/><text x="20" y="25.5" text-anchor="middle">TP</text></svg><span class="t"><span class="n">Tài Phát Limousine</span><span class="veh">Limousine 24 Phòng Đôi</span></span></span></th>
+<td class="c-dep"><span class="k">Khởi hành </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg><b>16:00</b></span></td>
+<td class="c-dur"><span class="k">Thời gian chạy </span><span class="in"><b>11h45m</b></span></td>
+<td class="c-rate"><span class="k">Đánh giá </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-star-f"/></svg><b>5</b> <span class="rc">(2.056)</span></span></td>
+<td class="c-seats"><span class="k">Ghế </span><span class="in seats"><span class="w">Còn </span>6 chỗ<span class="w"> trống</span></span></td>
+<td class="c-fare"><span class="k">Giá </span><span class="fare-in"><span class="fp">2.100.000đ</span></span></td>
+<td class="c-book"><a class="btn btn-sm" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&amp;sub1=ve-xe-tet-sai-gon-di-quy-nhon&amp;sub2=cmp&amp;utm_source=growup-site&amp;utm_medium=affiliate&amp;utm_campaign=vexere-web&amp;utm_content=ve-xe-tet-sai-gon-di-quy-nhon&amp;url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-quy-nhon-binh-dinh-129t2681.html%3Fdate%3D02-02-2027" rel="sponsored nofollow noopener" target="_blank">Đặt</a></td>
+</tr>
+<tr>
+<th scope="row" class="c-op"><span class="op-in"><svg class="mark mark-ink" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="1" y="1" width="38" height="38" rx="10" stroke-width="1"/><text x="20" y="25.5" text-anchor="middle">TP</text></svg><span class="t"><span class="n">Tín Phát Limousine</span><span class="veh">Limousine 24 Phòng</span></span></span></th>
+<td class="c-dep"><span class="k">Khởi hành </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg><b>08:05</b></span></td>
+<td class="c-dur"><span class="k">Thời gian chạy </span><span class="in"><b>10h15m</b></span></td>
+<td class="c-rate"><span class="k">Đánh giá </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-star-f"/></svg><b>5</b> <span class="rc">(150)</span></span></td>
+<td class="c-seats"><span class="k">Ghế </span><span class="in seats"><span class="w">Còn </span>12 chỗ<span class="w"> trống</span></span></td>
+<td class="c-fare"><span class="k">Giá </span><span class="fare-in"><span class="fp">2.100.000đ</span></span></td>
+<td class="c-book"><a class="btn btn-sm" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&amp;sub1=ve-xe-tet-sai-gon-di-quy-nhon&amp;sub2=cmp&amp;utm_source=growup-site&amp;utm_medium=affiliate&amp;utm_campaign=vexere-web&amp;utm_content=ve-xe-tet-sai-gon-di-quy-nhon&amp;url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-quy-nhon-binh-dinh-129t2681.html%3Fdate%3D02-02-2027" rel="sponsored nofollow noopener" target="_blank">Đặt</a></td>
+</tr>
+<tr>
+<th scope="row" class="c-op"><span class="op-in"><svg class="mark mark-line" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="1" y="1" width="38" height="38" rx="10" stroke-width="1"/><text x="20" y="25.5" text-anchor="middle">TP</text></svg><span class="t"><span class="n">Tín Phát Limousine</span><span class="veh">Limousine 24 Phòng</span></span></span></th>
+<td class="c-dep"><span class="k">Khởi hành </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg><b>08:06</b></span></td>
+<td class="c-dur"><span class="k">Thời gian chạy </span><span class="in"><b>10h15m</b></span></td>
+<td class="c-rate"><span class="k">Đánh giá </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-star-f"/></svg><b>5</b> <span class="rc">(150)</span></span></td>
+<td class="c-seats"><span class="k">Ghế </span><span class="in seats"><span class="w">Còn </span>11 chỗ<span class="w"> trống</span></span></td>
+<td class="c-fare"><span class="k">Giá </span><span class="fare-in"><span class="fp">2.100.000đ</span></span></td>
+<td class="c-book"><a class="btn btn-sm" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&amp;sub1=ve-xe-tet-sai-gon-di-quy-nhon&amp;sub2=cmp&amp;utm_source=growup-site&amp;utm_medium=affiliate&amp;utm_campaign=vexere-web&amp;utm_content=ve-xe-tet-sai-gon-di-quy-nhon&amp;url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-quy-nhon-binh-dinh-129t2681.html%3Fdate%3D02-02-2027" rel="sponsored nofollow noopener" target="_blank">Đặt</a></td>
+</tr>
+<tr>
+<th scope="row" class="c-op"><span class="op-in"><svg class="mark " viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="1" y="1" width="38" height="38" rx="10" stroke-width="1"/><text x="20" y="25.5" text-anchor="middle">BM</text></svg><span class="t"><span class="n">Bình Minh Tải</span><span class="veh">Limousine 22 Phòng</span></span></span></th>
+<td class="c-dep"><span class="k">Khởi hành </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg><b>19:00</b></span></td>
+<td class="c-dur"><span class="k">Thời gian chạy </span><span class="in"><b>12h</b></span></td>
+<td class="c-rate"><span class="k">Đánh giá </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-star-f"/></svg><b>4,7</b> <span class="rc">(7.593)</span></span></td>
+<td class="c-seats"><span class="k">Ghế </span><span class="in seats"><span class="w">Còn </span>14 chỗ<span class="w"> trống</span></span></td>
+<td class="c-fare"><span class="k">Giá </span><span class="fare-in"><span class="fp">2.250.000đ</span></span></td>
+<td class="c-book"><a class="btn btn-sm" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&amp;sub1=ve-xe-tet-sai-gon-di-quy-nhon&amp;sub2=cmp&amp;utm_source=growup-site&amp;utm_medium=affiliate&amp;utm_campaign=vexere-web&amp;utm_content=ve-xe-tet-sai-gon-di-quy-nhon&amp;url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-quy-nhon-binh-dinh-129t2681.html%3Fdate%3D02-02-2027" rel="sponsored nofollow noopener" target="_blank">Đặt</a></td>
+</tr>
+<tr>
+<th scope="row" class="c-op"><span class="op-in"><svg class="mark mark-ink" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="1" y="1" width="38" height="38" rx="10" stroke-width="1"/><text x="20" y="25.5" text-anchor="middle">ND</text></svg><span class="t"><span class="n">Nhật Dương - Bình Minh Bus</span><span class="veh">Limousine 22 Phòng Đôi Luxury (WC)</span></span></span></th>
+<td class="c-dep"><span class="k">Khởi hành </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg><b>20:00</b></span></td>
+<td class="c-dur"><span class="k">Thời gian chạy </span><span class="in"><b>10h</b></span></td>
+<td class="c-rate"><span class="k">Đánh giá </span><span class="in"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-star-f"/></svg><b>4,9</b> <span class="rc">(9.929)</span></span></td>
+<td class="c-seats"><span class="k">Ghế </span><span class="in seats">Chỉ còn 1 chỗ</span></td>
+<td class="c-fare"><span class="k">Giá </span><span class="fare-in"><span class="fp">2.900.000đ</span></span></td>
+<td class="c-book"><a class="btn btn-sm" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&amp;sub1=ve-xe-tet-sai-gon-di-quy-nhon&amp;sub2=cmp&amp;utm_source=growup-site&amp;utm_medium=affiliate&amp;utm_campaign=vexere-web&amp;utm_content=ve-xe-tet-sai-gon-di-quy-nhon&amp;url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-quy-nhon-binh-dinh-129t2681.html%3Fdate%3D02-02-2027" rel="sponsored nofollow noopener" target="_blank">Đặt</a></td>
+</tr></tbody>
+</table>
+</details>
+<p class="cmp-foot">Nguồn: vexere.com, giá lấy lúc 22:47 ngày 29/12/2026 · ngày đi 02/02/2027. Giá có thể đổi theo ngày đặt và số chỗ còn lại. Nút “Đặt” mở trang của nhà xe trên vexere.com.</p>
+</div>
+</section>
+<section class="sec" id="hoi-dap" aria-labelledby="hd-h">
+<div class="sec-head"><p class="eyebrow">Hỏi nhanh</p>
+<h2 id="hd-h">Câu hỏi thường gặp tuyến Sài Gòn – Quy Nhơn</h2></div>
+<div class="faq">
+<details class="faq-item">
+<summary><span class="sum-label">Xe Sài Gòn đi Quy Nhơn giá bao nhiêu?</span></summary>
+<div class="det-body">
+<p>Giá thấp nhất trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027 là 685.000đ của Happy Travel Bus, chuyến 20:56. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt.</p>
+</div>
+</details>
+<details class="faq-item">
+<summary><span class="sum-label">Xe Sài Gòn đi Quy Nhơn đi bao lâu?</span></summary>
+<div class="det-body">
+<p>Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027: chuyến nhanh nhất chạy khoảng 10 giờ, chậm nhất khoảng 13 giờ.</p>
+</div>
+</details>
+<details class="faq-item">
+<summary><span class="sum-label">Chuyến xe Sài Gòn đi Quy Nhơn sớm nhất lúc mấy giờ?</span></summary>
+<div class="det-body">
+<p>Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027, chuyến sớm nhất khởi hành 07:00 của Nguyên Khang Limousine.</p>
+</div>
+</details>
+<details class="faq-item">
+<summary><span class="sum-label">Tuyến này có những nhà xe nào?</span></summary>
+<div class="det-body">
+<p>Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027 có 11 nhà xe, ví dụ Happy Travel Bus, Nhật Dương - Bình Minh Bus, Tài Phát Limousine.</p>
+</div>
+</details>
+<details class="faq-item">
+<summary><span class="sum-label">Đặt vé Sài Gòn đi Quy Nhơn ở đâu?</span></summary>
+<div class="det-body">
+<p>Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 22:47 ngày 29/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán.</p>
+</div>
+</details>
+</div>
+</section>
+<section class="sec flight-link" aria-labelledby="fl-h">
+<h2 id="fl-h">Muốn đi nhanh hơn?</h2>
+<ul class="how"><li><a class="link-arrow" href="../ve-may-bay/">Vé máy bay Tết 2027 — so giá theo ngày, đặt và trả tiền trên web</a></li></ul>
+</section>
+<section class="sec related-routes" aria-labelledby="rl-h">
+<h2 id="rl-h">Tuyến liên quan</h2>
+<nav class="jumps" aria-label="Tuyến liên quan"><ul>
+<li><a href="../ve-xe-sai-gon-da-lat-gia-nha-xe/">Sài Gòn – Đà Lạt</a></li>
+<li><a href="../ve-xe-sai-gon-nha-trang-gia-nha-xe/">Sài Gòn – Nha Trang</a></li>
+<li><a href="../ve-xe-sai-gon-phan-thiet-gia-nha-xe/">Sài Gòn – Phan Thiết</a></li>
+<li><a href="../ve-xe-sai-gon-vung-tau-gia-nha-xe/">Sài Gòn – Vũng Tàu</a></li>
+<li><a href="../ve-xe-tet-sai-gon-di-buon-ma-thuot/">Sài Gòn – Buôn Ma Thuột</a></li>
+<li><a href="../ve-xe-tet-sai-gon-di-ha-noi/">Sài Gòn – Hà Nội</a></li>
+</ul></nav>
+</section>
+<p class="page-disclosure">Minh bạch: trang này có chứa liên kết tiếp thị; khi bạn đặt vé qua liên kết đó, VTM Booking có thể nhận hoa hồng từ nền tảng, giá bạn trả không đổi.</p>
+</main>
+<footer><div class="wrap"><div class="foot-cols">
+<div class="foot-brand">
+<a class="brand" href="../" rel="home"><span class="brand-mark"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-ticket"/></svg></span><span class="brand-name">VTM Booking</span></a>
+<p class="foot-tagline">Mỗi giá, mỗi đánh giá trên trang này đều có ngày chụp và nguồn.</p>
+<h2>Nguồn &amp; ngày kiểm tra</h2>
+<ul><li><a href="https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-quy-nhon-binh-dinh-129t2681.html?date=02-02-2027" rel="noopener">vexere.com — trang tuyến Sài Gòn – Quy Nhơn, ngày đi 02/02/2027</a> — kiểm tra ngày: <span class="src-date">29/12/2026 22:47</span></li></ul>
+<nav aria-label="Dịch vụ"><h2>Dịch vụ</h2>
+<ul><li><a href="../ve-xe/">Đặt vé xe</a></li><li><a href="../ve-xe-tet-2027/">Vé Tết 2027</a></li><li><a href="../ve-may-bay/">Vé máy bay</a></li><li><a href="../khach-san/">Khách sạn</a></li><li><a href="../ve-di-choi/">Vé điểm đến</a></li><li><a href="../cho-ai/">Cho AI &amp; công cụ</a></li><li><a href="../tien-do/">Tiến độ</a></li></ul>
+</nav>
+<nav aria-label="Trang tin cậy"><h2>Trang tin cậy</h2>
+<ul>
+<li><a href="../gioi-thieu/">Giới thiệu</a></li>
+<li><a href="../chinh-sach-kiem-chung/">Chính sách kiểm chứng</a></li>
+<li><a href="../dieu-khoan/">Điều khoản</a></li>
+<li><a href="../bao-mat/">Bảo mật</a></li>
+<li><a href="../lien-he/">Liên hệ</a></li>
+<li><a href="../ho-tro/">Hỗ trợ</a></li>
+</ul></nav>
+<p class="credit">© 2026 VTM Booking</p>
+</div></div></footer>
+<div class="sticky-bar" role="group" aria-label="Đặt vé xe">
+<p class="sb-price">Từ <b>685.000đ</b></p>
+<a class="btn btn-accent sb-main" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&amp;sub1=ve-xe-tet-sai-gon-di-quy-nhon&amp;sub2=sticky&amp;utm_source=growup-site&amp;utm_medium=affiliate&amp;utm_campaign=vexere-web&amp;utm_content=ve-xe-tet-sai-gon-di-quy-nhon&amp;url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-quy-nhon-binh-dinh-129t2681.html%3Fdate%3D02-02-2027" rel="sponsored nofollow noopener" target="_blank"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-ticket"/></svg>Xem chỗ trống</a>
+</div>
+</body>
+</html>

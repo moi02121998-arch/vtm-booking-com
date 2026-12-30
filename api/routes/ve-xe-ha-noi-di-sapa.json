@@ -1,0 +1,267 @@
+{
+  "schema": 1,
+  "slug": "ve-xe-ha-noi-di-sapa",
+  "service": "ve-xe",
+  "from": "Hà Nội",
+  "to": "Sa Pa",
+  "travelDate": "2027-01-15",
+  "capturedAt": "2026-12-29T22:30:05+07:00",
+  "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-sa-pa-lao-cai-124t24241.html?date=15-01-2027",
+  "sourceSha256": "07634c98b1b82dcff80b0a9f011b2269a13f32d31fdf07d6d1441914a8b69a33",
+  "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-ha-noi-di-sapa&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-ha-noi-di-sapa&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-ha-noi-di-sa-pa-lao-cai-124t24241.html%3Fdate%3D15-01-2027",
+  "affiliate": true,
+  "affiliateDisclosure": "Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.",
+  "operatorsOnFirstPage": 10,
+  "priceFrom": 250000,
+  "cheapest": {
+    "operator": "King Express Bus",
+    "departure": "23:00",
+    "price": 250000
+  },
+  "trips": [
+    {
+      "operator": "King Express Bus",
+      "vehicle": "Giường nằm 40 chỗ",
+      "departure": "23:00",
+      "durationMin": 365,
+      "rating": 4.2,
+      "ratingCount": 459,
+      "seatsLeft": 32,
+      "price": 250000,
+      "listPrice": null
+    },
+    {
+      "operator": "King Express Bus",
+      "vehicle": "Giường nằm 40 chỗ",
+      "departure": "07:00",
+      "durationMin": 365,
+      "rating": 4.2,
+      "ratingCount": 459,
+      "seatsLeft": 39,
+      "price": 250000,
+      "listPrice": null
+    },
+    {
+      "operator": "FUTA HÀ SƠN",
+      "vehicle": "Xe Limousine 34 Cabin",
+      "departure": "23:00",
+      "durationMin": 420,
+      "rating": 4.8,
+      "ratingCount": 1587,
+      "seatsLeft": 33,
+      "price": 350000,
+      "listPrice": 380000
+    },
+    {
+      "operator": "Sapa Express",
+      "vehicle": "Ghế ngồi 29 chỗ VIP",
+      "departure": "07:00",
+      "durationMin": 360,
+      "rating": 4.5,
+      "ratingCount": 261,
+      "seatsLeft": 10,
+      "price": 361112,
+      "listPrice": 380000
+    },
+    {
+      "operator": "FUTA HÀ SƠN",
+      "vehicle": "Limousine 34 chỗ",
+      "departure": "14:00",
+      "durationMin": 370,
+      "rating": 4.8,
+      "ratingCount": 1587,
+      "seatsLeft": 33,
+      "price": 370000,
+      "listPrice": 380000
+    },
+    {
+      "operator": "Phúc Lâm Limousine",
+      "vehicle": "Limousine 11 chỗ",
+      "departure": "14:30",
+      "durationMin": 330,
+      "rating": 4.2,
+      "ratingCount": 71,
+      "seatsLeft": 11,
+      "price": 410000,
+      "listPrice": 450000
+    },
+    {
+      "operator": "Phúc Lâm Limousine",
+      "vehicle": "Limousine 11 chỗ",
+      "departure": "06:30",
+      "durationMin": 330,
+      "rating": 4.2,
+      "ratingCount": 71,
+      "seatsLeft": 6,
+      "price": 410000,
+      "listPrice": 450000
+    },
+    {
+      "operator": "Sapa Group Bus",
+      "vehicle": "Limousine 22 cabin",
+      "departure": "06:45",
+      "durationMin": 330,
+      "rating": 4.1,
+      "ratingCount": 575,
+      "seatsLeft": 22,
+      "price": 425000,
+      "listPrice": 450000
+    },
+    {
+      "operator": "Sapa Group Bus",
+      "vehicle": "Limousine 22 cabin",
+      "departure": "22:01",
+      "durationMin": 330,
+      "rating": 4.1,
+      "ratingCount": 575,
+      "seatsLeft": 22,
+      "price": 425000,
+      "listPrice": 450000
+    },
+    {
+      "operator": "HK BUSLINES",
+      "vehicle": "Limousine giường phòng 24 chỗ",
+      "departure": "23:30",
+      "durationMin": 345,
+      "rating": 4.7,
+      "ratingCount": 4116,
+      "seatsLeft": 18,
+      "price": 430000,
+      "listPrice": 450000
+    },
+    {
+      "operator": "HK BUSLINES",
+      "vehicle": "Limousine giường phòng 24 chỗ",
+      "departure": "22:31",
+      "durationMin": 345,
+      "rating": 4.7,
+      "ratingCount": 4116,
+      "seatsLeft": 22,
+      "price": 430000,
+      "listPrice": 450000
+    },
+    {
+      "operator": "Sapa Express",
+      "vehicle": "Limousine 10 chỗ",
+      "departure": "14:30",
+      "durationMin": 360,
+      "rating": 4.5,
+      "ratingCount": 261,
+      "seatsLeft": 10,
+      "price": 441112,
+      "listPrice": 460000
+    },
+    {
+      "operator": "Sao Việt",
+      "vehicle": "Limousine giường phòng 21 chỗ (WC)",
+      "departure": "23:59",
+      "durationMin": 380,
+      "rating": 4.5,
+      "ratingCount": 4039,
+      "seatsLeft": 11,
+      "price": 450000,
+      "listPrice": null
+    },
+    {
+      "operator": "G8 SAPA OPEN TOUR",
+      "vehicle": "Limousine giường 24 chỗ",
+      "departure": "00:15",
+      "durationMin": 336,
+      "rating": 4.4,
+      "ratingCount": 3715,
+      "seatsLeft": 24,
+      "price": 450000,
+      "listPrice": null
+    },
+    {
+      "operator": "S Trip Việt Nam",
+      "vehicle": "Cabin 24 Phòng",
+      "departure": "23:30",
+      "durationMin": 390,
+      "rating": 4.9,
+      "ratingCount": 195,
+      "seatsLeft": 21,
+      "price": 450000,
+      "listPrice": null
+    },
+    {
+      "operator": "Sao Việt",
+      "vehicle": "Limousine giường phòng 21 chỗ (WC)",
+      "departure": "23:56",
+      "durationMin": 380,
+      "rating": 4.5,
+      "ratingCount": 4039,
+      "seatsLeft": 21,
+      "price": 450000,
+      "listPrice": null
+    },
+    {
+      "operator": "G8 SAPA OPEN TOUR",
+      "vehicle": "Limousine giường 24 chỗ",
+      "departure": "23:50",
+      "durationMin": 336,
+      "rating": 4.4,
+      "ratingCount": 3715,
+      "seatsLeft": 18,
+      "price": 450000,
+      "listPrice": null
+    },
+    {
+      "operator": "S Trip Việt Nam",
+      "vehicle": "Cabin 24 Phòng",
+      "departure": "07:30",
+      "durationMin": 390,
+      "rating": 4.9,
+      "ratingCount": 195,
+      "seatsLeft": 21,
+      "price": 450000,
+      "listPrice": null
+    },
+    {
+      "operator": "Cường Phát Limousine",
+      "vehicle": "Limousine 11 chỗ",
+      "departure": "07:00",
+      "durationMin": 330,
+      "rating": 4.8,
+      "ratingCount": 221,
+      "seatsLeft": 11,
+      "price": 460000,
+      "listPrice": null
+    },
+    {
+      "operator": "Cường Phát Limousine",
+      "vehicle": "Limousine 11 chỗ",
+      "departure": "06:30",
+      "durationMin": 330,
+      "rating": 4.8,
+      "ratingCount": 221,
+      "seatsLeft": 11,
+      "price": 460000,
+      "listPrice": null
+    }
+  ],
+  "faq": [
+    {
+      "q": "Xe Hà Nội đi Sa Pa giá bao nhiêu?",
+      "a": "Giá thấp nhất trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027 là 250.000đ của King Express Bus, chuyến 23:00. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."
+    },
+    {
+      "q": "Xe Hà Nội đi Sa Pa đi bao lâu?",
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027: chuyến nhanh nhất chạy khoảng 5 giờ 30 phút, chậm nhất khoảng 7 giờ."
+    },
+    {
+      "q": "Chuyến xe Hà Nội đi Sa Pa sớm nhất lúc mấy giờ?",
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027, chuyến sớm nhất khởi hành 00:15 của G8 SAPA OPEN TOUR."
+    },
+    {
+      "q": "Tuyến này có những nhà xe nào?",
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027 có 10 nhà xe, ví dụ HK BUSLINES, Sao Việt, G8 SAPA OPEN TOUR."
+    },
+    {
+      "q": "Đặt vé Hà Nội đi Sa Pa ở đâu?",
+      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 22:30 ngày 29/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
+    }
+  ],
+  "note": "Giá lấy lúc 22:30 ngày 29/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
+  "pageUrl": "https://vtm-booking.com/ve-xe-ha-noi-di-sapa/"
+}

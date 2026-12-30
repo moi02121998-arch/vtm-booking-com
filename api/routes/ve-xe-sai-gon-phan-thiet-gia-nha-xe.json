@@ -1,0 +1,267 @@
+{
+  "schema": 1,
+  "slug": "ve-xe-sai-gon-phan-thiet-gia-nha-xe",
+  "service": "ve-xe",
+  "from": "Sài Gòn",
+  "to": "Phan Thiết",
+  "travelDate": "2027-01-15",
+  "capturedAt": "2026-12-29T22:30:05+07:00",
+  "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-phan-thiet-binh-thuan-129t2961.html?date=15-01-2027",
+  "sourceSha256": "014445863f4885cd14ac3ac06eddfebe2a2209038cd1053f976214a9a2b4db3b",
+  "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-sai-gon-phan-thiet-gia-nha-xe&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-sai-gon-phan-thiet-gia-nha-xe&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-phan-thiet-binh-thuan-129t2961.html%3Fdate%3D15-01-2027",
+  "affiliate": true,
+  "affiliateDisclosure": "Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.",
+  "operatorsOnFirstPage": 10,
+  "priceFrom": 180000,
+  "cheapest": {
+    "operator": "Hạnh Cafe - Hà Phương Limousine",
+    "departure": "16:00",
+    "price": 180000
+  },
+  "trips": [
+    {
+      "operator": "Hạnh Cafe - Hà Phương Limousine",
+      "vehicle": "Limousine 19 ghế VIP",
+      "departure": "16:00",
+      "durationMin": 150,
+      "rating": 4.7,
+      "ratingCount": 10254,
+      "seatsLeft": 17,
+      "price": 180000,
+      "listPrice": 240000
+    },
+    {
+      "operator": "Hạnh Cafe - Hà Phương Limousine",
+      "vehicle": "Limousine 19 ghế VIP",
+      "departure": "08:30",
+      "durationMin": 150,
+      "rating": 4.7,
+      "ratingCount": 10254,
+      "seatsLeft": 19,
+      "price": 180000,
+      "listPrice": 240000
+    },
+    {
+      "operator": "HM Happycar",
+      "vehicle": "Limousine 22 phòng VIP (WC)",
+      "departure": "20:50",
+      "durationMin": 220,
+      "rating": 4.5,
+      "ratingCount": 1334,
+      "seatsLeft": 22,
+      "price": 200000,
+      "listPrice": null
+    },
+    {
+      "operator": "HM Happycar",
+      "vehicle": "Limousine 22 phòng VIP (WC)",
+      "departure": "19:00",
+      "durationMin": 330,
+      "rating": 4.5,
+      "ratingCount": 1334,
+      "seatsLeft": 22,
+      "price": 200000,
+      "listPrice": null
+    },
+    {
+      "operator": "Phương Trang",
+      "vehicle": "Limousine giường nằm 34 chỗ",
+      "departure": "16:00",
+      "durationMin": 270,
+      "rating": 4.8,
+      "ratingCount": 6141,
+      "seatsLeft": 34,
+      "price": 245000,
+      "listPrice": null
+    },
+    {
+      "operator": "Phương Trang",
+      "vehicle": "Ghế ngồi 28 chỗ",
+      "departure": "16:00",
+      "durationMin": 240,
+      "rating": 4.8,
+      "ratingCount": 6141,
+      "seatsLeft": 28,
+      "price": 245000,
+      "listPrice": null
+    },
+    {
+      "operator": "Liên Hưng",
+      "vehicle": "Limousine 32 giường (WC)",
+      "departure": "01:30",
+      "durationMin": 300,
+      "rating": 4.3,
+      "ratingCount": 15207,
+      "seatsLeft": 32,
+      "price": 250000,
+      "listPrice": 345000
+    },
+    {
+      "operator": "Sơn Lâm (Phan Thiết)",
+      "vehicle": "Limousine Iveco 9 chỗ",
+      "departure": "08:00",
+      "durationMin": 180,
+      "rating": 4.7,
+      "ratingCount": 16,
+      "seatsLeft": 9,
+      "price": 250000,
+      "listPrice": 300000
+    },
+    {
+      "operator": "Liên Hưng",
+      "vehicle": "Limousine 34 giường (mới)",
+      "departure": "21:00",
+      "durationMin": 300,
+      "rating": 4.3,
+      "ratingCount": 15207,
+      "seatsLeft": 34,
+      "price": 250000,
+      "listPrice": 350000
+    },
+    {
+      "operator": "Sơn Lâm (Phan Thiết)",
+      "vehicle": "Limousine Iveco 9 chỗ",
+      "departure": "04:00",
+      "durationMin": 180,
+      "rating": 4.7,
+      "ratingCount": 16,
+      "seatsLeft": 9,
+      "price": 270000,
+      "listPrice": 300000
+    },
+    {
+      "operator": "Bến Thành Travel",
+      "vehicle": "Limousine 9 chỗ",
+      "departure": "09:20",
+      "durationMin": 220,
+      "rating": 4.8,
+      "ratingCount": 1009,
+      "seatsLeft": 9,
+      "price": 320000,
+      "listPrice": null
+    },
+    {
+      "operator": "Bến Thành Travel",
+      "vehicle": "Limousine 9 chỗ",
+      "departure": "08:00",
+      "durationMin": 180,
+      "rating": 4.8,
+      "ratingCount": 1009,
+      "seatsLeft": 5,
+      "price": 320000,
+      "listPrice": null
+    },
+    {
+      "operator": "Hồng Sơn (Phú Yên)",
+      "vehicle": "Limousine giường nằm 34 chỗ",
+      "departure": "20:20",
+      "durationMin": 138,
+      "rating": 4.5,
+      "ratingCount": 1934,
+      "seatsLeft": 30,
+      "price": 350000,
+      "listPrice": null
+    },
+    {
+      "operator": "Hồng Sơn (Phú Yên)",
+      "vehicle": "Limousine giường nằm 34 chỗ",
+      "departure": "19:50",
+      "durationMin": 168,
+      "rating": 4.5,
+      "ratingCount": 1934,
+      "seatsLeft": 30,
+      "price": 350000,
+      "listPrice": null
+    },
+    {
+      "operator": "Vie Limousine",
+      "vehicle": "Limousine 11 chỗ",
+      "departure": "10:00",
+      "durationMin": 195,
+      "rating": 4.7,
+      "ratingCount": 5625,
+      "seatsLeft": 11,
+      "price": 360000,
+      "listPrice": null
+    },
+    {
+      "operator": "Vie Limousine",
+      "vehicle": "Limousine 9 chỗ",
+      "departure": "15:15",
+      "durationMin": 240,
+      "rating": 4.7,
+      "ratingCount": 5625,
+      "seatsLeft": 9,
+      "price": 390000,
+      "listPrice": null
+    },
+    {
+      "operator": "Trọng Thủy Limousine",
+      "vehicle": "Limousine 24 phòng Đôi",
+      "departure": "19:45",
+      "durationMin": 210,
+      "rating": 4.9,
+      "ratingCount": 1930,
+      "seatsLeft": 20,
+      "price": 510000,
+      "listPrice": 570000
+    },
+    {
+      "operator": "Trọng Thủy Limousine",
+      "vehicle": "Limousine 24 phòng Đôi",
+      "departure": "20:00",
+      "durationMin": 195,
+      "rating": 4.9,
+      "ratingCount": 1930,
+      "seatsLeft": 20,
+      "price": 510000,
+      "listPrice": 570000
+    },
+    {
+      "operator": "Bình Tâm",
+      "vehicle": "Limousine 24 phòng",
+      "departure": "14:00",
+      "durationMin": 260,
+      "rating": 4.5,
+      "ratingCount": 398,
+      "seatsLeft": 14,
+      "price": 700000,
+      "listPrice": null
+    },
+    {
+      "operator": "Bình Tâm",
+      "vehicle": "Limousine 24 phòng",
+      "departure": "15:50",
+      "durationMin": 150,
+      "rating": 4.5,
+      "ratingCount": 398,
+      "seatsLeft": 14,
+      "price": 700000,
+      "listPrice": null
+    }
+  ],
+  "faq": [
+    {
+      "q": "Xe Sài Gòn đi Phan Thiết giá bao nhiêu?",
+      "a": "Giá thấp nhất trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027 là 180.000đ của Hạnh Cafe - Hà Phương Limousine, chuyến 16:00. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."
+    },
+    {
+      "q": "Xe Sài Gòn đi Phan Thiết đi bao lâu?",
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027: chuyến nhanh nhất chạy khoảng 2 giờ 18 phút, chậm nhất khoảng 5 giờ 30 phút."
+    },
+    {
+      "q": "Chuyến xe Sài Gòn đi Phan Thiết sớm nhất lúc mấy giờ?",
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027, chuyến sớm nhất khởi hành 01:30 của Liên Hưng."
+    },
+    {
+      "q": "Tuyến này có những nhà xe nào?",
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027 có 10 nhà xe, ví dụ Hạnh Cafe - Hà Phương Limousine, Vie Limousine, Phương Trang."
+    },
+    {
+      "q": "Đặt vé Sài Gòn đi Phan Thiết ở đâu?",
+      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 22:30 ngày 29/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
+    }
+  ],
+  "note": "Giá lấy lúc 22:30 ngày 29/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
+  "pageUrl": "https://vtm-booking.com/ve-xe-sai-gon-phan-thiet-gia-nha-xe/"
+}

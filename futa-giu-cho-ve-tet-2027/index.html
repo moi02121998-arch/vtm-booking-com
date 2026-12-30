@@ -3,23 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0d325a">
+<meta name="theme-color" content="#FBF7EF">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <meta name="robots" content="max-image-preview:large">
 <link rel="alternate" type="application/rss+xml" title="VTM Booking — Cẩm nang vé Tết &amp; đặt vé" href="https://vtm-booking.com/feed.xml">
 <meta name="description" content="FUTA chưa mở bán vé Tết 2027 với giá chính thức (kiểm tra 25/12) — cổng giữ chỗ mở từ 17/12 trên app FUTA. Vé Tết bán trên Vexere; quy định giữ chỗ + hotline 1900 6067.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
-<meta property="og:title" content="FUTA mở bán vé Tết 2027 chưa? Giữ chỗ mở từ 17/12 — cập nhật 29/12/2026">
+<meta property="og:title" content="FUTA mở giữ chỗ vé Tết 2027: cách đăng ký và lưu ý (29/12/2026)">
 <meta property="og:description" content="FUTA chưa mở bán vé Tết 2027 với giá chính thức (kiểm tra 25/12) — cổng giữ chỗ mở từ 17/12 trên app FUTA. Vé Tết bán trên Vexere; quy định giữ chỗ + hotline 1900 6067.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://vtm-booking.com/futa-giu-cho-ve-tet-2027/">
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary">
+
 <link rel="canonical" href="https://vtm-booking.com/futa-giu-cho-ve-tet-2027/">
-<meta name="generated-at" content="2026-12-29T04:04:23.725Z">
-<title>FUTA mở bán vé Tết 2027 chưa? Giữ chỗ mở từ 17/12 — cập nhật 29/12/2026</title>
+<meta name="generated-at" content="2026-12-30T02:57:55.200Z">
+<title>FUTA mở giữ chỗ vé Tết 2027: cách đăng ký và lưu ý (29/12/2026)</title>
 <style>/* vtm-booking.com - design tokens v1.1 (light theme only, plan W4)
    The single source of truth for every colour, font, size, space, radius, shadow, motion and
    imagery value (G-TOKEN). Authored 2026-12-20 by worker-designer from the reference board in
@@ -265,389 +263,538 @@
        }
 
      Every animated state must also be reachable and readable with motion off. */
+
+  /* ------------------------------------------------------------------ */
+  /* 8. Vertical-format kit (DELTA, brief ui-kit-vertical-format-28-12)  */
+  /* ------------------------------------------------------------------ */
+  /* This block IS the file data/site/design/tokens-vertical-format.delta.css. It declares
+     NEW custom properties only (tile surfaces, table lines, the live pulse, three motion
+     values): no v1.1 value above changes. In the three prototypes of the brief it sits inside
+     the single root of this file, after section 7, so a page still carries ONE root selector.
+     The coder port merges it here, exactly as written, with its pins.
+     Ratios follow the WCAG 2.x relative-luminance formula (computed 2026-12-29).
+     tile-muted = #F2ECDF, table-line = #D8D1C2, live = #1B6B3A.
+
+     Contrast pairs of this delta                      on tile-muted   on surface   on bg
+     --c-ink        tile name                            12.30          14.48       13.55
+     --c-muted      tile status, "Đang chuẩn bị"          5.87           6.91        6.47
+     --c-link       links                                 6.67           7.86        7.35
+     --c-accent     price, accent text (>= 4.5)           4.75           5.59        5.23
+     --c-border     control boundary (>= 3)               3.11           3.66        3.43
+     Fills against their ground (non-text)
+     --c-tile-muted fill on --c-bg 1.10 (a tint, never a boundary: the muted tile is not a
+                                        control and wears no control edge)
+     --c-table-line on --c-surface 1.52 | on --c-bg 1.42 (decorative only, < 3: never the sole
+                                        edge of a control)
+     --c-live       on --c-surface 6.54 | on --c-bg 6.12 | on --c-surface-raised 5.83 */
+
+  /* Tile surfaces. The live tile keeps --c-surface through an alias, so a tile never names a
+     page surface by accident. The "Đang chuẩn bị" tile is a closed tint one step under the
+     canvas: it reads as present but not actionable, and it spends no accent. */
+  --c-tile-live:       var(--c-surface);  /* the live tile ground                                */
+  --c-tile-muted:      #F2ECDF;           /* "Đang chuẩn bị" tile ground (no button, no link)   */
+
+  /* Table lines. One value between the hairline (--c-border-subtle) and the control boundary
+     (--c-border): comparison rows and fare rows are separated, not boxed. */
+  --c-table-line:      #D8D1C2;           /* row rule of the comparison table and the fare rows */
+
+  /* The live pulse. The dot is the SECOND signal of a fresh capture; the stamp text carries
+     the date and stays readable with the dot removed. */
+  --c-live:            #1B6B3A;           /* the live dot (the verified green, --c-good)       */
+  --live-dot:          0.5rem;            /* 8   dot diameter                                    */
+  --live-ring-from:    0 0 0 0 color-mix(in srgb, var(--c-live) 45%, transparent);
+  --live-ring-to:      0 0 0 0.5rem color-mix(in srgb, var(--c-live) 0%, transparent);
+                                          /* the ring opens from 45% green to nothing        */
+
+  /* Kit motion. The pulse is FINITE by design: --pulse-count x --dur-pulse = 3.2 s, under the
+     5 s of WCAG 2.2.2, so the section 6 rule "no looping motion" holds. The dot announces
+     the stamp when the page paints, then rests. Written only inside the no-preference query. */
+  --dur-pulse:         1600ms;            /* one pulse of the live dot                           */
+  --pulse-count:       2;                 /* pulses per page load, then rest                     */
+  --ease-pulse:        cubic-bezier(0.4, 0, 0.2, 1);  /* symmetric: the ring opens and fades   */
+
+  /* First-screen shapes and one hover fill of the kit. */
+  --ratio-strip:       10 / 3;             /* the first-screen image strip at 390 (390 x 117)    */
+  --ratio-square:      1 / 1;              /* the first-screen image beside the headline, 768 up */
+  --c-ink-hover:       color-mix(in srgb, var(--c-ink) 86%, var(--c-bg));
+                                          /* ink-fill button on hover: --c-on-ink on it 11.9    */
 }
 
-/* --- hub sheet (brief hub-unify1, UNIFY-1 chunk 1; chunk 2
-   unify1-chunk2-27-12 puts the TRUST cluster on the same sheet): kind:"hub"
-   and kind:"trust" pages move onto the house LIGHT chrome. The page <style> =
-   the exact tokens.css bytes (SITE_TOKENS_CSS, the route.mjs pattern) + this
-   sheet + SOUL_CSS — the route.mjs:556 order. Coverage = every class the hub
-   and trust JSONs actually render (the article markup family:
-   skip/header/crumbs chrome, aeo-answer, card-cta, toc, h2 sections with
-   paras/facts/timeline/table/callout/faq, sources footer) ported from the
-   ROUTE_CSS light look, written ONLY in the --c-* token vocabulary: zero dark
-   flip, zero colour literals (g-token, roadmap 2.4; SVG art allow-list
-   excepted, icons come from components/icons). The first rule is the soul
-   bridge: SOUL_CSS still sings the four legacy token names
-   (--accent/--accent-strong/--border/--muted); only hub + trust pages load
-   this sheet, so the mapping can sit on body without a page body class. */
-body{--accent:var(--c-accent);--accent-strong:var(--c-accent-hover);--border:var(--c-border);--muted:var(--c-muted)}
+/* ===== vertical-format kit — component rules (brief ui-kit-vertical-format-28-12, 2026-12-29).
+   Rules only: every colour, size, space, radius, shadow and motion value below is a custom
+   property of the token block (tokens.css + the delta). No literal lives here. ===== */
+
 *,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:1rem}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;font-family:var(--font-body);font-size:var(--text-base);font-weight:var(--weight-read);line-height:var(--leading-body);color:var(--c-ink);background:var(--c-bg)}
-h1,h2{margin:0;font-family:var(--font-display);font-weight:var(--weight-announce);letter-spacing:var(--tracking-display);line-height:var(--leading-display);text-wrap:balance}
+h1,h2,h3,h4{margin:0;font-family:var(--font-display);font-weight:var(--weight-announce);letter-spacing:var(--tracking-display);line-height:var(--leading-display);text-wrap:balance}
 h1{font-size:var(--text-2xl)}
 h2{font-size:var(--text-xl)}
-p,ul,ol,figure{margin:0}
+h3{font-size:var(--text-lg);line-height:var(--leading-tight)}
+p,ul,ol,dl,dd,figure,blockquote{margin:0}
 ul,ol{padding:0;list-style:none}
+img{display:block;max-width:100%;height:auto}
 svg{display:block}
-.ico{width:var(--space-5);height:var(--space-5);flex:none}
-.col{max-width:var(--container-page);margin:0 auto;padding-inline:var(--gutter)}
+a{color:inherit}
+table{border-collapse:collapse}
+.wrap{max-width:var(--container-page);margin-inline:auto;padding-inline:var(--gutter)}
+.vh{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.sprite{position:absolute;width:0;height:0;overflow:hidden}
 :focus-visible{outline:3px solid var(--c-link);outline-offset:var(--space-1)}
 footer :focus-visible{outline-color:var(--c-on-ink)}
 .skip{position:absolute;left:var(--gutter);top:calc(var(--space-8) * -1);z-index:100;display:inline-flex;align-items:center;min-height:var(--tap-min);padding:0 var(--space-5);background:var(--c-ink);color:var(--c-on-ink);border-radius:var(--radius-pill);font-weight:var(--weight-emphasize);text-decoration:none}
 .skip:focus{top:var(--space-3)}
 
-/* header chrome (article markup: header > .col.head-row > .brand + .head-home)
-   on the route C01 look: a light surface bar with the ink ticket mark. d33
-   LOOK polish (chunk 2, brief unify1-chunk2-27-12): spacing + active-state on
-   the EXISTING links — token-only, zero markup change; the route header's
-   full nav stays out (restructuring is not polish). */
-header{position:relative;z-index:10;background:var(--c-surface);border-bottom:1px solid var(--c-border-subtle)}
-.head-row{display:flex;align-items:center;justify-content:space-between;gap:var(--space-4);min-height:var(--header-h)}
-.head-row a[aria-current="page"]{text-decoration:underline;text-decoration-color:var(--c-ink)}
-.brand{display:inline-flex;align-items:center;gap:var(--space-2);font-family:var(--font-display);font-weight:var(--weight-announce);font-size:var(--text-lg);line-height:var(--leading-tight);color:var(--c-ink);text-decoration:none}
-.brand .mark{width:var(--space-6);height:var(--space-6);padding:var(--space-1);border-radius:var(--radius-sm);background:var(--c-ink);color:var(--c-surface-raised);flex:none}
-.head-home{display:inline-flex;align-items:center;min-height:var(--tap-min);padding:0 var(--space-3);border-radius:var(--radius-sm);font-size:var(--text-sm);font-weight:var(--weight-emphasize);line-height:var(--leading-ui);color:var(--c-ink);text-decoration:underline;text-decoration-color:var(--c-border);text-underline-offset:0.2em}
-.head-home:hover{background:var(--c-surface-raised);text-decoration-color:var(--c-ink)}
-.head-home:active{background:var(--c-bg)}
+/* atoms */
+.ico{width:1.125rem;height:1.125rem;flex:none}
+.ico-l{width:1.75rem;height:1.75rem;flex:none}
+.ico-s{width:0.875rem;height:0.875rem;flex:none}
+.eyebrow{font-size:var(--text-sm);font-weight:var(--weight-emphasize);line-height:var(--leading-ui);letter-spacing:var(--tracking-caps);text-transform:uppercase;color:var(--c-muted)}
+.lede{font-size:var(--text-md)}
+.muted{color:var(--c-muted)}
+.num{font-variant-numeric:tabular-nums}
+.fp{color:var(--c-price);font-weight:var(--weight-announce);font-variant-numeric:tabular-nums;white-space:nowrap}
+.pl{font-size:var(--text-xs);font-weight:var(--weight-emphasize);letter-spacing:var(--tracking-caps);text-transform:uppercase;color:var(--c-muted);line-height:var(--leading-ui)}
+.stamp,.stamp-live{display:inline-flex;align-items:center;gap:var(--space-2);font-size:var(--text-xs);line-height:var(--leading-ui);color:var(--c-muted);font-variant-numeric:tabular-nums}
+.stamp .ico-s{color:var(--c-muted)}
+.live{display:inline-block;width:var(--live-dot);height:var(--live-dot);border-radius:var(--radius-pill);background:var(--c-live);flex:none}
+.chip{display:inline-flex;align-items:center;gap:var(--space-1);min-height:1.75rem;padding:0 var(--space-3);border:1px solid var(--c-border);border-radius:var(--radius-pill);background:var(--c-surface);color:var(--c-ink);font-size:var(--text-xs);font-weight:var(--weight-emphasize);line-height:var(--leading-ui);font-variant-numeric:tabular-nums;white-space:nowrap}
+.chip .ico-s{color:var(--c-muted)}
+.chip-good{color:var(--c-good);border-color:var(--c-good)}
+.chip-soft{background:var(--c-surface-raised);border-color:transparent}
+.chip-muted{color:var(--c-muted);background:var(--c-tile-muted);border-color:transparent}
+.rate{display:inline-flex;align-items:center;gap:var(--space-1);font-size:var(--text-sm);font-weight:var(--weight-emphasize);line-height:var(--leading-ui);font-variant-numeric:tabular-nums;white-space:nowrap}
+.rate .ico-s{color:var(--c-accent)}
+.rate .rc{font-weight:var(--weight-read);color:var(--c-muted)}
+.rate .ico-s.off{color:var(--c-border)}
 
-/* breadcrumbs (article markup: nav.crumbs > .col > ol) on the route C02 look */
-nav.crumbs{border-bottom:1px solid var(--c-border-subtle)}
-nav.crumbs ol{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-2);margin:0;padding-block:var(--space-3);font-size:var(--text-xs);line-height:var(--leading-ui);color:var(--c-muted)}
-nav.crumbs li{display:flex;align-items:center;gap:var(--space-2);min-width:0}
-nav.crumbs li + li::before{content:'\2192';color:var(--c-border)}
-nav.crumbs a{display:inline-flex;align-items:center;white-space:nowrap;min-height:var(--tap-min);color:var(--c-ink);text-decoration:underline;text-decoration-color:var(--c-border);text-underline-offset:0.2em}
-nav.crumbs [aria-current="page"]{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* CTA. ONE accent fill per viewport: the primary action. Boards with several actions use the
+   ink fill (.btn-ink) or the ink outline (.btn) so the accent stays the price and the ONE action. */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--space-2);min-height:var(--tap-min);padding:0 var(--space-5);border:1px solid var(--c-ink);border-radius:var(--radius-pill);background:var(--c-surface);color:var(--c-ink);font-family:var(--font-display);font-weight:var(--weight-announce);font-size:var(--text-base);line-height:var(--leading-ui);text-align:center;text-decoration:none;cursor:pointer;transition:background-color var(--dur-fast) var(--ease-out),border-color var(--dur-fast) var(--ease-out),color var(--dur-fast) var(--ease-out),transform var(--dur-fast) var(--ease-out)}
+.btn:hover{background:var(--c-ink);color:var(--c-on-ink)}
+.btn:active{transform:translateY(var(--motion-press))}
+.btn-accent{border-color:var(--c-accent);background:var(--c-accent);color:var(--c-on-accent)}
+.btn-accent:hover{border-color:var(--c-accent-hover);background:var(--c-accent-hover);color:var(--c-on-accent)}
+.btn-ink{background:var(--c-ink);color:var(--c-on-ink)}
+.btn-ink:hover{border-color:var(--ink-hover);background:var(--ink-hover);color:var(--c-on-ink)}
+.btn-sm{padding:0 var(--space-4);font-size:var(--text-sm)}
+.link-arrow{display:inline-flex;align-items:center;gap:var(--space-2);min-height:var(--tap-min);font-weight:var(--weight-emphasize);color:var(--c-link);text-decoration:underline;text-decoration-color:var(--c-border);text-underline-offset:0.2em}
+.link-arrow .ico-s{transition:transform var(--dur-fast) var(--ease-out)}
+.link-arrow:hover .ico-s{transform:translateX(var(--space-1))}
 
-/* content column + prose rhythm */
+/* header (C01 on the kit) */
+.site-header{background:var(--c-surface);border-bottom:1px solid var(--c-border-subtle)}
+.head-row{position:relative;display:flex;align-items:center;gap:var(--space-4);min-height:var(--header-h)}
+.brand{display:inline-flex;align-items:center;gap:var(--space-3);font-family:var(--font-display);font-weight:var(--weight-announce);font-size:var(--text-lg);line-height:var(--leading-tight);color:var(--c-ink);text-decoration:none;white-space:nowrap}
+.brand-name{letter-spacing:var(--tracking-display)}
+.brand-mark{display:inline-flex;align-items:center;justify-content:center;width:var(--space-6);height:var(--space-6);flex:none;border-radius:var(--radius-sm);background:var(--c-ink);color:var(--c-surface-raised)}
+.site-nav{display:none}
+.nav-quick{display:inline-flex;align-items:center;gap:var(--space-2);margin-left:auto;min-height:var(--tap-min);font-size:var(--text-sm);font-weight:var(--weight-emphasize);line-height:var(--leading-ui);color:var(--c-ink);text-decoration:underline;text-decoration-color:var(--c-border);text-underline-offset:0.2em}
+.menu{position:relative}
+.menu-btn{display:inline-flex;align-items:center;justify-content:center;width:var(--tap-min);height:var(--tap-min);border-radius:var(--radius-sm);color:var(--c-ink);cursor:pointer;list-style:none}
+.menu-btn::-webkit-details-marker{display:none}
+.menu-btn::marker{content:""}
+.menu-btn:hover{background:var(--c-bg)}
+.menu-btn:active{background:var(--c-surface-raised)}
+.menu-sheet{position:absolute;right:0;top:100%;z-index:5;display:grid;gap:var(--space-1);width:min(calc(100vw - 2 * var(--gutter)), 18rem);padding:var(--space-3);background:var(--c-surface);border:1px solid var(--c-border);border-radius:var(--radius-md);box-shadow:var(--shadow-2)}
+.menu-sheet a{display:flex;align-items:center;min-height:var(--tap-min);padding:0 var(--space-3);border-radius:var(--radius-sm);font-family:var(--font-display);font-weight:var(--weight-emphasize);font-size:var(--text-lg);line-height:var(--leading-tight);color:var(--c-ink);text-decoration:none}
+.menu-sheet a:hover{background:var(--c-bg)}
+.menu-sheet a[aria-current]{text-decoration:underline;text-underline-offset:0.2em}
+.nav-link{display:inline-flex;align-items:center;min-height:var(--tap-min);border-bottom:2px solid var(--c-surface);padding-inline:var(--space-1);font-size:var(--text-sm);font-weight:var(--weight-emphasize);line-height:var(--leading-ui);color:var(--c-ink);text-decoration:none}
+.nav-link:hover{border-bottom-color:var(--c-ink)}
+.nav-link[aria-current]{border-bottom-color:var(--c-ink)}
+@media (min-width:48em){
+.head-row{min-height:var(--header-h-desktop)}
+.site-nav{display:block;margin-left:auto}
+.site-nav ul{display:flex;gap:var(--space-5)}
+.nav-quick{display:none}
+}
+@media (min-width:64em){.menu{display:none}}
+
+/* breadcrumb (travel-finish step 5): its own strip with the same offset the
+   route hero-meta carries, so it never starts flush under the header and no
+   stray hairline shows above the menu icon */
+.crumbs{padding-block:var(--space-2) var(--space-3);background:var(--c-surface);border-bottom:1px solid var(--c-border-subtle)}
+.crumbs-inner{max-width:var(--container-page);margin-inline:auto;padding-inline:var(--gutter)}
+.crumbs ol{display:flex;align-items:center;flex-wrap:wrap;gap:var(--space-2);min-width:0;font-size:var(--text-xs);line-height:var(--leading-ui);color:var(--c-muted)}
+.crumbs li{display:flex;align-items:center;gap:var(--space-2);min-width:0}
+.crumbs a{display:inline-flex;align-items:center;min-height:var(--tap-min);color:var(--c-ink);text-decoration:underline;text-decoration-color:var(--c-border);text-underline-offset:0.2em}
+.crumb-sep{width:var(--space-3);height:var(--space-3);flex:none;color:var(--c-border)}
+.crumb-current{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.crumbs .root{display:none}
+@media (min-width:48em){.crumbs ol{font-size:var(--text-sm)}.crumbs .root{display:flex}}
+
+/* section header */
+.sec{margin-top:var(--space-7)}
+.sec-head{display:grid;gap:var(--space-2);margin-bottom:var(--space-5)}
+.sec-head .note{font-size:var(--text-sm);line-height:var(--leading-body);color:var(--c-muted);max-width:var(--measure)}
+
+/* jump navigation: anchor links, no script */
+.jumps{margin-top:var(--space-7)}
+.jumps ul{display:flex;flex-wrap:wrap;gap:var(--space-2)}
+.jumps a{display:inline-flex;align-items:center;gap:var(--space-2);min-height:var(--tap-min);padding:0 var(--space-4);border:1px solid var(--c-border);border-radius:var(--radius-pill);background:var(--c-surface);color:var(--c-ink);font-size:var(--text-sm);font-weight:var(--weight-emphasize);line-height:var(--leading-ui);text-decoration:none;font-variant-numeric:tabular-nums;transition:background-color var(--dur-fast) var(--ease-out),color var(--dur-fast) var(--ease-out)}
+.jumps a:hover{background:var(--c-ink);color:var(--c-on-ink)}
+.jumps .n{color:var(--c-muted);font-weight:var(--weight-read)}
+.jumps a:hover .n{color:var(--c-on-ink-muted)}
+
+/* operator mark: an SVG monogram tile (no operator logo or photo exists with rights) */
+.mark{width:2.5rem;height:2.5rem;flex:none}
+.mark rect{fill:var(--c-surface-raised);stroke:transparent}
+.mark text{font-family:var(--font-display);font-weight:var(--weight-announce);font-size:0.875rem;fill:var(--c-ink);letter-spacing:0}
+.mark-ink rect{fill:var(--c-ink)}
+.mark-ink text{fill:var(--c-on-ink)}
+.mark-line rect{fill:var(--c-surface);stroke:var(--c-border)}
+.mark-line text{fill:var(--c-ink)}
+.mark .sm{font-size:0.6875rem}
+
+/* review card: quote, stars, date, source, the reply */
+.reviews{display:grid;gap:var(--space-4)}
+.review{display:grid;gap:var(--space-3);padding:var(--space-4);background:var(--c-surface);border:1px solid var(--c-border-subtle);border-radius:var(--radius-md)}
+.rv-top{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-2) var(--space-3);font-size:var(--text-sm);line-height:var(--leading-ui);color:var(--c-muted)}
+.rv-stars{display:inline-flex;gap:0.125rem;color:var(--c-accent)}
+.rv-text{font-size:var(--text-base);line-height:var(--leading-body)}
+.rv-reply{display:grid;gap:var(--space-2);padding:var(--space-3) var(--space-4);background:var(--c-bg);border-radius:var(--radius-sm);font-size:var(--text-sm);line-height:var(--leading-body)}
+.rv-reply .tag{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-1) var(--space-2);font-size:var(--text-xs);font-weight:var(--weight-emphasize);line-height:var(--leading-ui);letter-spacing:var(--tracking-caps);text-transform:uppercase;color:var(--c-muted);font-variant-numeric:tabular-nums}
+.rv-reply .tag time{letter-spacing:0;text-transform:none;font-weight:var(--weight-read)}
+@media (min-width:64em){.reviews{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}}
+
+/* sticky action bar (phones only; position, no script) */
+/* travel-finish step 4: ONE row, at most 76px — price left, button right.
+   The two-line note bar is retired; the safety note lives in the page. */
+.sticky-bar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;align-items:center;gap:var(--space-3);padding:var(--space-2) var(--gutter);padding-bottom:calc(var(--space-2) + env(safe-area-inset-bottom, 0px));background:var(--c-surface);border-top:1px solid var(--c-border-subtle);box-shadow:var(--shadow-2)}
+.sticky-bar .sb-price{flex:1;color:var(--c-muted);font-size:var(--text-sm);line-height:var(--leading-ui);white-space:nowrap;margin:0}
+.sticky-bar .sb-price b{color:var(--c-price);font-weight:var(--weight-announce);font-size:var(--text-lg);font-variant-numeric:tabular-nums}
+.sticky-bar .sb-main{flex:2;min-height:2.75rem;padding:0 var(--space-4);font-size:var(--text-sm);white-space:nowrap;justify-content:center;text-align:center}
+@media (min-width:48em){.sticky-bar .sb-main{flex:none;min-width:14rem}}
+.sb-note{font-size:var(--text-xs);line-height:var(--leading-ui);color:var(--c-muted)}
+.sb-note b{color:var(--c-ink);font-weight:var(--weight-emphasize)}
+.has-bar{padding-bottom:calc(8.5rem + env(safe-area-inset-bottom, 0px))}
+@media (min-width:48em){.sticky-bar{display:none}.has-bar{padding-bottom:0}}
+
+/* callout: a fact the reader must not miss, quoted with its source */
+.callout{display:grid;grid-template-columns:auto minmax(0,1fr);gap:var(--space-4);padding:var(--space-5);border-radius:var(--radius-md);background:var(--c-surface-raised)}
+.callout>.ico{color:var(--c-ink);margin-top:var(--space-1)}
+.callout-title{font-family:var(--font-display);font-weight:var(--weight-announce);font-size:var(--text-lg);line-height:var(--leading-tight)}
+.callout-text{margin-top:var(--space-2);font-size:var(--text-base);line-height:var(--leading-body)}
+.callout .src{margin-top:var(--space-3);font-size:var(--text-xs);line-height:var(--leading-ui);color:var(--c-muted)}
+.callout .link-arrow{margin-top:var(--space-2)}
+
+/* evidence note */
+.evidence{display:grid;gap:var(--space-3);padding:var(--space-4);border:1px solid var(--c-border-subtle);border-radius:var(--radius-md);background:var(--c-surface);font-size:var(--text-sm);line-height:var(--leading-body)}
+.evidence ul{display:grid;gap:var(--space-2);list-style:disc;padding-left:var(--space-5)}
+
+/* footer: the bare landmark, the source list, the trust links, the credit */
+footer{margin-top:var(--space-8);padding-block:var(--space-7);background:var(--c-ink);color:var(--c-on-ink);border-top:var(--space-1) solid var(--c-surface-raised)}
+.foot-cols{display:grid;gap:var(--space-6)}
+@media (min-width:48em){.foot-cols{grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));column-gap:var(--space-7)}}
+footer a{color:var(--c-on-ink);text-decoration:underline;text-decoration-color:var(--c-on-ink-muted);text-underline-offset:0.2em}
+footer a:hover{text-decoration-thickness:var(--space-1)}
+.foot-brand .brand{color:var(--c-on-ink)}
+.foot-brand .brand-mark{background:var(--c-surface-raised);color:var(--c-ink)}
+.foot-tagline{margin-top:var(--space-3);color:var(--c-on-ink-muted);max-width:var(--measure)}
+.disclosure{margin-top:var(--space-3);font-size:var(--text-xs);line-height:var(--leading-body);color:var(--c-on-ink-muted);max-width:var(--measure)}
+footer h2{margin-top:var(--space-6);margin-bottom:var(--space-2);font-family:var(--font-body);font-size:var(--text-xs);font-weight:var(--weight-emphasize);line-height:var(--leading-ui);letter-spacing:var(--tracking-caps);text-transform:uppercase;color:var(--c-on-ink-muted)}
+footer ul{display:grid;gap:var(--space-2)}
+footer li{font-size:var(--text-sm);line-height:var(--leading-body)}
+footer li a{display:inline;padding-block:var(--space-3);margin-block:calc(var(--space-3) * -1)}
+.src-date{color:var(--c-on-ink-muted);font-variant-numeric:tabular-nums}
+.foot-trust ul{display:flex;flex-wrap:wrap;gap:var(--space-2) var(--space-5)}
+.credit{margin-top:var(--space-6);font-size:var(--text-sm);color:var(--c-on-ink-muted)}
+
+
+.picker-group{margin-top:var(--space-5)}
+.picker-group:first-child{margin-top:0}
+.picker-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-2)}
+.picker-grid li > a,.picker-grid li > span{display:grid;gap:var(--space-1);min-height:var(--tap-min);padding:var(--space-2) var(--space-3);border:1px solid var(--c-border-subtle);border-radius:var(--radius-md);background:var(--c-surface);text-decoration:none;color:var(--c-ink)}
+.picker-grid li a:hover{border-color:var(--c-border)}
+.picker-grid .pk-route{display:flex;align-items:center;gap:var(--space-1);font-weight:var(--weight-emphasize);font-size:var(--text-sm);line-height:var(--leading-ui);min-width:0}
+.picker-grid .pk-route .crumb-sep{width:0.75rem;height:0.75rem;flex:none;color:var(--c-border)}
+.picker-grid .pk-price{color:var(--c-price);font-weight:var(--weight-announce);font-size:var(--text-sm);font-variant-numeric:tabular-nums}
+.picker-grid .pk-date{color:var(--c-muted);font-size:var(--text-xs);line-height:var(--leading-ui)}
+@media (min-width:48em){.picker-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:64em){.picker-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.tet-grid{grid-template-columns:1fr}
+@media (min-width:48em){.tet-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:64em){.tet-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.tet-more{margin-top:var(--space-4)}
+/* page disclosure (travel-finish): shared by home/hub/route bodies */
+.page-disclosure{margin-top:var(--space-5);font-size:var(--text-sm);line-height:var(--leading-body);color:var(--c-muted);max-width:var(--measure)}
+/* how-it-works / link-list rows: shared by home + offer hubs (travel-finish:
+   moved to KIT_CSS so every page that emits .how carries its rules) */
+.how{display:grid;gap:var(--space-3);max-width:var(--measure)}
+.how li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:var(--space-3);align-items:start;font-size:var(--text-base);line-height:var(--leading-body)}
+.how .step-n{display:inline-flex;align-items:center;justify-content:center;width:var(--space-6);height:var(--space-6);border-radius:var(--radius-pill);background:var(--c-surface-raised);color:var(--c-ink);font-family:var(--font-display);font-weight:var(--weight-announce);font-size:var(--text-sm)}
+
+/* motion. Zero scripts: a finite entrance, a finite pulse, press feedback. The hidden state
+   lives in the "from" keyframe only, so nothing is ever invisible; fill mode is backwards. */
+@keyframes rise{from{opacity:0;transform:translateY(var(--motion-distance))}}
+@keyframes live-pulse{0%{box-shadow:var(--live-ring-from)}70%,100%{box-shadow:var(--live-ring-to)}}
+@media (prefers-reduced-motion: no-preference){
+html{scroll-behavior:smooth}
+.rise{animation:rise var(--dur-slow) var(--ease-out-soft) backwards}
+.rise:nth-child(2){animation-delay:var(--motion-stagger)}
+.rise:nth-child(3){animation-delay:calc(var(--motion-stagger) * 2)}
+.rise:nth-child(4){animation-delay:calc(var(--motion-stagger) * 3)}
+.live{animation:live-pulse var(--dur-pulse) var(--ease-pulse) var(--pulse-count)}
+}
+/* note-lines floor (travel-finish): 14px running notes on the shared sheet */
+p.stamp{font-size:var(--text-sm)}
+.callout .src{font-size:var(--text-sm)}
+.disclosure{font-size:var(--text-sm)}
+@media (prefers-reduced-motion: reduce){
+*,*::before,*::after{transition-duration:0.01ms!important;animation-duration:0.01ms!important}
+}
+/* ===== article-family content blocks on the kit tokens (travel rebuild 29-12):
+   the same blocks the doc pages always rendered, one token vocabulary. ===== */
+.col{max-width:var(--container-page);margin:0 auto;padding-inline:var(--gutter)}
 main{padding-block:var(--space-5) var(--space-8)}
-main p{margin:var(--space-2) 0 var(--space-4);max-width:var(--measure)}
+main p{margin:var(--space-2) 0 var(--space-4);max-width:var(--measure);overflow-wrap:break-word}
 main h2{margin:var(--space-7) 0 var(--space-3);padding-top:var(--space-5);border-top:1px solid var(--c-border-subtle)}
 main h2::after{content:'';display:block;width:2.25rem;height:3px;border-radius:var(--radius-sm);background:var(--c-accent);margin-top:var(--space-2)}
 main h2:first-of-type{margin-top:0;padding-top:0;border-top:0}
 
-/* dated-answer panel (the hub's first screen card, light) */
+/* dated-answer panel + affiliate CTA card */
 .aeo-answer{background:var(--c-surface);border:1px solid var(--c-border-subtle);border-radius:var(--radius-md);box-shadow:var(--shadow-1);padding:var(--space-5);margin:0 0 var(--space-6)}
 .answer-eyebrow{display:inline-block;margin:0 0 var(--space-2);font-size:var(--text-sm);font-weight:var(--weight-emphasize);line-height:var(--leading-ui);letter-spacing:var(--tracking-caps);text-transform:uppercase;color:var(--c-accent)}
 .aeo-answer h1{margin:var(--space-3) 0}
-.answer-date{margin:0 0 var(--space-3);font-size:var(--text-xs);line-height:var(--leading-ui);color:var(--c-muted);font-variant-numeric:tabular-nums}
+.answer-date{margin:0 0 var(--space-3);display:inline-flex;align-items:center;gap:var(--space-1);font-size:var(--text-sm);line-height:var(--leading-ui);color:var(--c-muted);font-variant-numeric:tabular-nums}
 .short-answer{margin:0;font-size:var(--text-md);line-height:var(--leading-body)}
-
-/* affiliate CTA card + disclosures */
+.answer-bullets{margin:var(--space-3) 0 0;padding-left:var(--space-5);display:grid;gap:var(--space-2);list-style:disc;max-width:var(--measure);font-size:var(--text-base);line-height:var(--leading-body)}
 .card-cta{display:grid;gap:var(--space-3);padding:var(--space-4);background:var(--c-surface);border:1px solid var(--c-border-subtle);border-radius:var(--radius-md);margin:0 0 var(--space-6)}
-.card-cta p{margin:0}
+.card-cta p{margin:0;max-width:none}
 .card-link{justify-self:start;display:inline-flex;align-items:center;gap:var(--space-2);min-height:var(--tap-min);padding:0 var(--space-5);border:1px solid var(--c-accent);border-radius:var(--radius-pill);background:var(--c-accent);color:var(--c-on-accent);font-family:var(--font-display);font-weight:var(--weight-announce);font-size:var(--text-base);line-height:var(--leading-ui);text-align:center;text-decoration:none;transition:background-color var(--dur-fast) var(--ease-out),border-color var(--dur-fast) var(--ease-out)}
 .card-link:hover{background:var(--c-accent-hover);border-color:var(--c-accent-hover)}
 .card-blurb{font-size:var(--text-sm);line-height:var(--leading-body);color:var(--c-muted)}
-.card-disclosure{padding-top:var(--space-3);border-top:1px dashed var(--c-border);font-size:var(--text-xs);line-height:var(--leading-body);color:var(--c-muted)}
-.page-disclosure{margin:calc(var(--space-4) * -1) 0 var(--space-6);font-size:var(--text-xs);line-height:var(--leading-body);color:var(--c-muted)}
+.card-disclosure{padding-top:var(--space-3);border-top:1px dashed var(--c-border);font-size:var(--text-sm);line-height:var(--leading-body);color:var(--c-muted)}
+.page-disclosure{margin:calc(var(--space-4) * -1) 0 var(--space-6);font-size:var(--text-sm);line-height:var(--leading-body);color:var(--c-muted)}
+
+/* disclosure folds + FAQ (native details) */
+details{border-top:1px solid var(--c-border-subtle)}
+summary{display:flex;align-items:center;justify-content:space-between;gap:var(--space-4);min-height:var(--tap-min);padding-block:var(--space-4);color:var(--c-ink);cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::marker{content:""}
+details.faq-item{border-top:1px solid var(--c-border-subtle)}
+details.faq-item:last-of-type{border-bottom:1px solid var(--c-border-subtle)}
+details.faq-item summary{font-family:var(--font-display);font-weight:var(--weight-announce);font-size:var(--text-base);line-height:var(--leading-tight)}
+details.faq-item summary::-webkit-details-marker{display:none}
+details.faq-item summary::marker{content:""}
+details.faq-item summary::after{content:'';flex:none;width:0.5em;height:0.5em;margin-right:var(--space-1);border-right:2px solid var(--c-muted);border-bottom:2px solid var(--c-muted);transform:rotate(45deg);transition:transform var(--dur-fast) var(--ease-out)}
+details.faq-item[open] summary::after{transform:rotate(225deg)}
+.faq-body{margin:0;padding-block:0 var(--space-4);font-size:var(--text-sm);line-height:var(--leading-body);max-width:var(--measure)}
 
 /* "Trong bài này" jump list */
 .toc{background:var(--c-surface);border:1px solid var(--c-border-subtle);border-radius:var(--radius-md);box-shadow:var(--shadow-1);padding:var(--space-4) var(--space-5) var(--space-3);margin:0 0 var(--space-6)}
-.toc-label{margin:0 0 var(--space-2);font-size:var(--text-xs);font-weight:var(--weight-emphasize);letter-spacing:var(--tracking-caps);text-transform:uppercase;color:var(--c-muted)}
+.toc-label{margin:0 0 var(--space-2);font-size:var(--text-sm);font-weight:var(--weight-emphasize);letter-spacing:var(--tracking-caps);text-transform:uppercase;color:var(--c-muted)}
 .toc ol{display:grid;gap:var(--space-1);margin:0;padding:0;counter-reset:toc}
 .toc li{counter-increment:toc;font-size:var(--text-sm);line-height:var(--leading-ui)}
 .toc li::before{content:counter(toc);display:inline-flex;align-items:center;justify-content:center;width:1.375rem;height:1.375rem;border-radius:var(--radius-pill);background:var(--c-surface-raised);color:var(--c-accent);font-size:var(--text-xs);font-weight:var(--weight-emphasize);margin-right:var(--space-2)}
-.toc a{color:var(--c-ink);text-decoration:none}
+.toc a{display:inline-flex;align-items:center;min-height:1.5rem;color:var(--c-ink);text-decoration:none}
 .toc a:hover{text-decoration:underline;text-underline-offset:0.2em}
 
-/* vivid blocks: fact tiles, dated milestones, fare table, callout */
+/* vivid blocks: fact tiles, dated milestones, tables, callout, figures */
 .fact-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:var(--space-3);margin:var(--space-3) 0 var(--space-5);padding:0}
 .fact-cards li{padding:var(--space-4);background:var(--c-surface);border:1px solid var(--c-border-subtle);border-radius:var(--radius-md)}
 .fact-value{display:block;font-family:var(--font-display);font-weight:var(--weight-announce);font-size:var(--text-xl);line-height:var(--leading-tight);letter-spacing:var(--tracking-display);color:var(--c-price);font-variant-numeric:tabular-nums;margin-bottom:var(--space-1)}
 .fact-label{display:block;font-size:var(--text-sm);line-height:var(--leading-ui);color:var(--c-muted)}
 .timeline{display:grid;gap:var(--space-3);margin:var(--space-4) 0;padding:0}
 .timeline li{display:grid;gap:var(--space-1)}
-.tl-date{display:inline-block;font-size:var(--text-xs);font-weight:var(--weight-emphasize);letter-spacing:var(--tracking-caps);text-transform:uppercase;color:var(--c-muted);line-height:var(--leading-ui)}
+.tl-date{display:inline-block;font-size:var(--text-sm);font-weight:var(--weight-emphasize);letter-spacing:var(--tracking-caps);text-transform:uppercase;color:var(--c-muted);line-height:var(--leading-ui)}
 .tl-title{font-family:var(--font-display);font-weight:var(--weight-announce);line-height:var(--leading-tight)}
 .tl-detail{font-size:var(--text-sm);line-height:var(--leading-body);color:var(--c-muted)}
 .table-scroll{overflow-x:auto;margin:var(--space-4) 0 0;padding:var(--space-4);background:var(--c-surface);border:1px solid var(--c-border-subtle);border-radius:var(--radius-md)}
 .table-scroll table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:var(--text-sm);line-height:var(--leading-ui)}
-.table-scroll th{text-align:left;padding-block:var(--space-3);padding-right:var(--space-2);font-size:var(--text-xs);font-weight:var(--weight-emphasize);letter-spacing:var(--tracking-caps);text-transform:uppercase;line-height:var(--leading-ui);color:var(--c-muted);border-bottom:1px solid var(--c-border);vertical-align:bottom;overflow-wrap:break-word}
+.table-scroll th{text-align:left;padding-block:var(--space-3);padding-right:var(--space-2);font-size:var(--text-sm);font-weight:var(--weight-emphasize);letter-spacing:var(--tracking-caps);text-transform:uppercase;line-height:var(--leading-ui);color:var(--c-muted);border-bottom:1px solid var(--c-border);vertical-align:bottom;overflow-wrap:break-word}
 .table-scroll td{padding-block:var(--space-3);padding-right:var(--space-2);text-align:left;vertical-align:top;line-height:var(--leading-body);border-top:1px solid var(--c-border-subtle);overflow-wrap:break-word}
 .table-scroll tbody tr:first-child td{border-top:0}
 .table-scroll th:last-child,.table-scroll td:last-child{padding-right:0}
-.table-note{margin:var(--space-3) 0 0;padding-top:var(--space-3);border-top:1px solid var(--c-border-subtle);font-size:var(--text-xs);line-height:var(--leading-body);color:var(--c-muted)}
+.table-note{margin:var(--space-3) 0 0;padding-top:var(--space-3);border-top:1px solid var(--c-border-subtle);font-size:var(--text-sm);line-height:var(--leading-body);color:var(--c-muted)}
 .callout{display:grid;gap:var(--space-2);padding:var(--space-5);border-radius:var(--radius-md);margin:var(--space-4) 0 var(--space-5);background:var(--c-surface-raised)}
 .callout-title{font-family:var(--font-display);font-weight:var(--weight-announce);font-size:var(--text-lg);line-height:var(--leading-tight)}
 .callout-text{max-width:var(--measure)}
+.page-figure{margin:var(--space-5) 0}
+.page-figure img{max-width:100%;border-radius:var(--radius-md);border:var(--img-frame)}
+.page-figure figcaption{margin-top:var(--space-2);font-size:var(--text-sm);line-height:var(--leading-body);color:var(--c-muted)}
 
-/* FAQ (article markup: bare summary + .faq-body) on the route disclosure look,
-   the CSS chevron the article markup predates, drawn in token colours */
-details.faq-item{border-top:1px solid var(--c-border-subtle)}
-details.faq-item:last-of-type{border-bottom:1px solid var(--c-border-subtle)}
-details.faq-item summary{display:flex;align-items:center;justify-content:space-between;gap:var(--space-4);min-height:var(--tap-min);padding-block:var(--space-3);color:var(--c-ink);cursor:pointer;list-style:none;font-family:var(--font-display);font-weight:var(--weight-announce);font-size:var(--text-base);line-height:var(--leading-tight)}
-details.faq-item summary::-webkit-details-marker{display:none}
-details.faq-item summary::marker{content:""}
-details.faq-item summary:hover{text-decoration:underline;text-underline-offset:0.2em}
-details.faq-item summary::after{content:'';flex:none;width:0.5em;height:0.5em;margin-top:-0.2em;border-right:2px solid var(--c-muted);border-bottom:2px solid var(--c-muted);transform:rotate(45deg)}
-details.faq-item[open] summary::after{transform:rotate(225deg);margin-top:0.2em}
-.faq-body{margin:0;padding-block:0 var(--space-4);font-size:var(--text-sm);line-height:var(--leading-body);max-width:var(--measure)}
+/* tool + progress blocks */
+.tool-meta{margin:0 0 1.4rem}
+.chips-row{display:flex;flex-wrap:wrap;gap:0.4rem;margin:0 0 0.8rem}
+.card-chip{display:inline-block;font-size:var(--text-sm);color:var(--c-accent);background:var(--c-surface-raised);border-radius:var(--radius-pill);padding:0.2rem 0.7rem}
+.tool-links{display:flex;flex-wrap:wrap;gap:0.6rem}
+.tool-link{display:inline-flex;align-items:center;gap:0.5rem;border:1px solid var(--c-border);background:var(--c-surface);color:var(--c-ink);border-radius:var(--radius-md);padding:0.58rem 1.05rem;text-decoration:none;font-weight:var(--weight-emphasize);font-size:var(--text-sm)}
+.tool-link svg{color:var(--c-accent);flex:none}
+.rail-slot{display:flex;align-items:baseline;gap:0.55rem;border:1px dashed var(--c-border);border-radius:var(--radius-md);padding:0.7rem 1rem;margin:0 0 1.2rem;color:var(--c-muted);font-size:var(--text-sm)}
+.rail-slot p{margin:0}
+.rail-slot svg{flex:none;color:var(--c-muted);position:relative;top:2px}
+.tool-facts{list-style:none;margin:0.6rem 0 1.2rem;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(158px,1fr));gap:0.8rem}
+.tool-facts li{border:1px solid var(--c-border-subtle);border-radius:var(--radius-md);background:var(--c-surface);padding:0.85rem 1rem 0.75rem}
+.tf-value{display:block;font-family:var(--font-display);font-weight:var(--weight-announce);font-size:var(--text-xl);line-height:1.15;letter-spacing:var(--tracking-display);color:var(--c-price);margin-bottom:0.25rem;overflow-wrap:anywhere}
+.tf-value.tf-sm{font-size:var(--text-lg);line-height:1.3;letter-spacing:var(--tracking-display)}
+.tf-value.tf-na{color:var(--c-muted);font-size:var(--text-base);font-weight:var(--weight-emphasize);letter-spacing:0}
+.tf-label{display:block;font-size:var(--text-sm);color:var(--c-muted);line-height:1.45}
+.tf-date{display:inline-block;margin-top:0.5rem;font-size:var(--text-sm);font-weight:var(--weight-emphasize);color:var(--c-muted);background:var(--c-bg);border:1px solid var(--c-border-subtle);border-radius:var(--radius-pill);padding:0.1rem 0.55rem}
+.duo-cols{display:grid;grid-template-columns:1fr 1fr;gap:0.9rem;margin:0.6rem 0 1.2rem}
+.duo-col{border:1px solid var(--c-border-subtle);border-radius:var(--radius-md);background:var(--c-surface);padding:1rem 1.2rem 0.9rem}
+.duo-col h3{margin:0 0 0.55rem;font-family:var(--font-display);font-size:var(--text-base);font-weight:var(--weight-announce)}
+.duo-col ul{list-style:none;margin:0;padding:0}
+.duo-col li{position:relative;padding:0.22rem 0 0.22rem 1.05rem;font-size:var(--text-sm);line-height:var(--leading-body)}
+.duo-col li::before{content:'';position:absolute;left:0;top:0.62em;width:6px;height:6px;border-radius:50%;background:var(--c-accent)}
+.duo-na{color:var(--c-muted);font-size:var(--text-sm);margin:0}
+.cmp-self{color:var(--c-muted);font-size:var(--text-sm);font-weight:var(--weight-read)}
+.cmp-na{color:var(--c-muted)}
+.progress-milestones{list-style:none;margin:0.6rem 0 1.2rem;padding:0;display:grid;gap:0.6rem}
+.progress-milestones li{border:1px solid var(--c-border-subtle);border-radius:var(--radius-md);background:var(--c-surface);padding:0.75rem 1rem;display:flex;flex-wrap:wrap;align-items:baseline;gap:0.25rem 0.7rem}
+.pm-date{font-family:var(--font-display);font-weight:var(--weight-announce);color:var(--c-accent);white-space:nowrap}
+.pm-title{color:var(--c-ink);font-size:var(--text-sm)}
+.progress-note{color:var(--c-muted);font-size:var(--text-sm);margin:-0.6rem 0 1.4rem}
 
-/* sources footer (article markup: footer > .col) on the route C13 ink ground */
-footer{margin-top:var(--space-6);background:var(--c-ink);color:var(--c-on-ink);padding-block:var(--space-7)}
-footer h2{font-family:var(--font-body);font-weight:var(--weight-emphasize);font-size:var(--text-xs);line-height:var(--leading-ui);letter-spacing:var(--tracking-caps);text-transform:uppercase;color:var(--c-on-ink-muted);margin:0 0 var(--space-3)}
-footer ul{margin:0;padding:0}
-footer li{margin:var(--space-1) 0;font-size:var(--text-sm);line-height:var(--leading-ui)}
-footer li a{display:inline-flex;align-items:center;min-height:var(--tap-min);color:var(--c-on-ink);text-decoration:underline;text-decoration-color:var(--c-on-ink-muted);text-underline-offset:0.2em}
-footer li a:hover{text-decoration-thickness:var(--space-1)}
-.src-date{color:var(--c-on-ink-muted);font-size:var(--text-xs);font-variant-numeric:tabular-nums}
-.credit{margin:var(--space-5) 0 0;font-size:var(--text-sm);color:var(--c-on-ink-muted)}
+/* countdown (tet-campaign B1): static dated milestone card + its inline enhancer */
+.countdown{border:1px solid var(--c-border-subtle);border-radius:var(--radius-md);background:var(--c-surface);padding:1.05rem 1.25rem 0.95rem;margin:0 0 1.8rem}
+.cd-label{margin:0 0 0.6rem;font-family:var(--font-display);font-weight:var(--weight-announce);font-size:var(--text-lg)}
+.countdown .timeline{margin:0.2rem 0 0.6rem}
+.cd-step.cd-past::before{background:var(--c-border)}
+.countdown .timeline li{position:relative;padding:0 0 1.15rem 1.35rem;border-left:2px solid var(--c-border-subtle)}
+.countdown .timeline li:last-child{padding-bottom:0.2rem}
+.countdown .timeline li::before{content:'';position:absolute;left:-7px;top:0.3em;width:9px;height:9px;border-radius:50%;background:var(--c-accent);box-shadow:0 0 0 3px var(--c-bg)}
+.cd-step.cd-next::before{background:var(--c-accent);box-shadow:0 0 0 3px var(--c-surface-raised),0 0 0 6px var(--c-bg)}
+.cd-step.cd-next .tl-title{color:var(--c-accent)}
+.cd-status{margin:0.2rem 0 0;font-weight:var(--weight-emphasize);color:var(--c-accent);min-height:1.3em}
+.cd-note{margin:0.55rem 0 0;font-size:var(--text-sm);color:var(--c-muted)}
 
-/* sticky mobile action: same mechanics as the route bar (renderStickyBar +
-   body.has-bar), re-based to the --c-* vocabulary — the article STICKY_CSS
-   (--surface vocabulary) never enters a hub page */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--space-2);min-height:var(--tap-min);padding:0 var(--space-5);border:1px solid var(--c-border);border-radius:var(--radius-pill);background:var(--c-surface);color:var(--c-ink);font-family:var(--font-display);font-weight:var(--weight-announce);font-size:var(--text-base);line-height:var(--leading-ui);text-align:center;text-decoration:none;cursor:pointer;transition:background-color var(--dur-fast) var(--ease-out),border-color var(--dur-fast) var(--ease-out),color var(--dur-fast) var(--ease-out)}
-.btn:active{transform:var(--motion-press)}
-.btn-accent{background:var(--c-accent);border-color:var(--c-accent);color:var(--c-on-accent)}
-.btn-accent:hover{background:var(--c-accent-hover);border-color:var(--c-accent-hover)}
-.sticky-bar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;align-items:center;gap:var(--space-3);padding:var(--space-3) var(--gutter);padding-bottom:calc(var(--space-3) + env(safe-area-inset-bottom,0px));background:var(--c-surface);border-top:1px solid var(--c-border-subtle);box-shadow:var(--shadow-2)}
-.sb-main{flex:1}
-.has-bar footer{padding-bottom:calc(4.75rem + env(safe-area-inset-bottom,0px))}
-/* pbar (pbar-conformance-28-12): brief p4 — the four-line sticky label makes the
-   bar about 94px, so the T-03 pages' footers sat under it; the mobile clearance
-   rises to 7.5rem + safe-area (the 48em desktop reset below keeps --space-7). */
-.has-bar footer{padding-bottom:calc(7.5rem + env(safe-area-inset-bottom,0px))}
-/* /pbar (pbar-conformance-28-12) */
+/* sticky mobile action: kit .btn rides KIT_CSS; only the article clearance lives here */
+.has-bar footer .wrap{padding-bottom:calc(7.5rem + env(safe-area-inset-bottom,0px))}
+@media (min-width:48em){.has-bar footer .wrap{padding-bottom:var(--space-7)}}
 
-/* overflow family (brief unify1-chunk3-operator, P-bar pass 3): phone-width
-   guards so a wide dated table or a bare long token can never widen the page.
-   (a) under 48em a content table is its own scroll container — the futa
-   timeline/fare tables and the hub fare-cap table scroll INSIDE the content
-   column; desktop (>=48em) keeps the plain table layout;
-   (b) prose paragraphs break a bare long token (an app-store URL with no
-   break opportunity) instead of pushing the line box past the column. */
-main p{overflow-wrap:break-word}
+/* overflow family: under 48em a content table is its own scroll container */
 @media (max-width:47.99em){
 main .table-scroll table{display:block;overflow-x:auto;max-width:100%}
+.duo-cols{grid-template-columns:1fr}
+.ttable thead{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ttable,.ttable tbody{display:block}
+.ttable tbody tr{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"subject status" "fact fact" "fare fare" "src checked";align-items:center;gap:0.75rem;padding:1rem;border-bottom:1px solid var(--c-border-subtle)}
+.ttable tbody tr:last-child{border-bottom:0}
+.ttable tbody th,.ttable tbody td{display:block;padding:0;border:0;background:none}
+.ttable thead th.c-subject{grid-area:subject;width:auto}
+.ttable tbody td.c-status{grid-area:status}
+.ttable tbody td.c-fact{grid-area:fact}
+.ttable tbody td.c-fare{grid-area:fare}
+.ttable tbody td.c-src{grid-area:src}
+.ttable tbody td.c-checked{grid-area:checked}
 }
-@media (min-width:48em){
-.head-row{min-height:var(--header-h-desktop)}
-nav.crumbs ol{font-size:var(--text-sm)}
-.sticky-bar{display:none}
-.has-bar footer{padding-bottom:var(--space-7)}
-}
+
+/* cho-ai badge (agent.mjs bodyHtml): a muted pill, chrome-owned design */
+.badge{display:inline-flex;align-items:center;gap:var(--space-2);padding:var(--space-1) var(--space-3);border:1px solid var(--c-border-subtle);border-radius:var(--radius-pill);background:var(--c-surface);color:var(--c-muted);font-size:var(--text-sm);line-height:var(--leading-ui)}
+.badge svg{color:var(--c-accent)}
+
+/* tracker facts table (D32) on the --c-* vocabulary */
+.tracker-card{background:var(--c-surface);border:1px solid var(--c-border-subtle);border-radius:var(--radius-md);overflow:hidden}
+.tracker-card .card-meta{display:flex;align-items:center;gap:0.45rem;margin:0;padding:0.8rem 1rem;border-bottom:1px solid var(--c-border-subtle);color:var(--c-muted);font-size:var(--text-sm);line-height:1.4}
+.tracker-card .card-meta svg{width:0.95rem;height:0.95rem;flex:none}
+.ttable{width:100%;border-collapse:collapse;table-layout:fixed;font-size:var(--text-sm);margin:0}
+.ttable thead th{text-align:left;vertical-align:bottom;padding:0.75rem;background:var(--c-bg);color:var(--c-muted);font-size:var(--text-sm);font-weight:var(--weight-emphasize);letter-spacing:var(--tracking-caps);text-transform:uppercase;line-height:1.35;border-bottom:1px solid var(--c-border)}
+.ttable tbody th,.ttable tbody td{text-align:left;vertical-align:top;padding:1rem 0.75rem;line-height:1.55;border-bottom:1px solid var(--c-border-subtle)}
+.ttable tbody tr:last-child>*{border-bottom:0}
+.ttable p{margin:0}
+.ttable thead th.c-subject{width:14%}
+.ttable thead th.c-status{width:15%}
+.ttable thead th.c-fact{width:29%}
+.ttable thead th.c-fare{width:15%}
+.ttable thead th.c-src{width:14%}
+.ttable thead th.c-checked{width:13%}
+.ttable .subj{display:block;font-family:var(--font-display);font-weight:var(--weight-announce);font-size:var(--text-sm);line-height:1.3}
+.ttable .subj-note{display:block;margin-top:0.15rem;color:var(--c-muted);font-size:var(--text-sm);line-height:1.35}
+.ttable .chips{display:flex;flex-wrap:wrap;gap:0.25rem}
+.ttable .chip{display:inline-flex;align-items:center;gap:0.3rem;min-height:1.6rem;padding:0.15rem 0.55rem;border-radius:var(--radius-pill);border:1px solid transparent;font-size:var(--text-sm);font-weight:var(--weight-emphasize);line-height:1.35}
+.ttable .chip svg{width:0.85rem;height:0.85rem;flex:none}
+.ttable .chip-open{background:var(--c-surface-raised);color:var(--c-accent)}
+.ttable .chip-hold{background:var(--c-bg);color:var(--c-ink)}
+.ttable .chip-neutral{background:var(--c-surface);color:var(--c-ink);border-color:var(--c-border)}
+.ttable .chip-stale{background:var(--c-bg);color:var(--c-ink);border-color:var(--c-border)}
+.ttable .since{display:flex;flex-wrap:wrap;align-items:baseline;gap:0.3rem;font-size:var(--text-sm);color:var(--c-muted)}
+.ttable .since .d{color:var(--c-ink);font-weight:var(--weight-emphasize)}
+.ttable .fact-text{margin-top:0.35rem;font-size:var(--text-sm)}
+.ttable .sub-line{display:flex;flex-wrap:wrap;align-items:baseline;gap:0.3rem;margin-top:0.3rem;font-size:var(--text-sm)}
+.ttable .sub-line .k{color:var(--c-muted)}
+.ttable .sub-line svg{width:0.85rem;height:0.85rem;align-self:center;flex:none}
+.ttable .clabel{display:block;margin-bottom:0.3rem;color:var(--c-muted);font-size:var(--text-sm);font-weight:var(--weight-emphasize);letter-spacing:var(--tracking-caps);text-transform:uppercase}
+.ttable .fare{display:inline-flex;align-items:center;gap:0.3rem;font-weight:var(--weight-emphasize)}
+.ttable .fare svg{width:0.85rem;height:0.85rem;flex:none}
+.ttable .src-link{display:inline-flex;align-items:center;gap:0.3rem;color:var(--c-accent)}
+.ttable .src-link svg{width:0.85rem;height:0.85rem;flex:none}
+.ttable .stamp{display:inline-flex;align-items:center;gap:0.3rem;color:var(--c-muted);font-size:var(--text-sm);font-variant-numeric:tabular-nums}
+.ttable .stamp svg{width:0.85rem;height:0.85rem;flex:none}
+.ttable tbody tr.is-stale{background:var(--c-bg)}
+.ttable .stamp.is-stale{color:var(--c-ink)}
+
+/* agent-tools hub (/agent-tools/) — the tool-cluster hub card family, re-based */
+.hub-thesis{border:1px solid var(--c-border-subtle);border-left:3px solid var(--c-accent);border-radius:var(--radius-md);background:var(--c-surface);box-shadow:var(--shadow-1);padding:0.95rem 1.2rem;margin:0 0 1.6rem;max-width:var(--measure)}
+.hub-thesis p{margin:0;font-size:var(--text-base)}
+.hub-tools{list-style:none;margin:0;padding:0;display:grid;gap:0.9rem}
+section.cat-group{margin:2.2rem 0 0}
+main section.cat-group:first-of-type{margin-top:0}
+@media (min-width:48em){.hub-tools{grid-template-columns:1fr 1fr}}
+.hub-card{border:1px solid var(--c-border-subtle);border-radius:var(--radius-md);background:var(--c-surface);padding:1.05rem 1.2rem 0.9rem}
+.hub-name{font-family:var(--font-display);font-weight:var(--weight-emphasize);font-size:var(--text-lg);letter-spacing:var(--tracking-display);color:var(--c-ink);text-decoration:none}
+.hub-tagline{margin:0.3rem 0 0.55rem;color:var(--c-muted);font-size:var(--text-sm)}
+.hub-meta{display:flex;flex-wrap:wrap;align-items:center;gap:0.35rem 0.7rem;margin:0;font-size:var(--text-sm);color:var(--c-muted)}
+.hub-meta svg{color:var(--c-accent);flex:none}
+.hub-stars{display:inline-flex;align-items:center;gap:0.3rem;color:var(--c-ink);font-weight:var(--weight-emphasize)}
+.hub-stars .hub-na{color:var(--c-muted);font-weight:var(--weight-emphasize)}
+.hub-ks{font-weight:var(--weight-emphasize)}
+.cat-count{color:var(--c-muted);font-size:var(--text-sm);font-weight:var(--weight-read);font-family:var(--font-body);letter-spacing:0}
+.cat-desc{margin:0 0 0.9rem;color:var(--c-muted);font-size:var(--text-sm)}
+.hub-empty{border:1px dashed var(--c-border);border-radius:var(--radius-md);background:var(--c-surface);padding:1.2rem 1.3rem;margin:1.2rem 0 1.6rem}
+.hub-empty p{margin:0;color:var(--c-muted)}
+
+p.stamp{font-size:var(--text-sm)}
 @media (prefers-reduced-motion: reduce){
 *,*::before,*::after{transition-duration:0.01ms!important;animation-duration:0.01ms!important}
-}
-/* pbar (pbar-conformance-28-12): P-bar pass 4 measured 12px crumbs/stamps/
-   disclosure/TOC-label text and 18px TOC links on the light pages below 48em —
-   the mobile floor lifts every visible sub-14px rule of this sheet to 0.875rem
-   (14px) and gives the TOC links a 24px tap floor; desktop sizes stay as they
-   are (the crumb links already ride --tap-min). */
-@media (max-width:47.99em){
-nav.crumbs ol{font-size:0.875rem}
-.answer-date{font-size:0.875rem}
-.card-disclosure{font-size:0.875rem}
-.page-disclosure{font-size:0.875rem}
-.toc-label{font-size:0.875rem}
-.toc li::before{font-size:0.875rem}
-.toc a{display:inline-flex;align-items:center;min-height:1.5rem}
-.src-date{font-size:0.875rem}
-.table-note{font-size:0.875rem}
-.table-scroll th{font-size:0.875rem}
-.tl-date{font-size:0.875rem}
-footer h2{font-size:0.875rem}
-}
-/* /pbar (pbar-conformance-28-12) */
-/* --- soul layer (2026-12-22, brief design-soul-22-12; owner chat: motion +
-   real imagery from the local Qwen-Image engine). CSS-only, zero scripts.
-   TRANSFORM-ONLY entrances: opacity never gates text, so a frozen-render
-   engine (Googlebot, a headless screenshot) sees every word at frame zero;
-   the one opacity fade is reserved for decorative art. Entrance lives only
-   under prefers-reduced-motion: no-preference; the scroll reveal only under
-   @supports (animation-timeline: view()); every other engine paints the
-   finished layout (fill-mode backwards hands the element back to its own
-   rules when the animation ends — never forwards). Motion never carries
-   information, nothing loops, so WCAG 2.2.2 is never triggered. */
-@media (prefers-reduced-motion: no-preference) {
-  .rise { animation: rise var(--dur-slow) var(--ease-out-soft) backwards; }
-  .rise-sm { animation: rise-sm var(--dur-slow) var(--ease-out-soft) backwards; }
-  @keyframes rise{from{transform:translateY(var(--motion-distance))}to{transform:none}}
-  @keyframes rise-sm{from{transform:translateY(var(--motion-distance-sm))}to{transform:none}}
-  .sticky-bar { animation: sb-in var(--dur-slow) var(--ease-out-soft) 280ms backwards; }
-  @keyframes sb-in { from { transform: translateY(100%); } to { transform: none; } }
-  @media (hover: hover) {
-    .cta-card { transition: box-shadow var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out); }
-    .cta-card:hover { box-shadow: var(--shadow-2); transform: translateY(-0.25rem); }
-    .cta-card:active { transform: translateY(1px); }
-    /* CN button anatomy (smzdm/qunar study, research/design-references-2026-12-22-cn.md):
-       the action is a warm GRADIENT pill with white bold text and a built-in chevron —
-       the eye lands on it before anything else on the card. Ours stays token-only
-       (accent -> accent-strong), min tap height kept, transform-only motion. */
-    .cta-btn, .sb-main {
-      background: linear-gradient(135deg, var(--accent) 0%, var(--accent-strong) 100%);
-      border-color: transparent;
-      transition: filter var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out);
-    }
-    .cta-btn:hover, .sb-main:hover {
-      filter: brightness(1.06);
-      transform: translateY(-2px);
-      box-shadow: var(--shadow-2);
-    }
-    .cta-btn:active, .sb-main:active { transform: translateY(1px); filter: brightness(0.97); }
-    .cta-btn::after, .sb-main::after {
-      content: '';
-      width: 0.45em; height: 0.45em; margin-left: 0.5rem;
-      border-right: 2px solid currentColor; border-bottom: 2px solid currentColor;
-      transform: rotate(-45deg);
-    }
-    /* Image hover zoom (B4): the only photo motion on the page — slow scale inside
-       the already-clipped frame; the frame never changes size, CLS stays 0. */
-    .fig-frame .soul-art { transition: transform var(--dur-slow) var(--ease-out-soft); }
-    .fig-frame:hover .soul-art { transform: scale(1.04); }
-  }
-}
-@supports (animation-timeline: view()) {
-  @media (prefers-reduced-motion: no-preference) {
-    .fig.reveal { animation: fig-reveal linear backwards; animation-timeline: view(); animation-range: entry 0% entry 60%; }
-    @keyframes fig-reveal { from { transform: translateY(var(--motion-distance)); } to { transform: none; } }
-  }
-}
-/* Decorative figure frame (soul imagery): the art fills its own box, text
-   never sits on the picture, and the caption says what it is. */
-.fig { margin: 1.4rem 0 1.6rem; }
-.fig-frame { border-radius: var(--radius-img); overflow: hidden; border: 1px solid var(--border); }
-.fig-frame .soul-art { display: block; width: 100%; height: auto; aspect-ratio: var(--ratio-wide); object-fit: cover; }
-.fig-cap { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 0.55rem; font-size: 0.82rem; line-height: 1.45; color: var(--muted); }
-.fig-cap .chip-demo { display: inline-flex; align-items: center; padding: 0.1rem 0.55rem; border-radius: 999px; border: 1px dashed var(--border); color: var(--muted); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.02em; }
-@media print { .rise, .rise-sm, .fig.reveal, .sticky-bar { animation: none; } }
-/* pbar (pbar-conformance-28-12): P-bar pass 4 measured 11.52-13.12px figure
-   captions ("captions" in the brief) below 48em — the caption floor is 0.875rem
-   (14px); desktop sizes stay as they are. */
-@media (max-width:47.99em){
-.fig-cap{font-size:0.875rem}
-.fig-cap .chip-demo{font-size:0.875rem}
-}
-/* /pbar (pbar-conformance-28-12) */</style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"FUTA mở bán vé Tết 2027 chưa? Giữ chỗ mở từ 17/12 — cập nhật 29/12/2026","datePublished":"2026-12-27","description":"FUTA chưa mở bán vé Tết 2027 với giá chính thức (kiểm tra 25/12) — cổng giữ chỗ mở từ 17/12 trên app FUTA. Vé Tết bán trên Vexere; quy định giữ chỗ + hotline 1900 6067.","inLanguage":"vi","mainEntityOfPage":"https://vtm-booking.com/futa-giu-cho-ve-tet-2027/"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://vtm-booking.com/"},{"@type":"ListItem","position":2,"name":"FUTA mở bán vé Tết 2027 chưa? Giữ chỗ mở từ 17/12 — cập nhật 29/12/2026","item":"https://vtm-booking.com/futa-giu-cho-ve-tet-2027/"}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"FUTA mở giữ chỗ vé Tết 2027 từ khi, làm trên kênh nào?","acceptedAnswer":{"@type":"Answer","text":"Từ 17/12/2026 theo thông báo chính thức trên futabus.vn (kiểm tra 16/12/2026). Thông báo ghi kênh đăng ký giữ chỗ là Ứng dụng FUTA: cổng mở 09:00 cho các tuyến Tây Nguyên, Đông Nam Bộ, Tây Nam Bộ và 14:00 cho các tuyến Miền Trung. Website futabus.vn không được thông báo nêu là kênh đăng ký giữ chỗ (dòng \"app + website\" lan trên mạng là trích dẫn tìm kiếm chưa xác thực từ trước ngày mở cổng) — nếu chỉ dùng được web, gọi 1900 6067 hỏi trước khi tự suy luận."}},{"@type":"Question","name":"Giữ chỗ vé Tết FUTA có mất phí không?","acceptedAnswer":{"@type":"Answer","text":"Thông báo KHÔNG công bố bất kỳ \"phí giữ chỗ\" nào. Điều thông báo xác nhận: ngay sau khi giữ chỗ bạn chỉ thanh toán tạm ứng, giá vé chính thức công bố sau khi cơ quan có thẩm quyền chấp thuận. Mức tạm ứng bao nhiêu và tạm ứng có hoàn lại khi hủy hay không là hai điều thông báo chưa nói — kiểm tra đúng số tiền và điều kiện ngay trong app tại bước đăng ký hoặc qua tổng đài 1900 6067. Bài không tự đặt ra một mức phí nào."}},{"@type":"Question","name":"Giữ chỗ khác mua vé thường ở điểm nào?","acceptedAnswer":{"@type":"Answer","text":"Theo đúng cơ chế trong thông báo: giữ chỗ = khóa chỗ trước, thanh toán tạm ứng, giá vé chính thức đến sau (sau khi được phê duyệt); mua vé thường = giá chốt hiển thị ngay khi đặt và bạn thanh toán để nhận vé. Phần mô tả luồng vé thường trong bài là diễn giải cơ chế chung, chưa kiểm tra lại lần này — luồng thật hãy đối chiếu mục \"Hướng dẫn đặt vé trên Web\" của FUTA."}},{"@type":"Question","name":"Một số điện thoại được giữ tối đa bao nhiêu vé?","acceptedAnswer":{"@type":"Answer","text":"Theo ngày âm lịch và chiều tuyến (nguyên văn thông báo): riêng 24/12 - 28/12 âm lịch giới hạn 04 vé/số cho các tuyến từ TP. Hồ Chí Minh đi Huế, Đà Nẵng, Quảng Nam, Quảng Ngãi, An Nhơn, Quy Nhơn, Tuy Hòa; chiều về riêng 04/01 - 09/01 âm lịch giới hạn 04 vé/số; các khoảng còn lại của hai chiều này và TẤT CẢ CÁC TUYẾN KHÁC không hạn chế số lượng vé. Ngày trong thông báo là ngày âm lịch — bài không tự đổi sang dương lịch."}},{"@type":"Question","name":"Có nên đặt vé Tết qua Vexere thay vì giữ chỗ trên app FUTA?","acceptedAnswer":{"@type":"Answer","text":"Hai việc khác nhau: giữ chỗ vé Tết của FUTA chỉ làm trên ứng dụng FUTA (bài không xác nhận Vexere có chức năng này). Vexere là kênh ĐẶT VÉ đã mở bán vé Tết Đinh Mùi 2027 (banner và khối \"đã mở bán\" kiểm tra trực tiếp 15/12/2026; ngày mở 05/12/2026 theo ghi nhận 11-12/12/2026, chưa xác thực lại lần này) — hợp khi bạn muốn so sánh nhiều nhà xe hoặc mua vé ngay. Liên kết Vexere trong bài là liên kết tiếp thị, được ghi rõ ở thẻ và phần công khai cuối bài."}},{"@type":"Question","name":"Phương Trang hay FUTA — là một nhà xe hay hai nhà xe khác nhau?","acceptedAnswer":{"@type":"Answer","text":"Là MỘT nhà xe, hai tên gọi: tên công ty là Công ty cổ phần xe khách Phương Trang, còn FUTA Bus Lines là thương hiệu công ty đó dùng cho website futabus.vn và ứng dụng FUTA. Bằng chứng là trang giới thiệu chính thức của hãng tự đặt cả hai tên trong cùng một dòng — \"Vé xe Phương Trang | Công ty cổ phần xe khách Phương Trang | FUTA Bus Lines | Tổng Đài đặt vé và Chăm Sóc Khách Hàng 19006067\" (tiêu đề trang ve-chung-toi của futabus.vn, kiểm tra trực tiếp 19/12/2026), và các kênh có tick xanh của hãng cũng mang tên kép \"Phương Trang - FUTA Bus Lines\" (thông báo chống lừa đảo trên cùng site, kiểm tra 16/12/2026). Vì vậy tìm \"Phương Trang bán vé Tết 2027\" hay \"FUTA giữ chỗ vé Tết 2027\" đều dẫn về cùng một hãng và cùng một cổng đăng ký giữ chỗ trên ứng dụng FUTA (xem mục trạng thái cuối bài). Bài chỉ khẳng định đúng mức danh tính nhà vận tải này — không suy diễn thêm cấu trúc công ty nhóm kiểu \"Phương Trang Group\" vì các trang chính thức không nêu."}},{"@type":"Question","name":"Số điện thoại tổng đài FUTA là gì?","acceptedAnswer":{"@type":"Answer","text":"1900 6067 — số tổng đài đặt vé và chăm sóc khách hàng của FUTA (Công ty cổ phần xe khách Phương Trang), đọc trực tiếp từ tiêu đề các trang chính thức futabus.vn (kiểm tra trực tiếp 19/12/2026) và khớp với thông báo chống lừa đảo của hãng trên futabus.vn (kiểm tra 16/12/2026); dòng tiêu đề nguyên văn đầy đủ đã chép ở mục liên hệ cuối bài và ở câu hỏi danh tính phía trên. Phân biệt quan trọng cho vé Tết: ĐĂNG KÝ GIỮ CHỎ vé Tết Đinh Mùi 2027 làm trên Ứng dụng FUTA, KHÔNG qua tổng đài (thông báo 16/12/2026); tổng đài 1900 6067 để hỏi khi bị kẹt — không thấy tuyến, không rõ mức tạm ứng, cần xác minh số lạ. Không trang chính thức nào công bố giờ làm việc của tổng đài — bài không tự điền khung giờ."}}]}</script>
+}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"FUTA mở giữ chỗ vé Tết 2027: cách đăng ký và lưu ý (29/12/2026)","datePublished":"2026-12-29","description":"FUTA chưa mở bán vé Tết 2027 với giá chính thức (kiểm tra 25/12) — cổng giữ chỗ mở từ 17/12 trên app FUTA. Vé Tết bán trên Vexere; quy định giữ chỗ + hotline 1900 6067.","inLanguage":"vi","mainEntityOfPage":"https://vtm-booking.com/futa-giu-cho-ve-tet-2027/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://vtm-booking.com/"},{"@type":"ListItem","position":2,"name":"FUTA mở giữ chỗ vé Tết 2027","item":"https://vtm-booking.com/futa-giu-cho-ve-tet-2027/"}]}</script>
 </head>
 <body class="has-bar">
-<a class="skip" href="#content">Tới nội dung</a>
-<header><div class="col head-row"><a href="../" rel="home" class="brand"><svg class="mark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
-  stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-  <path d="M3 8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4Z"/>
-  <path d="M14 6.5v11" stroke-dasharray="0.1 3.3"/>
-</svg><span class="brand-name">VTM Booking</span></a><a href="../" rel="home" class="head-home">Trang chủ</a></div></header>
-<nav class="crumbs" aria-label="Breadcrumb">
-<div class="col"><ol>
-<li><a href="../">Trang chủ</a></li>
-<li><span aria-current="page">FUTA mở bán vé Tết 2027 chưa? Giữ chỗ mở từ 17/12 — cập nhật 29/12/2026</span></li>
-</ol></div>
-</nav>
-<main id="content" class="col">
-<section class="aeo-answer" data-answer-date="2026-12-27">
+<a class="skip" href="#content">Tới nội dung chính</a>
+<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol><symbol id="i-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></symbol><symbol id="i-chev-r" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></symbol><symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v4M16 3v4M3.5 10.5h17"/><rect x="3.5" y="5" width="17" height="15" rx="2"/></symbol><symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol><symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.5 5.5L20 9.3l-4 4 1 5.7-5-2.8-5 2.8 1-5.7-4-4 5.5-.8Z"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol><symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6Z"/><path d="M9 12l2 2 4-4"/></symbol><symbol id="i-ticket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4Z"/><path d="M14 6.5v11" stroke-dasharray="0.1 3.3"/></symbol><symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol><symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5Z"/><path d="M4 20.5V5.5M9 8h7"/></symbol><symbol id="i-chip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol><symbol id="i-server" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="7" rx="2"/><rect x="4" y="13" width="16" height="7" rx="2"/><path d="M8 7.5h.01M8 16.5h.01"/></symbol><symbol id="i-reply" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7 4 12l5 5"/><path d="M4 12h9a7 7 0 0 1 7 7"/></symbol><symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5M12 8h.01"/></symbol><symbol id="i-bus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="13" rx="2"/><path d="M4 11h16M8 4v7M16 4v7"/><circle cx="8" cy="19" r="1.5"/><circle cx="16" cy="19" r="1.5"/></symbol><symbol id="i-route" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.5 6H14a4 4 0 0 1 0 8h-4a4 4 0 0 0 0 8h5.5"/></symbol><symbol id="i-star-f" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.8l2.7 5.7 6.2.8-4.6 4.3 1.2 6.1L12 16.8l-5.5 2.9 1.2-6.1L3.1 9.3l6.2-.8Z"/></symbol><symbol id="i-plane" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 13.5 3 11V9l7.5 1 4-5.5a1.6 1.6 0 0 1 3 1l-2 6 5 3.5v1.5l-5.5-1-2 5h-1.5l.5-5-3.5-.5Z"/></symbol><symbol id="i-bed" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-8m0 4h18v4m0-4v-2a2 2 0 0 0-2-2h-9v4"/><path d="M7 10.5a1.5 1.5 0 1 0 0-.01"/></symbol><symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/></symbol></svg>
+<header class="site-header"><div class="wrap head-row"><a class="brand" href="../" rel="home"><span class="brand-mark"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-ticket"/></svg></span><span class="brand-name">VTM Booking</span></a><nav class="site-nav" aria-label="Điều hướng chính"><ul><li><a class="nav-link" href="../">Trang chủ</a></li><li><a class="nav-link" href="../ve-xe/">Vé xe khách</a></li><li><a class="nav-link" href="../ve-xe-tet-2027/">Vé xe Tết 2027</a></li><li><a class="nav-link" href="../ho-tro/">Hỗ trợ</a></li></ul></nav><a class="nav-quick" href="../ve-xe/"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-ticket"/></svg>Đặt vé xe</a><details class="menu"><summary class="menu-btn" aria-label="Mở menu"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg><span class="vh">Menu</span></summary><div class="menu-sheet"><ul><li><a class="nav-link" href="../">Trang chủ</a></li><li><a class="nav-link" href="../ve-xe/">Vé xe khách</a></li><li><a class="nav-link" href="../ve-xe-tet-2027/">Vé xe Tết 2027</a></li><li><a class="nav-link" href="../ho-tro/">Hỗ trợ</a></li></ul></div></details></div></header>
+<nav class="crumbs" aria-label="Breadcrumb"><ol class="crumbs-inner"><li class="root"><a href="../">Trang chủ</a><svg class="crumb-sep" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></li><li><span class="crumb-current" aria-current="page">FUTA mở giữ chỗ vé Tết 2027</span></li></ol></nav>
+<main id="content" class="wrap">
+<section class="aeo-answer" data-answer-date="2026-12-29">
 <p class="answer-eyebrow">HỎI – ĐÁP</p>
-<h1>FUTA (Phương Trang) mở bán vé Tết 2027 chưa? Giữ chỗ mở từ 17/12 — cách giữ chỗ, có mất phí không, khác mua vé thường ra sao?</h1>
-<p class="answer-date">Cập nhật: 27-12-2026</p>
-<p class="short-answer">ĐÃ MỞ GIỮ CHỒ: FUTA mở cổng đăng ký giữ chỗ vé Tết Đinh Mùi 2027 từ 17/12/2026 theo đợt (09:00 tuyến Tây Nguyên/Đông Nam Bộ/Tây Nam Bộ, 14:00 tuyến Miền Trung) trên Ứng dụng FUTA — ngay sau giữ chỗ chỉ thanh toán tạm ứng, giá vé chính thức chưa công bố (bản lưu thông báo 25/12, đối chiếu 27/12/2026: không đổi). Các nhà xe khác đã mở bán vé Tết theo dòng thời gian trong bài (Vexere sàn từ 05/09, Chín Nghĩa từ 28/11, Sao Việt và Hải Vân theo bản lưu báo chí 26/12). Mức tạm ứng/phí giữ chỗ thông báo KHÔNG nêu — xác thực trong app/hotline 1900 6067; bài không bịa số. (Ngày 29/12/2026 trên tiêu đề là lần kiểm tra lại: lúc 09:00 ngày 29/12/2026, theo dõi cổng bán vé đã đối chiếu lại thông báo của FUTA — bản lưu futa-notice.html, sha256 7cd7a455c5317cd4, nội dung không đổi; các mốc ngày trong bài giữ nguyên giá trị kiểm tra 27/12/2026.)</p>
+<h1>FUTA mở giữ chỗ vé Tết 2027: cách đăng ký và lưu ý</h1>
+<p class="answer-date">Cập nhật: 29-12-2026</p>
+<p class="short-answer">FUTA đã mở giữ chỗ vé Tết Đinh Mùi 2027 từ 17/12, chỉ trong ứng dụng FUTA. Vé Tết trên Vexere đặt và thanh toán được ngay trên web, giá từng chuyến có ngày lấy giá.</p>
+</section>
+<section class="sec" aria-labelledby="tet-cards-h">
+<div class="sec-head"><h2 id="tet-cards-h">Cần vé đặt được ngay trên web?</h2></div>
+<p>Giữ chỗ FUTA chạy trong ứng dụng FUTA, không phải trên web. Nếu bạn muốn đặt và thanh toán ngay trên web, các tuyến về quê Tết từ Sài Gòn dưới đây bán trực tiếp trên Vexere (giá lấy lúc 22:47 ngày 29/12/2026, ngày đi 02/02/2027):</p>
+<ul class="picker-grid tet-grid">
+<li><a href="../ve-xe-tet-sai-gon-di-ha-noi/"><span class="pk-route">Sài Gòn <svg class="crumb-sep" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg> Hà Nội</span><span class="pk-price">từ 1.250.000đ</span><span class="pk-date">ngày đi 02/02/2027</span></a></li>
+<li><a href="../ve-xe-tet-sai-gon-di-ha-tinh/"><span class="pk-route">Sài Gòn <svg class="crumb-sep" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg> Hà Tĩnh</span><span class="pk-price">từ 1.000.000đ</span><span class="pk-date">ngày đi 02/02/2027</span></a></li>
+<li><a href="../ve-xe-tet-sai-gon-di-quang-ngai/"><span class="pk-route">Sài Gòn <svg class="crumb-sep" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg> Quảng Ngãi</span><span class="pk-price">từ 840.000đ</span><span class="pk-date">ngày đi 02/02/2027</span></a></li>
+<li><a href="../ve-xe-tet-sai-gon-di-nghe-an/"><span class="pk-route">Sài Gòn <svg class="crumb-sep" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg> Nghệ An</span><span class="pk-price">từ 800.000đ</span><span class="pk-date">ngày đi 02/02/2027</span></a></li>
+<li><a href="../ve-xe-tet-sai-gon-di-quy-nhon/"><span class="pk-route">Sài Gòn <svg class="crumb-sep" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg> Quy Nhơn</span><span class="pk-price">từ 685.000đ</span><span class="pk-date">ngày đi 02/02/2027</span></a></li>
+<li><a href="../ve-xe-tet-sai-gon-di-buon-ma-thuot/"><span class="pk-route">Sài Gòn <svg class="crumb-sep" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg> Buôn Ma Thuột</span><span class="pk-price">từ 502.000đ</span><span class="pk-date">ngày đi 02/02/2027</span></a></li>
+</ul>
 </section>
 <aside class="card-cta">
-<p><a class="card-link" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank">Vexere - Đặt vé online trên Web</a></p>
+<p><a class="card-link" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&amp;sub1=futa-giu-cho-ve-tet-2027&amp;sub2=card&amp;utm_source=growup-site&amp;utm_medium=affiliate&amp;utm_campaign=vexere-web&amp;utm_content=futa-giu-cho-ve-tet-2027&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet" rel="sponsored nofollow noopener" target="_blank">Xem vé Tết trên Vexere</a></p>
 <p class="card-blurb">Đặt vé xe Tết Đinh Mùi 2027 trên Vexere: hơn 3000 hãng xe, nhắc lịch mở bán sớm, kịp về quê đoàn viên.</p>
 <p class="card-disclosure">Quảng cáo — bài có chứa liên kết tiếp thị; chúng tôi có thể nhận hoa hồng khi bạn mua qua liên kết.</p>
 </aside>
-<p class="page-disclosure">Trang này có chứa liên kết tiếp thị (affiliate) tới Vexere (thẻ đặt vé phía trên); VTM Booking có thể nhận hoa hồng khi bạn đặt vé qua liên kết mà không phát sinh thêm chi phí cho bạn. Vexere là kênh ĐẶT VÉ thay thế — đăng ký giữ chỗ vé Tết Đinh Mùi 2027 của FUTA thực hiện trên ứng dụng FUTA, không qua Vexere. Dữ kiện về thông báo giữ chỗ được đọc trực tiếp từ thông báo chính thức trên futabus.vn (kiểm tra ngày 16/12/2026). Mức tạm ứng, phí giữ chỗ (nếu có) và các bước giao diện trong app chưa được thông báo xác nhận — bài ghi rõ đây là câu hỏi cần xác thực trong app/hotline, không tự điền đáp án. Mọi mức giá/bối cảnh giá có nguồn và ngày kiểm tra riêng, không phải bảng giá vé Tết 2027.</p>
-<section class="countdown" data-countdown>
-<p class="cd-label">Lịch mốc vé Tết Đinh Mùi 2027 — đang tới mốc nào?</p>
-<ol class="timeline">
-<li class="cd-step" data-cd-at="2026-12-17T09:00:00+07:00" data-cd-date="17/12/2026 09:00" data-cd-title="Mở cổng giữ chỗ đợt 1 — tuyến Tây Nguyên, Đông Nam Bộ, Tây Nam Bộ">
-<span class="tl-date">17/12/2026 09:00</span>
-<p class="tl-title">Mở cổng giữ chỗ đợt 1 — tuyến Tây Nguyên, Đông Nam Bộ, Tây Nam Bộ</p>
-<p class="tl-detail">Kênh đăng ký giữ chỗ: Ứng dụng FUTA (thông báo futabus.vn, kiểm tra 16/12/2026).</p>
-</li>
-<li class="cd-step" data-cd-at="2026-12-17T14:00:00+07:00" data-cd-date="17/12/2026 14:00" data-cd-title="Mở cổng giữ chỗ đợt 2 — tuyến Miền Trung + mở đăng ký vé khứ hồi toàn hệ thống">
-<span class="tl-date">17/12/2026 14:00</span>
-<p class="tl-title">Mở cổng giữ chỗ đợt 2 — tuyến Miền Trung + mở đăng ký vé khứ hồi toàn hệ thống</p>
-<p class="tl-detail">Từ TP. Hồ Chí Minh đi Bình Thuận → Huế và tuyến nhánh Miền Trung; khứ hồi áp dụng mọi tuyến.</p>
-</li>
-<li class="cd-step" data-cd-at="2027-01-22T00:00:00+07:00" data-cd-date="22/01/2027" data-cd-title="Cao điểm di chuyển Tết bắt đầu (22/01 – 20/02/2027)">
-<span class="tl-date">22/01/2027</span>
-<p class="tl-title">Cao điểm di chuyển Tết bắt đầu (22/01 – 20/02/2027)</p>
-<p class="tl-detail">Mốc bối cảnh theo kỳ cao điểm hàng không — Eco Trip Asia, kiểm tra 15/12/2026.</p>
-</li>
-<li class="cd-step" data-cd-at="2027-02-06T00:00:00+07:00" data-cd-date="06/02/2027" data-cd-title="Mùng 1 Tết Đinh Mùi (Thứ Bảy 06/02/2027)">
-<span class="tl-date">06/02/2027</span>
-<p class="tl-title">Mùng 1 Tết Đinh Mùi (Thứ Bảy 06/02/2027)</p>
-<p class="tl-detail">Tết Eve thứ Sáu 05/02/2027 — Eco Trip Asia, kiểm tra 15/12/2026.</p>
-</li>
-<li class="cd-step" data-cd-at="2027-02-10T23:59:00+07:00" data-cd-date="10/02/2027" data-cd-title="Kết thúc kỳ nghỉ Tết (04 – 10/02/2027)">
-<span class="tl-date">10/02/2027</span>
-<p class="tl-title">Kết thúc kỳ nghỉ Tết (04 – 10/02/2027)</p>
-<p class="tl-detail">Sau mốc này, lịch trình xe/bus về lại nhịp thường.</p>
-</li>
-</ol>
-<p class="cd-status" data-cd-status aria-live="polite"></p>
-<p class="cd-note">Giờ hiển thị theo múi giờ Việt Nam (+07:00), tính trên máy bạn — trạng thái được tính ở phía trình duyệt, không phải số liệu mới từ FUTA. Nguồn từng mốc nằm trong phần nguồn cuối bài (kiểm tra 16/12/2026).</p>
-</section>
-<script>
-(function () {
-  try {
-    var steps = document.querySelectorAll('[data-countdown] .cd-step[data-cd-at]');
-    var status = document.querySelector('[data-countdown] [data-cd-status]');
-    if (!steps.length || !status) return;
-    var ms = [];
-    for (var i = 0; i < steps.length; i++) {
-      var t = Date.parse(steps[i].getAttribute('data-cd-at'));
-      if (Number.isFinite(t)) ms.push({ el: steps[i], at: t });
-    }
-    function tick() {
-      var now = Date.now();
-      var next = null;
-      var last = null;
-      ms.forEach(function (m) { if (m.at <= now) last = m; else if (!next) next = m; });
-      ms.forEach(function (m) {
-        m.el.classList.toggle('cd-past', m.at <= now);
-        m.el.classList.toggle('cd-next', next === m);
-      });
-      if (!next && !last) return;
-      if (!next) {
-        status.textContent = 'Đã qua tất cả các mốc của lịch vé Tết này (mốc cuối: ' + last.el.getAttribute('data-cd-date') + '). Các bài cập nhật mới nhất nằm trên trang chủ.';
-        return;
-      }
-      var left = next.at - now;
-      var d = Math.floor(left / 86400000);
-      var h = Math.floor((left % 86400000) / 3600000);
-      var m2 = Math.floor((left % 3600000) / 60000);
-      var parts = [];
-      if (d > 0) parts.push(d + ' ngày');
-      if (h > 0) parts.push(h + ' giờ');
-      parts.push(m2 + ' phút');
-      var pre = last ?
-        'Đã mở: ' + last.el.getAttribute('data-cd-date') + ' — ' + last.el.getAttribute('data-cd-title') + '. ' : '';
-      status.textContent = pre + 'Mốc kế tiếp: ' + next.el.getAttribute('data-cd-date') + ' — ' + next.el.getAttribute('data-cd-title') + '. Còn ' + parts.join(' ') + '.';
-    }
-    tick();
-    setInterval(tick, 30000);
-  } catch (e) { /* the widget never breaks the page */ }
-})();
-</script>
+<p class="page-disclosure">Trang này có liên kết tiếp thị tới Vexere; VTM Booking có thể nhận hoa hồng khi bạn đặt vé qua liên kết, không phát sinh thêm chi phí. Giữ chỗ FUTA thực hiện trong ứng dụng FUTA — Vexere là kênh đặt vé thay thế trên web.</p>
 <nav class="toc" aria-label="Mục lục">
 <p class="toc-label">Trong bài này</p>
 <ol>
 <li><a href="#sec-1">FUTA mở bán vé Tết 2027 chưa — trạng thái ngày 25/12/2026: chưa bán giá chính thức, giữ chỗ mở từ 17/12</a></li>
 <li><a href="#sec-2">&quot;Giữ chỗ&quot; khác mua vé thường ra sao — thông báo xác nhận điều gì, chưa xác nhận điều gì</a></li>
-<li><a href="#sec-3">Cách đăng ký giữ chỗ trên app FUTA: các bước — từng bước ghi rõ cần xác thực ở đâu</a></li>
-<li><a href="#sec-4">Một số điện thoại giữ được bao nhiêu vé — quy định theo ngày âm lịch (nguyên văn thông báo)</a></li>
-<li><a href="#sec-5">Tránh lừa đảo khi giữ chỗ vé Tết: nguyên tắc 4 KHÔNG và kênh chính thức của Phương Trang</a></li>
-<li><a href="#sec-6">Bối cảnh Tết Đinh Mùi 2027: giá chưa công bố, lịch sử giá Tết và kênh đặt vé thay thế</a></li>
-<li><a href="#sec-7">Câu hỏi thường gặp</a></li>
-<li><a href="#sec-8">Dữ kiện có nguồn (kiểm tra ngày 16-12-2026)</a></li>
-<li><a href="#sec-9">Checklist đối chiếu trước khi dùng số liệu</a></li>
-<li><a href="#sec-10">Mở bán vé Tết 2027: trạng thái (kiểm tra trực tiếp 19/12/2026)</a></li>
-<li><a href="#sec-11">Liên hệ tổng đài và các kênh chính thức của FUTA</a></li>
-<li><a href="#sec-12">Lịch mở bán / giữ chỗ vé Tết Đinh Mùi 2027 theo nhà xe</a></li>
-<li><a href="#sec-13">Kênh giữ chỗ / mua vé chính thức</a></li>
+<li><a href="#sec-3">Lịch mốc giữ chỗ đã công bố</a></li>
 </ol>
 </nav>
 <h2 id="sec-1">FUTA mở bán vé Tết 2027 chưa — trạng thái ngày 25/12/2026: chưa bán giá chính thức, giữ chỗ mở từ 17/12</h2>
-<p>Câu trả lời ngắn cho &quot;futa mở bán vé tết 2027&quot; và &quot;futa khi nào bán vé tết 2027&quot;: đến ngày 25/12/2026, FUTA (Phương Trang) CHƯA mở bán vé Tết với giá chính thức và chưa công bố ngày mở bán giá — bài không phóng đoán. Việc có thể làm ngay hôm nay: đăng ký giữ chỗ trên Ứng dụng FUTA (cổng mở từ 17/12/2026, xem chi tiết ngay dưới đây) hoặc đặt vé Tết qua Vexere (thẻ đặt vé đầu bài). Trạng thái đầy đủ có nguồn ở phần &quot;Mở bán vé Tết 2027: trạng thái&quot; trong bài.</p>
-<p>Ngày 17/12/2026, Công ty Phương Trang (FUTA Bus Lines) chính thức mở cổng đăng ký giữ chỗ online vé Tết Nguyên đán Đinh Mùi 2027. Thông báo chính thức đăng trên mục tin tức của futabus.vn (kiểm tra ngày 16/12/2026, đối chiếu lại 25/12/2026 — thông báo không đổi). Ba điểm chính của thông báo: kênh đăng ký giữ chỗ là Ứng dụng FUTA; cổng mở 09:00 ngày 17/12/2026 cho các tuyến khu vực Tây Nguyên, Đông Nam Bộ và Tây Nam Bộ và 14:00 cùng ngày cho các tuyến khu vực Miền Trung; đồng thời mở cổng đăng ký vé khứ hồi trên toàn hệ thống, áp dụng cho tất cả các tuyến đường.</p>
+<p>Câu trả lời ngắn cho &quot;futa mở bán vé tết 2027&quot; và &quot;futa khi nào bán vé tết 2027&quot;: đến ngày 25/12/2026, FUTA (Phương Trang) CHƯA mở bán vé Tết với giá chính thức và chưa công bố ngày mở bán giá — số này đọc trực tiếp từ thông báo của nhà xe, không phải tin truyền lại. Việc có thể làm ngay hôm nay: đăng ký giữ chỗ trên Ứng dụng FUTA (cổng mở từ 17/12/2026, xem chi tiết ngay dưới đây) hoặc đặt vé Tết qua Vexere (thẻ đặt vé đầu bài). Trạng thái đầy đủ có nguồn ở phần &quot;Mở bán vé Tết 2027: trạng thái&quot; trong bài.</p>
+<p>Ngày 17/12/2026, Công ty Phương Trang (FUTA Bus Lines) chính thức mở cổng đăng ký giữ chỗ online vé Tết Nguyên đán Đinh Mùi 2027. Thông báo chính thức đăng trên mục tin tức của futabus.vn (kiểm tra ngày 16/12/2026, lại 29/12/2026 lúc 09:00 — thông báo không đổi). Ba điểm chính của thông báo: kênh đăng ký giữ chỗ là Ứng dụng FUTA; cổng mở 09:00 ngày 17/12/2026 cho các tuyến khu vực Tây Nguyên, Đông Nam Bộ và Tây Nam Bộ và 14:00 cùng ngày cho các tuyến khu vực Miền Trung; đồng thời mở cổng đăng ký vé khứ hồi trên toàn hệ thống, áp dụng cho tất cả các tuyến đường.</p>
 <p>Thời gian triển khai chi tiết theo thông báo: 09:00 ngày 17/12/2026 áp dụng cho các tuyến khu vực Tây Nguyên, Đông Nam Bộ và Tây Nam Bộ — bao gồm các tỉnh/thành (theo địa danh cũ): Lâm Đồng, Đắk Nông, Đắk Lắk, Gia Lai, Kon Tum, Bình Phước, Tây Ninh, Vũng Tàu, Bến Tre, Trà Vinh, Tiền Giang, Cao Lãnh, Sa Đéc, Hồng Ngự, Long Xuyên, Châu Đốc, Rạch Giá, Hà Tiên, Vĩnh Thuận, Vĩnh Long, Hậu Giang, Cần Thơ, Sóc Trăng, Bạc Liêu, Cà Mau, Năm Căn. 14:00 ngày 17/12/2026 áp dụng cho các tuyến khu vực Miền Trung: từ TP. Hồ Chí Minh đi Bình Thuận, Ninh Thuận, Khánh Hòa, Phú Yên, An Nhơn, Quy Nhơn, Quảng Ngãi, Quảng Nam, Đà Nẵng, Huế; các tỉnh khu vực Miền Trung đi Tây Nguyên và tuyến nhánh Miền Trung.</p>
-<p>Một điểm cần nói thẳng vì các nguồn đang ghi lệch nhau: một số trang ghi kênh giữ chỗ là &quot;app + website&quot; — nhưng đó là trích dẫn tìm kiếm chưa đối chiếu với trang thật. Thông báo trực tiếp kiểm tra ngày 16/12/2026 chỉ nêu một kênh cho việc đăng ký giữ chỗ: &quot;Kênh đăng ký giữ chỗ: Ứng dụng FUTA&quot; (cả hai thông báo giữ chỗ trên cùng trang đều viết vậy). Website futabus.vn chỉ xuất hiện trong thông báo cảnh báo lừa đảo là một trong các kênh chính thức mua vé nói chung, không được nêu là kênh đăng ký giữ chỗ. Nếu bạn muốn giữ chỗ mà chỉ dùng được web, hãy gọi tổng đài 1900 6067 hỏi trước — khả năng đăng ký trên web là câu hỏi chưa được thông báo xác nhận, bài không tự khẳng định giúp.</p>
+<p>Một điểm cần nói thẳng vì các nguồn đang ghi lệch nhau: một số trang ghi kênh giữ chỗ là &quot;app + website&quot; — nhưng đó là trích dẫn tìm kiếm chưa  với trang thật. Thông báo trực tiếp kiểm tra ngày 16/12/2026 chỉ nêu một kênh cho việc đăng ký giữ chỗ: &quot;Kênh đăng ký giữ chỗ: Ứng dụng FUTA&quot; (cả hai thông báo giữ chỗ trên cùng trang đều viết vậy). Website futabus.vn chỉ xuất hiện trong thông báo cảnh báo lừa đảo là một trong các kênh chính thức mua vé nói chung, không được nêu là kênh đăng ký giữ chỗ. Nếu bạn muốn giữ chỗ mà chỉ dùng được web, hãy gọi tổng đài 1900 6067 hỏi trước — khả năng đăng ký trên web là câu hỏi chưa được thông báo xác nhận, bài không tự khẳng định giúp.</p>
 <aside class="callout">
 <p class="callout-title">Câu chữ nguyên văn quan trọng nhất của thông báo</p>
 <p class="callout-text">&quot;Ngay sau khi giữ chỗ, Khách hàng chỉ thanh toán tạm ứng. Giá vé chính thức sẽ được Công ty Phương Trang công bố sau khi có sự chấp thuận của cơ quan có thẩm quyền.&quot; — nguyên văn thông báo trên futabus.vn, kiểm tra 16/12/2026. Nghĩa thẳng: bạn chốt chỗ trước khi biết giá cuối, và mức tạm ứng cụ thể thông báo không công bố (xem phần dưới).</p>
@@ -655,160 +802,49 @@ footer h2{font-size:0.875rem}
 <h2 id="sec-2">&quot;Giữ chỗ&quot; khác mua vé thường ra sao — thông báo xác nhận điều gì, chưa xác nhận điều gì</h2>
 <p>Những điều thông báo xác nhận rõ (nguyên văn, kiểm tra 16/12/2026): giữ chỗ là đăng ký chỗ trước thời điểm giá chính thức; ngay sau khi giữ chỗ khách hàng &quot;chỉ thanh toán tạm ứng&quot;; giá vé chính thức được công bố sau khi có sự chấp thuận của cơ quan có thẩm quyền; &quot;Chính sách hủy, đổi, chuyển vé: Áp dụng theo chính sách Công ty ban hành&quot;. Đó là cơ chế đặc trưng của mùa Tết: hãng mở chỗ trước để người về quê khóa lịch trình, còn bảng giá cao điểm chờ phê duyệt mới công bố — giữ chỗ không đồng nghĩa với việc bạn đã biết và đã trả trọn giá vé.</p>
 <p>Những điều thông báo CHƯA nói — và bài này sẽ không tự điền đáp án: (1) mức tạm ứng là bao nhiêu; (2) có phát sinh &quot;phí giữ chỗ&quot; riêng hay không; (3) tạm ứng được hoàn lại thế nào nếu bạn bỏ không đi tiếp hoặc đổi kế hoạch. Ba câu này chỉ có câu trả lời chính xác tại bước đăng ký trong ứng dụng FUTA hoặc qua tổng đài 1900 6067. Nếu trước khi giữ chỗ bạn thấy app/đại lý yêu cầu một mức tiền cụ thể, hãy chụp lại màn hình và hỏi rõ đó là tạm ứng hay phí — quyết định sau khi đã rõ số tiền và điều kiện hoàn.</p>
-<p>So với mua vé thường: khi mua vé thường (cách đặt có hướng dẫn riêng trên futabus.vn — bài chưa kiểm tra lại hướng dẫn này, ghi rõ để bạn biết giới hạn nguồn), giá hiển thị là giá chốt và bạn thanh toán để có vé ngay. Giữ chỗ vé Tết theo thông báo thì khác ở đúng chỗ đó: chỗ được khóa trước, tiền đóng ban đầu là tạm ứng, giá cuối đến sau. Phần so sánh phía &quot;vé thường&quot; là diễn giải cơ chế chung cho dễ hình dung — luồng đặt vé thật của FUTA hãy đối chiếu tại mục &quot;Hướng dẫn đặt vé trên Web&quot; trên futabus.vn.</p>
-<h2 id="sec-3">Cách đăng ký giữ chỗ trên app FUTA: các bước — từng bước ghi rõ cần xác thực ở đâu</h2>
-<p>Nền tảng chắc chắn (thuộc thông báo, kiểm tra 16/12/2026): kênh đăng ký giữ chỗ là Ứng dụng FUTA — tải trên App Store hoặc Google Play (chính thông báo chống lừa đảo nêu đúng hai kho ứng dụng này); cổng mở 09:00 (tuyến Tây Nguyên, Đông Nam Bộ, Tây Nam Bộ) và 14:00 (tuyến Miền Trung) ngày 17/12/2026; tổng đài hỗ trợ 1900 6067; lời khuyên nguyên văn của thông báo: &quot;Quý khách hãy lưu lại thời gian mở cổng và tải ngay ứng dụng FUTA chủ động đăng ký giữ chỗ&quot;.</p>
-<p>Các bước gợi ý — các bước chạm vào giao diện app đều ghi kèm &quot;cần xác thực trong app&quot; vì thông báo không mô tả màn hình thao tác, bài không tự dựng lại giao diện: (1) tải ứng dụng FUTA trên App Store/Google Play trước 17/12 (thuộc thông báo); (2) đăng nhập/tạo tài khoản và kiểm tra thông tin số điện thoại sẽ dùng để giữ chỗ (bước chuẩn bị — cần xác thực trong app); (3) đúng khung giờ mở cổng của khu vực tuyến bạn đi, vào mục đăng ký giữ chỗ vé Tết (tên mục chính xác hiển thị trong app — xác thực trong app); (4) chọn tuyến, ngày đi (thông báo quy định số vé theo ngày âm lịch — xem bảng phía dưới) và làm theo luồng đăng ký (xác thực trong app); (5) thanh toán tạm ứng đúng mức app hiển thị tại bước đó (mức chưa được công bố trong thông báo — xác thực trong app, không tin mức tiền do người lạ báo); (6) theo dõi thông báo giá vé chính thức của hãng và hoàn tất thủ tục theo hướng dẫn của FUTA khi giá được công bố (xác thực trong app/hotline 1900 6067).</p>
-<p>Lưu ý lập kế hoạch: cổng mở theo KHU VỰC TUYẾN, không phải theo nơi bạn đứng — ví dụ tuyến TP. Hồ Chí Minh đi Huế/Đà Nẵng thuộc nhóm Miền Trung mở lúc 14:00, còn tuyến đi Cần Thơ thuộc nhóm Tây Nam Bộ mở lúc 09:00. Đúng khung giờ mới thấy tuyến của bạn trong luồng đăng ký; nếu không thấy, đừng vội cho rằng hết chỗ — kiểm tra lại giờ mở của nhóm tuyến đó rồi gọi 1900 6067 nếu vẫn lỗi.</p>
-<h2 id="sec-4">Một số điện thoại giữ được bao nhiêu vé — quy định theo ngày âm lịch (nguyên văn thông báo)</h2>
-<p>Thông báo đặt giới hạn số vé đăng ký trên mỗi số điện thoại theo khoảng ngày âm lịch và theo chiều đi. Bảng dưới chép đúng từng gạch đầu dòng của thông báo (kiểm tra 16/12/2026) — bài không tự đổi ngày âm lịch sang dương lịch, cũng không tự mở rộng danh sách tuyến.</p>
-<div class="table-scroll">
-<table>
-<thead><tr><th>Khoảng ngày (âm lịch, viết theo thông báo)</th><th>Chiều đi / nhóm tuyến</th><th>Giới hạn theo thông báo</th></tr></thead>
-<tbody><tr><td>Trước 23/12 âm lịch và 29/12 - 03/01 âm lịch</td><td>TP. Hồ Chí Minh đi Huế, Đà Nẵng, Quảng Nam, Quảng Ngãi, An Nhơn, Quy Nhơn, Tuy Hòa</td><td>Không hạn chế số lượng vé</td></tr>
-<tr><td>Riêng ngày 24/12 - 28/12 âm lịch</td><td>TP. Hồ Chí Minh đi Huế, Đà Nẵng, Quảng Nam, Quảng Ngãi, An Nhơn, Quy Nhơn, Tuy Hòa</td><td>Giới hạn 04 vé/số điện thoại</td></tr>
-<tr><td>Ngày 01/01 - 03/01 âm lịch và 10/01 - 23/01 âm lịch</td><td>Huế, Đà Nẵng, Quảng Nam, Quảng Ngãi, An Nhơn, Quy Nhơn, Tuy Hòa về TP. Hồ Chí Minh</td><td>Không hạn chế số lượng vé</td></tr>
-<tr><td>Riêng ngày 04/01 - 09/01 âm lịch</td><td>Huế, Đà Nẵng, Quảng Nam, Quảng Ngãi, An Nhơn, Quy Nhơn, Tuy Hòa về TP. Hồ Chí Minh</td><td>Giới hạn 04 vé/số điện thoại</td></tr>
-<tr><td>Tất cả các tuyến khác</td><td>Mọi tuyến không nêu trên</td><td>Không hạn chế số lượng vé</td></tr></tbody>
-</table>
-</div>
-<p class="table-note">Nguồn: thông báo &quot;QUY ĐỊNH SỐ LƯỢNG VÉ ĐƯỢC ĐĂNG KÝ TRÊN MỖI SỐ ĐIỆN THOẠI&quot; trên futabus.vn (kiểm tra 16/12/2026). Ngày trong bảng là ngày âm lịch đúng như thông báo viết; hãy đối chiếu ngày đi thật của bạn trong app trước khi đăng ký.</p>
-<h2 id="sec-5">Tránh lừa đảo khi giữ chỗ vé Tết: nguyên tắc 4 KHÔNG và kênh chính thức của Phương Trang</h2>
-<p>Cùng trang thông báo, FUTA đăng cảnh báo lừa đảo vé Tết (kiểm tra 16/12/2026) với các chiêu trị phổ biến: giả danh Công ty Phương Trang trên Facebook/Zalo/TikTok (thường không có tick xanh); chiêu &quot;vé rẻ bất ngờ&quot;, &quot;vé nội bộ&quot;, vé sang nhượng kèm hối thúc chuyển tiền giữ chỗ gấp vì &quot;sắp hết vé&quot;; đòi chuyển khoản vào tài khoản cá nhân thay vì tài khoản doanh nghiệp; gắn link lạ và dụ hỏi mã OTP, hình ảnh vé. Khi giữ chỗ — tức khi có tiền thật chuyển đi — đây là đúng lúc các chiêu này hoạt động mạnh nhất.</p>
-<p>Nguyên tắc &quot;4 KHÔNG&quot; theo đúng thông báo: không mua vé trôi nổi, vé &quot;nhượng lại&quot;, &quot;suất nội bộ&quot; trên hội nhóm/bình luận; không chuyển khoản cho bất kỳ số tài khoản cá nhân nào dưới mọi lý do; không chia sẻ mã OTP, mật khẩu/thông tin ngân hàng hay hình ảnh vé cho người không quen biết; không truy cập đường link lạ gửi qua tin nhắn/Zalo/Messenger từ nguồn thiếu tin cậy. Kênh chính thức của Công ty Phương Trang theo thông báo: website futabus.vn; App FUTA (App Store / Google Play); tổng đài đặt vé &amp; CSKH 1900 6067; và các kênh có tick xanh &quot;Phương Trang - FUTA Bus Lines&quot; (Fanpage, TikTok, Zalo OA). Có nghi ngờ thì gọi 1900 6067 để xác minh trước khi chuyển tiền.</p>
-<h2 id="sec-6">Bối cảnh Tết Đinh Mùi 2027: giá chưa công bố, lịch sử giá Tết và kênh đặt vé thay thế</h2>
-<p>Mốc thời gian để xếp kế hoạch (nguồn có ngày): trang &quot;Travel During Tet in Vietnam 2027&quot; của Eco Trip Asia ghi &quot;Updated 27 Nov 2026&quot;, kiểm tra 15/12/2026 — mùng 1 Tết rơi Thứ Bảy 06/02/2027, Tết Eve Thứ Sáu 05/02/2027; kỳ Tết đường sắt 23/01 - 25/02/2027, cao điểm hàng không 22/01 - 20/02/2027; trang này khuyên đặt vé đường dài sớm vì vé Tết 2027 đã mở bán. Giữ chỗ của FUTA mở 17/12/2026 là một mắt xích trong đợt mở bán sớm đó. Để so sánh có ngày: theo ghi nhận có ngày 11/12/2026, dịp Tết 2026 các hãng xe khách mở bán vé từ tháng 11/2025.</p>
-<p>Giá Tết sẽ tăng cỡ nào — nói bằng dữ kiện cũ, có ngày, không phóng đại: ghi nhận ngày 11/12/2026 (trích Vexere blog và Vietnam Tourism guide; bài chưa tải lại hai trang gốc này lần này nên nói rõ) cho thấy dịp Tết 2026 giá vé tàu tăng khoảng 5–10% và giá vé xe khách có thể gấp 2–3 lần ngày thường. Với cơ chế trong thông báo — giá chính thức của FUTA sẽ công bố sau khi cơ quan có thẩm quyền chấp thuận — con số thật cho Tết Đinh Mùi 2027 của bạn sẽ hiện ra ở bước hoàn tất sau giữ chỗ, không phải ở bài này. Bài không đưa bất kỳ con số &quot;giá vé Tết 2027&quot; nào vì chưa có bảng giá nào được công bố tại ngày kiểm tra.</p>
-<p>Kênh đặt vé thay thế — nói đúng phạm vi: giữ chỗ vé Tết của FUTA làm trên ứng dụng FUTA, không qua Vexere (bài không xác nhận Vexere có chức năng giữ chỗ của FUTA). Nhưng nếu bạn muốn đi cách khác — so sánh vé Tết của nhiều nhà xe, hoặc bản thân không giữ chỗ FUTA mà chỉ muốn mua hẳn vé — Vexere đã mở bán vé xe Tết Đinh Mùi 2027: banner &quot;Đặt vé Tết sớm - Giảm liền đến 25%&quot; và khối &quot;Các nhà xe, tuyến đường đã mở bán vé xe Tết Đinh Mùi 2027&quot; còn hiển thị tại lần kiểm tra trực tiếp 15/12/2026 trên trang chủ vexere.com (chưa tải lại lần này); ngày mở bán 05/12/2026 là ghi nhận ngày 11-12/12/2026 — chưa xác thực lại trực tiếp lần này. FUTA giữ chỗ trực tiếp trên app FUTA; nếu thích đặt qua Vexere (mở bán Tết đã mở từ 05/12), so sánh tại đây — thẻ đặt vé ở đầu bài và các đường dẫn cuối bài đều ghi rõ mức liên kết tiếp thị.</p>
-<h2 id="sec-7">Câu hỏi thường gặp</h2>
-<details class="faq-item">
-<summary>FUTA mở giữ chỗ vé Tết 2027 từ khi, làm trên kênh nào?</summary>
-<p class="faq-body">Từ 17/12/2026 theo thông báo chính thức trên futabus.vn (kiểm tra 16/12/2026). Thông báo ghi kênh đăng ký giữ chỗ là Ứng dụng FUTA: cổng mở 09:00 cho các tuyến Tây Nguyên, Đông Nam Bộ, Tây Nam Bộ và 14:00 cho các tuyến Miền Trung. Website futabus.vn không được thông báo nêu là kênh đăng ký giữ chỗ (dòng &quot;app + website&quot; lan trên mạng là trích dẫn tìm kiếm chưa xác thực từ trước ngày mở cổng) — nếu chỉ dùng được web, gọi 1900 6067 hỏi trước khi tự suy luận.</p>
-</details>
-<details class="faq-item">
-<summary>Giữ chỗ vé Tết FUTA có mất phí không?</summary>
-<p class="faq-body">Thông báo KHÔNG công bố bất kỳ &quot;phí giữ chỗ&quot; nào. Điều thông báo xác nhận: ngay sau khi giữ chỗ bạn chỉ thanh toán tạm ứng, giá vé chính thức công bố sau khi cơ quan có thẩm quyền chấp thuận. Mức tạm ứng bao nhiêu và tạm ứng có hoàn lại khi hủy hay không là hai điều thông báo chưa nói — kiểm tra đúng số tiền và điều kiện ngay trong app tại bước đăng ký hoặc qua tổng đài 1900 6067. Bài không tự đặt ra một mức phí nào.</p>
-</details>
-<details class="faq-item">
-<summary>Giữ chỗ khác mua vé thường ở điểm nào?</summary>
-<p class="faq-body">Theo đúng cơ chế trong thông báo: giữ chỗ = khóa chỗ trước, thanh toán tạm ứng, giá vé chính thức đến sau (sau khi được phê duyệt); mua vé thường = giá chốt hiển thị ngay khi đặt và bạn thanh toán để nhận vé. Phần mô tả luồng vé thường trong bài là diễn giải cơ chế chung, chưa kiểm tra lại lần này — luồng thật hãy đối chiếu mục &quot;Hướng dẫn đặt vé trên Web&quot; của FUTA.</p>
-</details>
-<details class="faq-item">
-<summary>Một số điện thoại được giữ tối đa bao nhiêu vé?</summary>
-<p class="faq-body">Theo ngày âm lịch và chiều tuyến (nguyên văn thông báo): riêng 24/12 - 28/12 âm lịch giới hạn 04 vé/số cho các tuyến từ TP. Hồ Chí Minh đi Huế, Đà Nẵng, Quảng Nam, Quảng Ngãi, An Nhơn, Quy Nhơn, Tuy Hòa; chiều về riêng 04/01 - 09/01 âm lịch giới hạn 04 vé/số; các khoảng còn lại của hai chiều này và TẤT CẢ CÁC TUYẾN KHÁC không hạn chế số lượng vé. Ngày trong thông báo là ngày âm lịch — bài không tự đổi sang dương lịch.</p>
-</details>
-<details class="faq-item">
-<summary>Có nên đặt vé Tết qua Vexere thay vì giữ chỗ trên app FUTA?</summary>
-<p class="faq-body">Hai việc khác nhau: giữ chỗ vé Tết của FUTA chỉ làm trên ứng dụng FUTA (bài không xác nhận Vexere có chức năng này). Vexere là kênh ĐẶT VÉ đã mở bán vé Tết Đinh Mùi 2027 (banner và khối &quot;đã mở bán&quot; kiểm tra trực tiếp 15/12/2026; ngày mở 05/12/2026 theo ghi nhận 11-12/12/2026, chưa xác thực lại lần này) — hợp khi bạn muốn so sánh nhiều nhà xe hoặc mua vé ngay. Liên kết Vexere trong bài là liên kết tiếp thị, được ghi rõ ở thẻ và phần công khai cuối bài.</p>
-</details>
-<details class="faq-item">
-<summary>Phương Trang hay FUTA — là một nhà xe hay hai nhà xe khác nhau?</summary>
-<p class="faq-body">Là MỘT nhà xe, hai tên gọi: tên công ty là Công ty cổ phần xe khách Phương Trang, còn FUTA Bus Lines là thương hiệu công ty đó dùng cho website futabus.vn và ứng dụng FUTA. Bằng chứng là trang giới thiệu chính thức của hãng tự đặt cả hai tên trong cùng một dòng — &quot;Vé xe Phương Trang | Công ty cổ phần xe khách Phương Trang | FUTA Bus Lines | Tổng Đài đặt vé và Chăm Sóc Khách Hàng 19006067&quot; (tiêu đề trang ve-chung-toi của futabus.vn, kiểm tra trực tiếp 19/12/2026), và các kênh có tick xanh của hãng cũng mang tên kép &quot;Phương Trang - FUTA Bus Lines&quot; (thông báo chống lừa đảo trên cùng site, kiểm tra 16/12/2026). Vì vậy tìm &quot;Phương Trang bán vé Tết 2027&quot; hay &quot;FUTA giữ chỗ vé Tết 2027&quot; đều dẫn về cùng một hãng và cùng một cổng đăng ký giữ chỗ trên ứng dụng FUTA (xem mục trạng thái cuối bài). Bài chỉ khẳng định đúng mức danh tính nhà vận tải này — không suy diễn thêm cấu trúc công ty nhóm kiểu &quot;Phương Trang Group&quot; vì các trang chính thức không nêu.</p>
-</details>
-<details class="faq-item">
-<summary>Số điện thoại tổng đài FUTA là gì?</summary>
-<p class="faq-body">1900 6067 — số tổng đài đặt vé và chăm sóc khách hàng của FUTA (Công ty cổ phần xe khách Phương Trang), đọc trực tiếp từ tiêu đề các trang chính thức futabus.vn (kiểm tra trực tiếp 19/12/2026) và khớp với thông báo chống lừa đảo của hãng trên futabus.vn (kiểm tra 16/12/2026); dòng tiêu đề nguyên văn đầy đủ đã chép ở mục liên hệ cuối bài và ở câu hỏi danh tính phía trên. Phân biệt quan trọng cho vé Tết: ĐĂNG KÝ GIỮ CHỎ vé Tết Đinh Mùi 2027 làm trên Ứng dụng FUTA, KHÔNG qua tổng đài (thông báo 16/12/2026); tổng đài 1900 6067 để hỏi khi bị kẹt — không thấy tuyến, không rõ mức tạm ứng, cần xác minh số lạ. Không trang chính thức nào công bố giờ làm việc của tổng đài — bài không tự điền khung giờ.</p>
-</details>
-<h2 id="sec-8">Dữ kiện có nguồn (kiểm tra ngày 16-12-2026)</h2>
-<p>1. SỰ KIỆN (đọc trực tiếp từ thông báo chính thức trên futabus.vn): Công ty Phương Trang chính thức mở cổng đăng ký giữ chỗ online vé Tết Nguyên đán Đinh Mùi 2027 từ ngày 17/12/2026; thông báo ghi &#39;Kênh đăng ký giữ chỗ: Ứng dụng FUTA&#39;, thời gian triển khai 09:00 ngày 17/12/2026 cho các tuyến khu vực Tây Nguyên, Đông Nam Bộ và Tây Nam Bộ và 14:00 ngày 17/12/2026 cho các tuyến khu vực Miền Trung (từ TP. Hồ Chí Minh đi Bình Thuận, Ninh Thuận, Khánh Hòa, Phú Yên, An Nhơn, Quy Nhơn, Quảng Ngãi, Quảng Nam, Đà Nẵng, Huế); đồng thời &#39;MỞ CỔNG ĐĂNG KÝ VÉ KHỨ HỒI TRÊN TOÀN HỆ THỐNG, ÁP DỤNG CHO TẤT CẢ CÁC TUYẾN ĐƯỜNG&#39;. Lưu ý: một số nguồn ghi kênh &#39;app + website&#39; theo trích dẫn tìm kiếm chưa đối chiếu trực tiếp — thông báo kiểm tra ngày 16/12/2026 chỉ nêu Ứng dụng FUTA cho kênh giữ chỗ; bài viết theo thông báo trực tiếp. — nguồn: https://futabus.vn/tin-tuc/cong-ty-phuong-trang-chinh-thuc-mo-cong-dang-ky-giu-cho-online-ve-tet-nguyen-dan-dinh-mui-2027 (kiểm tra ngày 2026-12-16)</p>
-<p>2. CƠ CHẾ GIỮ CHỖ (nguyên văn thông báo): &#39;Ngay sau khi giữ chỗ, Khách hàng chỉ thanh toán tạm ứng. Giá vé chính thức sẽ được Công ty Phương Trang công bố sau khi có sự chấp thuận của cơ quan có thẩm quyền.&#39;; &#39;Chính sách hủy, đổi, chuyển vé: Áp dụng theo chính sách Công ty ban hành&#39;. Thông báo KHÔNG công bố mức tạm ứng cụ thể, KHÔNG nêu phí giữ chỗ, KHÔNG nói rõ tạm ứng có hoàn lại khi không đi tiếp hay không — ba câu hỏi mở này bài trình bày đúng vai trò &#39;chưa có trong thông báo, cần xác thực trong app/hotline 1900 6067&#39;, không bịa đáp án. — nguồn: https://futabus.vn/tin-tuc/cong-ty-phuong-trang-chinh-thuc-mo-cong-dang-ky-giu-cho-online-ve-tet-nguyen-dan-dinh-mui-2027 (kiểm tra ngày 2026-12-16)</p>
-<p>3. GIỚI HẠN SỐ VÉ/SỐ ĐIỆN THOẠI (ngày âm lịch, viết theo đúng thông báo): riêng 24/12 - 28/12 âm lịch giới hạn 04 vé/số điện thoại cho các tuyến từ TP. Hồ Chí Minh đi Huế, Đà Nẵng, Quảng Nam, Quảng Ngãi, An Nhơn, Quy Nhơn, Tuy Hòa (trước 23/12 âm lịch và 29/12 - 03/01 âm lịch: không hạn chế số lượng vé các tuyến này); chiều về riêng 04/01 - 09/01 âm lịch giới hạn 04 vé/số (01/01 - 03/01 và 10/01 - 23/01 âm lịch: không hạn chế); TẤT CẢ CÁC TUYẾN KHÁC: không hạn chế số lượng vé. Bài không tự đổi ngày âm lịch sang dương lịch. — nguồn: https://futabus.vn/tin-tuc/cong-ty-phuong-trang-chinh-thuc-mo-cong-dang-ky-giu-cho-online-ve-tet-nguyen-dan-dinh-mui-2027 (kiểm tra ngày 2026-12-16)</p>
-<p>4. CẢNH BÁO LỪA ĐẢO (thông báo cảnh báo lừa đảo đăng trên cùng trang futabus.vn): &#39;nguyên tắc 4 KHÔNG&#39; khi đăng ký giữ chỗ vé Tết — không mua vé trôi nổi, vé &#39;nhượng lại&#39;, &#39;suất nội bộ&#39;; không chuyển khoản vào tài khoản cá nhân dưới mọi lý do; không chia sẻ mã OTP, mật khẩu/thông tin ngân hàng, hình ảnh vé; không truy cập đường link lạ từ nguồn thiếu tin cậy. Kênh chính thức của Công ty Phương Trang: website futabus.vn, App FUTA (App Store / Google Play), tổng đài đặt vé &amp; CSKH 1900 6067, và các kênh có tick xanh (Fanpage/TikTok/Zalo OA &#39;Phương Trang - FUTA Bus Lines&#39;). — nguồn: https://futabus.vn/tin-tuc/cong-ty-phuong-trang-chinh-thuc-mo-cong-dang-ky-giu-cho-online-ve-tet-nguyen-dan-dinh-mui-2027 (kiểm tra ngày 2026-12-16)</p>
-<p>5. KÊNH ĐẶT VÉ THAY THẾ (bối cảnh có ngày, không phải chức năng giữ chỗ): Vexere đã mở bán vé xe Tết Đinh Mùi 2027 — banner &#39;Đặt vé Tết sớm - Giảm liền đến 25%&#39; và khối &#39;Các nhà xe, tuyến đường đã mở bán vé xe Tết Đinh Mùi 2027&#39; còn hiển thị tại lần kiểm tra trực tiếp 15/12/2026 trên trang chủ vexere.com (chưa tải lại lần này); ngày mở bán 05/12/2026 là ghi nhận ngày 11-12/12/2026, chưa xác thực lại trực tiếp lần này. Vexere là kênh ĐẶT VÉ — bài không xác nhận Vexere có chức năng giữ chỗ vé Tết của FUTA. — nguồn: https://vexere.com/vi-VN/ (kiểm tra ngày 2026-12-15)</p>
-<p>6. NGỮ CẢNH GIÁ TẾT LỊCH SỬ (ghi nhận ngày 11/12/2026, trích Vexere blog + Vietnam Tourism guide; chưa tải lại trang gốc lần này — dùng làm bối cảnh, KHÔNG phải bảng giá Tết 2027): dịp Tết 2026 giá vé tàu tăng khoảng 5–10%, giá vé xe khách có thể gấp 2–3 lần ngày thường. Giá vé Tết Đinh Mùi 2027 của FUTA CHƯA được công bố — theo thông báo, giá chính thức sẽ công bố sau khi cơ quan có thẩm quyền chấp thuận. — nguồn: https://www.vietnamtourism.com/en/vexere-vietnam-bus-the-complete-guide-to-booking-and-riding-in-2026 (kiểm tra ngày 2026-12-11)</p>
-<p>7. MỐC THỜI GIAN TẾT ĐINH MÙI 2027 (trang Eco Trip Asia &#39;Travel During Tet in Vietnam 2027&#39; ghi &#39;Updated 27 Nov 2026&#39;, kiểm tra 15/12/2026): mùng 1 Tết Thứ Bảy 06/02/2027, Tết Eve Thứ Sáu 05/02/2027; kỳ Tết đường sắt 23/01 - 25/02/2027, cao điểm hàng không 22/01 - 20/02/2027; trang khuyên đặt vé đường dài sớm vì vé Tết 2027 đã mở bán. — nguồn: https://ecotripasia.com/before-you-go/getting-around-vietnam-during-tet/ (kiểm tra ngày 2026-12-15)</p>
-<h2 id="sec-9">Checklist đối chiếu trước khi dùng số liệu</h2>
-<p>Trước khi tin hoặc hành động theo bất kỳ số nào dưới đây, mở nguồn gốc và đối chiếu lại (ngày kiểm tra: 16-12-2026):</p>
-<p>SỰ KIỆN (đọc trực tiếp từ thông báo chính thức trên futabus.vn): Công ty Phương Trang chính thức mở cổng đăng ký giữ chỗ online vé Tết Nguyên đán Đinh Mùi 2027 từ ngày 17/12/2026; thông báo ghi &#39;Kênh đăng ký giữ chỗ: Ứng dụng FUTA&#39;, thời gian triển khai 09:00 ngày 17/12/2026 cho các tuyến khu vực Tây Nguyên, Đông Nam Bộ và Tây Nam Bộ và 14:00 ngày 17/12/2026 cho các tuyến khu vực Miền Trung (từ TP. Hồ Chí Minh đi Bình Thuận, Ninh Thuận, Khánh Hòa, Phú Yên, An Nhơn, Quy Nhơn, Quảng Ngãi, Quảng Nam, Đà Nẵng, Huế); đồng thời &#39;MỞ CỔNG ĐĂNG KÝ VÉ KHỨ HỒI TRÊN TOÀN HỆ THỐNG, ÁP DỤNG CHO TẤT CẢ CÁC TUYẾN ĐƯỜNG&#39;. Lưu ý: một số nguồn ghi kênh &#39;app + website&#39; theo trích dẫn tìm kiếm chưa đối chiếu trực tiếp — thông báo kiểm tra ngày 16/12/2026 chỉ nêu Ứng dụng FUTA cho kênh giữ chỗ; bài viết theo thông báo trực tiếp. — nguồn: https://futabus.vn/tin-tuc/cong-ty-phuong-trang-chinh-thuc-mo-cong-dang-ky-giu-cho-online-ve-tet-nguyen-dan-dinh-mui-2027 (kiểm tra ngày 2026-12-16).</p>
-<p>CƠ CHẾ GIỮ CHỖ (nguyên văn thông báo): &#39;Ngay sau khi giữ chỗ, Khách hàng chỉ thanh toán tạm ứng. Giá vé chính thức sẽ được Công ty Phương Trang công bố sau khi có sự chấp thuận của cơ quan có thẩm quyền.&#39;; &#39;Chính sách hủy, đổi, chuyển vé: Áp dụng theo chính sách Công ty ban hành&#39;. Thông báo KHÔNG công bố mức tạm ứng cụ thể, KHÔNG nêu phí giữ chỗ, KHÔNG nói rõ tạm ứng có hoàn lại khi không đi tiếp hay không — ba câu hỏi mở này bài trình bày đúng vai trò &#39;chưa có trong thông báo, cần xác thực trong app/hotline 1900 6067&#39;, không bịa đáp án. — nguồn: https://futabus.vn/tin-tuc/cong-ty-phuong-trang-chinh-thuc-mo-cong-dang-ky-giu-cho-online-ve-tet-nguyen-dan-dinh-mui-2027 (kiểm tra ngày 2026-12-16).</p>
-<p>GIỚI HẠN SỐ VÉ/SỐ ĐIỆN THOẠI (ngày âm lịch, viết theo đúng thông báo): riêng 24/12 - 28/12 âm lịch giới hạn 04 vé/số điện thoại cho các tuyến từ TP. Hồ Chí Minh đi Huế, Đà Nẵng, Quảng Nam, Quảng Ngãi, An Nhơn, Quy Nhơn, Tuy Hòa (trước 23/12 âm lịch và 29/12 - 03/01 âm lịch: không hạn chế số lượng vé các tuyến này); chiều về riêng 04/01 - 09/01 âm lịch giới hạn 04 vé/số (01/01 - 03/01 và 10/01 - 23/01 âm lịch: không hạn chế); TẤT CẢ CÁC TUYẾN KHÁC: không hạn chế số lượng vé. Bài không tự đổi ngày âm lịch sang dương lịch. — nguồn: https://futabus.vn/tin-tuc/cong-ty-phuong-trang-chinh-thuc-mo-cong-dang-ky-giu-cho-online-ve-tet-nguyen-dan-dinh-mui-2027 (kiểm tra ngày 2026-12-16).</p>
-<p>CẢNH BÁO LỪA ĐẢO (thông báo cảnh báo lừa đảo đăng trên cùng trang futabus.vn): &#39;nguyên tắc 4 KHÔNG&#39; khi đăng ký giữ chỗ vé Tết — không mua vé trôi nổi, vé &#39;nhượng lại&#39;, &#39;suất nội bộ&#39;; không chuyển khoản vào tài khoản cá nhân dưới mọi lý do; không chia sẻ mã OTP, mật khẩu/thông tin ngân hàng, hình ảnh vé; không truy cập đường link lạ từ nguồn thiếu tin cậy. Kênh chính thức của Công ty Phương Trang: website futabus.vn, App FUTA (App Store / Google Play), tổng đài đặt vé &amp; CSKH 1900 6067, và các kênh có tick xanh (Fanpage/TikTok/Zalo OA &#39;Phương Trang - FUTA Bus Lines&#39;). — nguồn: https://futabus.vn/tin-tuc/cong-ty-phuong-trang-chinh-thuc-mo-cong-dang-ky-giu-cho-online-ve-tet-nguyen-dan-dinh-mui-2027 (kiểm tra ngày 2026-12-16).</p>
-<p>KÊNH ĐẶT VÉ THAY THẾ (bối cảnh có ngày, không phải chức năng giữ chỗ): Vexere đã mở bán vé xe Tết Đinh Mùi 2027 — banner &#39;Đặt vé Tết sớm - Giảm liền đến 25%&#39; và khối &#39;Các nhà xe, tuyến đường đã mở bán vé xe Tết Đinh Mùi 2027&#39; còn hiển thị tại lần kiểm tra trực tiếp 15/12/2026 trên trang chủ vexere.com (chưa tải lại lần này); ngày mở bán 05/12/2026 là ghi nhận ngày 11-12/12/2026, chưa xác thực lại trực tiếp lần này. Vexere là kênh ĐẶT VÉ — bài không xác nhận Vexere có chức năng giữ chỗ vé Tết của FUTA. — nguồn: https://vexere.com/vi-VN/ (kiểm tra ngày 2026-12-15).</p>
-<p>NGỮ CẢNH GIÁ TẾT LỊCH SỬ (ghi nhận ngày 11/12/2026, trích Vexere blog + Vietnam Tourism guide; chưa tải lại trang gốc lần này — dùng làm bối cảnh, KHÔNG phải bảng giá Tết 2027): dịp Tết 2026 giá vé tàu tăng khoảng 5–10%, giá vé xe khách có thể gấp 2–3 lần ngày thường. Giá vé Tết Đinh Mùi 2027 của FUTA CHƯA được công bố — theo thông báo, giá chính thức sẽ công bố sau khi cơ quan có thẩm quyền chấp thuận. — nguồn: https://www.vietnamtourism.com/en/vexere-vietnam-bus-the-complete-guide-to-booking-and-riding-in-2026 (kiểm tra ngày 2026-12-11).</p>
-<p>MỐC THỜI GIAN TẾT ĐINH MÙI 2027 (trang Eco Trip Asia &#39;Travel During Tet in Vietnam 2027&#39; ghi &#39;Updated 27 Nov 2026&#39;, kiểm tra 15/12/2026): mùng 1 Tết Thứ Bảy 06/02/2027, Tết Eve Thứ Sáu 05/02/2027; kỳ Tết đường sắt 23/01 - 25/02/2027, cao điểm hàng không 22/01 - 20/02/2027; trang khuyên đặt vé đường dài sớm vì vé Tết 2027 đã mở bán. — nguồn: https://ecotripasia.com/before-you-go/getting-around-vietnam-during-tet/ (kiểm tra ngày 2026-12-15).</p>
-<h2 id="sec-10">Mở bán vé Tết 2027: trạng thái (kiểm tra trực tiếp 19/12/2026)</h2>
-<p>TRẠNG THÁI NGÀY 19/12/2026: vé Tết Đinh Mùi 2027 của Phương Trang (FUTA) CHƯA mở bán với giá vé chính thức — cổng ĐĂNG KÝ GIỮ CHỖ online đã mở từ 17/12/2026 trên Ứng dụng FUTA (đợt 09:00 cho tuyến Tây Nguyên, Đông Nam Bộ, Tây Nam Bộ; đợt 14:00 cho tuyến Miền Trung, kèm đăng ký vé khứ hồi toàn hệ thống). Lần kiểm tra trực tiếp mới nhất ngày 19/12/2026 (cùng đường dẫn thông báo với lần kiểm tra 16/12/2026) cho thấy trang thông báo KHÔNG có gì mới: chưa có đợt giữ chỗ mới, chưa công bố bảng giá vé.</p>
-<p>Vì sao dòng trạng thái tách bạch &quot;giữ chỗ&quot; và &quot;mở bán&quot;: các câu hỏi &quot;Phương Trang bán vé Tết 2027 chưa / mở bán chưa&quot; đang được tìm kiếm trong khi hãng chưa công bố giá — cơ chế chính thức trong thông báo là giữ chỗ trước, thanh toán tạm ứng, còn &quot;Giá vé chính thức sẽ được Công ty Phương Trang công bố sau khi có sự chấp thuận của cơ quan có thẩm quyền&quot; (nguyên văn, kiểm tra 16/12/2026, giữ nguyên tại lần kiểm tra 19/12/2026). Nói đúng trạng thái: hôm nay bạn ĐÃ có thể đăng ký giữ chỗ trên app FUTA; còn &quot;mua vé với giá chốt&quot; thì CHƯA — bài không tự đoán ngày mở bán giá.</p>
-<p>Trạng thái đổi khi nào, kiểm tra ở đâu (không phóng đoán): chỉ hai việc sẽ thay đổi dòng trên — (1) thông báo bảng giá vé chính thức, (2) một đợt mở cổng mới nếu có. Cả hai sẽ xuất hiện trước hết trên Ứng dụng FUTA và mục tin tức futabus.vn (chính trang thông báo này), số xác minh nhanh nhất là tổng đài 1900 6067. Khi có lần kiểm tra trực tiếp mới thấy trạng thái khác, dòng &quot;TRẠNG THÁI NGÀY&quot; đầu mục này sẽ được ghi lại bằng ngày kiểm tra mới nhất — mốc cũ không được để làm hiện tại.</p>
-<h2 id="sec-11">Liên hệ tổng đài và các kênh chính thức của FUTA</h2>
-<p>Số điện thoại tổng đài của FUTA (Phương Trang) là 1900 6067 — đọc trực tiếp từ markup chính thức của hãng: tiêu đề trang futabus.vn nguyên văn &quot;Vé xe Phương Trang | Công ty cổ phần xe khách Phương Trang | FUTA Bus Lines | Tổng Đài đặt vé và Chăm Sóc Khách Hàng 19006067&quot; (kiểm tra trực tiếp 19/12/2026 trên trang /lien-he; cùng một tiêu đề trên cả /ve-chung-toi và /hoi-dap trong cùng lần kiểm tra), đối chiếu khớp với thông báo chống lừa đảo của chính hãng trên futabus.vn (kiểm tra 16/12/2026: &quot;Tổng đài đặt vé &amp; CSKH: 1900 6067&quot;). Hai bề mặt chính thức, một số — bài không nêu thêm số nào khác vì các trang chính thức không công bố số khu vực/vùng miền. Một giới hạn ghi rõ: không trang chính thức nào nêu giờ làm việc của tổng đài (ba trang /lien-he, /hoi-dap, /ve-chung-toi đều không có dòng giờ tại lần kiểm tra 19/12/2026) — bài không tự điền khung giờ; cần giờ chính xác thì hỏi ngay tổng đài.</p>
-<p>Các kênh chính thức của Công ty Phương Trang theo thông báo chống lừa đảo 16/12/2026: danh sách đầy đủ từng kênh (website futabus.vn; App FUTA tải trên App Store/Google Play; tổng đài đặt vé &amp; CSKH 1900 6067; các kênh có tick xanh &quot;Phương Trang - FUTA Bus Lines&quot;) đã được liệt kê nguyên văn ở mục &quot;Tránh lừa đảo khi giữ chỗ vé Tết&quot; phía trên — bài không nhắc lại để tránh hai chỗ liệt kê dễ lệch nhau. Ngoài danh sách đó, chính site futabus.vn còn vận hành trang &quot;Mạng lưới văn phòng&quot;: liên kết /danh-sach-chi-nhanh nằm ngay trong điều hướng của trang thông báo (kiểm tra 16/12/2026) — bài chỉ xác nhận kênh trang đó tồn tại trên site chính thức; nội dung danh sách từng văn phòng chưa được kiểm tra trực tiếp lần này nên không liệt kê địa chỉ.</p>
-<p>Phạm vi dùng số này khi giữ chỗ vé Tết: cổng đăng ký giữ chỗ vé Tết Đinh Mùi 2027 là Ứng dụng FUTA — không qua tổng đài (thông báo 16/12/2026 ghi duy nhất &quot;Kênh đăng ký giữ chỗ: Ứng dụng FUTA&quot;); 1900 6067 là kênh để hỏi và xử lý khi bị kẹt — không thấy tuyến đúng khung giờ mở cổng, không rõ mức tạm ứng, hoặc nghi một số lạ. Câu cảnh báo của chính thông báo chống lừa đảo (nguyên văn, kiểm tra 16/12/2026): &quot;Nếu phát hiện bất kỳ dấu hiệu nghi ngờ nào, Quý khách vui lòng liên hệ ngay Hotline 1900 6067 để được hỗ trợ xác minh kịp thời.&quot; — kèm nguyên tắc gốc đã chép ở mục tránh lừa đảo: không chuyển khoản cho tài khoản cá nhân, không gửi mã OTP cho người không quen biết.</p>
-<h2 id="sec-12">Lịch mở bán / giữ chỗ vé Tết Đinh Mùi 2027 theo nhà xe</h2>
-<p>Dòng thời gian dưới đây xếp theo ngày mỗi dữ kiện xảy ra hoặc được ghi nhận; chi tiết từng dòng kèm đường dẫn bản lưu (capture) và ngày kiểm tra. Bài chỉ liệt kê các nhà xe/sàn có thông báo hoặc bài báo được lưu trực tiếp với dấu ngày — các tên chưa có bản lưu trực tiếp thì không nêu, không suy đoán từ kết quả tìm kiếm. Trạng thái kiểm tra lần cuối: 27/12/2026.</p>
-<p>Phân biệt quan trọng khi đọc dòng của FUTA: giữ chỗ (khóa chỗ trước, thanh toán tạm ứng, giá công bố sau) KHÔNG phải mở bán với giá chính thức — cơ chế chi tiết ở các mục phía trên. Các dòng còn lại là mở bán vé thật: chọn chuyến, thanh toán và nhận vé như đặt vé thường.</p>
+<p>So với mua vé thường: khi mua vé thường (cách đặt có hướng dẫn riêng trên futabus.vn — bài chưa kiểm tra lại hướng dẫn này, ghi rõ để bạn biết giới hạn nguồn), giá hiển thị là giá chốt và bạn thanh toán để có vé ngay. Giữ chỗ vé Tết theo thông báo thì khác ở đúng chỗ đó: chỗ được khóa trước, tiền đóng ban đầu là tạm ứng, giá cuối đến sau. Phần so sánh phía &quot;vé thường&quot; là diễn giải cơ chế chung cho dễ hình dung — luồng đặt vé thật của FUTA hãy  tại mục &quot;Hướng dẫn đặt vé trên Web&quot; trên futabus.vn.</p>
+<h2 id="sec-3">Lịch mốc giữ chỗ đã công bố</h2>
 <ol class="timeline">
 <li>
-<span class="tl-date">05/09/2026</span>
-<p class="tl-title">Vexere (sàn) mở kho vé Tết Đinh Mùi 2027</p>
-<p class="tl-detail">Kho vé Tết Đinh Mùi 2027 đã chính thức mở bán tại Vexere; cửa sổ hành trình 23/01–25/02/2027 (bản lưu trang vé Tết của Vexere ngày 26/12/2026). — nguồn: trang vé Tết 2027 của Vexere (kiểm tra 2026-12-27)</p>
+<span class="tl-date">17/12/2026 09:00</span>
+<p class="tl-title">Mở cổng giữ chỗ đợt 1 — tuyến Tây Nguyên, Đông Nam Bộ, Tây Nam Bộ</p>
+
 </li>
 <li>
-<span class="tl-date">28/11/2026</span>
-<p class="tl-title">Chín Nghĩa mở bán vé Tết từ 09:00</p>
-<p class="tl-detail">Ngày đầu chỉ nhận thanh toán online, đặt chỗ tại vetet.chinnghia.com.vn; từ 29/11/2026 bán thêm tại quầy và đại lý toàn quốc; bảng giá vé Tết chưa cập nhật (bản lưu thông báo 22/12/2026). — nguồn: thông báo mở bán vé Tết của nhà xe Chín Nghĩa (kiểm tra 2026-12-27)</p>
+<span class="tl-date">17/12/2026 14:00</span>
+<p class="tl-title">Mở cổng giữ chỗ đợt 2 — tuyến Miền Trung + mở đăng ký vé khứ hồi toàn hệ thống</p>
+
 </li>
 <li>
-<span class="tl-date">13/12/2026</span>
-<p class="tl-title">FUTA công bố lịch giữ chỗ trên futabus.vn</p>
-<p class="tl-detail">Thông báo &quot;CÔNG TY PHƯƠNG TRANG CHÍNH THỨC MỞ CỔNG ĐĂNG KÝ GIỮ CHỖ ONLINE VÉ TẾT NGUYÊN ĐÁN ĐINH MÙI 2027&quot; đăng trên futabus.vn (dấu thời gian tạo trong bản lưu: 13/12/2026). — nguồn: thông báo trên futabus.vn (kiểm tra 2026-12-27)</p>
+<span class="tl-date">22/01/2027</span>
+<p class="tl-title">Cao điểm di chuyển Tết bắt đầu (22/01 – 20/02/2027)</p>
+
 </li>
 <li>
-<span class="tl-date">17/12/2026</span>
-<p class="tl-title">FUTA mở cổng giữ chỗ — hai đợt 09:00 và 14:00, kèm vé khứ hồi toàn hệ thống</p>
-<p class="tl-detail">09:00: tuyến Tây Nguyên, Đông Nam Bộ, Tây Nam Bộ; 14:00: tuyến Miền Trung từ TP. Hồ Chí Minh (Bình Thuận, Ninh Thuận, Khánh Hòa, Phú Yên, An Nhơn, Quy Nhơn…). Kênh đăng ký giữ chỗ: Ứng dụng FUTA; ngay sau giữ chỗ chỉ thanh toán tạm ứng; giá vé chính thức chưa công bố. Các lần kiểm tra lại 19/12 và 25/12: thông báo không đổi, chưa có đợt mở cổng mới. — nguồn: thông báo trên futabus.vn (bản lưu 25/12/2026, kiểm tra 2026-12-27)</p>
+<span class="tl-date">06/02/2027</span>
+<p class="tl-title">Mùng 1 Tết Đinh Mùi (Thứ Bảy 06/02/2027)</p>
+
 </li>
 <li>
-<span class="tl-date">23/12/2026</span>
-<p class="tl-title">Sao Việt đã mở bán — cam kết không tăng giá</p>
-<p class="tl-detail">Báo Xây dựng (bài đăng 23/12/2026, bản lưu 26/12/2026): nhà xe Sao Việt chính thức mở bán vé Tết Nguyên đán 2027, duy trì cam kết không tăng giá vé, không nhồi nhét khách và hoạt động xuyên Tết. — nguồn: Báo Xây dựng (kiểm tra 2026-12-27)</p>
-</li>
-<li>
-<span class="tl-date">23/12/2026</span>
-<p class="tl-title">Hải Vân đã mở bán các tuyến Hà Nội đi Tây Bắc</p>
-<p class="tl-detail">Hà Nội – Điện Biên, Hà Nội – Bản Phủ, Hà Nội – Mường Chà, Hà Nội – Sơn La, Hà Nội – Mộc Châu; nhà xe khuyến nghị đặt cả chiều đi và chiều về để tránh khó tìm vé vào ngày cao điểm (bài đăng 23/12/2026, bản lưu 26/12/2026). — nguồn: Báo Xây dựng (kiểm tra 2026-12-27)</p>
+<span class="tl-date">10/02/2027</span>
+<p class="tl-title">Kết thúc kỳ nghỉ Tết (04 – 10/02/2027)</p>
+
 </li>
 </ol>
-<h2 id="sec-13">Kênh giữ chỗ / mua vé chính thức</h2>
-<p>Với FUTA (Phương Trang): kênh đăng ký giữ chỗ vé Tết duy nhất theo thông báo là Ứng dụng FUTA (tải trên App Store/Google Play); cổng mở theo đợt 09:00 và 14:00 ngày 17/12/2026 như dòng thời gian trên. Các kênh chính thức mua vé nói chung của hãng — website futabus.vn, tổng đài 1900 6067, các kênh có tick xanh &quot;Phương Trang - FUTA Bus Lines&quot; — đã liệt kê nguyên văn ở mục tránh lừa đảo phía trên; bài không thêm kênh nào ngoài những kênh có bản lưu.</p>
-<p>Giới hạn số vé theo tổng hợp quy định giữ chỗ của Phương Trang trên Vexere blog (bài đăng 14/12/2026, bản lưu 27/12/2026), nguyên văn: &quot;Đối với một số tuyến miền Trung trong các ngày cao điểm được quy định, mỗi số điện thoại được đăng ký tối đa 4 vé. Những thời gian và tuyến đường còn lại được nhà xe thông báo không hạn chế số lượng vé đăng ký.&quot; — khớp với bảng ngày âm lịch nguyên văn thông báo ở mục phía trên (riêng 24/12 - 28/12 và 04/01 - 09/01 âm lịch giới hạn 04 vé/số cho nhóm tuyến miền Trung).</p>
-<p>Với việc đặt vé qua sàn Vexere (một số nhà xe đã mở bán theo dòng thời gian trên): cam kết của sàn viết nguyên văn &quot;cam kết hoàn 150% nếu nhà xe không cung cấp dịch vụ vận chuyển&quot; (bản lưu trang vé Tết của Vexere 26/12/2026) — nhà xe không chạy chuyến thì bạn được hoàn theo đúng cam kết này; điều khoản áp dụng chi tiết hiển thị trong quá trình đặt trên sàn. — nguồn: trang vé Tết 2027 của Vexere (kiểm tra 2026-12-27)</p>
-<aside class="callout">
-<p class="callout-title">Hành động tiếp theo — chọn đúng kênh</p>
-<p class="callout-text">Giữ chỗ vé Tết của FUTA: làm ngay trên Ứng dụng FUTA (không qua web, không qua tổng đài) — cổng đã mở từ 17/12/2026 theo đợt, thanh toán tạm ứng và chờ giá chính thức. Muốn mua hẳn vé (không giữ chỗ) hoặc so sánh nhiều nhà xe đã mở bán: dùng thẻ đặt vé Vexere ở đầu bài này — liên kết tiếp thị hiện có, mục này không thêm đường dẫn nào khác.</p>
-</aside>
 </main>
-<footer>
-<div class="col">
+<footer><div class="wrap"><div class="foot-cols">
+<div class="foot-brand">
+<a class="brand" href="../" rel="home"><span class="brand-mark"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-ticket"/></svg></span><span class="brand-name">VTM Booking</span></a>
+<p class="foot-tagline">Mỗi giá, mỗi đánh giá trên trang này đều có ngày chụp và nguồn.</p>
 <h2>Nguồn &amp; ngày kiểm tra</h2>
-<ul>
-<li><a href="https://futabus.vn/tin-tuc/cong-ty-phuong-trang-chinh-thuc-mo-cong-dang-ky-giu-cho-online-ve-tet-nguyen-dan-dinh-mui-2027" rel="noopener">Thông báo chính thức trên futabus.vn — mở cổng đăng ký giữ chỗ online vé Tết Đinh Mùi 2027 (sự kiện, kênh, giờ mở 09:00/14:00)</a> — kiểm tra ngày: <span class="src-date">2026-12-16</span></li>
-<li><a href="https://futabus.vn/tin-tuc/cong-ty-phuong-trang-chinh-thuc-mo-cong-dang-ky-giu-cho-online-ve-tet-nguyen-dan-dinh-mui-2027" rel="noopener">Thông báo chính thức trên futabus.vn — cơ chế giữ chỗ: thanh toán tạm ứng, giá chính thức công bố sau, hủy/đổi/chuyển theo chính sách Công ty</a> — kiểm tra ngày: <span class="src-date">2026-12-16</span></li>
-<li><a href="https://futabus.vn/tin-tuc/cong-ty-phuong-trang-chinh-thuc-mo-cong-dang-ky-giu-cho-online-ve-tet-nguyen-dan-dinh-mui-2027" rel="noopener">Thông báo chính thức trên futabus.vn — quy định số vé/số điện thoại theo ngày âm lịch</a> — kiểm tra ngày: <span class="src-date">2026-12-16</span></li>
-<li><a href="https://futabus.vn/tin-tuc/cong-ty-phuong-trang-chinh-thuc-mo-cong-dang-ky-giu-cho-online-ve-tet-nguyen-dan-dinh-mui-2027" rel="noopener">Thông báo cảnh báo lừa đảo trên futabus.vn — nguyên tắc 4 KHÔNG và kênh chính thức của Phương Trang</a> — kiểm tra ngày: <span class="src-date">2026-12-16</span></li>
-<li><a href="https://vexere.com/vi-VN/" rel="noopener">Vexere — trang chủ (banner mở bán vé xe Tết Đinh Mùi 2027, kiểm tra 15/12/2026)</a> — kiểm tra ngày: <span class="src-date">2026-12-15</span></li>
-<li><a href="https://www.vietnamtourism.com/en/vexere-vietnam-bus-the-complete-guide-to-booking-and-riding-in-2026" rel="noopener">Vietnam Tourism — Vexere Vietnam bus guide (nguồn gốc dòng &quot;giá Tết xe khách gấp 2-3 lần&quot;, ghi nhận 11/12/2026)</a> — kiểm tra ngày: <span class="src-date">2026-12-11</span></li>
-<li><a href="https://ecotripasia.com/before-you-go/getting-around-vietnam-during-tet/" rel="noopener">Eco Trip Asia — Travel During Tet in Vietnam 2027 (mốc Tết, kỳ đường sắt/hàng không; kiểm tra 15/12/2026)</a> — kiểm tra ngày: <span class="src-date">2026-12-15</span></li>
-<li><a href="https://futabus.vn/tin-tuc/cong-ty-phuong-trang-chinh-thuc-mo-cong-dang-ky-giu-cho-online-ve-tet-nguyen-dan-dinh-mui-2027" rel="noopener">FUTA Bus Lines — futabus.vn (trang thông báo gốc)</a> — kiểm tra ngày: <span class="src-date">2026-12-16</span></li>
-<li><a href="https://futabus.vn/" rel="noopener">FUTA Bus Lines — trang chủ futabus.vn (tổng đài 1900 6067)</a> — kiểm tra ngày: <span class="src-date">2026-12-16</span></li>
-<li><a href="https://vexere.com/vexetet?utm_source=growup-w1" rel="noopener">Đặt vé trực tiếp trên Vexere — hub vé xe Tết Đinh Mùi 2027 (utm_source=growup-w1, liên kết thường không phải thẻ tiếp thị)</a> — kiểm tra ngày: <span class="src-date">2026-12-12</span></li>
-<li><a href="https://vexere.com/vi-VN/xe-phuong-trang?utm_source=growup-w1" rel="noopener">Đặt vé trực tiếp trên Vexere — trang nhà xe Phương Trang (utm_source=growup-w1)</a> — kiểm tra ngày: <span class="src-date">2026-12-13</span></li>
-<li><a href="../ve-xe-tet-2027/" rel="noopener">Đọc thêm trên VTM Booking — Vé xe Tết Đinh Mùi 2027: lịch mở bán &amp; cách săn vé</a> — kiểm tra ngày: <span class="src-date">2026-12-16</span></li>
-<li><a href="../ve-xe-phuong-trang-gia-gio-dat-online/" rel="noopener">Đọc thêm trên VTM Booking — Vé xe Phương Trang: tra giá, giờ chạy và đặt online</a> — kiểm tra ngày: <span class="src-date">2026-12-16</span></li>
-<li><a href="../vietnam-tet-2027-bus-guide-en/" rel="noopener">Đọc thêm trên VTM Booking — Vietnam Tet 2027 bus guide for foreigners (EN)</a> — kiểm tra ngày: <span class="src-date">2026-12-16</span></li>
-<li><a href="https://futabus.vn/ve-chung-toi" rel="noopener">FUTA Bus Lines — futabus.vn/ve-chung-toi, trang giới thiệu chính thức (tên kép &quot;Công ty cổ phần xe khách Phương Trang | FUTA Bus Lines&quot;; kiểm tra 19/12/2026)</a> — kiểm tra ngày: <span class="src-date">2026-12-19</span></li>
-<li><a href="https://futabus.vn/tin-tuc/cong-ty-phuong-trang-chinh-thuc-mo-cong-dang-ky-giu-cho-online-ve-tet-nguyen-dan-dinh-mui-2027" rel="noopener">FUTA Bus Lines — trang thông báo giữ chỗ vé Tết Đinh Mùi 2027, kiểm tra lại trực tiếp 19/12/2026: nội dung nguyên trạng so với lần 16/12/2026 (chưa có đợt mới, chưa công bố giá vé)</a> — kiểm tra ngày: <span class="src-date">2026-12-19</span></li>
-<li><a href="https://futabus.vn/lien-he" rel="noopener">FUTA Bus Lines — trang liên hệ chính thức futabus.vn/lien-he (tiêu đề nguyên văn nêu &quot;Tổng Đài đặt vé và Chăm Sóc Khách Hàng 19006067&quot;; kiểm tra trực tiếp 19/12/2026)</a> — kiểm tra ngày: <span class="src-date">2026-12-19</span></li>
-<li><a href="../so-dien-thoai-nha-xe-phuong-trang/" rel="noopener">Đọc thêm trên VTM Booking — Số điện thoại nhà xe Phương Trang (FUTA): 1900 6067</a> — kiểm tra ngày: <span class="src-date">2026-12-23</span></li>
-<li><a href="../dang-ky-giu-cho-ve-tet-phuong-trang/" rel="noopener">Đọc thêm trên VTM Booking — Đăng ký giữ chỗ vé Tết 2027 của Phương Trang (FUTA)</a> — kiểm tra ngày: <span class="src-date">2026-12-23</span></li>
-<li><a href="https://baoxaydung.vn/nha-xe-dong-loat-mo-ban-ve-tet-2027-canh-giac-chieu-tro-gia-mao-lua-dat-ve-192261223183510103.htm" rel="noopener">Báo Xây dựng — &quot;Nhà xe đồng loạt mở bán vé Tết 2027, cảnh giác chiêu trò giả mạo lừa đặt vé&quot; (bài đăng 23/12/2026; Sao Việt không tăng giá, Hải Vân tuyến Hà Nội đi Tây Bắc)</a> — kiểm tra ngày: <span class="src-date">2026-12-27</span></li>
-<li><a href="https://vexere.com/vi-VN/bai-viet/ve-xe-tet-2027" rel="noopener">Vexere — trang vé xe Tết 2027 (&quot;Kho vé Tết Đinh Mùi 2027 đã chính thức mở bán tại Vexere&quot;; cam kết hoàn 150%)</a> — kiểm tra ngày: <span class="src-date">2026-12-27</span></li>
-<li><a href="https://blog.vexere.com/ve-xe-tet-phuong-trang/" rel="noopener">Vexere blog — &quot;Vé xe Tết Phương Trang 2027: Lịch mở bán, giá vé và cách đặt vé&quot; (bài đăng 14/12/2026; quy định số vé/số điện thoại)</a> — kiểm tra ngày: <span class="src-date">2026-12-27</span></li>
-<li><a href="https://chinnghia.com.vn/Tin-tuc/thong-bao-mo-ban-ve-xe-tet-dinh-mui-2027-28.html" rel="noopener">Chín Nghĩa — thông báo mở bán vé xe Tết Đinh Mùi 2027 (dữ kiện qua bảng dữ kiện có ngày của lane)</a> — kiểm tra ngày: <span class="src-date">2026-12-27</span></li>
-<li><a href="https://futabus.vn/tin-tuc/cong-ty-phuong-trang-chinh-thuc-mo-cong-dang-ky-giu-cho-online-ve-tet-nguyen-dan-dinh-mui-2027" rel="noopener">FUTA — thông báo giữ chỗ vé Tết 2027 trên futabus.vn (hash 7cd7a455…, các lần kiểm tra 16/12-19/12-25/12 không đổi; đối chiếu 27/12/2026)</a> — kiểm tra ngày: <span class="src-date">2026-12-27</span></li>
-<li><a href="https://doanhnhan.congly.vn/canh-bao-lua-dao-dat-ve-xe-khach-dip-tet-dinh-mui-2027.html" rel="noopener">Công lý — doanhnhan.congly.vn: &quot;Cảnh báo lừa đảo đặt vé xe khách dịp Tết Đinh Mùi 2027&quot; (đăng 25/12/2026; bản capture của lane ngày 2026-12-28 — dấu hiệu lừa đảo và khuyến cáo chỉ giao dịch qua kênh bán vé chính thức, nguồn của CTA &quot;không chuyển khoản cho tài khoản cá nhân&quot;)</a> — kiểm tra ngày: <span class="src-date">2026-12-28</span></li>
-</ul>
-<h2>Trang tin cậy</h2>
+<ul><li><a href="https://futabus.vn/tin-tuc/cong-ty-phuong-trang-chinh-thuc-mo-cong-dang-ky-giu-cho-online-ve-tet-nguyen-dan-dinh-mui-2027" rel="noopener">Thông báo chính thức trên futabus.vn</a> — kiểm tra ngày: <span class="src-date">2026-12-16</span></li><li><a href="https://futabus.vn/tin-tuc/cong-ty-phuong-trang-chinh-thuc-mo-cong-dang-ky-giu-cho-online-ve-tet-nguyen-dan-dinh-mui-2027" rel="noopener">Thông báo chính thức trên futabus.vn</a> — kiểm tra ngày: <span class="src-date">2026-12-16</span></li><li><a href="https://futabus.vn/tin-tuc/cong-ty-phuong-trang-chinh-thuc-mo-cong-dang-ky-giu-cho-online-ve-tet-nguyen-dan-dinh-mui-2027" rel="noopener">Thông báo chính thức trên futabus.vn</a> — kiểm tra ngày: <span class="src-date">2026-12-16</span></li><li><a href="https://futabus.vn/tin-tuc/cong-ty-phuong-trang-chinh-thuc-mo-cong-dang-ky-giu-cho-online-ve-tet-nguyen-dan-dinh-mui-2027" rel="noopener">Thông báo cảnh báo lừa đảo trên futabus.vn</a> — kiểm tra ngày: <span class="src-date">2026-12-16</span></li><li><a href="https://vexere.com/vi-VN/" rel="noopener">Vexere</a> — kiểm tra ngày: <span class="src-date">2026-12-15</span></li><li><a href="https://www.vietnamtourism.com/en/vexere-vietnam-bus-the-complete-guide-to-booking-and-riding-in-2026" rel="noopener">Vietnam Tourism</a> — kiểm tra ngày: <span class="src-date">2026-12-11</span></li></ul>
+<nav aria-label="Dịch vụ"><h2>Dịch vụ</h2>
+<ul><li><a href="../ve-xe/">Đặt vé xe</a></li><li><a href="../ve-xe-tet-2027/">Vé Tết 2027</a></li><li><a href="../ve-may-bay/">Vé máy bay</a></li><li><a href="../khach-san/">Khách sạn</a></li><li><a href="../ve-di-choi/">Vé điểm đến</a></li><li><a href="../cho-ai/">Cho AI &amp; công cụ</a></li><li><a href="../tien-do/">Tiến độ</a></li></ul>
+</nav>
+<nav aria-label="Về quê Tết từ Sài Gòn"><h2>Về quê Tết từ Sài Gòn</h2>
+<ul><li><a href="../ve-xe-tet-sai-gon-di-ha-noi/">Sài Gòn – Hà Nội</a></li><li><a href="../ve-xe-tet-sai-gon-di-thanh-hoa/">Sài Gòn – Thanh Hóa</a></li><li><a href="../ve-xe-tet-sai-gon-di-ha-tinh/">Sài Gòn – Hà Tĩnh</a></li><li><a href="../ve-xe-tet-sai-gon-di-quang-ngai/">Sài Gòn – Quảng Ngãi</a></li><li><a href="../ve-xe-tet-sai-gon-di-nghe-an/">Sài Gòn – Nghệ An</a></li><li><a href="../ve-xe-tet-sai-gon-di-quy-nhon/">Sài Gòn – Quy Nhơn</a></li><li><a href="../ve-xe-tet-sai-gon-di-tuy-hoa/">Sài Gòn – Tuy Hòa</a></li><li><a href="../ve-xe-tet-sai-gon-di-buon-ma-thuot/">Sài Gòn – Buôn Ma Thuột</a></li><li><a href="../ve-xe-tet-sai-gon-di-hue/">Sài Gòn – Huế</a></li></ul>
+</nav>
+<nav aria-label="Trang tin cậy"><h2>Trang tin cậy</h2>
 <ul>
 <li><a href="../gioi-thieu/">Giới thiệu</a></li>
 <li><a href="../chinh-sach-kiem-chung/">Chính sách kiểm chứng</a></li>
@@ -816,12 +852,11 @@ footer h2{font-size:0.875rem}
 <li><a href="../bao-mat/">Bảo mật</a></li>
 <li><a href="../lien-he/">Liên hệ</a></li>
 <li><a href="../ho-tro/">Hỗ trợ</a></li>
-</ul>
+</ul></nav>
 <p class="credit">© 2026 VTM Booking</p>
-</div>
-</footer>
+</div></div></footer>
 <div class="sticky-bar" role="group" aria-label="Thao tác nhanh">
-<a class="btn btn-accent sb-main" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?utm_campaign=vexere&amp;sub4=oneatweb&amp;sub5=pub-api&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet&amp;utm_content=2026-12-03&amp;utm_source=growup-hub&amp;utm_medium=hub" rel="sponsored nofollow noopener" target="_blank" aria-label="Đặt vé an toàn trên Vexere — hoàn 150% nếu nhà xe không cung cấp dịch vụ vận chuyển; không chuyển khoản cho tài khoản cá nhân"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 8.5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v1.5a2 2 0 0 0 0 4v1.5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V14a2 2 0 0 0 0-4z"/><path d="M14.5 7.5v1.5M14.5 11.3v1.5M14.5 15v1.5"/></svg>Đặt vé an toàn trên Vexere</a>
+<a class="btn btn-accent sb-main" href="https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&amp;sub1=futa-giu-cho-ve-tet-2027&amp;sub2=card&amp;utm_source=growup-site&amp;utm_medium=affiliate&amp;utm_campaign=vexere-web&amp;utm_content=futa-giu-cho-ve-tet-2027&amp;url=https%3A%2F%2Fvexere.com%2Fvexetet" rel="sponsored nofollow noopener" target="_blank" aria-label="Đặt vé an toàn trên Vexere — hoàn 150% nếu nhà xe không cung cấp dịch vụ vận chuyển; không chuyển khoản cho tài khoản cá nhân"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 8.5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v1.5a2 2 0 0 0 0 4v1.5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V14a2 2 0 0 0 0-4z"/><path d="M14.5 7.5v1.5M14.5 11.3v1.5M14.5 15v1.5"/></svg>Đặt vé an toàn trên Vexere</a>
 </div>
 </body>
 </html>

@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-30T02:57:55.200Z",
+  "guide": "https://vtm-booking.com/cho-ai/",
+  "services": [
+    {
+      "id": "ve-xe",
+      "label": "Đặt vé xe",
+      "hubPath": "/ve-xe/",
+      "status": "live",
+      "summary": "Vé xe khách và limousine toàn quốc, giá từng chuyến theo ngày đi.",
+      "offers": [
+        {
+          "railId": "vexere-web",
+          "name": "Vexere",
+          "targetUrl": "https://vexere.com/vi-VN/",
+          "goodFor": "bạn muốn so giá nhiều nhà xe trên cùng một tuyến và trả tiền trên web",
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "railId": "haivan",
+          "name": "Hải Vân",
+          "targetUrl": "https://haivan.com/",
+          "goodFor": "bạn đi tuyến Vũng Tàu – Sài Gòn/Tân Sơn Nhất của Hải Vân",
+          "checkedAt": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "ve-may-bay",
+      "label": "Đặt vé máy bay",
+      "hubPath": "/ve-may-bay/",
+      "status": "live",
+      "summary": "Vé máy bay nội địa và quốc tế, so giá rồi đặt trên trang chính thức.",
+      "offers": [
+        {
+          "railId": "bestprice",
+          "name": "BestPrice",
+          "targetUrl": "https://www.bestprice.vn/ve-may-bay",
+          "goodFor": "bạn muốn so giá theo ngày với BestPrice rồi đặt và trả tiền trên web",
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "railId": "vemaybay",
+          "name": "Vemaybay.vn",
+          "targetUrl": "https://vemaybay.vn/",
+          "goodFor": "bạn muốn một chuyên trang vé nội địa/quốc tế: tìm chuyến rồi trả tiền trên web",
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "railId": "traveleasy",
+          "name": "TravelEasy",
+          "targetUrl": "https://traveleasy.vn/vi/ve-may-bay",
+          "goodFor": "bạn muốn tìm vé của các hãng nội địa Việt Nam trên TravelEasy",
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "railId": "vietnam-airlines",
+          "name": "Vietnam Airlines",
+          "targetUrl": "https://www.vietnamairlines.com/vn/vi/home",
+          "goodFor": "bạn chỉ bay Vietnam Airlines — đặt trên trang chính thức của hãng",
+          "checkedAt": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "khach-san",
+      "label": "Đặt khách sạn",
+      "hubPath": "/khach-san/",
+      "status": "live",
+      "summary": "Khách sạn, homestay và resort theo điểm đến, so giá trước khi đặt.",
+      "offers": [
+        {
+          "railId": "traveloka",
+          "name": "Traveloka",
+          "targetUrl": "https://www.traveloka.com/vi-vn",
+          "goodFor": "bạn muốn so giá phòng ở nhiều nơi lưu trú trên Traveloka",
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "railId": "bestprice",
+          "name": "BestPrice",
+          "targetUrl": "https://www.bestprice.vn/khach-san",
+          "goodFor": "bạn muốn giá phòng theo ngày với BestPrice, đặt và trả tiền trên web",
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "railId": "trip",
+          "name": "Trip.com",
+          "targetUrl": "https://vn.trip.com/hotels/",
+          "goodFor": "bạn đặt phòng cho một lịch trình nhiều điểm trên Trip.com",
+          "checkedAt": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "ve-di-choi",
+      "label": "Vé đi chơi",
+      "hubPath": "/ve-di-choi/",
+      "status": "live",
+      "summary": "Vé công viên, khu vui chơi và trải nghiệm, mua trước khỏi xếp hàng.",
+      "offers": [
+        {
+          "railId": "vinwonders",
+          "name": "VinWonders",
+          "targetUrl": "https://vinwonders.com/vi/",
+          "goodFor": "bạn đi VinWonders và muốn mua vé trực tiếp từ khu vui chơi",
+          "checkedAt": "2026-12-29"
+        },
+        {
+          "railId": "klook",
+          "name": "Klook",
+          "targetUrl": "https://www.klook.com/vi/",
+          "goodFor": "bạn muốn vé kết hợp hoạt động tại điểm đến trên Klook",
+          "checkedAt": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "ve-tau",
+      "label": "Vé tàu",
+      "hubPath": "/ve-tau/",
+      "status": "preparing",
+      "summary": "Đang chuẩn bị: chưa có nguồn trả hoa hồng đã kiểm chứng, nên chưa bán.",
+      "offers": []
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "schema": 1,
+  "slug": "ve-xe-tet-sai-gon-di-hue",
+  "service": "ve-xe",
+  "from": "Sài Gòn",
+  "to": "Huế",
+  "travelDate": "2027-02-02",
+  "season": "tet-2027",
+  "capturedAt": "2026-12-29T22:47:06+07:00",
+  "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-hue-thua-thien-hue-129t26471.html?date=02-02-2027",
+  "sourceSha256": "6597ae40527f3f4f860941f54b953671cad1366913a290d6af114dd595f02ba2",
+  "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-tet-sai-gon-di-hue&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-tet-sai-gon-di-hue&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-hue-thua-thien-hue-129t26471.html%3Fdate%3D02-02-2027",
+  "affiliate": true,
+  "affiliateDisclosure": "Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.",
+  "operatorsOnFirstPage": 9,
+  "priceFrom": 495000,
+  "cheapest": {
+    "operator": "Minh Đức (Huế)",
+    "departure": "06:40",
+    "price": 495000
+  },
+  "trips": [
+    {
+      "operator": "Minh Đức (Huế)",
+      "vehicle": "Giường nằm 40 chổ",
+      "departure": "06:40",
+      "durationMin": 1140,
+      "rating": 1.2,
+      "ratingCount": 36,
+      "seatsLeft": null,
+      "price": 495000,
+      "listPrice": null
+    },
+    {
+      "operator": "Minh Đức (Huế)",
+      "vehicle": "Giường nằm 40 chổ",
+      "departure": "05:40",
+      "durationMin": 1200,
+      "rating": 1.2,
+      "ratingCount": 36,
+      "seatsLeft": null,
+      "price": 495000,
+      "listPrice": null
+    },
+    {
+      "operator": "Phi Long",
+      "vehicle": "Giường nằm 38 chỗ (WC)",
+      "departure": "07:00",
+      "durationMin": 1170,
+      "rating": 1.1,
+      "ratingCount": 24,
+      "seatsLeft": null,
+      "price": 650000,
+      "listPrice": null
+    },
+    {
+      "operator": "Tân Quang Dũng",
+      "vehicle": "Limousine 22 Phòng Đôi G ( WC)",
+      "departure": "14:01",
+      "durationMin": 1290,
+      "rating": 3.8,
+      "ratingCount": 3198,
+      "seatsLeft": null,
+      "price": 700000,
+      "listPrice": null
+    },
+    {
+      "operator": "Tân Quang Dũng",
+      "vehicle": "Limousine 22 Phòng Đôi G ( WC)",
+      "departure": "14:01",
+      "durationMin": 1290,
+      "rating": 3.8,
+      "ratingCount": 3198,
+      "seatsLeft": null,
+      "price": 700000,
+      "listPrice": null
+    },
+    {
+      "operator": "Quang Dũng Opentour",
+      "vehicle": "Limousine 32 phòng (WC)",
+      "departure": "09:00",
+      "durationMin": 1320,
+      "rating": 2.3,
+      "ratingCount": 22,
+      "seatsLeft": null,
+      "price": 700000,
+      "listPrice": null
+    },
+    {
+      "operator": "Minh Đức (Huế)",
+      "vehicle": "Limousine 32 phòng (WC)",
+      "departure": "06:30",
+      "durationMin": 1140,
+      "rating": 1.2,
+      "ratingCount": 36,
+      "seatsLeft": null,
+      "price": 700000,
+      "listPrice": null
+    },
+    {
+      "operator": "Minh Phương (MP Bus)",
+      "vehicle": "Limousine 22 phòng (WC)",
+      "departure": "15:01",
+      "durationMin": 1290,
+      "rating": 4.8,
+      "ratingCount": 37,
+      "seatsLeft": null,
+      "price": 750000,
+      "listPrice": null
+    },
+    {
+      "operator": "Minh Phương (MP Bus)",
+      "vehicle": "Limousine 22 phòng (WC)",
+      "departure": "16:30",
+      "durationMin": 1290,
+      "rating": 4.8,
+      "ratingCount": 37,
+      "seatsLeft": null,
+      "price": 750000,
+      "listPrice": null
+    },
+    {
+      "operator": "Minh Phương (MP Bus)",
+      "vehicle": "Limousine 32 phòng (WC)",
+      "departure": "10:31",
+      "durationMin": 1290,
+      "rating": 4.8,
+      "ratingCount": 37,
+      "seatsLeft": null,
+      "price": 800000,
+      "listPrice": null
+    },
+    {
+      "operator": "Hoàng Long (Đỏ)",
+      "vehicle": "Giường nằm 42 chỗ",
+      "departure": "19:30",
+      "durationMin": 1380,
+      "rating": 4.7,
+      "ratingCount": 449,
+      "seatsLeft": null,
+      "price": 850000,
+      "listPrice": 900000
+    },
+    {
+      "operator": "Hoàng Long (Đỏ)",
+      "vehicle": "Giường nằm 42 chỗ",
+      "departure": "13:00",
+      "durationMin": 1380,
+      "rating": 4.7,
+      "ratingCount": 449,
+      "seatsLeft": null,
+      "price": 850000,
+      "listPrice": 900000
+    },
+    {
+      "operator": "Hoàng Long (Bắc - Trung - Nam)",
+      "vehicle": "Giường nằm 40 chỗ",
+      "departure": "09:00",
+      "durationMin": 1470,
+      "rating": 4.5,
+      "ratingCount": 174,
+      "seatsLeft": null,
+      "price": 950000,
+      "listPrice": 1000000
+    },
+    {
+      "operator": "Hoàng Long (Bắc - Trung - Nam)",
+      "vehicle": "Giường nằm 40 chỗ",
+      "departure": "08:00",
+      "durationMin": 1470,
+      "rating": 4.5,
+      "ratingCount": 174,
+      "seatsLeft": null,
+      "price": 950000,
+      "listPrice": 1000000
+    },
+    {
+      "operator": "Đình Nhân",
+      "vehicle": "Limousine 22 Phòng (WC)",
+      "departure": "17:00",
+      "durationMin": 1170,
+      "rating": 4.6,
+      "ratingCount": 980,
+      "seatsLeft": null,
+      "price": 1000000,
+      "listPrice": null
+    },
+    {
+      "operator": "Tân Quang Dũng",
+      "vehicle": "Limousine 22 Phòng Đôi (WC)",
+      "departure": "14:00",
+      "durationMin": 1290,
+      "rating": 3.8,
+      "ratingCount": 3198,
+      "seatsLeft": null,
+      "price": 1000000,
+      "listPrice": null
+    },
+    {
+      "operator": "Đình Nhân",
+      "vehicle": "Limousine 22 Phòng (WC)",
+      "departure": "16:00",
+      "durationMin": 1230,
+      "rating": 4.6,
+      "ratingCount": 980,
+      "seatsLeft": null,
+      "price": 1000000,
+      "listPrice": null
+    },
+    {
+      "operator": "Hoàng Long (Bắc - Trung - Nam)",
+      "vehicle": "Giường nằm 40 chỗ",
+      "departure": "19:40",
+      "durationMin": 1470,
+      "rating": 4.5,
+      "ratingCount": 174,
+      "seatsLeft": null,
+      "price": 1000000,
+      "listPrice": 1050000
+    },
+    {
+      "operator": "Hoàng Long (Đỏ)",
+      "vehicle": "Giường nằm 42 chỗ",
+      "departure": "07:12",
+      "durationMin": 1270,
+      "rating": 4.7,
+      "ratingCount": 449,
+      "seatsLeft": null,
+      "price": 1000000,
+      "listPrice": 1050000
+    },
+    {
+      "operator": "Phan Khánh",
+      "vehicle": "Limousine 34 phòng đơn",
+      "departure": "09:00",
+      "durationMin": 1110,
+      "rating": 4.7,
+      "ratingCount": 41,
+      "seatsLeft": null,
+      "price": 1600000,
+      "listPrice": null
+    }
+  ],
+  "faq": [
+    {
+      "q": "Xe Sài Gòn đi Huế giá bao nhiêu?",
+      "a": "Giá thấp nhất trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027 là 495.000đ của Minh Đức (Huế), chuyến 06:40. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."
+    },
+    {
+      "q": "Xe Sài Gòn đi Huế đi bao lâu?",
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027: chuyến nhanh nhất chạy khoảng 18 giờ 30 phút, chậm nhất khoảng 24 giờ 30 phút."
+    },
+    {
+      "q": "Chuyến xe Sài Gòn đi Huế sớm nhất lúc mấy giờ?",
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027, chuyến sớm nhất khởi hành 05:40 của Minh Đức (Huế)."
+    },
+    {
+      "q": "Tuyến này có những nhà xe nào?",
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027 có 9 nhà xe, ví dụ Tân Quang Dũng, Đình Nhân, Quang Dũng Opentour."
+    },
+    {
+      "q": "Đặt vé Sài Gòn đi Huế ở đâu?",
+      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 22:47 ngày 29/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
+    }
+  ],
+  "note": "Giá lấy lúc 22:47 ngày 29/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
+  "pageUrl": "https://vtm-booking.com/ve-xe-tet-sai-gon-di-hue/"
+}

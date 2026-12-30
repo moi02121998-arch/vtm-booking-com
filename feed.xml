@@ -4,7 +4,49 @@
     <title>VTM Booking — Cẩm nang vé Tết &amp; đặt vé</title>
     <link>https://vtm-booking.com/</link>
     <description>VTM Booking — Cẩm nang vé Tết &amp; đặt vé</description>
-    <lastBuildDate>Tue, 29 Dec 2026 11:04:23 +0700</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:57:55 +0700</lastBuildDate>
+    <item>
+      <title>Cho AI &amp; công cụ: đọc site này bằng máy</title>
+      <link>https://vtm-booking.com/cho-ai/</link>
+      <guid isPermaLink="true">https://vtm-booking.com/cho-ai/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Facts of every route and service as clean JSON/Markdown with a source and a capture time — how an AI agent queries vtm-booking.com honestly.</description>
+    </item>
+    <item>
+      <title>Đặt khách sạn: chọn dịch vụ và đặt</title>
+      <link>https://vtm-booking.com/khach-san/</link>
+      <guid isPermaLink="true">https://vtm-booking.com/khach-san/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Khách sạn, homestay và resort theo điểm đến, so giá trước khi đặt. — mỗi lựa chọn ghi rõ phù hợp khi nào, kèm ngày kiểm tra.</description>
+    </item>
+    <item>
+      <title>Vé đi chơi: chọn dịch vụ và đặt</title>
+      <link>https://vtm-booking.com/ve-di-choi/</link>
+      <guid isPermaLink="true">https://vtm-booking.com/ve-di-choi/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Vé công viên, khu vui chơi và trải nghiệm, mua trước khỏi xếp hàng. — mỗi lựa chọn ghi rõ phù hợp khi nào, kèm ngày kiểm tra.</description>
+    </item>
+    <item>
+      <title>Đặt vé máy bay: chọn dịch vụ và đặt</title>
+      <link>https://vtm-booking.com/ve-may-bay/</link>
+      <guid isPermaLink="true">https://vtm-booking.com/ve-may-bay/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Vé máy bay nội địa và quốc tế, so giá rồi đặt trên trang chính thức. — mỗi lựa chọn ghi rõ phù hợp khi nào, kèm ngày kiểm tra.</description>
+    </item>
+    <item>
+      <title>Đặt vé xe: chọn tuyến và đặt</title>
+      <link>https://vtm-booking.com/ve-xe/</link>
+      <guid isPermaLink="true">https://vtm-booking.com/ve-xe/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Vé xe khách và limousine toàn quốc, giá từng chuyến theo ngày đi. — mỗi lựa chọn ghi rõ phù hợp khi nào, kèm ngày kiểm tra.</description>
+    </item>
+    <item>
+      <title>FUTA mở giữ chỗ vé Tết 2027: cách đăng ký và lưu ý (29/12/2026)</title>
+      <link>https://vtm-booking.com/futa-giu-cho-ve-tet-2027/</link>
+      <guid isPermaLink="true">https://vtm-booking.com/futa-giu-cho-ve-tet-2027/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0700</pubDate>
+      <description>FUTA chưa mở bán vé Tết 2027 với giá chính thức (kiểm tra 25/12) — cổng giữ chỗ mở từ 17/12 trên app FUTA. Vé Tết bán trên Vexere; quy định giữ chỗ + hotline 1900 6067.</description>
+    </item>
     <item>
       <title>Ủng hộ VTM — nội dung miễn phí, mã QR VietQR (kiểm tra 15/12/2026)</title>
       <link>https://vtm-booking.com/ho-tro/</link>
@@ -27,18 +69,74 @@
       <description>Vé xe và vé tàu Tết Đinh Mùi 2027 đã mở bán. Ngày nghỉ 04–10/02/2027, ngày rẻ nhất chiều đi là 29 Tết, chiều về là mùng 4 — số liệu có ngày khảo sát, cập nhật 29/12/2026.</description>
     </item>
     <item>
+      <title>Vé Tết 2027 Sài Gòn đi Buôn Ma Thuột: giá vé, giờ chạy, nhà xe (giá lấy 29/12/2026)</title>
+      <link>https://vtm-booking.com/ve-xe-tet-sai-gon-di-buon-ma-thuot/</link>
+      <guid isPermaLink="true">https://vtm-booking.com/ve-xe-tet-sai-gon-di-buon-ma-thuot/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Giá vé Tết 2027 tuyến Sài Gòn – Buôn Ma Thuột ngày đi 02/02/2027, lấy lúc 22:30 ngày 29/12/2026 trên Vexere: 20 chuyến đầu, giá từng nhà xe.</description>
+    </item>
+    <item>
+      <title>Vé Tết 2027 Sài Gòn đi Hà Nội: giá vé, giờ chạy, nhà xe (giá lấy 29/12/2026)</title>
+      <link>https://vtm-booking.com/ve-xe-tet-sai-gon-di-ha-noi/</link>
+      <guid isPermaLink="true">https://vtm-booking.com/ve-xe-tet-sai-gon-di-ha-noi/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Giá vé Tết 2027 tuyến Sài Gòn – Hà Nội ngày đi 02/02/2027, lấy lúc 22:30 ngày 29/12/2026 trên Vexere: 20 chuyến đầu, giá từng nhà xe.</description>
+    </item>
+    <item>
+      <title>Vé Tết 2027 Sài Gòn đi Hà Tĩnh: giá vé, giờ chạy, nhà xe (giá lấy 29/12/2026)</title>
+      <link>https://vtm-booking.com/ve-xe-tet-sai-gon-di-ha-tinh/</link>
+      <guid isPermaLink="true">https://vtm-booking.com/ve-xe-tet-sai-gon-di-ha-tinh/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Giá vé Tết 2027 tuyến Sài Gòn – Hà Tĩnh ngày đi 02/02/2027, lấy lúc 22:30 ngày 29/12/2026 trên Vexere: 20 chuyến đầu, giá từng nhà xe.</description>
+    </item>
+    <item>
+      <title>Vé Tết 2027 Sài Gòn đi Huế: giá vé, giờ chạy, nhà xe (giá lấy 29/12/2026)</title>
+      <link>https://vtm-booking.com/ve-xe-tet-sai-gon-di-hue/</link>
+      <guid isPermaLink="true">https://vtm-booking.com/ve-xe-tet-sai-gon-di-hue/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Giá vé Tết 2027 tuyến Sài Gòn – Huế ngày đi 02/02/2027, lấy lúc 22:30 ngày 29/12/2026 trên Vexere: 20 chuyến đầu, giá từng nhà xe.</description>
+    </item>
+    <item>
+      <title>Vé Tết 2027 Sài Gòn đi Nghệ An: giá vé, giờ chạy, nhà xe (giá lấy 29/12/2026)</title>
+      <link>https://vtm-booking.com/ve-xe-tet-sai-gon-di-nghe-an/</link>
+      <guid isPermaLink="true">https://vtm-booking.com/ve-xe-tet-sai-gon-di-nghe-an/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Giá vé Tết 2027 tuyến Sài Gòn – Nghệ An ngày đi 02/02/2027, lấy lúc 22:30 ngày 29/12/2026 trên Vexere: 20 chuyến đầu, giá từng nhà xe.</description>
+    </item>
+    <item>
+      <title>Vé Tết 2027 Sài Gòn đi Quảng Ngãi: giá vé, giờ chạy, nhà xe (giá lấy 29/12/2026)</title>
+      <link>https://vtm-booking.com/ve-xe-tet-sai-gon-di-quang-ngai/</link>
+      <guid isPermaLink="true">https://vtm-booking.com/ve-xe-tet-sai-gon-di-quang-ngai/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Giá vé Tết 2027 tuyến Sài Gòn – Quảng Ngãi ngày đi 02/02/2027, lấy lúc 22:30 ngày 29/12/2026 trên Vexere: 20 chuyến đầu, giá từng nhà xe.</description>
+    </item>
+    <item>
+      <title>Vé Tết 2027 Sài Gòn đi Quy Nhơn: giá vé, giờ chạy, nhà xe (giá lấy 29/12/2026)</title>
+      <link>https://vtm-booking.com/ve-xe-tet-sai-gon-di-quy-nhon/</link>
+      <guid isPermaLink="true">https://vtm-booking.com/ve-xe-tet-sai-gon-di-quy-nhon/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Giá vé Tết 2027 tuyến Sài Gòn – Quy Nhơn ngày đi 02/02/2027, lấy lúc 22:30 ngày 29/12/2026 trên Vexere: 20 chuyến đầu, giá từng nhà xe.</description>
+    </item>
+    <item>
+      <title>Vé Tết 2027 Sài Gòn đi Thanh Hóa: giá vé, giờ chạy, nhà xe (giá lấy 29/12/2026)</title>
+      <link>https://vtm-booking.com/ve-xe-tet-sai-gon-di-thanh-hoa/</link>
+      <guid isPermaLink="true">https://vtm-booking.com/ve-xe-tet-sai-gon-di-thanh-hoa/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Giá vé Tết 2027 tuyến Sài Gòn – Thanh Hóa ngày đi 02/02/2027, lấy lúc 22:30 ngày 29/12/2026 trên Vexere: 20 chuyến đầu, giá từng nhà xe.</description>
+    </item>
+    <item>
+      <title>Vé Tết 2027 Sài Gòn đi Tuy Hòa: giá vé, giờ chạy, nhà xe (giá lấy 29/12/2026)</title>
+      <link>https://vtm-booking.com/ve-xe-tet-sai-gon-di-tuy-hoa/</link>
+      <guid isPermaLink="true">https://vtm-booking.com/ve-xe-tet-sai-gon-di-tuy-hoa/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Giá vé Tết 2027 tuyến Sài Gòn – Tuy Hòa ngày đi 02/02/2027, lấy lúc 22:30 ngày 29/12/2026 trên Vexere: 20 chuyến đầu, giá từng nhà xe.</description>
+    </item>
+    <item>
       <title>Vexere có uy tín không? Dữ kiện kiểm tra 19/12/2026</title>
       <link>https://vtm-booking.com/vexere-co-uy-tin-khong/</link>
       <guid isPermaLink="true">https://vtm-booking.com/vexere-co-uy-tin-khong/</guid>
       <pubDate>Tue, 29 Dec 2026 00:00:00 +0700</pubDate>
       <description>Trả lời &#39;Vexere có uy tín không&#39; theo dữ kiện chính thức kiểm tra 19/12/2026: pháp nhân từ 2013, chính sách hoàn đến 150% cho đặt chỗ trực tiếp, khiếu nại ≤ 7 ngày làm việc, app 4,8/5 (26.692 đánh giá App Store) — kèm các điểm cần chú ý trước khi đặt.</description>
-    </item>
-    <item>
-      <title>FUTA mở bán vé Tết 2027 chưa? Giữ chỗ mở từ 17/12 — cập nhật 29/12/2026</title>
-      <link>https://vtm-booking.com/futa-giu-cho-ve-tet-2027/</link>
-      <guid isPermaLink="true">https://vtm-booking.com/futa-giu-cho-ve-tet-2027/</guid>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 +0700</pubDate>
-      <description>FUTA chưa mở bán vé Tết 2027 với giá chính thức (kiểm tra 25/12) — cổng giữ chỗ mở từ 17/12 trên app FUTA. Vé Tết bán trên Vexere; quy định giữ chỗ + hotline 1900 6067.</description>
     </item>
     <item>
       <title>Theo dõi mở bán vé xe Tết Đinh Mùi 2027: nhà xe nào đã mở, nhà xe nào chưa</title>
