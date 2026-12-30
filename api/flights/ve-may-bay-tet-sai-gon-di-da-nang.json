@@ -1,0 +1,216 @@
+{
+  "schema": 1,
+  "slug": "ve-may-bay-tet-sai-gon-di-da-nang",
+  "from": "Sài Gòn",
+  "to": "Đà Nẵng",
+  "travelDate": "2027-02-02",
+  "returnDate": "2027-02-11",
+  "capturedAt": "2026-12-30T10:22:59+07:00",
+  "sourceUrl": "https://www.bestprice.vn/ve-may-bay/ho-chi-minh-di-da-nang",
+  "railId": "bestprice",
+  "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/4756680517290724173?sub4=oneatweb&sub1=ve-may-bay-tet-sai-gon-di-da-nang&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=bestprice&utm_content=ve-may-bay-tet-sai-gon-di-da-nang&url=https%3A%2F%2Fwww.bestprice.vn%2Fve-may-bay%2Ftim-kiem-ve%3FFrom%3DH%25E1%25BB%2593%2BCh%25C3%25AD%2BMinh%2B%2528SGN%2529%26From_Code%3DSGN%26To%3D%25C4%2590%25C3%25A0%2BN%25E1%25BA%25B5ng%2B%2528DAD%2529%26To_Code%3DDAD%26Depart%3D02%252F02%252F2027%26Type%3Doneway%26ADT%3D1%26CHD%3D0%26INF%3D0",
+  "affiliate": true,
+  "affiliateDisclosure": "Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.",
+  "priceFrom": 2366381,
+  "cheapest": {
+    "airline": "Vietjet Air",
+    "departure": "22:00",
+    "price": 2366381
+  },
+  "fares": [
+    {
+      "airline": "Vietjet Air",
+      "flightNo": "VJ-1622",
+      "departure": "22:00",
+      "arrival": "23:20",
+      "price": 2366381,
+      "priceIncludesTax": true
+    },
+    {
+      "airline": "Vietjet Air",
+      "flightNo": "VJ-1632",
+      "departure": "05:55",
+      "arrival": "07:15",
+      "price": 2366381,
+      "priceIncludesTax": true
+    },
+    {
+      "airline": "Vietjet Air",
+      "flightNo": "VJ-1634",
+      "departure": "05:40",
+      "arrival": "07:00",
+      "price": 2366381,
+      "priceIncludesTax": true
+    },
+    {
+      "airline": "Vietjet Air",
+      "flightNo": "VJ-636",
+      "departure": "05:30",
+      "arrival": "06:50",
+      "price": 2485181,
+      "priceIncludesTax": true
+    },
+    {
+      "airline": "Sun PhuQuoc Airways",
+      "flightNo": "9G-8952",
+      "departure": "01:20",
+      "arrival": "02:45",
+      "price": 2583181,
+      "priceIncludesTax": true
+    },
+    {
+      "airline": "Sun PhuQuoc Airways",
+      "flightNo": "9G-8954",
+      "departure": "02:45",
+      "arrival": "04:10",
+      "price": 2583181,
+      "priceIncludesTax": true
+    },
+    {
+      "airline": "Sun PhuQuoc Airways",
+      "flightNo": "9G-962",
+      "departure": "07:35",
+      "arrival": "09:00",
+      "price": 2583181,
+      "priceIncludesTax": true
+    },
+    {
+      "airline": "Vietnam Airlines",
+      "flightNo": "VN-6528",
+      "departure": "23:10",
+      "arrival": "00:40",
+      "price": 2597181,
+      "priceIncludesTax": true
+    },
+    {
+      "airline": "Vietnam Airlines",
+      "flightNo": "VN-7100",
+      "departure": "01:15",
+      "arrival": "02:35",
+      "price": 2597181,
+      "priceIncludesTax": true
+    },
+    {
+      "airline": "Vietnam Airlines",
+      "flightNo": "VN-7104",
+      "departure": "02:15",
+      "arrival": "03:45",
+      "price": 2597181,
+      "priceIncludesTax": true
+    },
+    {
+      "airline": "Vietnam Airlines",
+      "flightNo": "VN-7106",
+      "departure": "01:40",
+      "arrival": "03:10",
+      "price": 2597181,
+      "priceIncludesTax": true
+    },
+    {
+      "airline": "Vietnam Airlines",
+      "flightNo": "VN-7108",
+      "departure": "01:30",
+      "arrival": "03:00",
+      "price": 2597181,
+      "priceIncludesTax": true
+    },
+    {
+      "airline": "Vietnam Airlines",
+      "flightNo": "VN-7130",
+      "departure": "01:55",
+      "arrival": "03:25",
+      "price": 2597181,
+      "priceIncludesTax": true
+    },
+    {
+      "airline": "Vietnam Airlines",
+      "flightNo": "VN-7136",
+      "departure": "00:15",
+      "arrival": "01:45",
+      "price": 2597181,
+      "priceIncludesTax": true
+    },
+    {
+      "airline": "Vietnam Airlines",
+      "flightNo": "VN-7145",
+      "departure": "02:00",
+      "arrival": "03:30",
+      "price": 2597181,
+      "priceIncludesTax": true
+    },
+    {
+      "airline": "Viet Phoenix Air",
+      "flightNo": "VU-254",
+      "departure": "13:20",
+      "arrival": "14:45",
+      "price": 2639181,
+      "priceIncludesTax": true
+    },
+    {
+      "airline": "Vietnam Airlines",
+      "flightNo": "VN-106",
+      "departure": "06:00",
+      "arrival": "07:20",
+      "price": 4001181,
+      "priceIncludesTax": true
+    },
+    {
+      "airline": "Vietnam Airlines",
+      "flightNo": "VN-112",
+      "departure": "08:00",
+      "arrival": "09:20",
+      "price": 4001181,
+      "priceIncludesTax": true
+    },
+    {
+      "airline": "Vietnam Airlines",
+      "flightNo": "VN-118",
+      "departure": "09:15",
+      "arrival": "10:35",
+      "price": 4001181,
+      "priceIncludesTax": true
+    },
+    {
+      "airline": "Vietnam Airlines",
+      "flightNo": "VN-126",
+      "departure": "11:10",
+      "arrival": "12:30",
+      "price": 4001181,
+      "priceIncludesTax": true
+    },
+    {
+      "airline": "Vietnam Airlines",
+      "flightNo": "VN-134",
+      "departure": "15:15",
+      "arrival": "16:35",
+      "price": 4001181,
+      "priceIncludesTax": true
+    },
+    {
+      "airline": "Vietnam Airlines",
+      "flightNo": "VN-140",
+      "departure": "16:45",
+      "arrival": "18:05",
+      "price": 4001181,
+      "priceIncludesTax": true
+    },
+    {
+      "airline": "Vietnam Airlines",
+      "flightNo": "VN-142",
+      "departure": "19:05",
+      "arrival": "20:25",
+      "price": 4001181,
+      "priceIncludesTax": true
+    },
+    {
+      "airline": "Vietnam Airlines",
+      "flightNo": "VN-146",
+      "departure": "19:50",
+      "arrival": "21:10",
+      "price": 4001181,
+      "priceIncludesTax": true
+    }
+  ],
+  "relatedBusSlug": null,
+  "note": "Giá vé lấy lúc 10:22 ngày 30/12/2026 (giờ Việt Nam); giá thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt và thanh toán."
+}

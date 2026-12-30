@@ -16,7 +16,7 @@
 <meta name="twitter:card" content="summary">
 
 <link rel="canonical" href="https://vtm-booking.com/ve-xe-tet-sai-gon-di-quang-ngai/">
-<meta name="generated-at" content="2026-12-30T02:57:55.200Z">
+<meta name="generated-at" content="2026-12-30T04:00:58.161Z">
 <title>Vé Tết 2027 Sài Gòn – Quảng Ngãi: từ 840.000đ</title>
 <style>/* vtm-booking.com - design tokens v1.1 (light theme only, plan W4)
    The single source of truth for every colour, font, size, space, radius, shadow, motion and
@@ -714,6 +714,49 @@ p.stamp{font-size:var(--text-sm)}
 .cmp td.c-seats .w{display:inline}
 .cmp td.c-rate .rc{display:inline}
 }
+
+/* ===== flight unit pages (card travel-flight-pages, D-093): the .cmp card
+   grammar on the flight columns (.flt) + the bus-or-plane choice cards.
+   Same tokens, same components — no new visual language. ===== */
+.flt th.c-al{text-align:left;grid-column:1 / 4;grid-row:1;min-width:0}
+.c-al .mark{display:none}   /* phones: the airline name is the identifier; the tile returns with the table from 768 */
+.flt td.c-fare{grid-column:4;grid-row:1}
+.flt td.c-no{grid-column:1;grid-row:2;font-size:var(--text-sm);font-weight:var(--weight-emphasize);line-height:var(--leading-ui);font-variant-numeric:tabular-nums;white-space:nowrap}
+.flt td.c-when{grid-column:2;grid-row:2;min-width:0}
+.flt td.c-dur{grid-column:3;grid-row:2}
+.flt td.c-book{grid-column:4;grid-row:2;text-align:right}
+.flt td.c-when,.flt td.c-dur{font-size:var(--text-sm);font-weight:var(--weight-emphasize);line-height:var(--leading-ui);font-variant-numeric:tabular-nums;white-space:nowrap}
+.flt td.c-when .in b{overflow:hidden;text-overflow:ellipsis}
+@media (max-width:47.99em){
+/* after the route-v2 phone template above (equal specificity, later source):
+   the flight row 2 is no/when/dur/book with the range line free to flex */
+.flt tbody tr{grid-template-columns:auto minmax(0,1fr) auto auto}
+}
+@media (min-width:48em){
+.c-al .mark{display:block}
+.flt thead th:nth-child(1){width:24%}
+.flt thead th:nth-child(2){width:11%}
+.flt thead th:nth-child(3){width:20%}
+.flt thead th:nth-child(4){width:11%}
+.flt thead th:nth-child(5){width:22%}
+.flt thead th:nth-child(6){width:12%}
+.flt td.c-when,.flt td.c-dur{white-space:normal}
+.flt td.c-when .in{display:inline}
+.flt td.c-when .in b{overflow:visible;text-overflow:clip}
+}
+
+/* bus-or-plane (D-093): two choice cards side by side on the route sheets */
+.bop{display:grid;gap:var(--space-3)}
+@media (min-width:48em){.bop{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.bop-card{display:grid;gap:var(--space-2);padding:var(--space-4);background:var(--c-surface);border:1px solid var(--c-border-subtle);border-radius:var(--radius-md);color:var(--c-ink);text-decoration:none;transition:border-color var(--dur-fast) var(--ease-out),box-shadow var(--dur-fast) var(--ease-out)}
+.bop-card:hover{border-color:var(--c-border);box-shadow:var(--shadow-1)}
+.bop-head{display:flex;align-items:center;gap:var(--space-2);font-family:var(--font-display);font-weight:var(--weight-announce);font-size:var(--text-base);line-height:var(--leading-tight)}
+.bop-head .ico-s{color:var(--c-muted)}
+.bop-price{display:flex;align-items:baseline;gap:var(--space-2);font-size:var(--text-sm);line-height:var(--leading-ui);color:var(--c-muted)}
+.bop-price .fp{font-size:var(--text-lg)}
+.bop-meta{font-size:var(--text-xs);line-height:var(--leading-ui);color:var(--c-muted);font-variant-numeric:tabular-nums}
+.bop-note{margin-top:var(--space-3);font-size:var(--text-sm);line-height:var(--leading-body);color:var(--c-muted);max-width:var(--measure)}
+
 .sb-note{font-size:var(--text-sm)}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Vé Tết 2027 Sài Gòn – Quảng Ngãi: từ 840.000đ","datePublished":"2026-12-29","description":"20 chuyến đầu trên Vexere, 10 nhà xe, tuyến Sài Gòn – Quảng Ngãi, giá từ 840.000đ, Giá đổi theo ngày đi; kiểm tra lại khi đặt.","inLanguage":"vi","mainEntityOfPage":"https://vtm-booking.com/ve-xe-tet-sai-gon-di-quang-ngai/"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://vtm-booking.com/"},{"@type":"ListItem","position":2,"name":"Vé xe khách","item":"https://vtm-booking.com/ve-xe/"},{"@type":"ListItem","position":3,"name":"Sài Gòn – Quảng Ngãi","item":"https://vtm-booking.com/ve-xe-tet-sai-gon-di-quang-ngai/"}]}</script>
@@ -987,7 +1030,7 @@ p.stamp{font-size:var(--text-sm)}
 <footer><div class="wrap"><div class="foot-cols">
 <div class="foot-brand">
 <a class="brand" href="../" rel="home"><span class="brand-mark"><svg class="ico-s" aria-hidden="true" focusable="false"><use href="#i-ticket"/></svg></span><span class="brand-name">VTM Booking</span></a>
-<p class="foot-tagline">Mỗi giá, mỗi đánh giá trên trang này đều có ngày chụp và nguồn.</p>
+<p class="foot-tagline">Mỗi giá, mỗi đánh giá trên trang này đều có ngày lấy giá và nguồn.</p>
 <h2>Nguồn &amp; ngày kiểm tra</h2>
 <ul><li><a href="https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-quang-ngai-129t1481.html?date=02-02-2027" rel="noopener">vexere.com — trang tuyến Sài Gòn – Quảng Ngãi, ngày đi 02/02/2027</a> — kiểm tra ngày: <span class="src-date">29/12/2026 22:47</span></li></ul>
 <nav aria-label="Dịch vụ"><h2>Dịch vụ</h2>

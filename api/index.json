@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-30T02:57:55.200Z",
+  "generatedAt": "2026-12-30T04:00:58.161Z",
   "baseUrl": "https://vtm-booking.com/",
   "guide": "https://vtm-booking.com/cho-ai/",
   "services": [
@@ -301,6 +301,104 @@
       "url": "https://vtm-booking.com/api/routes/ve-xe-tet-sai-gon-di-tuy-hoa.json",
       "markdownUrl": "https://vtm-booking.com/api/routes/ve-xe-tet-sai-gon-di-tuy-hoa.md",
       "pageUrl": "https://vtm-booking.com/ve-xe-tet-sai-gon-di-tuy-hoa/"
+    }
+  ],
+  "flights": [
+    {
+      "slug": "ve-may-bay-tet-sai-gon-di-buon-ma-thuot",
+      "from": "Sài Gòn",
+      "to": "Buôn Ma Thuột",
+      "travelDate": "2027-02-02",
+      "returnDate": "2027-02-11",
+      "capturedAt": "2026-12-30T10:22:59+07:00",
+      "priceFrom": 1891181,
+      "url": "https://vtm-booking.com/api/flights/ve-may-bay-tet-sai-gon-di-buon-ma-thuot.json",
+      "markdownUrl": "https://vtm-booking.com/api/flights/ve-may-bay-tet-sai-gon-di-buon-ma-thuot.md",
+      "pageUrl": "https://vtm-booking.com/ve-may-bay-tet-sai-gon-di-buon-ma-thuot/"
+    },
+    {
+      "slug": "ve-may-bay-tet-sai-gon-di-da-nang",
+      "from": "Sài Gòn",
+      "to": "Đà Nẵng",
+      "travelDate": "2027-02-02",
+      "returnDate": "2027-02-11",
+      "capturedAt": "2026-12-30T10:22:59+07:00",
+      "priceFrom": 2366381,
+      "url": "https://vtm-booking.com/api/flights/ve-may-bay-tet-sai-gon-di-da-nang.json",
+      "markdownUrl": "https://vtm-booking.com/api/flights/ve-may-bay-tet-sai-gon-di-da-nang.md",
+      "pageUrl": "https://vtm-booking.com/ve-may-bay-tet-sai-gon-di-da-nang/"
+    },
+    {
+      "slug": "ve-may-bay-tet-sai-gon-di-ha-noi",
+      "from": "Sài Gòn",
+      "to": "Hà Nội",
+      "travelDate": "2027-02-02",
+      "returnDate": "2027-02-11",
+      "capturedAt": "2026-12-30T10:22:59+07:00",
+      "priceFrom": 3683981,
+      "url": "https://vtm-booking.com/api/flights/ve-may-bay-tet-sai-gon-di-ha-noi.json",
+      "markdownUrl": "https://vtm-booking.com/api/flights/ve-may-bay-tet-sai-gon-di-ha-noi.md",
+      "pageUrl": "https://vtm-booking.com/ve-may-bay-tet-sai-gon-di-ha-noi/"
+    },
+    {
+      "slug": "ve-may-bay-tet-sai-gon-di-hai-phong",
+      "from": "Sài Gòn",
+      "to": "Hải Phòng",
+      "travelDate": "2027-02-02",
+      "returnDate": "2027-02-11",
+      "capturedAt": "2026-12-30T10:22:59+07:00",
+      "priceFrom": 3435581,
+      "url": "https://vtm-booking.com/api/flights/ve-may-bay-tet-sai-gon-di-hai-phong.json",
+      "markdownUrl": "https://vtm-booking.com/api/flights/ve-may-bay-tet-sai-gon-di-hai-phong.md",
+      "pageUrl": "https://vtm-booking.com/ve-may-bay-tet-sai-gon-di-hai-phong/"
+    },
+    {
+      "slug": "ve-may-bay-tet-sai-gon-di-hue",
+      "from": "Sài Gòn",
+      "to": "Huế",
+      "travelDate": "2027-02-02",
+      "returnDate": "2027-02-11",
+      "capturedAt": "2026-12-30T10:22:59+07:00",
+      "priceFrom": 2485181,
+      "url": "https://vtm-booking.com/api/flights/ve-may-bay-tet-sai-gon-di-hue.json",
+      "markdownUrl": "https://vtm-booking.com/api/flights/ve-may-bay-tet-sai-gon-di-hue.md",
+      "pageUrl": "https://vtm-booking.com/ve-may-bay-tet-sai-gon-di-hue/"
+    },
+    {
+      "slug": "ve-may-bay-tet-sai-gon-di-quy-nhon",
+      "from": "Sài Gòn",
+      "to": "Quy Nhơn",
+      "travelDate": "2027-02-02",
+      "returnDate": null,
+      "capturedAt": "2026-12-30T10:22:59+07:00",
+      "priceFrom": 4990781,
+      "url": "https://vtm-booking.com/api/flights/ve-may-bay-tet-sai-gon-di-quy-nhon.json",
+      "markdownUrl": "https://vtm-booking.com/api/flights/ve-may-bay-tet-sai-gon-di-quy-nhon.md",
+      "pageUrl": "https://vtm-booking.com/ve-may-bay-tet-sai-gon-di-quy-nhon/"
+    },
+    {
+      "slug": "ve-may-bay-tet-sai-gon-di-thanh-hoa",
+      "from": "Sài Gòn",
+      "to": "Thanh Hóa",
+      "travelDate": "2027-02-02",
+      "returnDate": "2027-02-11",
+      "capturedAt": "2026-12-30T10:22:59+07:00",
+      "priceFrom": 5962781,
+      "url": "https://vtm-booking.com/api/flights/ve-may-bay-tet-sai-gon-di-thanh-hoa.json",
+      "markdownUrl": "https://vtm-booking.com/api/flights/ve-may-bay-tet-sai-gon-di-thanh-hoa.md",
+      "pageUrl": "https://vtm-booking.com/ve-may-bay-tet-sai-gon-di-thanh-hoa/"
+    },
+    {
+      "slug": "ve-may-bay-tet-sai-gon-di-vinh",
+      "from": "Sài Gòn",
+      "to": "Vinh",
+      "travelDate": "2027-02-02",
+      "returnDate": "2027-02-11",
+      "capturedAt": "2026-12-30T10:22:59+07:00",
+      "priceFrom": 3727181,
+      "url": "https://vtm-booking.com/api/flights/ve-may-bay-tet-sai-gon-di-vinh.json",
+      "markdownUrl": "https://vtm-booking.com/api/flights/ve-may-bay-tet-sai-gon-di-vinh.md",
+      "pageUrl": "https://vtm-booking.com/ve-may-bay-tet-sai-gon-di-vinh/"
     }
   ]
 }

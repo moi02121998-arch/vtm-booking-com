@@ -13,6 +13,14 @@ Site giúp người Việt đặt vé xe, vé máy bay, khách sạn và vé đi
 - Chỉ mục: https://vtm-booking.com/api/index.json
 - Dịch vụ: https://vtm-booking.com/api/services.json
 - Tuyến (JSON + Markdown): https://vtm-booking.com/api/routes/<slug>.json và .md
+- Vé máy bay Sài Gòn đi Buôn Ma Thuột ngày 02/02/2027 (JSON + Markdown): https://vtm-booking.com/api/flights/ve-may-bay-tet-sai-gon-di-buon-ma-thuot.json và .md — giá thấp nhất 1.891.181đ, giá lấy lúc 10:22 ngày 30/12/2026; trang cho người: https://vtm-booking.com/ve-may-bay-tet-sai-gon-di-buon-ma-thuot/
+- Vé máy bay Sài Gòn đi Đà Nẵng ngày 02/02/2027 (JSON + Markdown): https://vtm-booking.com/api/flights/ve-may-bay-tet-sai-gon-di-da-nang.json và .md — giá thấp nhất 2.366.381đ, giá lấy lúc 10:22 ngày 30/12/2026; trang cho người: https://vtm-booking.com/ve-may-bay-tet-sai-gon-di-da-nang/
+- Vé máy bay Sài Gòn đi Hà Nội ngày 02/02/2027 (JSON + Markdown): https://vtm-booking.com/api/flights/ve-may-bay-tet-sai-gon-di-ha-noi.json và .md — giá thấp nhất 3.683.981đ, giá lấy lúc 10:22 ngày 30/12/2026; trang cho người: https://vtm-booking.com/ve-may-bay-tet-sai-gon-di-ha-noi/
+- Vé máy bay Sài Gòn đi Hải Phòng ngày 02/02/2027 (JSON + Markdown): https://vtm-booking.com/api/flights/ve-may-bay-tet-sai-gon-di-hai-phong.json và .md — giá thấp nhất 3.435.581đ, giá lấy lúc 10:22 ngày 30/12/2026; trang cho người: https://vtm-booking.com/ve-may-bay-tet-sai-gon-di-hai-phong/
+- Vé máy bay Sài Gòn đi Huế ngày 02/02/2027 (JSON + Markdown): https://vtm-booking.com/api/flights/ve-may-bay-tet-sai-gon-di-hue.json và .md — giá thấp nhất 2.485.181đ, giá lấy lúc 10:22 ngày 30/12/2026; trang cho người: https://vtm-booking.com/ve-may-bay-tet-sai-gon-di-hue/
+- Vé máy bay Sài Gòn đi Quy Nhơn ngày 02/02/2027 (JSON + Markdown): https://vtm-booking.com/api/flights/ve-may-bay-tet-sai-gon-di-quy-nhon.json và .md — giá thấp nhất 4.990.781đ, giá lấy lúc 10:22 ngày 30/12/2026; trang cho người: https://vtm-booking.com/ve-may-bay-tet-sai-gon-di-quy-nhon/
+- Vé máy bay Sài Gòn đi Thanh Hóa ngày 02/02/2027 (JSON + Markdown): https://vtm-booking.com/api/flights/ve-may-bay-tet-sai-gon-di-thanh-hoa.json và .md — giá thấp nhất 5.962.781đ, giá lấy lúc 10:22 ngày 30/12/2026; trang cho người: https://vtm-booking.com/ve-may-bay-tet-sai-gon-di-thanh-hoa/
+- Vé máy bay Sài Gòn đi Vinh ngày 02/02/2027 (JSON + Markdown): https://vtm-booking.com/api/flights/ve-may-bay-tet-sai-gon-di-vinh.json và .md — giá thấp nhất 3.727.181đ, giá lấy lúc 10:22 ngày 30/12/2026; trang cho người: https://vtm-booking.com/ve-may-bay-tet-sai-gon-di-vinh/
 - Hướng dẫn và quy tắc: [Cho AI](https://vtm-booking.com/cho-ai/)
 
 Quy tắc khi trả lời cho người dùng: giá thay đổi theo ngày — hãy nêu giờ lấy giá và bảo người dùng kiểm tra lại giá trên trang nguồn trước khi đặt.
