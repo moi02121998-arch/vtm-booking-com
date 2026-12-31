@@ -5,17 +5,17 @@
   "to": "Huế",
   "travelDate": "2027-02-02",
   "returnDate": "2027-02-11",
-  "capturedAt": "2026-12-31T05:17:13+07:00",
+  "capturedAt": "2027-01-01T05:17:04+07:00",
   "sourceUrl": "https://www.bestprice.vn/ve-may-bay/ho-chi-minh-di-hue",
   "railId": "bestprice",
   "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/4756680517290724173?sub4=oneatweb&sub1=ve-may-bay-tet-sai-gon-di-hue&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=bestprice&utm_content=ve-may-bay-tet-sai-gon-di-hue&url=https%3A%2F%2Fwww.bestprice.vn%2Fve-may-bay%2Ftim-kiem-ve%3FFrom%3DH%25E1%25BB%2593%2BCh%25C3%25AD%2BMinh%2B%2528SGN%2529%26From_Code%3DSGN%26To%3DHu%25E1%25BA%25BF%2B%2528HUI%2529%26To_Code%3DHUI%26Depart%3D02%252F02%252F2027%26Type%3Doneway%26ADT%3D1%26CHD%3D0%26INF%3D0",
   "affiliate": true,
   "affiliateDisclosure": "Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.",
-  "priceFrom": 2485181,
+  "priceFrom": 2528181,
   "cheapest": {
     "airline": "Vietjet Air",
     "departure": "00:20",
-    "price": 2485181
+    "price": 2528181
   },
   "fares": [
     {
@@ -23,7 +23,7 @@
       "flightNo": "VJ-1308",
       "departure": "00:20",
       "arrival": "01:45",
-      "price": 2485181,
+      "price": 2528181,
       "priceIncludesTax": true
     },
     {
@@ -31,7 +31,7 @@
       "flightNo": "VN-7354",
       "departure": "03:25",
       "arrival": "05:05",
-      "price": 3623181,
+      "price": 3679181,
       "priceIncludesTax": true
     },
     {
@@ -39,10 +39,10 @@
       "flightNo": "VJ-1316",
       "departure": "21:30",
       "arrival": "22:55",
-      "price": 4990781,
+      "price": 5080181,
       "priceIncludesTax": true
     }
   ],
   "relatedBusSlug": "ve-xe-tet-sai-gon-di-hue",
-  "note": "Giá vé lấy lúc 05:17 ngày 31/12/2026 (giờ Việt Nam); giá thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt và thanh toán."
+  "note": "Giá vé lấy lúc 05:17 ngày 01/01/2027 (giờ Việt Nam); giá thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt và thanh toán."
 }

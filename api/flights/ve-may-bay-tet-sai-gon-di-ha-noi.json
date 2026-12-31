@@ -5,17 +5,17 @@
   "to": "Hà Nội",
   "travelDate": "2027-02-02",
   "returnDate": "2027-02-11",
-  "capturedAt": "2026-12-31T05:17:13+07:00",
+  "capturedAt": "2027-01-01T05:17:04+07:00",
   "sourceUrl": "https://www.bestprice.vn/ve-may-bay/ho-chi-minh-di-ha-noi",
   "railId": "bestprice",
   "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/4756680517290724173?sub4=oneatweb&sub1=ve-may-bay-tet-sai-gon-di-ha-noi&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=bestprice&utm_content=ve-may-bay-tet-sai-gon-di-ha-noi&url=https%3A%2F%2Fwww.bestprice.vn%2Fve-may-bay%2Ftim-kiem-ve%3FFrom%3DH%25E1%25BB%2593%2BCh%25C3%25AD%2BMinh%2B%2528SGN%2529%26From_Code%3DSGN%26To%3DH%25C3%25A0%2BN%25E1%25BB%2599i%2B%2528HAN%2529%26To_Code%3DHAN%26Depart%3D02%252F02%252F2027%26Type%3Doneway%26ADT%3D1%26CHD%3D0%26INF%3D0",
   "affiliate": true,
   "affiliateDisclosure": "Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.",
-  "priceFrom": 3683981,
+  "priceFrom": 3749181,
   "cheapest": {
     "airline": "Vietjet Air",
     "departure": "23:00",
-    "price": 3683981
+    "price": 3749181
   },
   "fares": [
     {
@@ -23,7 +23,7 @@
       "flightNo": "VJ-1166",
       "departure": "23:00",
       "arrival": "01:10",
-      "price": 3683981,
+      "price": 3749181,
       "priceIncludesTax": true
     },
     {
@@ -31,7 +31,7 @@
       "flightNo": "VJ-1170",
       "departure": "22:20",
       "arrival": "00:30",
-      "price": 3683981,
+      "price": 3749181,
       "priceIncludesTax": true
     },
     {
@@ -39,7 +39,7 @@
       "flightNo": "VJ-1178",
       "departure": "04:30",
       "arrival": "06:40",
-      "price": 3683981,
+      "price": 3749181,
       "priceIncludesTax": true
     },
     {
@@ -47,7 +47,7 @@
       "flightNo": "VJ-1180",
       "departure": "03:45",
       "arrival": "05:55",
-      "price": 3683981,
+      "price": 3749181,
       "priceIncludesTax": true
     },
     {
@@ -55,7 +55,7 @@
       "flightNo": "VJ-128",
       "departure": "17:20",
       "arrival": "19:30",
-      "price": 3683981,
+      "price": 3749181,
       "priceIncludesTax": true
     },
     {
@@ -63,7 +63,7 @@
       "flightNo": "VJ-130",
       "departure": "17:40",
       "arrival": "19:50",
-      "price": 3683981,
+      "price": 3749181,
       "priceIncludesTax": true
     },
     {
@@ -71,15 +71,7 @@
       "flightNo": "VJ-132",
       "departure": "23:10",
       "arrival": "01:20",
-      "price": 3683981,
-      "priceIncludesTax": true
-    },
-    {
-      "airline": "Vietjet Air",
-      "flightNo": "VJ-134",
-      "departure": "05:00",
-      "arrival": "07:10",
-      "price": 3683981,
+      "price": 3749181,
       "priceIncludesTax": true
     },
     {
@@ -87,7 +79,7 @@
       "flightNo": "VJ-136",
       "departure": "21:30",
       "arrival": "23:40",
-      "price": 3683981,
+      "price": 3749181,
       "priceIncludesTax": true
     },
     {
@@ -95,7 +87,7 @@
       "flightNo": "VJ-140",
       "departure": "23:55",
       "arrival": "02:05",
-      "price": 3683981,
+      "price": 3749181,
       "priceIncludesTax": true
     },
     {
@@ -103,7 +95,7 @@
       "flightNo": "VJ-144",
       "departure": "19:05",
       "arrival": "21:15",
-      "price": 3683981,
+      "price": 3749181,
       "priceIncludesTax": true
     },
     {
@@ -111,7 +103,7 @@
       "flightNo": "VJ-154",
       "departure": "18:10",
       "arrival": "20:20",
-      "price": 3683981,
+      "price": 3749181,
       "priceIncludesTax": true
     },
     {
@@ -119,7 +111,15 @@
       "flightNo": "VJ-156",
       "departure": "20:05",
       "arrival": "22:15",
-      "price": 3683981,
+      "price": 3749181,
+      "priceIncludesTax": true
+    },
+    {
+      "airline": "Vietjet Air",
+      "flightNo": "VJ-162",
+      "departure": "16:55",
+      "arrival": "19:05",
+      "price": 3749181,
       "priceIncludesTax": true
     },
     {
@@ -127,7 +127,7 @@
       "flightNo": "VJ-164",
       "departure": "21:40",
       "arrival": "23:50",
-      "price": 3683981,
+      "price": 3749181,
       "priceIncludesTax": true
     },
     {
@@ -135,7 +135,7 @@
       "flightNo": "VJ-166",
       "departure": "19:45",
       "arrival": "21:55",
-      "price": 3683981,
+      "price": 3749181,
       "priceIncludesTax": true
     },
     {
@@ -143,7 +143,23 @@
       "flightNo": "VJ-168",
       "departure": "19:15",
       "arrival": "21:25",
-      "price": 3683981,
+      "price": 3749181,
+      "priceIncludesTax": true
+    },
+    {
+      "airline": "Vietjet Air",
+      "flightNo": "VJ-134",
+      "departure": "05:00",
+      "arrival": "07:10",
+      "price": 3760181,
+      "priceIncludesTax": true
+    },
+    {
+      "airline": "Vietjet Air",
+      "flightNo": "VJ-1138",
+      "departure": "09:40",
+      "arrival": "11:50",
+      "price": 3793181,
       "priceIncludesTax": true
     },
     {
@@ -151,31 +167,7 @@
       "flightNo": "9G-802",
       "departure": "05:00",
       "arrival": "07:10",
-      "price": 3824181,
-      "priceIncludesTax": true
-    },
-    {
-      "airline": "Sun PhuQuoc Airways",
-      "flightNo": "9G-808",
-      "departure": "06:30",
-      "arrival": "08:40",
-      "price": 3824181,
-      "priceIncludesTax": true
-    },
-    {
-      "airline": "Sun PhuQuoc Airways",
-      "flightNo": "9G-810",
-      "departure": "07:15",
-      "arrival": "09:25",
-      "price": 3824181,
-      "priceIncludesTax": true
-    },
-    {
-      "airline": "Sun PhuQuoc Airways",
-      "flightNo": "9G-856",
-      "departure": "16:45",
-      "arrival": "18:55",
-      "price": 3824181,
+      "price": 3891181,
       "priceIncludesTax": true
     },
     {
@@ -183,7 +175,7 @@
       "flightNo": "9G-860",
       "departure": "18:00",
       "arrival": "20:10",
-      "price": 3824181,
+      "price": 3891181,
       "priceIncludesTax": true
     },
     {
@@ -191,7 +183,7 @@
       "flightNo": "9G-868",
       "departure": "18:35",
       "arrival": "20:45",
-      "price": 3824181,
+      "price": 3891181,
       "priceIncludesTax": true
     },
     {
@@ -199,7 +191,7 @@
       "flightNo": "9G-880",
       "departure": "21:10",
       "arrival": "23:20",
-      "price": 3824181,
+      "price": 3891181,
       "priceIncludesTax": true
     },
     {
@@ -207,10 +199,18 @@
       "flightNo": "9G-8802",
       "departure": "03:00",
       "arrival": "05:10",
-      "price": 3824181,
+      "price": 3891181,
+      "priceIncludesTax": true
+    },
+    {
+      "airline": "Sun PhuQuoc Airways",
+      "flightNo": "9G-8804",
+      "departure": "03:35",
+      "arrival": "05:45",
+      "price": 3891181,
       "priceIncludesTax": true
     }
   ],
   "relatedBusSlug": "ve-xe-tet-sai-gon-di-ha-noi",
-  "note": "Giá vé lấy lúc 05:17 ngày 31/12/2026 (giờ Việt Nam); giá thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt và thanh toán."
+  "note": "Giá vé lấy lúc 05:17 ngày 01/01/2027 (giờ Việt Nam); giá thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt và thanh toán."
 }

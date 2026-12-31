@@ -4,32 +4,21 @@
   "service": "ve-xe",
   "from": "Sài Gòn",
   "to": "Vũng Tàu",
-  "travelDate": "2027-01-14",
-  "capturedAt": "2026-12-31T05:10:54+07:00",
-  "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-vung-tau-ba-ria-vung-tau-129t2131.html?date=14-01-2027",
-  "sourceSha256": "716bc1fb07837c6fe529db94a1c37bb774f18c7f5896dc160700941a7a10062b",
-  "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-sai-gon-vung-tau-gia-nha-xe&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-sai-gon-vung-tau-gia-nha-xe&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-vung-tau-ba-ria-vung-tau-129t2131.html%3Fdate%3D14-01-2027",
+  "travelDate": "2027-01-15",
+  "capturedAt": "2027-01-01T05:10:54+07:00",
+  "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-vung-tau-ba-ria-vung-tau-129t2131.html?date=15-01-2027",
+  "sourceSha256": "b83d0ee9074562ac813290771ffe74ad4f11f0a1c7e128d6d390cea03599a066",
+  "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-sai-gon-vung-tau-gia-nha-xe&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-sai-gon-vung-tau-gia-nha-xe&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-vung-tau-ba-ria-vung-tau-129t2131.html%3Fdate%3D15-01-2027",
   "affiliate": true,
   "affiliateDisclosure": "Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.",
-  "operatorsOnFirstPage": 8,
+  "operatorsOnFirstPage": 9,
   "priceFrom": 160000,
   "cheapest": {
     "operator": "Hồng Minh Travel",
-    "departure": "20:30",
+    "departure": "08:00",
     "price": 160000
   },
   "trips": [
-    {
-      "operator": "Hồng Minh Travel",
-      "vehicle": "Xe điện Vinfast Limo Green 7 chỗ",
-      "departure": "20:30",
-      "durationMin": 150,
-      "rating": 5,
-      "ratingCount": 56,
-      "seatsLeft": 6,
-      "price": 160000,
-      "listPrice": 200000
-    },
     {
       "operator": "Hồng Minh Travel",
       "vehicle": "Xe điện Vinfast Limo Green 7 chỗ",
@@ -44,8 +33,8 @@
     {
       "operator": "Hồng Minh Travel",
       "vehicle": "Xe điện Vinfast Limo Green 7 chỗ",
-      "departure": "20:00",
-      "durationMin": 180,
+      "departure": "08:30",
+      "durationMin": 150,
       "rating": 5,
       "ratingCount": 56,
       "seatsLeft": 6,
@@ -55,87 +44,65 @@
     {
       "operator": "Phương Trang",
       "vehicle": "Ghế ngồi 28 chỗ",
-      "departure": "15:00",
+      "departure": "07:00",
       "durationMin": 240,
       "rating": 4.8,
-      "ratingCount": 6154,
+      "ratingCount": 6172,
       "seatsLeft": 28,
       "price": 170000,
       "listPrice": null
     },
     {
-      "operator": "Phương Trang",
-      "vehicle": "Ghế ngồi 28 chỗ",
-      "departure": "17:30",
-      "durationMin": 210,
-      "rating": 4.8,
-      "ratingCount": 6154,
-      "seatsLeft": 28,
-      "price": 170000,
-      "listPrice": null
-    },
-    {
-      "operator": "Phương Trang",
-      "vehicle": "Ghế ngồi 28 chỗ",
-      "departure": "19:30",
-      "durationMin": 210,
-      "rating": 4.8,
-      "ratingCount": 6154,
-      "seatsLeft": 28,
-      "price": 170000,
-      "listPrice": null
-    },
-    {
-      "operator": "Anh Quốc Limousine",
-      "vehicle": "Limo Green 7 Chỗ",
-      "departure": "21:00",
-      "durationMin": 140,
-      "rating": 4.9,
-      "ratingCount": 4973,
-      "seatsLeft": 5,
+      "operator": "Hoa Mai",
+      "vehicle": "Ghế ngồi 10 chỗ",
+      "departure": "14:00",
+      "durationMin": 125,
+      "rating": 4.4,
+      "ratingCount": 5407,
+      "seatsLeft": 9,
       "price": 180000,
       "listPrice": null
     },
     {
-      "operator": "Anh Quốc Limousine",
-      "vehicle": "Limousine 9 chỗ",
-      "departure": "10:31",
-      "durationMin": 155,
-      "rating": 4.9,
-      "ratingCount": 4973,
+      "operator": "Hoa Mai",
+      "vehicle": "Ghế ngồi 10 chỗ",
+      "departure": "14:30",
+      "durationMin": 125,
+      "rating": 4.4,
+      "ratingCount": 5407,
       "seatsLeft": 9,
-      "price": 210000,
+      "price": 180000,
       "listPrice": null
     },
     {
       "operator": "Bến Thành Travel",
       "vehicle": "Limousine 9 chỗ",
-      "departure": "09:30",
+      "departure": "12:00",
       "durationMin": 120,
       "rating": 4.8,
-      "ratingCount": 1013,
+      "ratingCount": 1017,
       "seatsLeft": 9,
+      "price": 210000,
+      "listPrice": null
+    },
+    {
+      "operator": "Hải Vân Vũng Tàu",
+      "vehicle": "Limousine 11 chỗ",
+      "departure": "23:59",
+      "durationMin": 175,
+      "rating": 4.1,
+      "ratingCount": 140,
+      "seatsLeft": 11,
       "price": 210000,
       "listPrice": null
     },
     {
       "operator": "Anh Quốc Limousine",
       "vehicle": "Limousine 9 chỗ",
-      "departure": "11:31",
+      "departure": "08:31",
       "durationMin": 155,
       "rating": 4.9,
-      "ratingCount": 4973,
-      "seatsLeft": 9,
-      "price": 210000,
-      "listPrice": null
-    },
-    {
-      "operator": "Bến Thành Travel",
-      "vehicle": "Limousine 9 chỗ",
-      "departure": "19:00",
-      "durationMin": 120,
-      "rating": 4.8,
-      "ratingCount": 1013,
+      "ratingCount": 4980,
       "seatsLeft": 9,
       "price": 210000,
       "listPrice": null
@@ -146,29 +113,29 @@
       "departure": "14:00",
       "durationMin": 120,
       "rating": 4.8,
-      "ratingCount": 1013,
+      "ratingCount": 1017,
       "seatsLeft": 9,
       "price": 210000,
       "listPrice": null
     },
     {
-      "operator": "Toàn Thắng - Vũng Tàu",
+      "operator": "Bến Thành Travel",
       "vehicle": "Limousine 9 chỗ",
-      "departure": "08:00",
-      "durationMin": 165,
-      "rating": 4.9,
-      "ratingCount": 909,
+      "departure": "19:30",
+      "durationMin": 160,
+      "rating": 4.8,
+      "ratingCount": 1017,
       "seatsLeft": 9,
-      "price": 220000,
+      "price": 210000,
       "listPrice": null
     },
     {
-      "operator": "Toàn Thắng - Vũng Tàu",
-      "vehicle": "Limousine 9 chỗ",
-      "departure": "16:30",
-      "durationMin": 180,
+      "operator": "Anh Quốc Limousine",
+      "vehicle": "Limousine 9 chỗ",
+      "departure": "11:00",
+      "durationMin": 140,
       "rating": 4.9,
-      "ratingCount": 909,
+      "ratingCount": 4980,
       "seatsLeft": 9,
       "price": 220000,
       "listPrice": null
@@ -185,23 +152,67 @@
       "listPrice": null
     },
     {
+      "operator": "Anh Quốc Limousine",
+      "vehicle": "Limousine 9 chỗ",
+      "departure": "06:30",
+      "durationMin": 140,
+      "rating": 4.9,
+      "ratingCount": 4980,
+      "seatsLeft": 9,
+      "price": 220000,
+      "listPrice": null
+    },
+    {
+      "operator": "Toàn Thắng - Vũng Tàu",
+      "vehicle": "Limousine 9 chỗ",
+      "departure": "14:30",
+      "durationMin": 165,
+      "rating": 4.9,
+      "ratingCount": 909,
+      "seatsLeft": 9,
+      "price": 220000,
+      "listPrice": null
+    },
+    {
+      "operator": "Toàn Thắng - Vũng Tàu",
+      "vehicle": "Limousine 9 chỗ",
+      "departure": "08:00",
+      "durationMin": 165,
+      "rating": 4.9,
+      "ratingCount": 909,
+      "seatsLeft": 9,
+      "price": 220000,
+      "listPrice": null
+    },
+    {
+      "operator": "Vie Limousine",
+      "vehicle": "Limousine 9 chỗ",
+      "departure": "18:15",
+      "durationMin": 120,
+      "rating": 4.7,
+      "ratingCount": 5626,
+      "seatsLeft": 9,
+      "price": 230000,
+      "listPrice": null
+    },
+    {
+      "operator": "Hoa Mai",
+      "vehicle": "Limousine 9 chỗ",
+      "departure": "10:30",
+      "durationMin": 145,
+      "rating": 4.4,
+      "ratingCount": 5407,
+      "seatsLeft": 9,
+      "price": 230000,
+      "listPrice": null
+    },
+    {
       "operator": "Vie Limousine",
       "vehicle": "Limousine 9 chỗ",
       "departure": "10:30",
       "durationMin": 120,
       "rating": 4.7,
-      "ratingCount": 5625,
-      "seatsLeft": 9,
-      "price": 230000,
-      "listPrice": null
-    },
-    {
-      "operator": "Hải Vân Vũng Tàu",
-      "vehicle": "Limousine 9 chỗ",
-      "departure": "23:56",
-      "durationMin": 175,
-      "rating": 4.1,
-      "ratingCount": 140,
+      "ratingCount": 5626,
       "seatsLeft": 9,
       "price": 230000,
       "listPrice": null
@@ -209,21 +220,10 @@
     {
       "operator": "Vie Limousine",
       "vehicle": "Limousine 9 chỗ",
-      "departure": "19:00",
+      "departure": "17:30",
       "durationMin": 120,
       "rating": 4.7,
-      "ratingCount": 5625,
-      "seatsLeft": 9,
-      "price": 230000,
-      "listPrice": null
-    },
-    {
-      "operator": "Vie Limousine",
-      "vehicle": "Limousine 9 chỗ",
-      "departure": "06:00",
-      "durationMin": 120,
-      "rating": 4.7,
-      "ratingCount": 5625,
+      "ratingCount": 5626,
       "seatsLeft": 9,
       "price": 230000,
       "listPrice": null
@@ -243,25 +243,25 @@
   "faq": [
     {
       "q": "Xe Sài Gòn đi Vũng Tàu giá bao nhiêu?",
-      "a": "Giá thấp nhất trong 20 chuyến đầu danh sách trên Vexere ngày 14/01/2027 là 160.000đ của Hồng Minh Travel, chuyến 20:30. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."
+      "a": "Giá thấp nhất trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027 là 160.000đ của Hồng Minh Travel, chuyến 08:00. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."
     },
     {
       "q": "Xe Sài Gòn đi Vũng Tàu đi bao lâu?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 14/01/2027: chuyến nhanh nhất chạy khoảng 2 giờ, chậm nhất khoảng 4 giờ."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027: chuyến nhanh nhất chạy khoảng 2 giờ, chậm nhất khoảng 4 giờ."
     },
     {
       "q": "Chuyến xe Sài Gòn đi Vũng Tàu sớm nhất lúc mấy giờ?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 14/01/2027, chuyến sớm nhất khởi hành 06:00 của Vie Limousine."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027, chuyến sớm nhất khởi hành 06:30 của Anh Quốc Limousine."
     },
     {
       "q": "Tuyến này có những nhà xe nào?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 14/01/2027 có 8 nhà xe, ví dụ Anh Quốc Limousine, Bến Thành Travel, Vie Limousine."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027 có 9 nhà xe, ví dụ Anh Quốc Limousine, Vie Limousine, Hồng Minh Travel."
     },
     {
       "q": "Đặt vé Sài Gòn đi Vũng Tàu ở đâu?",
-      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 05:10 ngày 31/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
+      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 05:10 ngày 01/01/2027 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
     }
   ],
-  "note": "Giá lấy lúc 05:10 ngày 31/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
+  "note": "Giá lấy lúc 05:10 ngày 01/01/2027 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
   "pageUrl": "https://vtm-booking.com/ve-xe-sai-gon-vung-tau-gia-nha-xe/"
 }

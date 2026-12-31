@@ -6,9 +6,9 @@
   "to": "Quy Nhơn",
   "travelDate": "2027-02-02",
   "season": "tet-2027",
-  "capturedAt": "2026-12-31T05:11:26+07:00",
+  "capturedAt": "2027-01-01T05:11:26+07:00",
   "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-quy-nhon-binh-dinh-129t2681.html?date=02-02-2027",
-  "sourceSha256": "815eeed81061dbdde654e6e98920f99338f27e2633474bb9cbe3fffd8390b77b",
+  "sourceSha256": "fd08236f65825a780ad83bcbd49fd526c279a1194dfa24db9f7d3a0f7c476ead",
   "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-tet-sai-gon-di-quy-nhon&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-tet-sai-gon-di-quy-nhon&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-quy-nhon-binh-dinh-129t2681.html%3Fdate%3D02-02-2027",
   "affiliate": true,
   "affiliateDisclosure": "Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.",
@@ -16,10 +16,21 @@
   "priceFrom": 685000,
   "cheapest": {
     "operator": "Happy Travel Bus",
-    "departure": "20:56",
+    "departure": "21:26",
     "price": 685000
   },
   "trips": [
+    {
+      "operator": "Happy Travel Bus",
+      "vehicle": "Ghế ngồi 45 chỗ",
+      "departure": "21:26",
+      "durationMin": 635,
+      "rating": 4.7,
+      "ratingCount": 259,
+      "seatsLeft": 45,
+      "price": 685000,
+      "listPrice": 735000
+    },
     {
       "operator": "Happy Travel Bus",
       "vehicle": "Ghế ngồi 45 chỗ",
@@ -32,36 +43,25 @@
       "listPrice": 735000
     },
     {
-      "operator": "Happy Travel Bus",
-      "vehicle": "Ghế ngồi 45 chỗ",
-      "departure": "21:00",
-      "durationMin": 635,
-      "rating": 4.7,
-      "ratingCount": 259,
-      "seatsLeft": 25,
-      "price": 685000,
-      "listPrice": 735000
-    },
-    {
       "operator": "Mạnh Hùng",
       "vehicle": "Giường nằm 4x chỗ",
       "departure": "14:00",
       "durationMin": 640,
-      "rating": 3.8,
-      "ratingCount": 432,
-      "seatsLeft": 3,
+      "rating": 3.9,
+      "ratingCount": 434,
+      "seatsLeft": 2,
       "price": 770000,
       "listPrice": null
     },
     {
-      "operator": "Nguyên Khang Limousine",
-      "vehicle": "Giường nằm 40 chỗ",
-      "departure": "07:00",
-      "durationMin": 630,
-      "rating": 4.9,
-      "ratingCount": 29,
-      "seatsLeft": 12,
-      "price": 800000,
+      "operator": "Mạnh Hùng",
+      "vehicle": "Giường nằm 4x chỗ",
+      "departure": "14:02",
+      "durationMin": 640,
+      "rating": 3.9,
+      "ratingCount": 434,
+      "seatsLeft": 2,
+      "price": 770000,
       "listPrice": null
     },
     {
@@ -71,19 +71,30 @@
       "durationMin": 630,
       "rating": 4.9,
       "ratingCount": 29,
-      "seatsLeft": 13,
+      "seatsLeft": 16,
       "price": 800000,
       "listPrice": null
     },
     {
-      "operator": "Khang Thịnh",
+      "operator": "Thảo Mạnh Hùng",
       "vehicle": "Giường nằm 4x chỗ",
-      "departure": "20:30",
-      "durationMin": 600,
-      "rating": 4.6,
-      "ratingCount": 2501,
-      "seatsLeft": 35,
-      "price": 1000000,
+      "departure": "17:00",
+      "durationMin": 620,
+      "rating": 4.1,
+      "ratingCount": 388,
+      "seatsLeft": 10,
+      "price": 800000,
+      "listPrice": null
+    },
+    {
+      "operator": "Nguyên Khang Limousine",
+      "vehicle": "Giường nằm 40 chỗ",
+      "departure": "07:00",
+      "durationMin": 630,
+      "rating": 4.9,
+      "ratingCount": 29,
+      "seatsLeft": 8,
+      "price": 800000,
       "listPrice": null
     },
     {
@@ -92,30 +103,30 @@
       "departure": "20:00",
       "durationMin": 600,
       "rating": 4.6,
-      "ratingCount": 2501,
-      "seatsLeft": 26,
+      "ratingCount": 2504,
+      "seatsLeft": 27,
       "price": 1000000,
       "listPrice": null
     },
     {
-      "operator": "Mạnh Hùng",
-      "vehicle": "Limousine 24 Phòng",
-      "departure": "07:22",
-      "durationMin": 640,
-      "rating": 3.8,
-      "ratingCount": 432,
-      "seatsLeft": 5,
-      "price": 1400000,
+      "operator": "Khang Thịnh",
+      "vehicle": "Giường nằm 4x chỗ",
+      "departure": "20:30",
+      "durationMin": 600,
+      "rating": 4.6,
+      "ratingCount": 2504,
+      "seatsLeft": 35,
+      "price": 1000000,
       "listPrice": null
     },
     {
       "operator": "Thảo Mạnh Hùng",
-      "vehicle": "Limousine 22 Phòng Đơn",
-      "departure": "19:01",
+      "vehicle": "Limousine 22 Phòng Đơn/Đôi",
+      "departure": "08:03",
       "durationMin": 620,
       "rating": 4.1,
       "ratingCount": 388,
-      "seatsLeft": 18,
+      "seatsLeft": 20,
       "price": 1450000,
       "listPrice": null
     },
@@ -126,29 +137,18 @@
       "durationMin": 660,
       "rating": 4.9,
       "ratingCount": 48,
-      "seatsLeft": 12,
+      "seatsLeft": 6,
       "price": 1450000,
       "listPrice": null
     },
     {
       "operator": "Quốc Phong Limousine",
       "vehicle": "Limousine 24 phòng",
-      "departure": "16:45",
-      "durationMin": 660,
+      "departure": "08:00",
+      "durationMin": 765,
       "rating": 4.9,
       "ratingCount": 48,
-      "seatsLeft": 2,
-      "price": 1450000,
-      "listPrice": null
-    },
-    {
-      "operator": "Thảo Mạnh Hùng",
-      "vehicle": "Limousine 22 Phòng Đơn",
-      "departure": "17:01",
-      "durationMin": 740,
-      "rating": 4.1,
-      "ratingCount": 388,
-      "seatsLeft": 18,
+      "seatsLeft": 6,
       "price": 1450000,
       "listPrice": null
     },
@@ -158,19 +158,8 @@
       "departure": "20:30",
       "durationMin": 630,
       "rating": 4.9,
-      "ratingCount": 1932,
+      "ratingCount": 1933,
       "seatsLeft": 8,
-      "price": 1900000,
-      "listPrice": null
-    },
-    {
-      "operator": "Trọng Thủy Limousine",
-      "vehicle": "Limousine 24 phòng Đôi",
-      "departure": "19:00",
-      "durationMin": 630,
-      "rating": 4.9,
-      "ratingCount": 1932,
-      "seatsLeft": 10,
       "price": 1900000,
       "listPrice": null
     },
@@ -181,8 +170,19 @@
       "durationMin": 610,
       "rating": 5,
       "ratingCount": 2056,
-      "seatsLeft": 10,
-      "price": 2000000,
+      "seatsLeft": 9,
+      "price": 1900000,
+      "listPrice": null
+    },
+    {
+      "operator": "Trọng Thủy Limousine",
+      "vehicle": "Limousine 24 phòng Đôi",
+      "departure": "19:00",
+      "durationMin": 630,
+      "rating": 4.9,
+      "ratingCount": 1933,
+      "seatsLeft": 12,
+      "price": 1900000,
       "listPrice": null
     },
     {
@@ -192,7 +192,7 @@
       "durationMin": 705,
       "rating": 5,
       "ratingCount": 2056,
-      "seatsLeft": 6,
+      "seatsLeft": 4,
       "price": 2100000,
       "listPrice": null
     },
@@ -203,7 +203,7 @@
       "durationMin": 615,
       "rating": 5,
       "ratingCount": 150,
-      "seatsLeft": 12,
+      "seatsLeft": 11,
       "price": 2100000,
       "listPrice": null
     },
@@ -221,11 +221,11 @@
     {
       "operator": "Bình Minh Tải",
       "vehicle": "Limousine 22 Phòng",
-      "departure": "19:00",
+      "departure": "19:15",
       "durationMin": 720,
       "rating": 4.7,
-      "ratingCount": 7618,
-      "seatsLeft": 14,
+      "ratingCount": 7630,
+      "seatsLeft": 10,
       "price": 2250000,
       "listPrice": null
     },
@@ -235,7 +235,7 @@
       "departure": "20:00",
       "durationMin": 600,
       "rating": 4.9,
-      "ratingCount": 9931,
+      "ratingCount": 9939,
       "seatsLeft": 1,
       "price": 2900000,
       "listPrice": null
@@ -244,11 +244,11 @@
   "faq": [
     {
       "q": "Xe Sài Gòn đi Quy Nhơn giá bao nhiêu?",
-      "a": "Giá thấp nhất trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027 là 685.000đ của Happy Travel Bus, chuyến 20:56. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."
+      "a": "Giá thấp nhất trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027 là 685.000đ của Happy Travel Bus, chuyến 21:26. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."
     },
     {
       "q": "Xe Sài Gòn đi Quy Nhơn đi bao lâu?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027: chuyến nhanh nhất chạy khoảng 10 giờ, chậm nhất khoảng 12 giờ 20 phút."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027: chuyến nhanh nhất chạy khoảng 10 giờ, chậm nhất khoảng 12 giờ 45 phút."
     },
     {
       "q": "Chuyến xe Sài Gòn đi Quy Nhơn sớm nhất lúc mấy giờ?",
@@ -256,13 +256,13 @@
     },
     {
       "q": "Tuyến này có những nhà xe nào?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027 có 11 nhà xe, ví dụ Nguyên Khang Limousine, Happy Travel Bus, Nhật Dương - Bình Minh Bus."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027 có 11 nhà xe, ví dụ Khang Thịnh, Nguyên Khang Limousine, Trọng Thủy Limousine."
     },
     {
       "q": "Đặt vé Sài Gòn đi Quy Nhơn ở đâu?",
-      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 05:11 ngày 31/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
+      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 05:11 ngày 01/01/2027 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
     }
   ],
-  "note": "Giá lấy lúc 05:11 ngày 31/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
+  "note": "Giá lấy lúc 05:11 ngày 01/01/2027 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
   "pageUrl": "https://vtm-booking.com/ve-xe-tet-sai-gon-di-quy-nhon/"
 }

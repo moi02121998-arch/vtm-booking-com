@@ -4,25 +4,25 @@
   "service": "ve-xe",
   "from": "Hà Nội",
   "to": "Hải Phòng",
-  "travelDate": "2027-01-14",
-  "capturedAt": "2026-12-31T05:10:54+07:00",
-  "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-hai-phong-124t1271.html?date=14-01-2027",
-  "sourceSha256": "cd76467380787aa7430963d22912df8453db4c3cf98a5f18375994eb50351335",
-  "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-ha-noi-di-hai-phong&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-ha-noi-di-hai-phong&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-ha-noi-di-hai-phong-124t1271.html%3Fdate%3D14-01-2027",
+  "travelDate": "2027-01-15",
+  "capturedAt": "2027-01-01T05:10:54+07:00",
+  "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-hai-phong-124t1271.html?date=15-01-2027",
+  "sourceSha256": "068b07d2b493f2efaa2b6955dd742f0016ddb6dc1633dc78f9c7562f7909dde2",
+  "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-ha-noi-di-hai-phong&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-ha-noi-di-hai-phong&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-ha-noi-di-hai-phong-124t1271.html%3Fdate%3D15-01-2027",
   "affiliate": true,
   "affiliateDisclosure": "Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.",
-  "operatorsOnFirstPage": 11,
+  "operatorsOnFirstPage": 14,
   "priceFrom": 130000,
   "cheapest": {
     "operator": "Thanh Bình Hải Âu",
-    "departure": "06:30",
+    "departure": "13:40",
     "price": 130000
   },
   "trips": [
     {
       "operator": "Thanh Bình Hải Âu",
       "vehicle": "Ghế ngồi 16 chỗ",
-      "departure": "06:30",
+      "departure": "13:40",
       "durationMin": 90,
       "rating": 4.9,
       "ratingCount": 103,
@@ -31,75 +31,97 @@
       "listPrice": null
     },
     {
-      "operator": "Anh Huy Travel",
-      "vehicle": "Ghế ngồi 16 chỗ",
-      "departure": "09:20",
-      "durationMin": 110,
-      "rating": 4.9,
-      "ratingCount": 1546,
-      "seatsLeft": 15,
-      "price": 150000,
-      "listPrice": 175000
-    },
-    {
       "operator": "Hải Âu",
-      "vehicle": "Ghế ngồi 16 chỗ",
-      "departure": "10:00",
-      "durationMin": 85,
-      "rating": 4.9,
-      "ratingCount": 8476,
-      "seatsLeft": 15,
-      "price": 150000,
-      "listPrice": null
-    },
-    {
-      "operator": "Lữ Hành Quỳnh Thanh",
-      "vehicle": "Limousine 15 chỗ",
-      "departure": "17:00",
-      "durationMin": 80,
-      "rating": 4.8,
-      "ratingCount": 1743,
-      "seatsLeft": 12,
-      "price": 150000,
-      "listPrice": null
-    },
-    {
-      "operator": "Anh Huy Travel",
       "vehicle": "Ghế ngồi 16 chỗ",
       "departure": "09:00",
-      "durationMin": 130,
+      "durationMin": 85,
       "rating": 4.9,
-      "ratingCount": 1546,
+      "ratingCount": 8479,
       "seatsLeft": 15,
       "price": 150000,
-      "listPrice": 175000
+      "listPrice": null
     },
     {
       "operator": "Hải Âu",
       "vehicle": "Ghế ngồi 16 chỗ",
-      "departure": "10:00",
+      "departure": "12:00",
       "durationMin": 100,
       "rating": 4.9,
-      "ratingCount": 8476,
+      "ratingCount": 8479,
       "seatsLeft": 15,
+      "price": 150000,
+      "listPrice": null
+    },
+    {
+      "operator": "Anh Huy Đất Cảng",
+      "vehicle": "Ghế ngồi 45 chỗ",
+      "departure": "16:30",
+      "durationMin": 110,
+      "rating": 4.1,
+      "ratingCount": 324,
+      "seatsLeft": 45,
       "price": 150000,
       "listPrice": null
     },
     {
       "operator": "Lữ Hành Quỳnh Thanh",
       "vehicle": "Limousine 15 chỗ",
-      "departure": "06:00",
+      "departure": "18:00",
       "durationMin": 80,
       "rating": 4.8,
-      "ratingCount": 1743,
+      "ratingCount": 1744,
       "seatsLeft": 12,
       "price": 150000,
       "listPrice": null
     },
     {
+      "operator": "Kết Đoàn Bus",
+      "vehicle": "Ghế ngồi 16 chỗ",
+      "departure": "13:50",
+      "durationMin": 105,
+      "rating": 4.2,
+      "ratingCount": 1380,
+      "seatsLeft": 15,
+      "price": 170000,
+      "listPrice": null
+    },
+    {
+      "operator": "Kết Đoàn Bus",
+      "vehicle": "Ghế ngồi 16 chỗ",
+      "departure": "17:40",
+      "durationMin": 105,
+      "rating": 4.2,
+      "ratingCount": 1380,
+      "seatsLeft": 15,
+      "price": 170000,
+      "listPrice": null
+    },
+    {
+      "operator": "Phú Bình (Quảng Ninh)",
+      "vehicle": "Ghế ngồi 7 chỗ",
+      "departure": "14:00",
+      "durationMin": 100,
+      "rating": 4.8,
+      "ratingCount": 83,
+      "seatsLeft": 6,
+      "price": 170000,
+      "listPrice": null
+    },
+    {
+      "operator": "Anh Huy Travel",
+      "vehicle": "Ghế ngồi 16 chỗ",
+      "departure": "18:20",
+      "durationMin": 110,
+      "rating": 4.9,
+      "ratingCount": 1547,
+      "seatsLeft": 15,
+      "price": 175000,
+      "listPrice": null
+    },
+    {
       "operator": "Hải Phòng Travel (Đất Cảng)",
       "vehicle": "Limousine 11 chỗ",
-      "departure": "19:01",
+      "departure": "16:03",
       "durationMin": 90,
       "rating": 4.7,
       "ratingCount": 1419,
@@ -110,34 +132,45 @@
     {
       "operator": "Anh Huy Đất Cảng",
       "vehicle": "Limousine 11 chỗ",
-      "departure": "10:01",
+      "departure": "15:01",
       "durationMin": 90,
-      "rating": 4.4,
-      "ratingCount": 322,
+      "rating": 4.1,
+      "ratingCount": 324,
       "seatsLeft": 11,
       "price": 240000,
       "listPrice": null
     },
     {
       "operator": "Hải Phòng Travel (Đất Cảng)",
-      "vehicle": "Limousine 11 chỗ",
-      "departure": "16:01",
+      "vehicle": "Ghế ngồi 27 chỗ",
+      "departure": "21:03",
       "durationMin": 90,
       "rating": 4.7,
       "ratingCount": 1419,
-      "seatsLeft": 11,
+      "seatsLeft": 27,
       "price": 240000,
       "listPrice": null
     },
     {
-      "operator": "Anh Huy Đất Cảng",
+      "operator": "Hoàng Phương Limousine (Hải Phòng)",
       "vehicle": "Limousine 11 chỗ",
-      "departure": "15:00",
-      "durationMin": 90,
-      "rating": 4.4,
-      "ratingCount": 322,
+      "departure": "13:00",
+      "durationMin": 120,
+      "rating": 4,
+      "ratingCount": 176,
       "seatsLeft": 11,
-      "price": 240000,
+      "price": 250000,
+      "listPrice": null
+    },
+    {
+      "operator": "Nguyễn Gia Limousine (Hải Phòng)",
+      "vehicle": "Limousine 11 chỗ",
+      "departure": "05:30",
+      "durationMin": 90,
+      "rating": 4.5,
+      "ratingCount": 263,
+      "seatsLeft": 11,
+      "price": 250000,
       "listPrice": null
     },
     {
@@ -154,7 +187,7 @@
     {
       "operator": "Nguyễn Gia Limousine (Hải Phòng)",
       "vehicle": "Limousine 11 chỗ",
-      "departure": "12:01",
+      "departure": "14:00",
       "durationMin": 60,
       "rating": 4.5,
       "ratingCount": 263,
@@ -165,46 +198,35 @@
     {
       "operator": "Vip Phương Huy Luxury",
       "vehicle": "Limousine 11 chỗ",
-      "departure": "19:02",
+      "departure": "14:00",
       "durationMin": 90,
-      "rating": 4.6,
+      "rating": 4.7,
       "ratingCount": 310,
       "seatsLeft": 11,
       "price": 250000,
       "listPrice": null
     },
     {
-      "operator": "Nguyễn Gia Limousine (Hải Phòng)",
-      "vehicle": "Limousine 11 chỗ",
-      "departure": "13:30",
-      "durationMin": 90,
-      "rating": 4.5,
-      "ratingCount": 263,
-      "seatsLeft": 11,
-      "price": 250000,
+      "operator": "Daiichi Travel",
+      "vehicle": "Sơ đồ 45 (Chuẩn)",
+      "departure": "12:30",
+      "durationMin": 190,
+      "rating": 4.7,
+      "ratingCount": 561,
+      "seatsLeft": 45,
+      "price": 270000,
       "listPrice": null
     },
     {
-      "operator": "Hoàng Phương Limousine (Hải Phòng)",
-      "vehicle": "Limousine 11 chỗ",
-      "departure": "20:00",
-      "durationMin": 120,
-      "rating": 4,
-      "ratingCount": 176,
-      "seatsLeft": 11,
-      "price": 250000,
-      "listPrice": null
-    },
-    {
-      "operator": "Vip Phương Huy Luxury",
-      "vehicle": "Limousine 11 chỗ",
-      "departure": "19:01",
-      "durationMin": 90,
-      "rating": 4.6,
-      "ratingCount": 310,
-      "seatsLeft": 11,
-      "price": 250000,
-      "listPrice": null
+      "operator": "Good morning Cát Bà",
+      "vehicle": "Ghế ngồi 45 chỗ",
+      "departure": "10:30",
+      "durationMin": 205,
+      "rating": 4.8,
+      "ratingCount": 215,
+      "seatsLeft": 45,
+      "price": 290000,
+      "listPrice": 330000
     },
     {
       "operator": "Cát Bà Express",
@@ -216,52 +238,30 @@
       "seatsLeft": 34,
       "price": 300000,
       "listPrice": null
-    },
-    {
-      "operator": "Cát Bà Express",
-      "vehicle": "Ghế ngồi 34 chỗ",
-      "departure": "05:45",
-      "durationMin": 210,
-      "rating": 5,
-      "ratingCount": 142,
-      "seatsLeft": 34,
-      "price": 300000,
-      "listPrice": null
-    },
-    {
-      "operator": "G8 SAPA OPEN TOUR",
-      "vehicle": "Limousine 28 chỗ VIP",
-      "departure": "06:00",
-      "durationMin": 220,
-      "rating": 4.5,
-      "ratingCount": 3720,
-      "seatsLeft": 27,
-      "price": 400000,
-      "listPrice": null
     }
   ],
   "faq": [
     {
       "q": "Xe Hà Nội đi Hải Phòng giá bao nhiêu?",
-      "a": "Giá thấp nhất trong 20 chuyến đầu danh sách trên Vexere ngày 14/01/2027 là 130.000đ của Thanh Bình Hải Âu, chuyến 06:30. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."
+      "a": "Giá thấp nhất trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027 là 130.000đ của Thanh Bình Hải Âu, chuyến 13:40. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."
     },
     {
       "q": "Xe Hà Nội đi Hải Phòng đi bao lâu?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 14/01/2027: chuyến nhanh nhất chạy khoảng 1 giờ, chậm nhất khoảng 3 giờ 40 phút."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027: chuyến nhanh nhất chạy khoảng 1 giờ, chậm nhất khoảng 3 giờ 30 phút."
     },
     {
       "q": "Chuyến xe Hà Nội đi Hải Phòng sớm nhất lúc mấy giờ?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 14/01/2027, chuyến sớm nhất khởi hành 05:45 của Cát Bà Express."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027, chuyến sớm nhất khởi hành 05:30 của Nguyễn Gia Limousine (Hải Phòng)."
     },
     {
       "q": "Tuyến này có những nhà xe nào?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 14/01/2027 có 11 nhà xe, ví dụ Anh Huy Travel, Hải Âu, Hoàng Phương Limousine (Hải Phòng)."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027 có 14 nhà xe, ví dụ Hoàng Phương Limousine (Hải Phòng), Hải Phòng Travel (Đất Cảng), Hải Âu."
     },
     {
       "q": "Đặt vé Hà Nội đi Hải Phòng ở đâu?",
-      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 05:10 ngày 31/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
+      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 05:10 ngày 01/01/2027 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
     }
   ],
-  "note": "Giá lấy lúc 05:10 ngày 31/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
+  "note": "Giá lấy lúc 05:10 ngày 01/01/2027 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
   "pageUrl": "https://vtm-booking.com/ve-xe-ha-noi-di-hai-phong/"
 }

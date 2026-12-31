@@ -6,13 +6,13 @@
   "to": "Huế",
   "travelDate": "2027-02-02",
   "season": "tet-2027",
-  "capturedAt": "2026-12-31T05:11:26+07:00",
+  "capturedAt": "2027-01-01T05:11:26+07:00",
   "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-hue-thua-thien-hue-129t26471.html?date=02-02-2027",
-  "sourceSha256": "f5b63d5bd0d9af3033a6eff939cfdbd4ad517db5ddc2eddeedc16810429efcd9",
+  "sourceSha256": "f8a2d4efb33ff1a7956bc93103d6f6a1407b5c33e4984c4ca7f57e4087a27962",
   "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-tet-sai-gon-di-hue&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-tet-sai-gon-di-hue&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-hue-thua-thien-hue-129t26471.html%3Fdate%3D02-02-2027",
   "affiliate": true,
   "affiliateDisclosure": "Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.",
-  "operatorsOnFirstPage": 10,
+  "operatorsOnFirstPage": 7,
   "priceFrom": 495000,
   "cheapest": {
     "operator": "Minh Đức (Huế)",
@@ -76,12 +76,23 @@
       "listPrice": null
     },
     {
-      "operator": "Quang Dũng Opentour",
-      "vehicle": "Limousine 32 phòng (WC)",
-      "departure": "09:00",
-      "durationMin": 1320,
-      "rating": 2.3,
-      "ratingCount": 22,
+      "operator": "Tân Quang Dũng",
+      "vehicle": "Limousine 22 Phòng Đôi G ( WC)",
+      "departure": "13:58",
+      "durationMin": 1410,
+      "rating": 3.7,
+      "ratingCount": 3198,
+      "seatsLeft": null,
+      "price": 700000,
+      "listPrice": null
+    },
+    {
+      "operator": "Tân Quang Dũng",
+      "vehicle": "Limousine 22 Phòng Đôi G ( WC)",
+      "departure": "13:58",
+      "durationMin": 1410,
+      "rating": 3.7,
+      "ratingCount": 3198,
       "seatsLeft": null,
       "price": 700000,
       "listPrice": null
@@ -164,21 +175,10 @@
       "listPrice": null
     },
     {
-      "operator": "Hoàng Long (Bắc - Trung - Nam)",
-      "vehicle": "Giường nằm 40 chỗ",
-      "departure": "18:00",
-      "durationMin": 1470,
-      "rating": 4.5,
-      "ratingCount": 174,
-      "seatsLeft": null,
-      "price": 950000,
-      "listPrice": 1000000
-    },
-    {
       "operator": "Đình Nhân",
       "vehicle": "Limousine 22 Phòng (WC)",
-      "departure": "17:00",
-      "durationMin": 1170,
+      "departure": "16:00",
+      "durationMin": 1230,
       "rating": 4.6,
       "ratingCount": 980,
       "seatsLeft": null,
@@ -188,8 +188,8 @@
     {
       "operator": "Đình Nhân",
       "vehicle": "Limousine 22 Phòng (WC)",
-      "departure": "16:00",
-      "durationMin": 1230,
+      "departure": "17:00",
+      "durationMin": 1170,
       "rating": 4.6,
       "ratingCount": 980,
       "seatsLeft": null,
@@ -230,15 +230,15 @@
       "listPrice": 1050000
     },
     {
-      "operator": "Hạnh Cafe - Hà Phương Limousine",
-      "vehicle": "Limousine 34 Giường",
-      "departure": "07:45",
-      "durationMin": 1635,
+      "operator": "Hoàng Long (Đỏ)",
+      "vehicle": "Giường nằm 42 chỗ",
+      "departure": "07:12",
+      "durationMin": 1270,
       "rating": 4.7,
-      "ratingCount": 10259,
-      "seatsLeft": 2,
-      "price": 1450000,
-      "listPrice": 1500000
+      "ratingCount": 449,
+      "seatsLeft": null,
+      "price": 1000000,
+      "listPrice": 1050000
     }
   ],
   "faq": [
@@ -248,7 +248,7 @@
     },
     {
       "q": "Xe Sài Gòn đi Huế đi bao lâu?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027: chuyến nhanh nhất chạy khoảng 18 giờ 30 phút, chậm nhất khoảng 27 giờ 15 phút."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027: chuyến nhanh nhất chạy khoảng 18 giờ 30 phút, chậm nhất khoảng 24 giờ 25 phút."
     },
     {
       "q": "Chuyến xe Sài Gòn đi Huế sớm nhất lúc mấy giờ?",
@@ -256,13 +256,13 @@
     },
     {
       "q": "Tuyến này có những nhà xe nào?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027 có 10 nhà xe, ví dụ Hạnh Cafe - Hà Phương Limousine, Tân Quang Dũng, Quỳnh Hằng."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027 có 7 nhà xe, ví dụ Tân Quang Dũng, Quỳnh Hằng, Minh Phương (MP Bus)."
     },
     {
       "q": "Đặt vé Sài Gòn đi Huế ở đâu?",
-      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 05:11 ngày 31/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
+      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 05:11 ngày 01/01/2027 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
     }
   ],
-  "note": "Giá lấy lúc 05:11 ngày 31/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
+  "note": "Giá lấy lúc 05:11 ngày 01/01/2027 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
   "pageUrl": "https://vtm-booking.com/ve-xe-tet-sai-gon-di-hue/"
 }

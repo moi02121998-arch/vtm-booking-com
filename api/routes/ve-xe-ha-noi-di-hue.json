@@ -4,29 +4,62 @@
   "service": "ve-xe",
   "from": "Hà Nội",
   "to": "Huế",
-  "travelDate": "2027-01-14",
-  "capturedAt": "2026-12-31T05:10:54+07:00",
-  "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-hue-thua-thien-hue-124t26471.html?date=14-01-2027",
-  "sourceSha256": "02f70c06386756d26faf700712dfe504b7690a71d41061ce4d1c856c3027fe23",
-  "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-ha-noi-di-hue&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-ha-noi-di-hue&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-ha-noi-di-hue-thua-thien-hue-124t26471.html%3Fdate%3D14-01-2027",
+  "travelDate": "2027-01-15",
+  "capturedAt": "2027-01-01T05:10:54+07:00",
+  "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-hue-thua-thien-hue-124t26471.html?date=15-01-2027",
+  "sourceSha256": "9a95b10571c6ef9faebdb2bfd1a01c4ca03be05b3806d06d25a5a5b7599df7f1",
+  "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-ha-noi-di-hue&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-ha-noi-di-hue&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-ha-noi-di-hue-thua-thien-hue-124t26471.html%3Fdate%3D15-01-2027",
   "affiliate": true,
   "affiliateDisclosure": "Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.",
-  "operatorsOnFirstPage": 14,
+  "operatorsOnFirstPage": 12,
   "priceFrom": 450000,
   "cheapest": {
-    "operator": "Minh Mập",
-    "departure": "18:01",
+    "operator": "Minh Mập Luxury",
+    "departure": "17:30",
     "price": 450000
   },
   "trips": [
     {
+      "operator": "Minh Mập Luxury",
+      "vehicle": "Limousine giường nằm 32 chỗ",
+      "departure": "17:30",
+      "durationMin": 750,
+      "rating": 5,
+      "ratingCount": 13,
+      "seatsLeft": 27,
+      "price": 450000,
+      "listPrice": null
+    },
+    {
       "operator": "Minh Mập",
       "vehicle": "Limousine giường nằm 32 chỗ (WC)",
-      "departure": "18:01",
-      "durationMin": 735,
+      "departure": "18:46",
+      "durationMin": 690,
       "rating": 4.7,
       "ratingCount": 127,
+      "seatsLeft": 29,
+      "price": 450000,
+      "listPrice": null
+    },
+    {
+      "operator": "Phương Anh Travel (Huế)",
+      "vehicle": "Limousine giường nằm 32 phòng",
+      "departure": "18:31",
+      "durationMin": 720,
+      "rating": 4.6,
+      "ratingCount": 24,
       "seatsLeft": 32,
+      "price": 450000,
+      "listPrice": null
+    },
+    {
+      "operator": "Minh Mập Luxury",
+      "vehicle": "Limousine giường nằm 32 chỗ",
+      "departure": "18:00",
+      "durationMin": 720,
+      "rating": 5,
+      "ratingCount": 13,
+      "seatsLeft": 27,
       "price": 450000,
       "listPrice": null
     },
@@ -42,56 +75,45 @@
       "listPrice": 500000
     },
     {
-      "operator": "Minh Mập Luxury",
-      "vehicle": "Limousine giường nằm 32 chỗ",
-      "departure": "18:00",
-      "durationMin": 720,
-      "rating": 5,
-      "ratingCount": 13,
-      "seatsLeft": 32,
-      "price": 450000,
-      "listPrice": null
-    },
-    {
       "operator": "Việt Lào (Đà Nẵng)",
       "vehicle": "Limousine 34 Phòng VIP",
       "departure": "19:01",
       "durationMin": 605,
       "rating": 4.7,
-      "ratingCount": 1514,
-      "seatsLeft": 30,
+      "ratingCount": 1521,
+      "seatsLeft": 26,
       "price": 500000,
       "listPrice": 700000
     },
     {
-      "operator": "Minh Mập",
-      "vehicle": "Giường nằm 22 phòng",
-      "departure": "18:00",
-      "durationMin": 735,
-      "rating": 4.7,
-      "ratingCount": 127,
-      "seatsLeft": 15,
-      "price": 600000,
-      "listPrice": null
+      "operator": "Tân Kim Chi",
+      "vehicle": "Limousine giường nằm 36 chỗ",
+      "departure": "20:00",
+      "durationMin": 585,
+      "rating": 4.5,
+      "ratingCount": 4677,
+      "seatsLeft": 27,
+      "price": 550000,
+      "listPrice": 850000
     },
     {
-      "operator": "Minh Mập Luxury",
-      "vehicle": "Limousine giường nằm 22 cabin",
-      "departure": "17:30",
-      "durationMin": 780,
-      "rating": 5,
-      "ratingCount": 13,
-      "seatsLeft": 22,
-      "price": 600000,
-      "listPrice": null
+      "operator": "Đức Thịnh Limousine",
+      "vehicle": "Limousine giường phòng 22 chỗ",
+      "departure": "18:30",
+      "durationMin": 660,
+      "rating": 3.9,
+      "ratingCount": 70,
+      "seatsLeft": 21,
+      "price": 585000,
+      "listPrice": 650000
     },
     {
       "operator": "Quang Dũng VIP Limousine",
       "vehicle": "Limousine 22 phòng (Có WC)",
-      "departure": "16:50",
-      "durationMin": 670,
-      "rating": 4.1,
-      "ratingCount": 1290,
+      "departure": "16:00",
+      "durationMin": 720,
+      "rating": 3.8,
+      "ratingCount": 1292,
       "seatsLeft": 22,
       "price": 600000,
       "listPrice": null
@@ -108,48 +130,37 @@
       "listPrice": null
     },
     {
-      "operator": "Thủy Ngân",
-      "vehicle": "Limousine 22 phòng VIP (WC)",
-      "departure": "20:00",
-      "durationMin": 720,
+      "operator": "Minh Mập",
+      "vehicle": "Giường nằm 22 phòng",
+      "departure": "18:00",
+      "durationMin": 735,
+      "rating": 4.7,
+      "ratingCount": 127,
+      "seatsLeft": 21,
+      "price": 600000,
+      "listPrice": null
+    },
+    {
+      "operator": "Quang Dũng VIP Limousine",
+      "vehicle": "Limousine 22 phòng (Có WC)",
+      "departure": "16:50",
+      "durationMin": 670,
       "rating": 3.8,
-      "ratingCount": 239,
+      "ratingCount": 1292,
       "seatsLeft": 22,
-      "price": 650000,
+      "price": 600000,
       "listPrice": null
     },
     {
-      "operator": "Cửa Ông Limousine",
-      "vehicle": "Limousine 34 phòng",
-      "departure": "16:30",
-      "durationMin": 870,
-      "rating": 4.3,
-      "ratingCount": 670,
-      "seatsLeft": 34,
-      "price": 650000,
+      "operator": "Phương Anh Travel (Huế)",
+      "vehicle": "Limousine Giường Phòng 22 chỗ (WC)",
+      "departure": "18:30",
+      "durationMin": 720,
+      "rating": 4.6,
+      "ratingCount": 24,
+      "seatsLeft": 22,
+      "price": 600000,
       "listPrice": null
-    },
-    {
-      "operator": "Tân Kim Chi",
-      "vehicle": "Limousine giường phòng 24 chỗ (CABIN)",
-      "departure": "19:45",
-      "durationMin": 585,
-      "rating": 4.7,
-      "ratingCount": 4675,
-      "seatsLeft": 20,
-      "price": 650000,
-      "listPrice": 950000
-    },
-    {
-      "operator": "Tân Kim Chi",
-      "vehicle": "Limousine giường phòng 24 chỗ (CABIN)",
-      "departure": "20:15",
-      "durationMin": 585,
-      "rating": 4.7,
-      "ratingCount": 4675,
-      "seatsLeft": 20,
-      "price": 650000,
-      "listPrice": 950000
     },
     {
       "operator": "Tân Bảo Yến",
@@ -163,23 +174,23 @@
       "listPrice": null
     },
     {
-      "operator": "Thủy Ngân",
-      "vehicle": "Limousine 22 phòng VIP (WC)",
-      "departure": "18:00",
-      "durationMin": 750,
-      "rating": 3.8,
-      "ratingCount": 239,
-      "seatsLeft": 22,
+      "operator": "Tân Kim Chi",
+      "vehicle": "Limousine giường phòng 24 chỗ (CABIN)",
+      "departure": "20:15",
+      "durationMin": 585,
+      "rating": 4.5,
+      "ratingCount": 4677,
+      "seatsLeft": 18,
       "price": 650000,
-      "listPrice": null
+      "listPrice": 950000
     },
     {
-      "operator": "Cửa Ông Bus",
+      "operator": "Cửa Ông Limousine",
       "vehicle": "Limousine 34 phòng",
       "departure": "16:30",
       "durationMin": 870,
-      "rating": 3.9,
-      "ratingCount": 94,
+      "rating": 4.3,
+      "ratingCount": 670,
       "seatsLeft": 34,
       "price": 650000,
       "listPrice": null
@@ -187,81 +198,70 @@
     {
       "operator": "Việt Lào (Đà Nẵng)",
       "vehicle": "Limousine 24 Phòng VIP (KL)",
-      "departure": "22:15",
+      "departure": "20:15",
       "durationMin": 590,
       "rating": 4.7,
-      "ratingCount": 1514,
-      "seatsLeft": 17,
+      "ratingCount": 1521,
+      "seatsLeft": 16,
       "price": 700000,
       "listPrice": 900000
     },
     {
       "operator": "HK BUSLINES",
       "vehicle": "Limousine giường phòng 22 chỗ (WC)",
-      "departure": "19:00",
+      "departure": "08:00",
       "durationMin": 720,
-      "rating": 4.7,
-      "ratingCount": 4118,
-      "seatsLeft": 1,
+      "rating": 4.6,
+      "ratingCount": 4132,
+      "seatsLeft": 15,
       "price": 750000,
       "listPrice": 800000
     },
     {
-      "operator": "TNT Travel Bus",
-      "vehicle": "Limousine 22 phòng",
-      "departure": "18:00",
+      "operator": "HK BUSLINES",
+      "vehicle": "Limousine giường phòng 22 chỗ (WC)",
+      "departure": "19:00",
       "durationMin": 720,
-      "rating": 2.3,
-      "ratingCount": 39,
-      "seatsLeft": 22,
-      "price": 800000,
-      "listPrice": null
+      "rating": 4.6,
+      "ratingCount": 4132,
+      "seatsLeft": 9,
+      "price": 750000,
+      "listPrice": 800000
     },
     {
-      "operator": "TNT Travel Bus",
-      "vehicle": "Limousine 22 phòng",
-      "departure": "08:00",
-      "durationMin": 720,
-      "rating": 2.3,
-      "ratingCount": 39,
-      "seatsLeft": 22,
+      "operator": "G8 SAPA OPEN TOUR",
+      "vehicle": "Limousine giường 24 chỗ",
+      "departure": "06:15",
+      "durationMin": 795,
+      "rating": 4.5,
+      "ratingCount": 3722,
+      "seatsLeft": 21,
       "price": 800000,
       "listPrice": null
-    },
-    {
-      "operator": "Duy Khánh Limousine",
-      "vehicle": "Cabin đôi 24 phòng",
-      "departure": "16:45",
-      "durationMin": 825,
-      "rating": 3.9,
-      "ratingCount": 898,
-      "seatsLeft": 24,
-      "price": 820000,
-      "listPrice": 840000
     }
   ],
   "faq": [
     {
       "q": "Xe Hà Nội đi Huế giá bao nhiêu?",
-      "a": "Giá thấp nhất trong 20 chuyến đầu danh sách trên Vexere ngày 14/01/2027 là 450.000đ của Minh Mập, chuyến 18:01. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."
+      "a": "Giá thấp nhất trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027 là 450.000đ của Minh Mập Luxury, chuyến 17:30. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."
     },
     {
       "q": "Xe Hà Nội đi Huế đi bao lâu?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 14/01/2027: chuyến nhanh nhất chạy khoảng 9 giờ 45 phút, chậm nhất khoảng 15 giờ 40 phút."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027: chuyến nhanh nhất chạy khoảng 9 giờ 45 phút, chậm nhất khoảng 15 giờ 40 phút."
     },
     {
       "q": "Chuyến xe Hà Nội đi Huế sớm nhất lúc mấy giờ?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 14/01/2027, chuyến sớm nhất khởi hành 08:00 của TNT Travel Bus."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027, chuyến sớm nhất khởi hành 06:15 của G8 SAPA OPEN TOUR."
     },
     {
       "q": "Tuyến này có những nhà xe nào?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 14/01/2027 có 14 nhà xe, ví dụ Việt Lào (Đà Nẵng), Minh Mập, Thủy Ngân."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027 có 12 nhà xe, ví dụ Việt Lào (Đà Nẵng), Đức Thịnh Limousine, HK BUSLINES."
     },
     {
       "q": "Đặt vé Hà Nội đi Huế ở đâu?",
-      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 05:10 ngày 31/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
+      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 05:10 ngày 01/01/2027 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
     }
   ],
-  "note": "Giá lấy lúc 05:10 ngày 31/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
+  "note": "Giá lấy lúc 05:10 ngày 01/01/2027 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
   "pageUrl": "https://vtm-booking.com/ve-xe-ha-noi-di-hue/"
 }

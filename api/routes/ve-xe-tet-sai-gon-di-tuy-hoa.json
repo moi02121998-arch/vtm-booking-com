@@ -6,9 +6,9 @@
   "to": "Tuy Hòa",
   "travelDate": "2027-02-02",
   "season": "tet-2027",
-  "capturedAt": "2026-12-31T05:11:26+07:00",
+  "capturedAt": "2027-01-01T05:11:26+07:00",
   "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-tuy-hoa-phu-yen-129t25081.html?date=02-02-2027",
-  "sourceSha256": "7c856f3fb49b60479f5c9e5ec372ef30fc00a4ecf4a4770658e364e8f11805b1",
+  "sourceSha256": "b2903f6d4a572a53ebdb37ba6cc7ed7fcc7282f92cab368c5aad688c08d79b53",
   "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-tet-sai-gon-di-tuy-hoa&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-tet-sai-gon-di-tuy-hoa&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-tuy-hoa-phu-yen-129t25081.html%3Fdate%3D02-02-2027",
   "affiliate": true,
   "affiliateDisclosure": "Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.",
@@ -35,7 +35,7 @@
       "operator": "Happy Travel Bus",
       "vehicle": "Ghế ngồi 45 chỗ",
       "departure": "20:00",
-      "durationMin": 550,
+      "durationMin": 575,
       "rating": 4.7,
       "ratingCount": 259,
       "seatsLeft": 25,
@@ -43,14 +43,36 @@
       "listPrice": 735000
     },
     {
-      "operator": "Mạnh Hùng",
+      "operator": "Thảo Mạnh Hùng",
       "vehicle": "Giường nằm 4x chỗ",
-      "departure": "14:00",
-      "durationMin": 520,
-      "rating": 3.8,
-      "ratingCount": 432,
-      "seatsLeft": 3,
-      "price": 770000,
+      "departure": "17:00",
+      "durationMin": 560,
+      "rating": 4.1,
+      "ratingCount": 388,
+      "seatsLeft": 10,
+      "price": 800000,
+      "listPrice": null
+    },
+    {
+      "operator": "Phú Quý Buslines",
+      "vehicle": "Ghế ngồi 45 chỗ",
+      "departure": "20:55",
+      "durationMin": 765,
+      "rating": 4.7,
+      "ratingCount": 426,
+      "seatsLeft": 32,
+      "price": 830000,
+      "listPrice": 880000
+    },
+    {
+      "operator": "Bình Phương",
+      "vehicle": "Limousine 36 phòng VIP",
+      "departure": "12:00",
+      "durationMin": 720,
+      "rating": 4.1,
+      "ratingCount": 338,
+      "seatsLeft": 4,
+      "price": 850000,
       "listPrice": null
     },
     {
@@ -65,57 +87,35 @@
       "listPrice": null
     },
     {
-      "operator": "Bình Phương",
-      "vehicle": "Limousine 36 phòng VIP",
-      "departure": "06:00",
-      "durationMin": 720,
-      "rating": 4.1,
-      "ratingCount": 338,
-      "seatsLeft": 6,
-      "price": 850000,
-      "listPrice": null
-    },
-    {
       "operator": "Khang Thịnh",
       "vehicle": "Giường nằm 4x chỗ",
       "departure": "20:00",
       "durationMin": 495,
       "rating": 4.6,
-      "ratingCount": 2501,
-      "seatsLeft": 26,
+      "ratingCount": 2504,
+      "seatsLeft": 27,
       "price": 1000000,
       "listPrice": null
     },
     {
       "operator": "Khang Thịnh",
       "vehicle": "Giường nằm 4x chỗ",
-      "departure": "20:45",
+      "departure": "20:30",
       "durationMin": 495,
       "rating": 4.6,
-      "ratingCount": 2501,
-      "seatsLeft": 36,
+      "ratingCount": 2504,
+      "seatsLeft": 35,
       "price": 1000000,
       "listPrice": null
     },
     {
-      "operator": "Phú Quý Buslines",
-      "vehicle": "Giường nằm 46C",
-      "departure": "14:23",
-      "durationMin": 740,
-      "rating": 4.7,
-      "ratingCount": 426,
-      "seatsLeft": 27,
-      "price": 1149000,
-      "listPrice": 1199000
-    },
-    {
       "operator": "Rạng Đông Buslines",
       "vehicle": "Giường nằm 40 chỗ",
-      "departure": "21:30",
+      "departure": "21:20",
       "durationMin": 620,
       "rating": 4.7,
-      "ratingCount": 1908,
-      "seatsLeft": 5,
+      "ratingCount": 1909,
+      "seatsLeft": 11,
       "price": 1200000,
       "listPrice": null
     },
@@ -125,8 +125,8 @@
       "departure": "21:25",
       "durationMin": 660,
       "rating": 4.7,
-      "ratingCount": 1908,
-      "seatsLeft": 10,
+      "ratingCount": 1909,
+      "seatsLeft": 9,
       "price": 1200000,
       "listPrice": null
     },
@@ -137,7 +137,7 @@
       "durationMin": 535,
       "rating": 4.9,
       "ratingCount": 48,
-      "seatsLeft": 12,
+      "seatsLeft": 6,
       "price": 1450000,
       "listPrice": null
     },
@@ -148,7 +148,7 @@
       "durationMin": 430,
       "rating": 4.9,
       "ratingCount": 48,
-      "seatsLeft": 12,
+      "seatsLeft": 6,
       "price": 1450000,
       "listPrice": null
     },
@@ -159,7 +159,7 @@
       "durationMin": 680,
       "rating": 4.1,
       "ratingCount": 388,
-      "seatsLeft": 18,
+      "seatsLeft": 17,
       "price": 1450000,
       "listPrice": null
     },
@@ -175,12 +175,23 @@
       "listPrice": 1549000
     },
     {
+      "operator": "Tài Phát Limousine",
+      "vehicle": "Limousine 24 Phòng Đôi",
+      "departure": "19:30",
+      "durationMin": 495,
+      "rating": 5,
+      "ratingCount": 2056,
+      "seatsLeft": 6,
+      "price": 1900000,
+      "listPrice": null
+    },
+    {
       "operator": "Trọng Thủy Limousine",
       "vehicle": "Limousine 24 phòng Đôi",
       "departure": "21:00",
       "durationMin": 480,
       "rating": 4.9,
-      "ratingCount": 1932,
+      "ratingCount": 1933,
       "seatsLeft": 8,
       "price": 1900000,
       "listPrice": null
@@ -192,8 +203,8 @@
       "durationMin": 495,
       "rating": 5,
       "ratingCount": 2056,
-      "seatsLeft": 7,
-      "price": 2000000,
+      "seatsLeft": 6,
+      "price": 1900000,
       "listPrice": null
     },
     {
@@ -210,34 +221,23 @@
     {
       "operator": "Mạnh Hùng",
       "vehicle": "Limousine 24 Phòng Đôi",
-      "departure": "15:04",
-      "durationMin": 495,
-      "rating": 3.8,
-      "ratingCount": 432,
-      "seatsLeft": 6,
-      "price": 2100000,
-      "listPrice": null
-    },
-    {
-      "operator": "Tài Phát Limousine",
-      "vehicle": "Limousine 24 Phòng Đôi",
-      "departure": "17:12",
-      "durationMin": 573,
-      "rating": 5,
-      "ratingCount": 2056,
-      "seatsLeft": 6,
+      "departure": "14:40",
+      "durationMin": 510,
+      "rating": 3.9,
+      "ratingCount": 434,
+      "seatsLeft": 3,
       "price": 2100000,
       "listPrice": null
     },
     {
       "operator": "Trọng Thủy Limousine",
       "vehicle": "Limousine 24 phòng Đôi",
-      "departure": "18:30",
-      "durationMin": 555,
+      "departure": "22:15",
+      "durationMin": 450,
       "rating": 4.9,
-      "ratingCount": 1932,
-      "seatsLeft": 7,
-      "price": 2700000,
+      "ratingCount": 1933,
+      "seatsLeft": 14,
+      "price": 2250000,
       "listPrice": null
     }
   ],
@@ -252,17 +252,17 @@
     },
     {
       "q": "Chuyến xe Sài Gòn đi Tuy Hòa sớm nhất lúc mấy giờ?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027, chuyến sớm nhất khởi hành 06:00 của Bình Phương."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027, chuyến sớm nhất khởi hành 06:30 của Bình Phương."
     },
     {
       "q": "Tuyến này có những nhà xe nào?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027 có 11 nhà xe, ví dụ Khang Thịnh, Bình Phương, Phú Quý Buslines."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027 có 11 nhà xe, ví dụ Khang Thịnh, Bình Phương, Tài Phát Limousine."
     },
     {
       "q": "Đặt vé Sài Gòn đi Tuy Hòa ở đâu?",
-      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 05:11 ngày 31/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
+      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 05:11 ngày 01/01/2027 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
     }
   ],
-  "note": "Giá lấy lúc 05:11 ngày 31/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
+  "note": "Giá lấy lúc 05:11 ngày 01/01/2027 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
   "pageUrl": "https://vtm-booking.com/ve-xe-tet-sai-gon-di-tuy-hoa/"
 }

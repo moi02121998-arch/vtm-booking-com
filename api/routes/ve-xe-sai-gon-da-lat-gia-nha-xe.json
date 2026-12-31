@@ -4,53 +4,31 @@
   "service": "ve-xe",
   "from": "Sài Gòn",
   "to": "Đà Lạt",
-  "travelDate": "2027-01-14",
-  "capturedAt": "2026-12-31T05:10:54+07:00",
-  "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-da-lat-lam-dong-129t23991.html?date=14-01-2027",
-  "sourceSha256": "0324dfc4710609c0bb81f69f52557b7f7182611c47ff8aa35d1149eba05a6aec",
-  "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-sai-gon-da-lat-gia-nha-xe&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-sai-gon-da-lat-gia-nha-xe&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-da-lat-lam-dong-129t23991.html%3Fdate%3D14-01-2027",
+  "travelDate": "2027-01-15",
+  "capturedAt": "2027-01-01T05:10:54+07:00",
+  "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-da-lat-lam-dong-129t23991.html?date=15-01-2027",
+  "sourceSha256": "df9dad2d0ab770830237491b12fc077dda22ebc98d13cb0b0e29bbdf0fbcd354",
+  "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-sai-gon-da-lat-gia-nha-xe&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-sai-gon-da-lat-gia-nha-xe&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-da-lat-lam-dong-129t23991.html%3Fdate%3D15-01-2027",
   "affiliate": true,
   "affiliateDisclosure": "Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.",
   "operatorsOnFirstPage": 11,
-  "priceFrom": 269000,
+  "priceFrom": 299000,
   "cheapest": {
-    "operator": "TheSinhTourist (Sinh Cafe)",
-    "departure": "22:25",
-    "price": 269000
+    "operator": "Điều Hòa",
+    "departure": "22:45",
+    "price": 299000
   },
   "trips": [
     {
-      "operator": "TheSinhTourist (Sinh Cafe)",
-      "vehicle": "Giường nằm 41 chỗ",
-      "departure": "22:25",
-      "durationMin": 445,
-      "rating": 4.7,
-      "ratingCount": 1342,
-      "seatsLeft": 37,
-      "price": 269000,
-      "listPrice": 299000
-    },
-    {
-      "operator": "Điền Linh Limousine",
-      "vehicle": "Limousine 36 giường",
-      "departure": "00:55",
-      "durationMin": 439,
-      "rating": 4.3,
-      "ratingCount": 6804,
-      "seatsLeft": 36,
-      "price": 280000,
-      "listPrice": null
-    },
-    {
-      "operator": "Điền Linh Limousine",
-      "vehicle": "Limousine 36 giường",
-      "departure": "08:55",
-      "durationMin": 385,
-      "rating": 4.3,
-      "ratingCount": 6804,
-      "seatsLeft": 36,
-      "price": 280000,
-      "listPrice": null
+      "operator": "Điều Hòa",
+      "vehicle": "Limousine 22 Phòng (WC)",
+      "departure": "22:45",
+      "durationMin": 405,
+      "rating": 4.9,
+      "ratingCount": 1008,
+      "seatsLeft": 5,
+      "price": 299000,
+      "listPrice": 400000
     },
     {
       "operator": "Hoàng Thủy",
@@ -58,10 +36,21 @@
       "departure": "23:44",
       "durationMin": 335,
       "rating": 4.7,
-      "ratingCount": 5065,
-      "seatsLeft": 22,
+      "ratingCount": 5067,
+      "seatsLeft": 21,
       "price": 300000,
       "listPrice": 600000
+    },
+    {
+      "operator": "Điền Linh Limousine",
+      "vehicle": "Limousine 36 giường",
+      "departure": "23:00",
+      "durationMin": 470,
+      "rating": 4.3,
+      "ratingCount": 6811,
+      "seatsLeft": 3,
+      "price": 300000,
+      "listPrice": null
     },
     {
       "operator": "Hoàng Thủy",
@@ -69,10 +58,32 @@
       "departure": "22:29",
       "durationMin": 410,
       "rating": 4.7,
-      "ratingCount": 5065,
-      "seatsLeft": 22,
+      "ratingCount": 5067,
+      "seatsLeft": 21,
       "price": 300000,
       "listPrice": 600000
+    },
+    {
+      "operator": "Điền Linh Limousine",
+      "vehicle": "Limousine 36 giường",
+      "departure": "01:04",
+      "durationMin": 374,
+      "rating": 4.3,
+      "ratingCount": 6811,
+      "seatsLeft": 3,
+      "price": 300000,
+      "listPrice": null
+    },
+    {
+      "operator": "Phương Trang",
+      "vehicle": "Limousine giường nằm 34 chỗ",
+      "departure": "23:20",
+      "durationMin": 480,
+      "rating": 4.8,
+      "ratingCount": 6172,
+      "seatsLeft": 8,
+      "price": 320000,
+      "listPrice": null
     },
     {
       "operator": "Bình Minh Tải",
@@ -80,52 +91,30 @@
       "departure": "23:59",
       "durationMin": 396,
       "rating": 4.7,
-      "ratingCount": 7618,
-      "seatsLeft": 15,
+      "ratingCount": 7630,
+      "seatsLeft": 11,
       "price": 350000,
       "listPrice": 395000
     },
     {
-      "operator": "Tuấn Tú Express",
-      "vehicle": "Limousine 24 Phòng Đôi",
-      "departure": "22:35",
-      "durationMin": 420,
-      "rating": 4.2,
-      "ratingCount": 2031,
-      "seatsLeft": 19,
-      "price": 400000,
-      "listPrice": null
-    },
-    {
       "operator": "Tiến Oanh",
       "vehicle": "Limousine 22 Phòng (WC)",
-      "departure": "23:30",
+      "departure": "23:15",
       "durationMin": 470,
-      "rating": 4.8,
-      "ratingCount": 15770,
-      "seatsLeft": 2,
+      "rating": 4.7,
+      "ratingCount": 15774,
+      "seatsLeft": 3,
       "price": 400000,
       "listPrice": null
     },
     {
-      "operator": "Tuấn Tú Express",
-      "vehicle": "Limousine 24 Phòng Đôi",
-      "departure": "22:05",
-      "durationMin": 450,
-      "rating": 4.2,
-      "ratingCount": 2031,
-      "seatsLeft": 19,
-      "price": 400000,
-      "listPrice": null
-    },
-    {
-      "operator": "Tiến Oanh",
-      "vehicle": "Limousine 22 Phòng (WC)",
+      "operator": "Quang Hiếu",
+      "vehicle": "Limousine 24 phòng",
       "departure": "23:00",
-      "durationMin": 470,
-      "rating": 4.8,
-      "ratingCount": 15770,
-      "seatsLeft": 2,
+      "durationMin": 390,
+      "rating": 5,
+      "ratingCount": 1,
+      "seatsLeft": 24,
       "price": 400000,
       "listPrice": null
     },
@@ -135,19 +124,8 @@
       "departure": "23:59",
       "durationMin": 360,
       "rating": 4.9,
-      "ratingCount": 1003,
-      "seatsLeft": 9,
-      "price": 449000,
-      "listPrice": 450000
-    },
-    {
-      "operator": "Điều Hòa",
-      "vehicle": "Limousine 24 Phòng",
-      "departure": "22:02",
-      "durationMin": 445,
-      "rating": 4.9,
-      "ratingCount": 1003,
-      "seatsLeft": 12,
+      "ratingCount": 1008,
+      "seatsLeft": 6,
       "price": 449000,
       "listPrice": 450000
     },
@@ -157,8 +135,8 @@
       "departure": "23:30",
       "durationMin": 480,
       "rating": 4.8,
-      "ratingCount": 2952,
-      "seatsLeft": 1,
+      "ratingCount": 2959,
+      "seatsLeft": 5,
       "price": 450000,
       "listPrice": 500000
     },
@@ -168,8 +146,8 @@
       "departure": "22:45",
       "durationMin": 335,
       "rating": 4.6,
-      "ratingCount": 10378,
-      "seatsLeft": 6,
+      "ratingCount": 10384,
+      "seatsLeft": 13,
       "price": 450000,
       "listPrice": null
     },
@@ -179,30 +157,30 @@
       "departure": "23:30",
       "durationMin": 396,
       "rating": 4.7,
-      "ratingCount": 7618,
-      "seatsLeft": 10,
+      "ratingCount": 7630,
+      "seatsLeft": 8,
       "price": 450000,
       "listPrice": 500000
     },
     {
       "operator": "Trọng Minh",
       "vehicle": "Limousine 21 phòng (WC)",
-      "departure": "23:15",
+      "departure": "23:00",
       "durationMin": 480,
       "rating": 4.8,
-      "ratingCount": 2952,
-      "seatsLeft": 2,
+      "ratingCount": 2959,
+      "seatsLeft": 5,
       "price": 450000,
       "listPrice": 500000
     },
     {
       "operator": "Phong Phú",
       "vehicle": "Limousine 24 phòng đôi",
-      "departure": "23:00",
-      "durationMin": 445,
+      "departure": "23:30",
+      "durationMin": 335,
       "rating": 4.6,
-      "ratingCount": 10378,
-      "seatsLeft": 9,
+      "ratingCount": 10384,
+      "seatsLeft": 10,
       "price": 450000,
       "listPrice": null
     },
@@ -212,20 +190,31 @@
       "departure": "23:50",
       "durationMin": 370,
       "rating": 4.8,
-      "ratingCount": 11057,
-      "seatsLeft": 8,
+      "ratingCount": 11063,
+      "seatsLeft": 10,
       "price": 459000,
       "listPrice": null
     },
     {
-      "operator": "An Anh Limousine",
-      "vehicle": "Limousine 24 Phòng Đôi",
-      "departure": "22:20",
-      "durationMin": 460,
-      "rating": 4.8,
-      "ratingCount": 11057,
-      "seatsLeft": 2,
-      "price": 459000,
+      "operator": "Tiến Oanh",
+      "vehicle": "Limousine 22 Phòng (WC)",
+      "departure": "23:00",
+      "durationMin": 470,
+      "rating": 4.7,
+      "ratingCount": 15774,
+      "seatsLeft": 6,
+      "price": 480000,
+      "listPrice": null
+    },
+    {
+      "operator": "Minh Nghĩa",
+      "vehicle": "Limousine 8 chỗ",
+      "departure": "06:30",
+      "durationMin": 390,
+      "rating": 4.7,
+      "ratingCount": 1944,
+      "seatsLeft": 3,
+      "price": 500000,
       "listPrice": null
     },
     {
@@ -233,35 +222,46 @@
       "vehicle": "Limousine 8 chỗ",
       "departure": "23:59",
       "durationMin": 390,
-      "rating": 4.8,
-      "ratingCount": 1940,
-      "seatsLeft": 5,
+      "rating": 4.7,
+      "ratingCount": 1944,
+      "seatsLeft": 8,
       "price": 500000,
+      "listPrice": null
+    },
+    {
+      "operator": "An Anh Limousine",
+      "vehicle": "Limousine 24 Phòng Đôi",
+      "departure": "23:30",
+      "durationMin": 480,
+      "rating": 4.8,
+      "ratingCount": 11063,
+      "seatsLeft": 9,
+      "price": 765000,
       "listPrice": null
     }
   ],
   "faq": [
     {
       "q": "Xe Sài Gòn đi Đà Lạt giá bao nhiêu?",
-      "a": "Giá thấp nhất trong 20 chuyến đầu danh sách trên Vexere ngày 14/01/2027 là 269.000đ của TheSinhTourist (Sinh Cafe), chuyến 22:25. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."
+      "a": "Giá thấp nhất trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027 là 299.000đ của Điều Hòa, chuyến 22:45. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."
     },
     {
       "q": "Xe Sài Gòn đi Đà Lạt đi bao lâu?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 14/01/2027: chuyến nhanh nhất chạy khoảng 5 giờ 35 phút, chậm nhất khoảng 8 giờ."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027: chuyến nhanh nhất chạy khoảng 5 giờ 35 phút, chậm nhất khoảng 8 giờ."
     },
     {
       "q": "Chuyến xe Sài Gòn đi Đà Lạt sớm nhất lúc mấy giờ?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 14/01/2027, chuyến sớm nhất khởi hành 00:55 của Điền Linh Limousine."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027, chuyến sớm nhất khởi hành 01:04 của Điền Linh Limousine."
     },
     {
       "q": "Tuyến này có những nhà xe nào?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 14/01/2027 có 11 nhà xe, ví dụ Tuấn Tú Express, Bình Minh Tải, An Anh Limousine."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027 có 11 nhà xe, ví dụ Bình Minh Tải, Tiến Oanh, An Anh Limousine."
     },
     {
       "q": "Đặt vé Sài Gòn đi Đà Lạt ở đâu?",
-      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 05:10 ngày 31/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
+      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 05:10 ngày 01/01/2027 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
     }
   ],
-  "note": "Giá lấy lúc 05:10 ngày 31/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
+  "note": "Giá lấy lúc 05:10 ngày 01/01/2027 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
   "pageUrl": "https://vtm-booking.com/ve-xe-sai-gon-da-lat-gia-nha-xe/"
 }

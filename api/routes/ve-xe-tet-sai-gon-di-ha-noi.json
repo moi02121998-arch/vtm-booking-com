@@ -6,9 +6,9 @@
   "to": "Hà Nội",
   "travelDate": "2027-02-02",
   "season": "tet-2027",
-  "capturedAt": "2026-12-31T05:11:26+07:00",
+  "capturedAt": "2027-01-01T05:11:26+07:00",
   "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-ha-noi-129t1241.html?date=02-02-2027",
-  "sourceSha256": "d1a01e0a1610a0b6117631e0ee3c958428c20c7f311c3f29937d4272461dbc9f",
+  "sourceSha256": "233a71666849e8c4ae7f430fb1da914d281975d70c2dc641b7da887284e3942d",
   "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-tet-sai-gon-di-ha-noi&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-tet-sai-gon-di-ha-noi&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-sai-gon-di-ha-noi-129t1241.html%3Fdate%3D02-02-2027",
   "affiliate": true,
   "affiliateDisclosure": "Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.",
@@ -43,6 +43,17 @@
       "listPrice": null
     },
     {
+      "operator": "Ngọc Phát",
+      "vehicle": "Giường nằm 44 chỗ",
+      "departure": "18:00",
+      "durationMin": 2350,
+      "rating": 3.4,
+      "ratingCount": 67,
+      "seatsLeft": null,
+      "price": 1200000,
+      "listPrice": null
+    },
+    {
       "operator": "Hoàng Long (Đỏ)",
       "vehicle": "Giường nằm 42 chỗ",
       "departure": "19:30",
@@ -63,17 +74,6 @@
       "seatsLeft": null,
       "price": 1250000,
       "listPrice": 1300000
-    },
-    {
-      "operator": "Hoàng Long 36",
-      "vehicle": "Giường nằm 44 chỗ",
-      "departure": "17:30",
-      "durationMin": 2190,
-      "rating": 1,
-      "ratingCount": 1,
-      "seatsLeft": null,
-      "price": 1300000,
-      "listPrice": null
     },
     {
       "operator": "Tân Aba",
@@ -133,7 +133,7 @@
     {
       "operator": "Hoàng Long Hải Vân",
       "vehicle": "Giường nằm 40 chỗ",
-      "departure": "16:50",
+      "departure": "10:50",
       "durationMin": 1890,
       "rating": 2.3,
       "ratingCount": 214,
@@ -144,7 +144,7 @@
     {
       "operator": "Hoàng Long Hải Vân",
       "vehicle": "Giường nằm 40 chỗ",
-      "departure": "10:50",
+      "departure": "16:50",
       "durationMin": 1890,
       "rating": 2.3,
       "ratingCount": 214,
@@ -177,7 +177,7 @@
     {
       "operator": "Hoàng Long (Quảng Ninh)",
       "vehicle": "Sơ đồ giường nằm 40 chỗ",
-      "departure": "16:30",
+      "departure": "10:30",
       "durationMin": 1860,
       "rating": 2.3,
       "ratingCount": 67,
@@ -188,10 +188,21 @@
     {
       "operator": "Hoàng Long (Quảng Ninh)",
       "vehicle": "Sơ đồ giường nằm 40 chỗ",
-      "departure": "10:30",
+      "departure": "16:30",
       "durationMin": 1860,
       "rating": 2.3,
       "ratingCount": 67,
+      "seatsLeft": 40,
+      "price": 2400000,
+      "listPrice": null
+    },
+    {
+      "operator": "Hoàng Long Hải Vân",
+      "vehicle": "Giường nằm 40 chỗ",
+      "departure": "10:30",
+      "durationMin": 1910,
+      "rating": 2.3,
+      "ratingCount": 214,
       "seatsLeft": 40,
       "price": 2400000,
       "listPrice": null
@@ -228,17 +239,6 @@
       "seatsLeft": 40,
       "price": 2400000,
       "listPrice": null
-    },
-    {
-      "operator": "Hoàng Long Hải Vân",
-      "vehicle": "Giường nằm 40 chỗ",
-      "departure": "10:30",
-      "durationMin": 1910,
-      "rating": 2.3,
-      "ratingCount": 214,
-      "seatsLeft": 40,
-      "price": 2400000,
-      "listPrice": null
     }
   ],
   "faq": [
@@ -248,7 +248,7 @@
     },
     {
       "q": "Xe Sài Gòn đi Hà Nội đi bao lâu?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027: chuyến nhanh nhất chạy khoảng 30 giờ 40 phút, chậm nhất khoảng 37 giờ."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 02/02/2027: chuyến nhanh nhất chạy khoảng 30 giờ 40 phút, chậm nhất khoảng 39 giờ 10 phút."
     },
     {
       "q": "Chuyến xe Sài Gòn đi Hà Nội sớm nhất lúc mấy giờ?",
@@ -260,9 +260,9 @@
     },
     {
       "q": "Đặt vé Sài Gòn đi Hà Nội ở đâu?",
-      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 05:11 ngày 31/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
+      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 05:11 ngày 01/01/2027 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
     }
   ],
-  "note": "Giá lấy lúc 05:11 ngày 31/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
+  "note": "Giá lấy lúc 05:11 ngày 01/01/2027 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
   "pageUrl": "https://vtm-booking.com/ve-xe-tet-sai-gon-di-ha-noi/"
 }

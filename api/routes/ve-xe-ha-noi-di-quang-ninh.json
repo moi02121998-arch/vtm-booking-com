@@ -4,47 +4,25 @@
   "service": "ve-xe",
   "from": "Hà Nội",
   "to": "Hạ Long",
-  "travelDate": "2027-01-14",
-  "capturedAt": "2026-12-31T05:10:54+07:00",
-  "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-ha-long-quang-ninh-124t25541.html?date=14-01-2027",
-  "sourceSha256": "83b27cc82979da0991f5062fd943e46389cfbe87ca7e2f5ff36fadc1582b0c22",
-  "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-ha-noi-di-quang-ninh&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-ha-noi-di-quang-ninh&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-ha-noi-di-ha-long-quang-ninh-124t25541.html%3Fdate%3D14-01-2027",
+  "travelDate": "2027-01-15",
+  "capturedAt": "2027-01-01T05:10:54+07:00",
+  "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-ha-long-quang-ninh-124t25541.html?date=15-01-2027",
+  "sourceSha256": "8df5b45aa8639c40e21d1619f4a23852e57f1011f221167f74412b89f3d13d72",
+  "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-ha-noi-di-quang-ninh&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-ha-noi-di-quang-ninh&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-ha-noi-di-ha-long-quang-ninh-124t25541.html%3Fdate%3D15-01-2027",
   "affiliate": true,
   "affiliateDisclosure": "Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.",
-  "operatorsOnFirstPage": 12,
-  "priceFrom": 220000,
+  "operatorsOnFirstPage": 11,
+  "priceFrom": 250000,
   "cheapest": {
-    "operator": "Hạ Long Xanh",
-    "departure": "19:00",
-    "price": 220000
+    "operator": "Hoàng Công",
+    "departure": "16:00",
+    "price": 250000
   },
   "trips": [
     {
-      "operator": "Hạ Long Xanh",
-      "vehicle": "Sơ đồ 16 chỗ",
-      "departure": "19:00",
-      "durationMin": 180,
-      "rating": 3.5,
-      "ratingCount": 164,
-      "seatsLeft": 14,
-      "price": 220000,
-      "listPrice": null
-    },
-    {
-      "operator": "Hạ Long Xanh",
-      "vehicle": "Sơ đồ 16 chỗ",
-      "departure": "04:00",
-      "durationMin": 180,
-      "rating": 3.5,
-      "ratingCount": 164,
-      "seatsLeft": 14,
-      "price": 220000,
-      "listPrice": null
-    },
-    {
       "operator": "Hoàng Công",
       "vehicle": "Xe 29 chỗ",
-      "departure": "16:45",
+      "departure": "16:00",
       "durationMin": 200,
       "rating": 4.5,
       "ratingCount": 81,
@@ -55,7 +33,29 @@
     {
       "operator": "Thành An Travel (Quảng Ninh)",
       "vehicle": "Limousine 9 chỗ",
-      "departure": "08:10",
+      "departure": "08:00",
+      "durationMin": 165,
+      "rating": 5,
+      "ratingCount": 23,
+      "seatsLeft": 9,
+      "price": 250000,
+      "listPrice": null
+    },
+    {
+      "operator": "Hoàng Công",
+      "vehicle": "Xe 29 chỗ",
+      "departure": "15:00",
+      "durationMin": 175,
+      "rating": 4.5,
+      "ratingCount": 81,
+      "seatsLeft": 28,
+      "price": 250000,
+      "listPrice": null
+    },
+    {
+      "operator": "Thành An Travel (Quảng Ninh)",
+      "vehicle": "Limousine 9 chỗ",
+      "departure": "08:05",
       "durationMin": 165,
       "rating": 5,
       "ratingCount": 23,
@@ -66,10 +66,10 @@
     {
       "operator": "Hạ Long Star Limousine",
       "vehicle": "Limousine 9 chỗ",
-      "departure": "13:00",
+      "departure": "17:00",
       "durationMin": 150,
-      "rating": 4.7,
-      "ratingCount": 424,
+      "rating": 4.4,
+      "ratingCount": 427,
       "seatsLeft": 9,
       "price": 270000,
       "listPrice": 280000
@@ -77,51 +77,40 @@
     {
       "operator": "Hạ Long Star Limousine",
       "vehicle": "Limousine 9 chỗ",
-      "departure": "09:00",
+      "departure": "12:00",
       "durationMin": 150,
-      "rating": 4.7,
-      "ratingCount": 424,
-      "seatsLeft": 3,
-      "price": 280000,
-      "listPrice": null
-    },
-    {
-      "operator": "Cửa Ông Limousine",
-      "vehicle": "VIP Limousine 9 chỗ",
-      "departure": "15:00",
-      "durationMin": 180,
-      "rating": 4.3,
-      "ratingCount": 670,
+      "rating": 4.4,
+      "ratingCount": 427,
       "seatsLeft": 9,
-      "price": 280000,
-      "listPrice": null
+      "price": 270000,
+      "listPrice": 280000
     },
     {
-      "operator": "Cửa Ông Limousine",
-      "vehicle": "VIP Limousine 9 chỗ",
-      "departure": "07:00",
-      "durationMin": 180,
-      "rating": 4.3,
-      "ratingCount": 670,
-      "seatsLeft": 9,
-      "price": 280000,
-      "listPrice": null
-    },
-    {
-      "operator": "Trung Thành Limousine",
+      "operator": "Cửa Ông Bus",
       "vehicle": "Limousine 9 chỗ",
-      "departure": "14:00",
-      "durationMin": 150,
-      "rating": 4.3,
-      "ratingCount": 752,
+      "departure": "16:00",
+      "durationMin": 210,
+      "rating": 3.8,
+      "ratingCount": 94,
       "seatsLeft": 9,
-      "price": 290000,
+      "price": 280000,
+      "listPrice": null
+    },
+    {
+      "operator": "Cửa Ông Limousine",
+      "vehicle": "VIP Limousine 9 chỗ",
+      "departure": "17:00",
+      "durationMin": 180,
+      "rating": 4.3,
+      "ratingCount": 670,
+      "seatsLeft": 9,
+      "price": 280000,
       "listPrice": null
     },
     {
       "operator": "Cường Phát Limousine",
       "vehicle": "Limousine 11 chỗ",
-      "departure": "08:20",
+      "departure": "08:30",
       "durationMin": 180,
       "rating": 4.8,
       "ratingCount": 221,
@@ -132,10 +121,10 @@
     {
       "operator": "Trung Thành Limousine",
       "vehicle": "Limousine 9 chỗ",
-      "departure": "07:00",
-      "durationMin": 150,
-      "rating": 4.3,
-      "ratingCount": 752,
+      "departure": "06:00",
+      "durationMin": 180,
+      "rating": 4.6,
+      "ratingCount": 753,
       "seatsLeft": 9,
       "price": 290000,
       "listPrice": null
@@ -152,9 +141,20 @@
       "listPrice": null
     },
     {
+      "operator": "Trung Thành Limousine",
+      "vehicle": "Limousine 9 chỗ",
+      "departure": "08:00",
+      "durationMin": 150,
+      "rating": 4.6,
+      "ratingCount": 753,
+      "seatsLeft": 9,
+      "price": 290000,
+      "listPrice": null
+    },
+    {
       "operator": "Hạ Long Travel Limousine",
       "vehicle": "Limousine 10 chỗ",
-      "departure": "19:01",
+      "departure": "15:00",
       "durationMin": 150,
       "rating": 4.9,
       "ratingCount": 995,
@@ -165,7 +165,7 @@
     {
       "operator": "Hạ Long Travel Limousine",
       "vehicle": "Limousine 10 chỗ",
-      "departure": "11:00",
+      "departure": "07:00",
       "durationMin": 150,
       "rating": 4.9,
       "ratingCount": 995,
@@ -176,10 +176,10 @@
     {
       "operator": "Phúc Xuyên",
       "vehicle": "Limousine 10 chỗ *",
-      "departure": "09:00",
+      "departure": "17:02",
       "durationMin": 150,
-      "rating": 4.4,
-      "ratingCount": 990,
+      "rating": 3.9,
+      "ratingCount": 991,
       "seatsLeft": 9,
       "price": 310000,
       "listPrice": 320000
@@ -187,10 +187,10 @@
     {
       "operator": "Phúc Xuyên",
       "vehicle": "Limousine 10 chỗ *",
-      "departure": "14:00",
+      "departure": "07:01",
       "durationMin": 150,
-      "rating": 4.4,
-      "ratingCount": 990,
+      "rating": 3.9,
+      "ratingCount": 991,
       "seatsLeft": 9,
       "price": 310000,
       "listPrice": 320000
@@ -198,21 +198,21 @@
     {
       "operator": "Hà Lan",
       "vehicle": "VIP Limousine 10 chỗ",
-      "departure": "19:00",
+      "departure": "08:00",
       "durationMin": 190,
       "rating": 4.8,
-      "ratingCount": 1712,
-      "seatsLeft": 10,
+      "ratingCount": 1713,
+      "seatsLeft": 8,
       "price": 320000,
       "listPrice": null
     },
     {
       "operator": "Hà Lan",
       "vehicle": "VIP Limousine 10 chỗ",
-      "departure": "21:00",
+      "departure": "06:00",
       "durationMin": 190,
       "rating": 4.8,
-      "ratingCount": 1712,
+      "ratingCount": 1713,
       "seatsLeft": 10,
       "price": 320000,
       "listPrice": null
@@ -229,39 +229,39 @@
       "listPrice": 340000
     },
     {
-      "operator": "Green Bus (Quảng Ninh)",
-      "vehicle": "Limousine 10 chỗ",
-      "departure": "11:00",
+      "operator": "Anh Huy VIP",
+      "vehicle": "Kia Canival",
+      "departure": "05:00",
       "durationMin": 180,
-      "rating": 1.5,
-      "ratingCount": 10,
-      "seatsLeft": 9,
-      "price": 350000,
-      "listPrice": null
+      "rating": 4.9,
+      "ratingCount": 9,
+      "seatsLeft": 7,
+      "price": 325000,
+      "listPrice": 340000
     }
   ],
   "faq": [
     {
       "q": "Xe Hà Nội đi Hạ Long giá bao nhiêu?",
-      "a": "Giá thấp nhất trong 20 chuyến đầu danh sách trên Vexere ngày 14/01/2027 là 220.000đ của Hạ Long Xanh, chuyến 19:00. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."
+      "a": "Giá thấp nhất trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027 là 250.000đ của Hoàng Công, chuyến 16:00. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."
     },
     {
       "q": "Xe Hà Nội đi Hạ Long đi bao lâu?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 14/01/2027: chuyến nhanh nhất chạy khoảng 2 giờ 30 phút, chậm nhất khoảng 3 giờ 20 phút."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027: chuyến nhanh nhất chạy khoảng 2 giờ 30 phút, chậm nhất khoảng 3 giờ 30 phút."
     },
     {
       "q": "Chuyến xe Hà Nội đi Hạ Long sớm nhất lúc mấy giờ?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 14/01/2027, chuyến sớm nhất khởi hành 04:00 của Hạ Long Xanh."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027, chuyến sớm nhất khởi hành 05:00 của Anh Huy VIP."
     },
     {
       "q": "Tuyến này có những nhà xe nào?",
-      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 14/01/2027 có 12 nhà xe, ví dụ Hạ Long Star Limousine, Hà Lan, Trung Thành Limousine."
+      "a": "Trong 20 chuyến đầu danh sách trên Vexere ngày 15/01/2027 có 11 nhà xe, ví dụ Hạ Long Star Limousine, Phúc Xuyên, Hà Lan."
     },
     {
       "q": "Đặt vé Hà Nội đi Hạ Long ở đâu?",
-      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 05:10 ngày 31/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
+      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 05:10 ngày 01/01/2027 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
     }
   ],
-  "note": "Giá lấy lúc 05:10 ngày 31/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
+  "note": "Giá lấy lúc 05:10 ngày 01/01/2027 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
   "pageUrl": "https://vtm-booking.com/ve-xe-ha-noi-di-quang-ninh/"
 }

@@ -5,17 +5,17 @@
   "to": "Hải Phòng",
   "travelDate": "2027-02-02",
   "returnDate": "2027-02-11",
-  "capturedAt": "2026-12-31T05:17:13+07:00",
+  "capturedAt": "2027-01-01T05:17:04+07:00",
   "sourceUrl": "https://www.bestprice.vn/ve-may-bay/ho-chi-minh-di-hai-phong",
   "railId": "bestprice",
   "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/4756680517290724173?sub4=oneatweb&sub1=ve-may-bay-tet-sai-gon-di-hai-phong&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=bestprice&utm_content=ve-may-bay-tet-sai-gon-di-hai-phong&url=https%3A%2F%2Fwww.bestprice.vn%2Fve-may-bay%2Ftim-kiem-ve%3FFrom%3DH%25E1%25BB%2593%2BCh%25C3%25AD%2BMinh%2B%2528SGN%2529%26From_Code%3DSGN%26To%3DH%25E1%25BA%25A3i%2BPh%25C3%25B2ng%2B%2528HPH%2529%26To_Code%3DHPH%26Depart%3D02%252F02%252F2027%26Type%3Doneway%26ADT%3D1%26CHD%3D0%26INF%3D0",
   "affiliate": true,
   "affiliateDisclosure": "Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.",
-  "priceFrom": 3435581,
+  "priceFrom": 3496181,
   "cheapest": {
     "airline": "Vietjet Air",
     "departure": "04:20",
-    "price": 3435581
+    "price": 3496181
   },
   "fares": [
     {
@@ -23,7 +23,7 @@
       "flightNo": "VJ-1272",
       "departure": "04:20",
       "arrival": "06:20",
-      "price": 3435581,
+      "price": 3496181,
       "priceIncludesTax": true
     },
     {
@@ -31,23 +31,7 @@
       "flightNo": "VJ-1280",
       "departure": "00:30",
       "arrival": "02:30",
-      "price": 3435581,
-      "priceIncludesTax": true
-    },
-    {
-      "airline": "Sun PhuQuoc Airways",
-      "flightNo": "9G-8500",
-      "departure": "23:40",
-      "arrival": "01:40",
-      "price": 3833181,
-      "priceIncludesTax": true
-    },
-    {
-      "airline": "Sun PhuQuoc Airways",
-      "flightNo": "9G-8502",
-      "departure": "00:50",
-      "arrival": "02:50",
-      "price": 3833181,
+      "price": 3749181,
       "priceIncludesTax": true
     },
     {
@@ -55,7 +39,23 @@
       "flightNo": "VN-7172",
       "departure": "00:10",
       "arrival": "02:20",
-      "price": 3839181,
+      "price": 3899181,
+      "priceIncludesTax": true
+    },
+    {
+      "airline": "Sun PhuQuoc Airways",
+      "flightNo": "9G-8500",
+      "departure": "23:40",
+      "arrival": "01:40",
+      "price": 3900181,
+      "priceIncludesTax": true
+    },
+    {
+      "airline": "Sun PhuQuoc Airways",
+      "flightNo": "9G-8502",
+      "departure": "00:50",
+      "arrival": "02:50",
+      "price": 3900181,
       "priceIncludesTax": true
     },
     {
@@ -63,7 +63,7 @@
       "flightNo": "VN-7174",
       "departure": "00:10",
       "arrival": "02:25",
-      "price": 4541181,
+      "price": 4614181,
       "priceIncludesTax": true
     },
     {
@@ -71,7 +71,7 @@
       "flightNo": "VN-7182",
       "departure": "02:20",
       "arrival": "04:35",
-      "price": 4541181,
+      "price": 4614181,
       "priceIncludesTax": true
     },
     {
@@ -79,7 +79,7 @@
       "flightNo": "VJ-272",
       "departure": "07:00",
       "arrival": "09:00",
-      "price": 5962781,
+      "price": 6070181,
       "priceIncludesTax": true
     },
     {
@@ -87,7 +87,7 @@
       "flightNo": "VJ-274",
       "departure": "13:05",
       "arrival": "15:05",
-      "price": 5962781,
+      "price": 6070181,
       "priceIncludesTax": true
     },
     {
@@ -95,7 +95,7 @@
       "flightNo": "VJ-276",
       "departure": "18:05",
       "arrival": "20:05",
-      "price": 5962781,
+      "price": 6070181,
       "priceIncludesTax": true
     },
     {
@@ -103,7 +103,7 @@
       "flightNo": "VJ-286",
       "departure": "16:30",
       "arrival": "18:30",
-      "price": 5962781,
+      "price": 6070181,
       "priceIncludesTax": true
     },
     {
@@ -111,10 +111,18 @@
       "flightNo": "VN-1188",
       "departure": "20:35",
       "arrival": "22:40",
-      "price": 6606181,
+      "price": 6717181,
+      "priceIncludesTax": true
+    },
+    {
+      "airline": "Vietnam Airlines",
+      "flightNo": "VN-6442",
+      "departure": "13:10",
+      "arrival": "15:20",
+      "price": 6717181,
       "priceIncludesTax": true
     }
   ],
   "relatedBusSlug": null,
-  "note": "Giá vé lấy lúc 05:17 ngày 31/12/2026 (giờ Việt Nam); giá thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt và thanh toán."
+  "note": "Giá vé lấy lúc 05:17 ngày 01/01/2027 (giờ Việt Nam); giá thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt và thanh toán."
 }

@@ -4,32 +4,21 @@
   "service": "ve-xe",
   "from": "Hà Nội",
   "to": "Tà Xùa",
-  "travelDate": "2027-01-14",
-  "capturedAt": "2026-12-31T05:10:54+07:00",
-  "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-ta-xua-124t21638831.html?date=14-01-2027",
-  "sourceSha256": "9b38456de2157b8a84cb29f0486c1aac37c10b8e33f15746431b76551f9223d0",
-  "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-ha-noi-di-ta-xua&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-ha-noi-di-ta-xua&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-ha-noi-di-ta-xua-124t21638831.html%3Fdate%3D14-01-2027",
+  "travelDate": "2027-01-15",
+  "capturedAt": "2027-01-01T05:10:54+07:00",
+  "sourceUrl": "https://vexere.com/vi-VN/ve-xe-khach-tu-ha-noi-di-ta-xua-124t21638831.html?date=15-01-2027",
+  "sourceSha256": "5b386146a2596665198dc63f9d94f9c035e727665c7f1f53ca83d32cd594bad8",
+  "bookingUrl": "https://go.isclix.com/deep_link/7098682366363473886/5222734619328835827?sub4=oneatweb&sub1=ve-xe-ha-noi-di-ta-xua&sub2=agent&utm_source=growup-site&utm_medium=affiliate&utm_campaign=vexere-web&utm_content=ve-xe-ha-noi-di-ta-xua&url=https%3A%2F%2Fvexere.com%2Fvi-VN%2Fve-xe-khach-tu-ha-noi-di-ta-xua-124t21638831.html%3Fdate%3D15-01-2027",
   "affiliate": true,
   "affiliateDisclosure": "Liên kết đặt vé trên trang này là liên kết tiếp thị (affiliate) của vtm-booking.com: khi bạn đặt vé qua liên kết, chúng tôi có thể nhận hoa hồng — giá bạn trả không đổi.",
-  "operatorsOnFirstPage": 5,
+  "operatorsOnFirstPage": 4,
   "priceFrom": 320000,
   "cheapest": {
-    "operator": "Minh Châu Limousine",
-    "departure": "21:46",
+    "operator": "Hiền Hựu",
+    "departure": "21:30",
     "price": 320000
   },
   "trips": [
-    {
-      "operator": "Minh Châu Limousine",
-      "vehicle": "Limousine giường phòng 24 chỗ",
-      "departure": "21:46",
-      "durationMin": 345,
-      "rating": 4,
-      "ratingCount": 103,
-      "seatsLeft": 24,
-      "price": 320000,
-      "listPrice": 350000
-    },
     {
       "operator": "Hiền Hựu",
       "vehicle": "Limousine cabin 22 chỗ",
@@ -42,17 +31,6 @@
       "listPrice": 350000
     },
     {
-      "operator": "Hải Giang",
-      "vehicle": "Cabin 24 chỗ",
-      "departure": "21:30",
-      "durationMin": 510,
-      "rating": 0,
-      "ratingCount": 0,
-      "seatsLeft": 24,
-      "price": 330000,
-      "listPrice": 350000
-    },
-    {
       "operator": "Minh Châu Limousine",
       "vehicle": "Limousine 9 chỗ",
       "departure": "06:30",
@@ -60,6 +38,17 @@
       "rating": 4,
       "ratingCount": 103,
       "seatsLeft": 9,
+      "price": 350000,
+      "listPrice": null
+    },
+    {
+      "operator": "Minh Châu Limousine",
+      "vehicle": "Limousine giường phòng 24 chỗ",
+      "departure": "21:46",
+      "durationMin": 345,
+      "rating": 4,
+      "ratingCount": 103,
+      "seatsLeft": 24,
       "price": 350000,
       "listPrice": null
     },
@@ -81,7 +70,18 @@
       "durationMin": 510,
       "rating": 4.5,
       "ratingCount": 250,
-      "seatsLeft": 22,
+      "seatsLeft": 24,
+      "price": 550000,
+      "listPrice": null
+    },
+    {
+      "operator": "Xuân Trường Limousine",
+      "vehicle": "Cabin đôi 24 phòng",
+      "departure": "21:31",
+      "durationMin": 510,
+      "rating": 4.5,
+      "ratingCount": 250,
+      "seatsLeft": 23,
       "price": 550000,
       "listPrice": null
     }
@@ -89,25 +89,25 @@
   "faq": [
     {
       "q": "Xe Hà Nội đi Tà Xùa giá bao nhiêu?",
-      "a": "Giá thấp nhất trong 6 chuyến đầu danh sách trên Vexere ngày 14/01/2027 là 320.000đ của Minh Châu Limousine, chuyến 21:46. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."
+      "a": "Giá thấp nhất trong 6 chuyến đầu danh sách trên Vexere ngày 15/01/2027 là 320.000đ của Hiền Hựu, chuyến 21:30. Giá thay đổi theo ngày đi — hãy kiểm tra lại trước khi đặt."
     },
     {
       "q": "Xe Hà Nội đi Tà Xùa đi bao lâu?",
-      "a": "Trong 6 chuyến đầu danh sách trên Vexere ngày 14/01/2027: chuyến nhanh nhất chạy khoảng 5 giờ 30 phút, chậm nhất khoảng 8 giờ 30 phút."
+      "a": "Trong 6 chuyến đầu danh sách trên Vexere ngày 15/01/2027: chuyến nhanh nhất chạy khoảng 5 giờ 30 phút, chậm nhất khoảng 8 giờ 30 phút."
     },
     {
       "q": "Chuyến xe Hà Nội đi Tà Xùa sớm nhất lúc mấy giờ?",
-      "a": "Trong 6 chuyến đầu danh sách trên Vexere ngày 14/01/2027, chuyến sớm nhất khởi hành 06:30 của Minh Châu Limousine."
+      "a": "Trong 6 chuyến đầu danh sách trên Vexere ngày 15/01/2027, chuyến sớm nhất khởi hành 06:30 của Minh Châu Limousine."
     },
     {
       "q": "Tuyến này có những nhà xe nào?",
-      "a": "Trong 6 chuyến đầu danh sách trên Vexere ngày 14/01/2027 có 5 nhà xe, ví dụ Minh Châu Limousine, Tuấn Thủy (Tà Xùa), Hải Giang."
+      "a": "Trong 6 chuyến đầu danh sách trên Vexere ngày 15/01/2027 có 4 nhà xe, ví dụ Minh Châu Limousine, Tuấn Thủy (Tà Xùa), Hiền Hựu."
     },
     {
       "q": "Đặt vé Hà Nội đi Tà Xùa ở đâu?",
-      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 05:10 ngày 31/12/2026 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
+      "a": "Liên kết trên trang này dẫn tới trang tuyến trên vexere.com, nơi đặt và trả tiền vé. Giá lấy lúc 05:10 ngày 01/01/2027 — hãy kiểm tra lại chỗ trống và giá trước khi thanh toán."
     }
   ],
-  "note": "Giá lấy lúc 05:10 ngày 31/12/2026 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
+  "note": "Giá lấy lúc 05:10 ngày 01/01/2027 (giờ Việt Nam); chỗ trống thay đổi liên tục — hãy kiểm tra lại giá trên trang nguồn trước khi đặt.",
   "pageUrl": "https://vtm-booking.com/ve-xe-ha-noi-di-ta-xua/"
 }
