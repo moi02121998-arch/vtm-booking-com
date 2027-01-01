@@ -4,7 +4,35 @@
     <title>VTM Booking — Cẩm nang vé Tết &amp; đặt vé</title>
     <link>https://vtm-booking.com/</link>
     <description>VTM Booking — Cẩm nang vé Tết &amp; đặt vé</description>
-    <lastBuildDate>Fri, 01 Jan 2027 05:17:07 +0700</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 10:27:20 +0700</lastBuildDate>
+    <item>
+      <title>Cho AI &amp; công cụ: đọc site này bằng máy</title>
+      <link>https://vtm-booking.com/cho-ai/</link>
+      <guid isPermaLink="true">https://vtm-booking.com/cho-ai/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0700</pubDate>
+      <description>Facts of every route and service as clean JSON/Markdown with a source and a capture time — how an AI agent queries vtm-booking.com honestly.</description>
+    </item>
+    <item>
+      <title>Đặt khách sạn: chọn dịch vụ và đặt</title>
+      <link>https://vtm-booking.com/khach-san/</link>
+      <guid isPermaLink="true">https://vtm-booking.com/khach-san/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0700</pubDate>
+      <description>Khách sạn, homestay và resort theo điểm đến, so giá trước khi đặt. — mỗi lựa chọn ghi rõ phù hợp khi nào, kèm ngày kiểm tra.</description>
+    </item>
+    <item>
+      <title>Vé đi chơi: chọn dịch vụ và đặt</title>
+      <link>https://vtm-booking.com/ve-di-choi/</link>
+      <guid isPermaLink="true">https://vtm-booking.com/ve-di-choi/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0700</pubDate>
+      <description>Vé công viên, khu vui chơi và trải nghiệm, mua trước khỏi xếp hàng. — mỗi lựa chọn ghi rõ phù hợp khi nào, kèm ngày kiểm tra.</description>
+    </item>
+    <item>
+      <title>Đặt vé máy bay: chọn dịch vụ và đặt</title>
+      <link>https://vtm-booking.com/ve-may-bay/</link>
+      <guid isPermaLink="true">https://vtm-booking.com/ve-may-bay/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0700</pubDate>
+      <description>Vé máy bay nội địa và quốc tế, so giá rồi đặt trên trang chính thức. — mỗi lựa chọn ghi rõ phù hợp khi nào, kèm ngày kiểm tra.</description>
+    </item>
     <item>
       <title>Vé máy bay Tết 2027 Sài Gòn – Buôn Ma Thuột: từ 1.923.181đ</title>
       <link>https://vtm-booking.com/ve-may-bay-tet-sai-gon-di-buon-ma-thuot/</link>
@@ -53,6 +81,13 @@
       <guid isPermaLink="true">https://vtm-booking.com/ve-may-bay-tet-sai-gon-di-vinh/</guid>
       <pubDate>Fri, 01 Jan 2027 00:00:00 +0700</pubDate>
       <description>4 chuyến chiều đi, tuyến Sài Gòn – Vinh, giá từ 3.793.181đ, ngày đi 02/02/2027, Giá đổi theo thời điểm đặt; kiểm tra lại khi đặt.</description>
+    </item>
+    <item>
+      <title>Đặt vé xe: chọn tuyến và đặt</title>
+      <link>https://vtm-booking.com/ve-xe/</link>
+      <guid isPermaLink="true">https://vtm-booking.com/ve-xe/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0700</pubDate>
+      <description>Vé xe khách và limousine toàn quốc, giá từng chuyến theo ngày đi. — mỗi lựa chọn ghi rõ phù hợp khi nào, kèm ngày kiểm tra.</description>
     </item>
     <item>
       <title>Vé xe Hà Nội – Hà Giang: từ 235.000đ</title>
@@ -202,34 +237,6 @@
       <description>20 chuyến đầu trên Vexere, 11 nhà xe, tuyến Sài Gòn – Tuy Hòa, giá từ 685.000đ, Giá đổi theo ngày đi; kiểm tra lại khi đặt.</description>
     </item>
     <item>
-      <title>Cho AI &amp; công cụ: đọc site này bằng máy</title>
-      <link>https://vtm-booking.com/cho-ai/</link>
-      <guid isPermaLink="true">https://vtm-booking.com/cho-ai/</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0700</pubDate>
-      <description>Facts of every route and service as clean JSON/Markdown with a source and a capture time — how an AI agent queries vtm-booking.com honestly.</description>
-    </item>
-    <item>
-      <title>Đặt khách sạn: chọn dịch vụ và đặt</title>
-      <link>https://vtm-booking.com/khach-san/</link>
-      <guid isPermaLink="true">https://vtm-booking.com/khach-san/</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0700</pubDate>
-      <description>Khách sạn, homestay và resort theo điểm đến, so giá trước khi đặt. — mỗi lựa chọn ghi rõ phù hợp khi nào, kèm ngày kiểm tra.</description>
-    </item>
-    <item>
-      <title>Vé đi chơi: chọn dịch vụ và đặt</title>
-      <link>https://vtm-booking.com/ve-di-choi/</link>
-      <guid isPermaLink="true">https://vtm-booking.com/ve-di-choi/</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0700</pubDate>
-      <description>Vé công viên, khu vui chơi và trải nghiệm, mua trước khỏi xếp hàng. — mỗi lựa chọn ghi rõ phù hợp khi nào, kèm ngày kiểm tra.</description>
-    </item>
-    <item>
-      <title>Đặt vé máy bay: chọn dịch vụ và đặt</title>
-      <link>https://vtm-booking.com/ve-may-bay/</link>
-      <guid isPermaLink="true">https://vtm-booking.com/ve-may-bay/</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0700</pubDate>
-      <description>Vé máy bay nội địa và quốc tế, so giá rồi đặt trên trang chính thức. — mỗi lựa chọn ghi rõ phù hợp khi nào, kèm ngày kiểm tra.</description>
-    </item>
-    <item>
       <title>Vé máy bay Tết 2027 Sài Gòn – Thanh Hóa: từ 5.962.781đ</title>
       <link>https://vtm-booking.com/ve-may-bay-tet-sai-gon-di-thanh-hoa/</link>
       <guid isPermaLink="true">https://vtm-booking.com/ve-may-bay-tet-sai-gon-di-thanh-hoa/</guid>
@@ -237,11 +244,11 @@
       <description>1 chuyến chiều đi, tuyến Sài Gòn – Thanh Hóa, giá từ 5.962.781đ, ngày đi 02/02/2027, Giá đổi theo thời điểm đặt; kiểm tra lại khi đặt.</description>
     </item>
     <item>
-      <title>Đặt vé xe: chọn tuyến và đặt</title>
-      <link>https://vtm-booking.com/ve-xe/</link>
-      <guid isPermaLink="true">https://vtm-booking.com/ve-xe/</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0700</pubDate>
-      <description>Vé xe khách và limousine toàn quốc, giá từng chuyến theo ngày đi. — mỗi lựa chọn ghi rõ phù hợp khi nào, kèm ngày kiểm tra.</description>
+      <title>Số điện thoại nhà xe Kumho Samco: 1900 6065</title>
+      <link>https://vtm-booking.com/so-dien-thoai-nha-xe-kumho-samco/</link>
+      <guid isPermaLink="true">https://vtm-booking.com/so-dien-thoai-nha-xe-kumho-samco/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Tổng đài xe Kumho Samco: 1900 6065, hotline 0903 580 000. Kèm giờ chạy và giá vé Sài Gòn – Buôn Ma Thuột, kiểm tra 30/12/2026.</description>
     </item>
     <item>
       <title>Số điện thoại nhà xe Liên Hưng: 1900 2679</title>
@@ -256,6 +263,27 @@
       <guid isPermaLink="true">https://vtm-booking.com/so-dien-thoai-nha-xe-phuong-trang/</guid>
       <pubDate>Wed, 30 Dec 2026 00:00:00 +0700</pubDate>
       <description>Tổng đài xe Phương Trang (FUTA): 1900 6067, đặt vé và chăm sóc khách hàng. Kèm giờ chạy, giá vé các tuyến chính, kiểm tra 30/12/2026.</description>
+    </item>
+    <item>
+      <title>Số điện thoại nhà xe Tân Niên: 1900 5179</title>
+      <link>https://vtm-booking.com/so-dien-thoai-nha-xe-tan-nien/</link>
+      <guid isPermaLink="true">https://vtm-booking.com/so-dien-thoai-nha-xe-tan-nien/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Tổng đài xe Tân Niên: 1900 5179, số phụ 0966 818 199. Kèm giờ chạy, giá vé đi Đà Lạt và địa chỉ văn phòng, kiểm tra 30/12/2026.</description>
+    </item>
+    <item>
+      <title>Số điện thoại nhà xe Tiến Oanh: 1900 6084</title>
+      <link>https://vtm-booking.com/so-dien-thoai-nha-xe-tien-oanh/</link>
+      <guid isPermaLink="true">https://vtm-booking.com/so-dien-thoai-nha-xe-tien-oanh/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Tổng đài đặt vé xe Tiến Oanh: 1900 6084, gửi hàng 1900 5070. Kèm giá vé đi Đắk Lắk, Đà Lạt và địa chỉ phòng vé, kiểm tra 30/12/2026.</description>
+    </item>
+    <item>
+      <title>Số điện thoại nhà xe Tuấn Hiệp: 1900 6491, 1900 3078</title>
+      <link>https://vtm-booking.com/so-dien-thoai-nha-xe-tuan-hiep/</link>
+      <guid isPermaLink="true">https://vtm-booking.com/so-dien-thoai-nha-xe-tuan-hiep/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Tổng đài xe Tuấn Hiệp: Cà Mau 1900 6491; Kiên Giang, An Giang 1900 3078. Kèm giờ chạy và giá vé Cà Mau – Đà Lạt, kiểm tra 30/12/2026.</description>
     </item>
     <item>
       <title>FUTA mở giữ chỗ vé Tết 2027: cách đăng ký và lưu ý (29/12/2026)</title>
